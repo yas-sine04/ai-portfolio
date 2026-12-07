@@ -110,11 +110,15 @@ def main() -> dict:
 
     ax = axes[2]
     bins = np.logspace(-6, 0, 60)
-    ax.hist(np.clip(p_test[yte.values == 0], 1e-6, 1), bins=bins, alpha=0.6, density=True, label="légitime")
-    ax.hist(np.clip(p_test[yte.values == 1], 1e-6, 1), bins=bins, alpha=0.7, density=True, label="fraude")
-    ax.axvline(thr, color="#ea580c", ls="--")
+    for cls, label, color in [(0, "légitime", "#9ca3af"), (1, "fraude", "#dc2626")]:
+        s_cls = np.clip(p_test[yte.values == cls], 1e-6, 1)
+        # Poids 1/n : chaque classe somme à 100 %, comparable malgré le ratio 1:750
+        ax.hist(s_cls, bins=bins, weights=np.full(len(s_cls), 100 / len(s_cls)), alpha=0.65,
+                color=color, label=f"{label} (n={len(s_cls)})")
+    ax.axvline(thr, color="#ea580c", ls="--", label="seuil")
     ax.set_xscale("log")
-    ax.set(title="Distribution des scores (test)", xlabel="Score de fraude (log)", ylabel="Densité")
+    ax.set(title="Distribution des scores par classe (test)", xlabel="Score de fraude (log)",
+           ylabel="% des transactions de la classe")
     ax.legend()
     fig.tight_layout()
     fig.savefig(FIGURES_DIR / "evaluation.png", bbox_inches="tight")

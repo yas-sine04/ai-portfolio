@@ -1,0 +1,42 @@
+train  170884 transactions, 360 fraudes (0.211%)
+valid   56961 transactions,  57 fraudes (0.100%)
+test    56962 transactions,  75 fraudes (0.132%)
+  isolation_forest (non supervisé)   PR-AUC 0.0230  ROC-AUC 0.9355  recall@0.1% 0.000
+  logreg                             PR-AUC 0.6352  ROC-AUC 0.9711  recall@0.1% 0.667
+  logreg_balanced                    PR-AUC 0.7782  ROC-AUC 0.9743  recall@0.1% 0.737
+  lgbm                               PR-AUC 0.7885  ROC-AUC 0.9795  recall@0.1% 0.754
+  lgbm_weighted                      PR-AUC 0.7800  ROC-AUC 0.9771  recall@0.1% 0.754
+  lgbm_smote                         PR-AUC 0.7831  ROC-AUC 0.9849  recall@0.1% 0.754
+  lgbm_undersample                   PR-AUC 0.7708  ROC-AUC 0.9801  recall@0.1% 0.754
+  xgboost_weighted                   PR-AUC 0.7818  ROC-AUC 0.9853  recall@0.1% 0.754
+Meilleure stratégie (PR-AUC validation) : lgbm
+Seuil optimal (coût, validation) : 0.0041
+{
+  "pr_auc": 0.8011413504276453,
+  "roc_auc": 0.9826254387352704,
+  "precision_at_80_recall": 0.6451612903225806,
+  "recall_at_0.1pct_alerts": 0.72,
+  "recall_at_0.5pct_alerts": 0.8266666666666667,
+  "pr_auc_95ci": [
+    0.7167021457469356,
+    0.885723424789658
+  ],
+  "threshold": 0.004055460735840828,
+  "precision": 0.2890995260663507,
+  "recall": 0.8133333333333334,
+  "confusion_matrix": {
+    "tn": 56737,
+    "fp": 150,
+    "fn": 14,
+    "tp": 61
+  },
+  "alerts_per_10k_transactions": 37.042238685439415,
+  "fraud_amount_caught_share": 0.69069095877225,
+  "cost_eur": {
+    "model": 3655.73,
+    "model_at_0.5": 4240.299999999999,
+    "no_model": 8854.26,
+    "review_everything": 284810.0
+  },
+  "cost_reduction_vs_no_model": 0.587121905162035
+}

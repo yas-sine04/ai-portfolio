@@ -29,7 +29,7 @@ def strategies(pos_weight: float) -> dict:
         # sqrt du ratio : compromis classique, le ratio complet sur-pondère et dégrade la précision
         "lgbm_weighted": LGBMClassifier(**LGBM_PARAMS, scale_pos_weight=pos_weight ** 0.5),
         "lgbm_smote": ImbPipeline([("scale", StandardScaler()),
-                                   ("smote", SMOTE(sampling_strategy=0.05, random_state=RANDOM_STATE)),
+                                   ("smote", SMOTE(sampling_strategy=0.05, k_neighbors=3, random_state=RANDOM_STATE)),
                                    ("model", LGBMClassifier(**LGBM_PARAMS))]),
         "lgbm_undersample": ImbPipeline([("under", RandomUnderSampler(sampling_strategy=0.05,
                                                                       random_state=RANDOM_STATE)),
