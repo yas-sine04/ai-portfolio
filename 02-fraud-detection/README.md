@@ -19,8 +19,8 @@
 
 ## Les choix qui comptent (et qu'on vous demandera en entretien)
 
-**1. Découpage temporel, pas aléatoire.** La fraude évolue dans le temps. On entraîne sur les 60 %
-premiers pourcents de la chronologie, on règle le seuil sur les 20 % suivants et on évalue sur les 20 %
+**1. Découpage temporel, pas aléatoire.** La fraude évolue dans le temps. On entraîne sur les 60 premiers pourcents
+de la chronologie, on règle le seuil sur les 20 % suivants et on évalue sur les 20 %
 finaux. Un split aléatoire mélangerait passé et futur et gonflerait les scores.
 
 **2. PR-AUC plutôt qu'accuracy ou ROC-AUC.** Un modèle qui prédit « jamais de fraude » a 99,83 %

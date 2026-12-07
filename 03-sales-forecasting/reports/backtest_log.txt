@@ -1,0 +1,14 @@
+70 séries, 2011-01-29 -> 2016-05-22, 29 features
+  fold 1 : 2016-02-29 -> 2016-03-27 | WAPE lgbm 0.106 | ets 0.129 | snaive 0.141
+  fold 2 : 2016-03-28 -> 2016-04-24 | WAPE lgbm 0.089 | ets 0.115 | snaive 0.158
+  fold 3 : 2016-04-25 -> 2016-05-22 | WAPE lgbm 0.099 | ets 0.122 | snaive 0.132
+         model   wape  rmsse_mean    bias
+          lgbm 0.0980      0.7606 -0.0181
+     ma_dow_4w 0.1151      0.8430 -0.0156
+           ets 0.1221      0.8623 -0.0599
+seasonal_naive 0.1436      1.0569 -0.0542
+Couverture de l'intervalle 80 % LightGBM : 75.4%
+
+real	0m51.576s
+user	3m7.658s
+sys	0m0.744s

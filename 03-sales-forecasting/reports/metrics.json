@@ -1,0 +1,97 @@
+{
+  "horizon_days": 28,
+  "n_folds": 3,
+  "n_series": 70,
+  "leaderboard": [
+    {
+      "model": "lgbm",
+      "wape": 0.098,
+      "bias": -0.0181,
+      "wape_per_fold": [
+        0.10589767694121907,
+        0.08943158080459476,
+        0.09876313731755211
+      ],
+      "rmsse_mean": 0.7606
+    },
+    {
+      "model": "ma_dow_4w",
+      "wape": 0.1151,
+      "bias": -0.0156,
+      "wape_per_fold": [
+        0.11714723735977627,
+        0.10637819716701052,
+        0.12141611542470798
+      ],
+      "rmsse_mean": 0.843
+    },
+    {
+      "model": "ets",
+      "wape": 0.1221,
+      "bias": -0.0599,
+      "wape_per_fold": [
+        0.12853965929850206,
+        0.11533475186549379,
+        0.12245949869022382
+      ],
+      "rmsse_mean": 0.8623
+    },
+    {
+      "model": "seasonal_naive",
+      "wape": 0.1436,
+      "bias": -0.0542,
+      "wape_per_fold": [
+        0.1414485739332878,
+        0.15770522107490034,
+        0.13208211962681163
+      ],
+      "rmsse_mean": 1.0569
+    }
+  ],
+  "lgbm_interval_80_coverage": 0.7540816326530613,
+  "wape_by_department": {
+    "FOODS_1": {
+      "seasonal_naive": 0.242,
+      "ma_dow_4w": 0.181,
+      "ets": 0.169,
+      "lgbm": 0.166
+    },
+    "FOODS_2": {
+      "seasonal_naive": 0.204,
+      "ma_dow_4w": 0.156,
+      "ets": 0.184,
+      "lgbm": 0.1
+    },
+    "FOODS_3": {
+      "seasonal_naive": 0.113,
+      "ma_dow_4w": 0.091,
+      "ets": 0.102,
+      "lgbm": 0.078
+    },
+    "HOBBIES_1": {
+      "seasonal_naive": 0.166,
+      "ma_dow_4w": 0.134,
+      "ets": 0.129,
+      "lgbm": 0.13
+    },
+    "HOBBIES_2": {
+      "seasonal_naive": 0.33,
+      "ma_dow_4w": 0.276,
+      "ets": 0.263,
+      "lgbm": 0.267
+    },
+    "HOUSEHOLD_1": {
+      "seasonal_naive": 0.117,
+      "ma_dow_4w": 0.1,
+      "ets": 0.098,
+      "lgbm": 0.093
+    },
+    "HOUSEHOLD_2": {
+      "seasonal_naive": 0.134,
+      "ma_dow_4w": 0.117,
+      "ets": 0.115,
+      "lgbm": 0.107
+    }
+  },
+  "runtime_seconds": 49.5
+}
