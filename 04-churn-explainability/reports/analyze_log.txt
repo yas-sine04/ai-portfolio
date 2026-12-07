@@ -1,0 +1,143 @@
+Erreur max d'additivité SHAP : 8.15e-08
+is_month_to_month    0.386
+contract             0.342
+tenure               0.341
+internet_service     0.248
+online_security      0.222
+tech_support         0.155
+payment_method       0.154
+avg_monthly_spend    0.135
+engagement (contrat)       0.721
+ancienneté                 0.478
+services de protection     0.334
+offre internet             0.248
+prix                       0.244
+facturation et paiement    0.187
+divertissement             0.117
+téléphonie                 0.083
+profil du foyer            0.047
+nombre de services         0.011
+Corrélation de rang SHAP / permutation : 0.67
+                                 segment    n  churn_rate  roc_auc  recall  precision
+                 contract=Month-to-month  773       0.426    0.760   0.805      0.577
+                       contract=One year  300       0.120    0.752   0.056      0.500
+                       contract=Two year  336       0.027    0.766   0.000      0.000
+                    internet_service=DSL  484       0.200    0.828   0.577      0.560
+            internet_service=Fiber optic  613       0.411    0.790   0.829      0.584
+                     internet_service=No  312       0.080    0.888   0.080      0.400
+                      tenure_bucket=0-6m  311       0.556    0.770   0.855      0.670
+                      tenure_bucket=1-2y  206       0.291    0.821   0.800      0.533
+                      tenure_bucket=2-4y  304       0.211    0.799   0.562      0.500
+                       tenure_bucket=4y+  450       0.078    0.834   0.171      0.300
+                     tenure_bucket=6-12m  138       0.304    0.723   0.690      0.483
+payment_method=Bank transfer (automatic)  300       0.190    0.871   0.491      0.636
+  payment_method=Credit card (automatic)  309       0.165    0.860   0.608      0.564
+         payment_method=Electronic check  474       0.435    0.786   0.845      0.588
+             payment_method=Mailed check  326       0.184    0.832   0.567      0.500
+                       senior_citizen=No 1187       0.233    0.851   0.674      0.559
+                      senior_citizen=Yes  222       0.441    0.790   0.827      0.623
+                           gender=Female  687       0.281    0.848   0.694      0.596
+                             gender=Male  722       0.251    0.852   0.735      0.559
+                              partner=No  736       0.337    0.828   0.782      0.593
+                             partner=Yes  673       0.187    0.856   0.579      0.537
+                           dependents=No  978       0.310    0.836   0.759      0.579
+                          dependents=Yes  431       0.165    0.854   0.521      0.561
+                 faux négatifs (churners manqués)  vrais positifs  faux positifs
+tenure                                       30.2            11.0           17.3
+monthly_charges                              64.7            76.0           77.4
+n_services                                    2.1             1.5            1.7
+{
+ "risque élevé": {
+  "customer_index": 3380,
+  "proba": 0.8552303567276157,
+  "actual_churn": 1,
+  "reasons": [
+   {
+    "concept": "ancienneté",
+    "feature": "tenure",
+    "value": 1,
+    "impact_log_odds": 1.0977,
+    "direction": "augmente",
+    "text": "Ancienneté : 1 mois (augmente le risque)"
+   },
+   {
+    "concept": "engagement (contrat)",
+    "feature": "is_month_to_month",
+    "value": 1,
+    "impact_log_odds": 0.6944,
+    "direction": "augmente",
+    "text": "Contrat sans engagement : oui (augmente le risque)"
+   },
+   {
+    "concept": "services de protection",
+    "feature": "online_security",
+    "value": "No",
+    "impact_log_odds": 0.5694,
+    "direction": "augmente",
+    "text": "Sécurité en ligne : non (augmente le risque)"
+   }
+  ]
+ },
+ "cas limite": {
+  "customer_index": 6853,
+  "proba": 0.3699568448837334,
+  "actual_churn": 1,
+  "reasons": [
+   {
+    "concept": "engagement (contrat)",
+    "feature": "is_month_to_month",
+    "value": 1,
+    "impact_log_odds": 0.5159,
+    "direction": "augmente",
+    "text": "Contrat sans engagement : oui (augmente le risque)"
+   },
+   {
+    "concept": "prix",
+    "feature": "avg_monthly_spend",
+    "value": 111.38611111111112,
+    "impact_log_odds": 0.4585,
+    "direction": "augmente",
+    "text": "Dépense mensuelle moyenne : 111 $ (augmente le risque)"
+   },
+   {
+    "concept": "ancienneté",
+    "feature": "tenure",
+    "value": 54,
+    "impact_log_odds": -0.3562,
+    "direction": "diminue",
+    "text": "Ancienneté : 54 mois (diminue le risque)"
+   }
+  ]
+ },
+ "risque faible": {
+  "customer_index": 3982,
+  "proba": 0.008983179538469879,
+  "actual_churn": 0,
+  "reasons": [
+   {
+    "concept": "engagement (contrat)",
+    "feature": "contract",
+    "value": "Two year",
+    "impact_log_odds": -1.0915,
+    "direction": "diminue",
+    "text": "Type de contrat : 2 ans (diminue le risque)"
+   },
+   {
+    "concept": "ancienneté",
+    "feature": "tenure",
+    "value": 71,
+    "impact_log_odds": -0.6553,
+    "direction": "diminue",
+    "text": "Ancienneté : 71 mois (diminue le risque)"
+   },
+   {
+    "concept": "services de protection",
+    "feature": "online_security",
+    "value": "No internet service",
+    "impact_log_odds": -0.4285,
+    "direction": "diminue",
+    "text": "Sécurité en ligne : pas d'internet (diminue le risque)"
+   }
+  ]
+ }
+}

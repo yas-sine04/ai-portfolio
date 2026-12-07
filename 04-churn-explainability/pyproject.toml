@@ -1,0 +1,19 @@
+[project]
+name = "churn-explain"
+version = "1.0.0"
+description = "Explicabilité du modèle de churn : SHAP global/local, raisons en langage clair, analyse d'erreurs"
+requires-python = ">=3.10"
+dependencies = ["churn", "shap>=0.45", "pandas>=2.0", "numpy", "scikit-learn>=1.4", "lightgbm>=4.0", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

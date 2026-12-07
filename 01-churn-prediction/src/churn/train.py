@@ -166,7 +166,10 @@ def main(n_iter: int = 20) -> dict:
         "leaderboard": lb.round(4).to_dict(orient="records"),
         "training_seconds": round(time.time() - t0, 1),
     }
-    joblib.dump({"pipeline": best_pipe, "threshold": threshold, "features": list(X_train.columns)},
+    # `explain_pipeline` : même modèle non calibré, utilisé pour SHAP (la calibration sigmoïde est
+    # monotone, donc l'ordre des risques et le sens des contributions sont préservés).
+    joblib.dump({"pipeline": best_pipe, "explain_pipeline": uncalibrated, "threshold": threshold,
+                 "features": list(X_train.columns), "model_name": best_name},
                 MODELS_DIR / "churn_model.joblib")
     (REPORTS_DIR / "metrics.json").write_text(json.dumps(metadata, indent=2, ensure_ascii=False))
     print(json.dumps(test_metrics, indent=2))
