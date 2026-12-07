@@ -1,0 +1,12 @@
+{
+  "documents": 260,
+  "chunks": 7803,
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "chunk_chars_median": 881,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_dim": 384,
+  "chunking_s": 0.1,
+  "embedding_s": 235.8,
+  "total_s": 244.3
+}

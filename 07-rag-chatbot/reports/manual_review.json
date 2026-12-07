@@ -1,0 +1,51 @@
+{
+  "_meta": "Relecture faite par Claude (assistant IA) en comparant chaque réponse aux extraits cités et aux fiches travail-emploi.gouv.fr du corpus, pour ce run précis (les réponses du LLM varient d'un run à l'autre). Ce n'est pas une annotation humaine : à revalider. Verdicts possibles : correct, partiel, incorrect, refus.",
+  "Quelle est la durée maximale de la période d'essai d'un cadre en CDI ?": {
+    "verdict": "refus",
+    "note": "Faux refus : la fiche « La période d'essai » existe mais la recherche dense remonte 4 extraits sur le CDD (essai en CDD). Échec de récupération."
+  },
+  "Combien de jours de congés payés un salarié acquiert-il par mois de travail ?": {
+    "verdict": "correct",
+    "note": "2,5 jours ouvrables par mois : conforme à la fiche congés payés."
+  },
+  "Comment est calculée l'indemnité légale de licenciement ?": {
+    "verdict": "correct",
+    "note": "1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà : conforme. Une phrase sur le salaire de référence est maladroite."
+  },
+  "De combien de jours dispose-t-on pour se rétracter après la signature d'une rupture conventionnelle ?": {
+    "verdict": "correct",
+    "note": "15 jours calendaires, prorogation au jour ouvrable suivant : conforme."
+  },
+  "Le 1er mai travaillé est-il payé double ?": {
+    "verdict": "incorrect",
+    "note": "Contradiction : « Non, pas payé double » puis « majorées à 100 % » (ce qui revient à payé double). La source citée est une fiche sur les salariés détachés, pas la fiche jours fériés."
+  },
+  "Combien de jours de congé un salarié obtient-il pour son mariage ?": {
+    "verdict": "correct",
+    "note": "4 jours pour mariage ou PACS : conforme."
+  },
+  "Quelles contreparties doit recevoir un travailleur de nuit ?": {
+    "verdict": "correct",
+    "note": "Repos compensateur obligatoire, compensation salariale possible : conforme."
+  },
+  "Quel est le taux de majoration des heures supplémentaires ?": {
+    "verdict": "partiel",
+    "note": "25 % puis 50 % et plancher de 10 % par accord : conforme. Mais mélange une règle propre à une convention collective (40e à 50e heure) présentée comme générale."
+  },
+  "Est-il autorisé de vapoter dans un bureau collectif ?": {
+    "verdict": "correct",
+    "note": "Interdiction de vapoter dans les bureaux collectifs : conforme."
+  },
+  "Quelle est la durée maximale d'un CDD renouvellement compris ?": {
+    "verdict": "refus",
+    "note": "Commence à répondre puis refuse. La réponse attendue (18 mois en général) figure dans un tableau aplati par l'extraction HTML, donc illisible pour le modèle."
+  },
+  "En quoi consiste la journée de solidarité ?": {
+    "verdict": "correct",
+    "note": "Journée de travail non rémunérée finançant l'autonomie : conforme."
+  },
+  "Un salarié peut-il quitter son poste s'il estime être en danger grave et imminent ?": {
+    "verdict": "correct",
+    "note": "Droit de retrait, alerte de l'employeur, pas de danger pour autrui : conforme."
+  }
+}

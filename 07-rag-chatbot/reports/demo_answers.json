@@ -1,0 +1,833 @@
+[
+  {
+    "question": "Quelle est la durée maximale de la période d'essai d'un cadre en CDI ?",
+    "answer": "Je ne sais pas : les documents disponibles ne couvrent pas cette question.",
+    "refused": true,
+    "cited": [],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Le contrat à durée déterminée (CDD)",
+        "url": "https://travail-emploi.gouv.fr/le-contrat-duree-determinee-cdd",
+        "text": "d'essai est limitée à :\nUn jour par semaine (sans que la durée puisse dépasser deux semaines) pour les contrats inférieurs ou égaux à six mois ;\nUn mois maximum pour les contrats supérieurs à six mois. Vérifier sur le site du Code du travail numérique ce que prévoit votre convention collective sur la durée de la période d'essai\nEn l'absence de terme précis, la période d'essai est calculée de la même façon, par rapport à la durée minimale du contrat.\nSelon la Cour de Cassation (chambre sociale, 28 avril 2011), « sauf disposition conventionnelle ou contractuelle contraire, toute période d'essai, qu'elle soit exprimée en jours, en semaines ou en mois, se décompte de manière calendaire ».",
+        "score": 0.9072,
+        "chunk_id": "article108282-73"
+      },
+      {
+        "number": 2,
+        "title": "Le contrat à durée déterminée (CDD)",
+        "url": "https://travail-emploi.gouv.fr/le-contrat-duree-determinee-cdd",
+        "text": "de la période d'essai\nEn l'absence de terme précis, la période d'essai est calculée de la même façon, par rapport à la durée minimale du contrat.\nSelon la Cour de Cassation (chambre sociale, 28 avril 2011), « sauf disposition conventionnelle ou contractuelle contraire, toute période d'essai, qu'elle soit exprimée en jours, en semaines ou en mois, se décompte de manière calendaire ».\nPour les CDD stipulant une période d'essai d'au moins 1 semaine, l'employeur qui met fin au contrat en cours ou au terme de la période d'essai, doit prévenir le salarié dans un délai qui ne peut être inférieur à :24 heures en deçà de 8 jours de présence ;48 heures entre 8 jours et 1 mois de présence ;2 semaines après 1 mois de présence ;1 mois après 3 mois de présence.",
+        "score": 0.9009,
+        "chunk_id": "article108282-154"
+      },
+      {
+        "number": 3,
+        "title": "Le contrat à durée déterminée (CDD)",
+        "url": "https://travail-emploi.gouv.fr/le-contrat-duree-determinee-cdd",
+        "text": "ou contractuelle contraire, toute période d'essai, qu'elle soit exprimée en jours, en semaines ou en mois, se décompte de manière calendaire ».\nPour les CDD stipulant une période d'essai d'au moins 1 semaine, l'employeur qui met fin au contrat en cours ou au terme de la période d'essai, doit prévenir le salarié dans un délai qui ne peut être inférieur à :24 heures en deçà de 8 jours de présence ;48 heures entre 8 jours et 1 mois de présence ;2 semaines après 1 mois de présence ;1 mois après 3 mois de présence.\nLa période d'essai, renouvellement inclus, ne peut être prolongée du fait de la durée de ce délai de prévenance.\nLorsque le délai de prévenance n'a pas été respecté, son inexécution ouvre droit pour le salarié, sauf s'il a commis une faute grave, à une indemnité compensatrice.",
+        "score": 0.8955,
+        "chunk_id": "article108282-74"
+      },
+      {
+        "number": 4,
+        "title": "CDD multi-remplacement : relance de l'expérimentation | Questions-réponses",
+        "url": "https://travail-emploi.gouv.fr/cdd-multi-remplacement-relance-de-lexperimentation-questions-reponses",
+        "text": "effectif, et conclure un nouveau contrat pour le remplacement à venir, sans englober la période du remplacement qui a finalement été supprimé.\nQuelles sont les modalités de calcul de la période d’essai ? L'expérimentation ne prévoit pas de dérogation aux modalités de calcul de la période d'essai, si bien que le droit commun s'applique. Ainsi, sauf si des usages ou des stipulations conventionnelles prévoient des durées moindres, cette période d'essai se calcule sur la durée totale du CDD. Elle ne peut excéder une durée calculée à raison d'un jour par semaine, dans la limite de deux semaines lorsque la durée initialement prévue au contrat est au plus égale à six mois et d'un mois dans les autres cas. Lorsque le contrat ne comporte pas de terme précis, la période d'essai est calculée par rapport à la durée minimale du contrat.",
+        "score": 0.8938,
+        "chunk_id": "article380046-39"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.036,
+      "generation_s": 11.344,
+      "total_s": 11.379
+    },
+    "usage": {
+      "prompt_tokens": 1086,
+      "completion_tokens": 17
+    },
+    "expected_doc": "article100977",
+    "in_scope": true,
+    "hit": false,
+    "cited_ok": false
+  },
+  {
+    "question": "Combien de jours de congés payés un salarié acquiert-il par mois de travail ?",
+    "answer": "Un salarié acquiert 2,5 jours de congés payés par mois de travail effectif [1][2][4]. Cette durée est applicable quel que soit le statut du salarié, y compris les salariés détachés [2][4].",
+    "refused": false,
+    "cited": [
+      1,
+      2,
+      4
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Les congés payés",
+        "url": "https://travail-emploi.gouv.fr/les-conges-payes",
+        "text": "comme celui de tous les autres codes en vigueur et des principales conventions collectives, est disponible sur le site www.\nlegifrance.\ngouv.\nfr.\nLe salarié a droit à un congé de 2,5 jours ouvrables par mois de travail effectif (ou de périodes assimilées, voir ci-après) chez le même employeur.\nLa durée totale du congé exigible ne peut excéder 30 jours ouvrables (5 semaines) pour une année complète de travail (du 1er juin au 31 mai à défaut d’une autre période de référence – ou période d’acquisition – fixée par accord d'entreprise ou d'établissement ou, à défaut, convention ou accord de branche).\nDes dispositions spécifiques sont toutefois prévues au titre des périodes pendant lesquelles l'exécution du contrat de travail est suspendue pour cause d'arrêt de travail lié à un accident ou une maladie n'ayant pas un caractère professionnel.",
+        "score": 0.8945,
+        "chunk_id": "article374530-16"
+      },
+      {
+        "number": 2,
+        "title": "Salariés détachés : vos droits",
+        "url": "https://travail-emploi.gouv.fr/salaries-detaches-vos-droits",
+        "text": "de paie.\nRéférences juridiques pour aller plus loin\nRepos compensateur : articles L. 3121-30 et L. 3121-37 du Code du travail\nLes congés payés\nConformément au droit français, tout salarié détaché bénéficie d'un droit à congés payés, soit 2,5 jours par mois effectif de travail. Pour une période d'activité inférieure à un mois, le droit à congé est proratisé selon la règle suivante : nombre de jours travaillés / 26 jours par mois (travail sur 6 jours dans la semaine, soit 52 semaines / 12 mois * 6 jours = 26 jours)",
+        "score": 0.8905,
+        "chunk_id": "article375980-16"
+      },
+      {
+        "number": 3,
+        "title": "Les congés payés",
+        "url": "https://travail-emploi.gouv.fr/les-conges-payes",
+        "text": "auxquels s’ajouteront 2,5 jours de travail pour les 8 mois de travail effectif, soit un total de 28 jours de congés payés [(4 x 2) + (8 x 2,5)].\nLes dispositions mentionnées ci-dessus sont d’ordre public. Celles relatives à la prise en compte des arrêts maladie (non professionnels) pour l’ouverture de droits à congés sont issues de la loi du 22 avril 2024 et font l’objet de précisions ci-après ;\nLes dispositions d’ordre public du Code du travail relatives à la durée des congés payés ne portent atteinte ni aux stipulations des conventions et des accords collectifs de travail ou des contrats de travail ni aux usages qui assurent des congés payés de plus longue durée ; Un accord d'entreprise ou d'établissement ou, à défaut, une convention un accord de branche peut majorer la durée du congé en raison de l'âge, de l'ancienneté ou du handicap.\nSont assimilées à un mois de travail effectif les périodes équivalentes à 4 semaines ou à 24 jours de travail ; cette disposition est d’ordre public.",
+        "score": 0.8861,
+        "chunk_id": "article374530-18"
+      },
+      {
+        "number": 4,
+        "title": "Cadre général du détachement des salariés",
+        "url": "https://travail-emploi.gouv.fr/cadre-general-du-detachement-des-salaries",
+        "text": "du repos compensateur, c'est-à-dire d'une contrepartie aux heures supplémentaires accomplies au-delà d'un contingent annuel.\nLes congés payés\nConformément au droit français, tout salarié détaché bénéficie d'un droit à congés payés, soit 2,5 jours par mois effectif de travail. Pour une période d'activité inférieure à un mois, le droit à congé est proratisé.L'employeur doit verser à ses salariés intérimaires (c'est-à-dire, les salariés détachés par une entreprise de travail temporaire) une indemnité compensatrice de congés payés pour chaque mission effectuée, quelle que soit la durée de cette dernière. Cependant, cette disposition ne s'applique pas aux salariés intérimaires détachés qui sont titulaires d'un contrat à durée indéterminée (CDI) dans le pays d'établissement de l'entreprise qui les détache.",
+        "score": 0.8859,
+        "chunk_id": "article376105-74"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.036,
+      "generation_s": 16.262,
+      "total_s": 16.298
+    },
+    "usage": {
+      "prompt_tokens": 1102,
+      "completion_tokens": 55
+    },
+    "expected_doc": "article374530",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Comment est calculée l'indemnité légale de licenciement ?",
+    "answer": "L'indemnité légale de licenciement est calculée en fonction de l'ancienneté du salarié, avec un taux de 1/4 de mois de salaire par année d'ancienneté pour les années jusqu'à dix ans, et 1/3 de mois de salaire par année d'ancienneté pour les années à partir de dix ans [2][3]. Le salaire de référence utilisé est celui du salarié, et en cas de salaire nettement inférieur au salaire habituel, celui-ci est retenue [3]. L'indemnité est calculée proportionnellement pour les mois incomplets d'ancienneté [3]. Le calcul le plus favorable au salarié doit être retenu [1].",
+    "refused": false,
+    "cited": [
+      2,
+      3,
+      1
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "L'indemnité légale de licenciement",
+        "url": "https://travail-emploi.gouv.fr/lindemnite-legale-de-licenciement",
+        "text": "L’indemnité légale de licenciement constitue le droit minimal du salarié : En contrat à durée indéterminée et licencié pour un motif autre qu'une faute grave ou lourde ; Comptant au moins 8 mois d’ancienneté ininterrompus dans l’entreprise à la date de la notification du licenciement. Versée à la fin du préavis, que ce dernier soit exécuté ou non, l’indemnité légale de licenciement est calculée : À partir d’un salaire de référence ; En fonction de l’ancienneté du salarié dans l’entreprise, acquise au terme du préavis même si le salarié est dispensé de l’effectuer. L' indemnité légale ne se cumule pas avec toute indemnité de même nature : indemnité de départ ou de mise à la retraite, indemnité conventionnelle de licenciement...\nÀ savoir ! Pour le calcul de l’indemnité légale de licenciement, il n’y a pas lieu d’établir de distinction selon l’origine, économique ou non, du licenciement. Le calcul le plus favorable au salarié doit être retenu :",
+        "score": 0.921,
+        "chunk_id": "article374501-0"
+      },
+      {
+        "number": 2,
+        "title": "L'indemnité légale de licenciement",
+        "url": "https://travail-emploi.gouv.fr/lindemnite-legale-de-licenciement",
+        "text": "de licenciement ne peut être inférieure aux montants suivants :\nUn quart de mois de salaire par année d'ancienneté pour les années jusqu'à dix ans ;\nUn tiers de mois de salaire par année d'ancienneté pour les années à partir de dix ans.L’employeur doit verser l’indemnité prévue par la convention collective ou le contrat de travail si elle est plus avantageuse pour le salarié que l’indemnité légale. Il n’y a pas de cumul possible entre ces différentes indemnités. Estimer le montant de l'indemnité de licenciement sur le site du Code du travail numériqueL’indemnité légale n’est pas soumise à l’impôt sur le revenu. Sur le régime social de cette indemnité, on se reportera aux précisions figurant sur le site de l’Urssaf.\nExemple n° 1\nPour un salaire de référence de 2 000 € et une ancienneté de 5 ans, l’indemnité due est de 2 500 € :2 000 € : 4 = 500 €500 € x 5 ans = 2 500 € Exemple n° 2",
+        "score": 0.9073,
+        "chunk_id": "article374501-5"
+      },
+      {
+        "number": 3,
+        "title": "L'indemnité légale de licenciement",
+        "url": "https://travail-emploi.gouv.fr/lindemnite-legale-de-licenciement",
+        "text": "Si le salaire normalement pris en compte pour le calcul de l’indemnité est nettement inférieur au salaire habituel, c’est ce dernier qu’il faut retenir (le salaire habituel est celui que le salarié aurait perçu en temps normal, en dehors, par exemple, d’une période d’activité partielle, d’un arrêt de travail pour maladie ou d’un temps partiel thérapeutique ; en ce sens, voir, par exemple, l’arrêt de la Cour de cassation du 12 juin 2024). L'indemnité légale de licenciement ne peut être inférieure à une somme calculée par année de service dans l'entreprise et tenant compte des mois de service accomplis au-delà des années pleines. En cas d’année incomplète (par exemple, un salarié licencié avec 11 mois d’ancienneté dans l’entreprise), l’indemnité est calculée proportionnellement au nombre de mois.L'indemnité de licenciement ne peut être inférieure aux montants suivants :\nUn quart de mois de salaire par année d'ancienneté pour les années jusqu'à dix ans ;",
+        "score": 0.903,
+        "chunk_id": "article374501-4"
+      },
+      {
+        "number": 4,
+        "title": "Le licenciement pour motif personnel : les causes possibles, les sanctions applicables",
+        "url": "https://travail-emploi.gouv.fr/le-licenciement-pour-motif-personnel-les-causes-possibles-les-sanctions-applicables",
+        "text": "moral et sexuel dont a été victime le ou la salarié-e), l’indemnité due au salarié est déterminée comme en cas de licenciement nul (voir ci-dessous).\nQuelles sont les indemnités dues au salarié en cas de nullité du licenciement ?\nLes dispositions de l’article L.\n1235-3 du Code du travail, fixant un barème de l’indemnisation du licenciement sans cause réelle et sérieuse (voir ci-dessus) ne sont pas applicables lorsque le juge constate que le licenciement est nul en application d’une des situations mentionnées ci-dessous (discrimination, harcèlement, violation d’une liberté fondamentale, etc.\n).\nDans ce cas, lorsque le salarié ne demande pas la poursuite de son contrat de travail ou que sa réintégration est impossible, le juge lui octroie une indemnité, à la charge de l'employeur, qui ne peut être inférieure aux salaires des six derniers mois (il s’agit donc là d’un minimum applicable quelle que soit l’ancienneté du salarié et l’effectif de l’entreprise) (art.\nL.",
+        "score": 0.8926,
+        "chunk_id": "article374507-12"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.075,
+      "generation_s": 35.669,
+      "total_s": 35.743
+    },
+    "usage": {
+      "prompt_tokens": 1329,
+      "completion_tokens": 171
+    },
+    "expected_doc": "article374501",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "De combien de jours dispose-t-on pour se rétracter après la signature d'une rupture conventionnelle ?",
+    "answer": "On dispose d'un délai de 15 jours calendaires pour se rétracter après la signature d'une rupture conventionnelle [1][2]. Ce délai commence à compter à partir de la date de signature de la convention [3]. Si ce délai expire un samedi, un dimanche ou un jour férié ou chômé, il est prorogé jusqu'au premier jour ouvrable suivant [3]. La loi ne impose pas de motivation de la décision de rétractation [3].",
+    "refused": false,
+    "cited": [
+      1,
+      2,
+      3
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "La rupture conventionnelle du contrat de travail à durée indéterminée",
+        "url": "https://travail-emploi.gouv.fr/la-rupture-conventionnelle-du-contrat-de-travail-duree-indeterminee",
+        "text": "protégé - voir ci-après) ;\nEt permet à chaque partie de revenir sur sa décision durant ce délai (ce que l'on appelle « droit de rétractation »).\nAinsi, à compter de la date de signature de la convention par l'employeur et le salarié, l'un et l'autre dispose d'un délai de 15 jours calendaires (tous les jours de la semaine sont comptabilisés -voir précisions ci-dessous-) pour exercer ce droit de rétractation. Celui-ci est exercé sous la forme d'une lettre adressée par tout moyen attestant de sa date de réception par l'autre partie. Pour se prémunir de toute difficulté, la partie qui souhaite se rétracter a intérêt de le faire par lettre recommandée avec demande d'avis de réception ou par lettre remise à l'autre partie en main propre contre décharge mentionnant la date de remise.",
+        "score": 0.8928,
+        "chunk_id": "article108383-71"
+      },
+      {
+        "number": 2,
+        "title": "La rupture conventionnelle du contrat de travail à durée indéterminée",
+        "url": "https://travail-emploi.gouv.fr/la-rupture-conventionnelle-du-contrat-de-travail-duree-indeterminee",
+        "text": "se rétracter ?\nAfin d'éviter les décisions trop hâtives, et afin de permettre à chaque partie de mesurer la portée de sa décision, la loi :\nImpose un délai minimum entre la signature de la convention et sa transmission à l'autorité administrative pour homologation ou, s’il s’agit d’un salarié protégé, pour autorisation - (cette transmission s’effectue via le site « Télé\nRc », sauf si la rupture conventionnelle concerne un salarié protégé - voir ci-après) ;\nEt permet à chaque partie de revenir sur sa décision durant ce délai (ce que l'on appelle « droit de rétractation »).\nAinsi, à compter de la date de signature de la convention par l'employeur et le salarié, l'un et l'autre dispose d'un délai de 15 jours calendaires (tous les jours de la semaine sont comptabilisés -voir précisions ci-dessous-) pour exercer ce droit de rétractation.\nCelui-ci est exercé sous la forme d'une lettre adressée par tout moyen attestant de sa date de réception par l'autre partie.",
+        "score": 0.8914,
+        "chunk_id": "article108383-29"
+      },
+      {
+        "number": 3,
+        "title": "La rupture conventionnelle du contrat de travail à durée indéterminée",
+        "url": "https://travail-emploi.gouv.fr/la-rupture-conventionnelle-du-contrat-de-travail-duree-indeterminee",
+        "text": "recommandée avec demande d'avis de réception ou par lettre remise à l'autre partie en main propre contre décharge mentionnant la date de remise.\nLe délai de rétractation mentionné ci-dessus démarre au lendemain de la signature de la convention de rupture. Par application de l'article R 1231-1 du Code du travail, si ce délai expire un samedi, un dimanche ou un jour férié ou chômé, il est prorogé jusqu'au premier jour ouvrable suivant. La loi n'impose pas à la partie qui décide de se rétracter de motiver sa décision ;\nSur le site « Télé",
+        "score": 0.8912,
+        "chunk_id": "article108383-72"
+      },
+      {
+        "number": 4,
+        "title": "La rupture conventionnelle du contrat de travail à durée indéterminée",
+        "url": "https://travail-emploi.gouv.fr/la-rupture-conventionnelle-du-contrat-de-travail-duree-indeterminee",
+        "text": "protégés, voir ci-dessous).\nSous cette réserve, les parties sont libres de fixer, à leur convenance, la date de la fin du contrat de travail.\nUn exemplaire de la convention doit être remis à chacune des parties, employeur et salarié, sous peine de nullité de la rupture (arrêt de la Cour de cassation du 6 février 2013).\nL’exemplaire qui revient au salarié doit, en outre, lui être remis directement (et pas à un tiers), afin de garantir son libre consentement en lui permettant d'exercer ensuite son droit de rétractation en connaissance de cause (arrêt de la Cour de cassation du 7 mars 2018).\nSauf accord exprès des parties, le contrat de travail continue de s'exécuter normalement pendant tout le temps que dure la procédure d'élaboration et d'homologation de la convention, et jusqu'à la date fixée pour sa rupture.\nPeut-on se rétracter ?\nAfin d'éviter les décisions trop hâtives, et afin de permettre à chaque partie de mesurer la portée de sa décision, la loi :",
+        "score": 0.8884,
+        "chunk_id": "article108383-28"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.024,
+      "generation_s": 23.255,
+      "total_s": 23.279
+    },
+    "usage": {
+      "prompt_tokens": 1115,
+      "completion_tokens": 108
+    },
+    "expected_doc": "article108383",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Le 1er mai travaillé est-il payé double ?",
+    "answer": "Non, le 1er mai travaillé n’est pas payé double. Les heures travaillées le 1er mai sont majorées à 100 %, ce qui correspond à une augmentation de salaire égale au montant du salaire habituel [1]. Cette majoration s'applique lorsque le travail est autorisé le 1er mai, sauf si la convention collective le prévoit différemment [1]. Le 1er mai est le seul jour férié où une majoration est obligatoire [1]. Cette règle s'applique aux salariés détachés [1].",
+    "refused": false,
+    "cited": [
+      1
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Salariés détachés : vos droits",
+        "url": "https://travail-emploi.gouv.fr/salaries-detaches-vos-droits",
+        "text": "de Pâques, 1er mai, 8 mai, Ascension, lundi de Pentecôte, 14 juillet, Assomption (15 août), Toussaint (1er novembre), 11 novembre et 25 décembre).\nSeul le jour du 1er mai est obligatoirement non travaillé en France (sauf décision de l'employeur justifiée par la nature de l'activité qui interdit l'interruption de la production) et payé. Le chômage le 1er mai ne peut pas entraîner de réduction de salaire. Dans les cas où le travail est autorisé le 1er mai, les heures travaillées le 1er mai sont majorées à 100 %.\nCependant, lorsqu'un jour férié est travaillé, les salariés détachés peuvent bénéficier d'une majoration de leur rémunération si la convention collective étendue de la branche le prévoit.\nRéférences juridiques pour aller plus loin",
+        "score": 0.8751,
+        "chunk_id": "article375980-24"
+      },
+      {
+        "number": 2,
+        "title": "Les jours fériés et les ponts",
+        "url": "https://travail-emploi.gouv.fr/les-jours-feries-et-les-ponts",
+        "text": "ne s'appliquent ni aux personnes travaillant à domicile, ni aux salariés intermittents, ni aux salariés temporaires.\nLes jours fériés travaillés\nLes salariés occupés le 1er mai ont droit, en plus du salaire correspondant au travail accompli, à une indemnité égale au montant de ce salaire. Cette indemnité est à la charge de l'employeur.\nPour les autres jours fériés, la loi ne prévoit aucune majoration de salaire mais certaines conventions collectives peuvent contenir des dispositions plus favorables. S'il s'agit d'un jour ouvrable et :\nChômé dans l'entreprise : il n'est pas décompté sur les congés payés ;\nTravaillé dans l'entreprise : il est décompté au titre des congés payés.\nUne journée de pont précédant ou suivant un jour férié peut être prévue dans l'entreprise.\nCette pratique ne fait l'objet d'aucune réglementation.\nLa décision est prise au niveau de chaque entreprise ou établissement par l'employeur et constitue une modification temporaire de l'horaire hebdomadaire.",
+        "score": 0.8676,
+        "chunk_id": "article107747-12"
+      },
+      {
+        "number": 3,
+        "title": "Les jours fériés et les ponts",
+        "url": "https://travail-emploi.gouv.fr/les-jours-feries-et-les-ponts",
+        "text": "de paiement en supplément) et il n'ouvre pas droit à un repos complémentaire.\nSi le jour férié chômé tombe un jour qui aurait dû être travaillé :\nPour le 1er mai, le salaire habituel est maintenu quelle que soit l'ancienneté des salariés ;\nPour les autres jours fériés, le salaire habituel est maintenu lorsque le salarié totalise au moins 3 mois d'ancienneté dans l'entreprise ou l'établissement. Ces dispositions, qui sont d'ordre public, s'appliquent également aux salariés saisonniers si, du fait de divers contrats successifs ou non, ils cumulent une ancienneté totale d'au moins trois mois dans l'entreprise (cette disposition, issue de la loi du 8 août 2016, est entrée en vigueur le 10 août 2016). En revanche, elles ne s'appliquent ni aux personnes travaillant à domicile, ni aux salariés intermittents, ni aux salariés temporaires.\nLes jours fériés travaillés",
+        "score": 0.8646,
+        "chunk_id": "article107747-11"
+      },
+      {
+        "number": 4,
+        "title": "Les jours fériés et les ponts",
+        "url": "https://travail-emploi.gouv.fr/les-jours-feries-et-les-ponts",
+        "text": "de travailler le 1er mai dans les établissements et les services qui ne peuvent interrompre leur activité. Ces dispositions sont d'ordre public.\nComme précisé par la jurisprudence (voir en ce sens Cass. crim. , 14 mars 2006 (pourvoi n°05-83436) ; 8 février 2000 (pourvoi n°99-82118)), le Code du travail n'institue aucune dérogation de principe au repos du 1er mai en faveur des établissements et services autorisés par la loi et le règlement à donner le repos hebdomadaire par roulement, c'est-à-dire un autre jour que le dimanche. Il appartient à l'employeur concerné d'établir que la nature de l'activité exercée ne permet pas d'interrompre le travail de ses salariés le jour du 1er mai.",
+        "score": 0.8611,
+        "chunk_id": "article107747-3"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.027,
+      "generation_s": 26.351,
+      "total_s": 26.378
+    },
+    "usage": {
+      "prompt_tokens": 1182,
+      "completion_tokens": 132
+    },
+    "expected_doc": "article107747",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Combien de jours de congé un salarié obtient-il pour son mariage ?",
+    "answer": "Un salarié obtient 4 jours de congé pour son mariage ou pour la conclusion d'un pacte civil de solidarité [1][2]. Cette durée est fixée par la loi et ne peut être inférieure [2].",
+    "refused": false,
+    "cited": [
+      1,
+      2
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Salariés détachés : vos droits",
+        "url": "https://travail-emploi.gouv.fr/salaries-detaches-vos-droits",
+        "text": "contrat à durée indéterminée (CDI) dans le pays d'établissement de l'entreprise qui les détache et qui relèvent du cas général des salariés détachés.\nEn outre, conformément au droit français, les salariés détachés peuvent bénéficier de congés légaux pour évènements familiaux. Il s'agit d'autorisations exceptionnelles d'absence qui ne peuvent pas entrainer de réduction de rémunération. Sur justification, tout salarié a droit au moins à :4 jours pour son mariage ou pour la conclusion d'un pacte civil de solidarité ;3 jours pour chaque naissance survenue dans son foyer ou pour l'arrivée d'un enfant adopté ;2 jours pour le décès d'un enfant ; 2 jours pour le décès de son conjoint ;1 jour pour le mariage d'un enfant ; 1 jour pour le décès du père, de la mère, du beau-père, de la belle-mère, d'un frère ou d'une sœur ;2 jours pour l'annonce de la survenue d'un handicap chez l'enfant.",
+        "score": 0.8921,
+        "chunk_id": "article375980-19"
+      },
+      {
+        "number": 2,
+        "title": "Les congés pour événements familiaux et le congé de deuil",
+        "url": "https://travail-emploi.gouv.fr/les-conges-pour-evenements-familiaux-et-le-conge-de-deuil",
+        "text": "des congés légaux pour événements familiaux par la convention ou l’accord collectif d'entreprise ou, à défaut, la convention ou l’accord de branche.\nLa durée minimale fixée par la loi est la suivante. Cet accord ou cette convention ne peut toutefois fixer une durée inférieure à :\nQuatre jours pour le mariage du salarié ou pour la conclusion d'un PACS ;\nUn jour pour le mariage d'un enfant ;\nTrois jours, pour chaque naissance. Cette période de congés commence à courir, au choix du salarié, le jour de la naissance de l'enfant ou le premier jour ouvrable qui suit ;\nTrois jours pour l'arrivée d'un enfant placé en vue de son adoption ;\nDouze jours pour le décès d'un enfant ou quatorze jours lorsque l'enfant est âgé de moins de 25 ans et quel que soit son âge si l'enfant décédé était lui-même parent ou en cas de décès d'une personne âgée de moins de 25 ans à sa charge effective et permanente ;",
+        "score": 0.8835,
+        "chunk_id": "article375531-6"
+      },
+      {
+        "number": 3,
+        "title": "Les congés payés",
+        "url": "https://travail-emploi.gouv.fr/les-conges-payes",
+        "text": "comme celui de tous les autres codes en vigueur et des principales conventions collectives, est disponible sur le site www.\nlegifrance.\ngouv.\nfr.\nLe salarié a droit à un congé de 2,5 jours ouvrables par mois de travail effectif (ou de périodes assimilées, voir ci-après) chez le même employeur.\nLa durée totale du congé exigible ne peut excéder 30 jours ouvrables (5 semaines) pour une année complète de travail (du 1er juin au 31 mai à défaut d’une autre période de référence – ou période d’acquisition – fixée par accord d'entreprise ou d'établissement ou, à défaut, convention ou accord de branche).\nDes dispositions spécifiques sont toutefois prévues au titre des périodes pendant lesquelles l'exécution du contrat de travail est suspendue pour cause d'arrêt de travail lié à un accident ou une maladie n'ayant pas un caractère professionnel.",
+        "score": 0.8795,
+        "chunk_id": "article374530-16"
+      },
+      {
+        "number": 4,
+        "title": "Les congés pour événements familiaux et le congé de deuil",
+        "url": "https://travail-emploi.gouv.fr/les-conges-pour-evenements-familiaux-et-le-conge-de-deuil",
+        "text": "indemnités versées par la Sécurité sociale, et sont assimilés à du temps de travail effectif pour la détermination de la durée du congé payé annuel.\nÀ savoir ! Pour la mise en œuvre des congés pour événements familiaux, il convient de distinguer les domaines d’ordre public où le législateur fixe des règles auxquelles il n’est pas possible de déroger, les domaines où les règles pourront être fixées par accord collectif, et enfin les règles dites « supplétives » c’est à dire applicables à défaut d’accord collectif. Le salarié a droit, sur justification, à un congé :\nPour son mariage ou pour la conclusion d'un pacte civil de solidarité (PACS) ;\nPour le mariage d'un enfant ;\nPour chaque naissance pour le père et, le cas échéant, le conjoint ou le concubin de la mère ou la personne liée à elle par un Pacs ;\nPour l'arrivée d'un enfant placé en vue de son adoption ;\nPour le décès d'un enfant ;",
+        "score": 0.8761,
+        "chunk_id": "article375531-1"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.026,
+      "generation_s": 17.417,
+      "total_s": 17.443
+    },
+    "usage": {
+      "prompt_tokens": 1189,
+      "completion_tokens": 50
+    },
+    "expected_doc": "article375531",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Quelles contreparties doit recevoir un travailleur de nuit ?",
+    "answer": "Un travailleur de nuit doit recevoir une contrepartie sous forme de repos compensateur, intégralement rémunéré, qui est obligatoire et ne peut être remplacée par une prime ou une contrepartie financière quelconque [2][3]. Cette contrepartie peut être complétée par une compensation salariale [2][3]. Le repos compensateur est prévu par une convention collective ou un accord d'entreprise ou d'établissement [2][3]. Le travail de nuit est soumis à des conditions de protection de la sécurité et de la santé des travailleurs [4].",
+    "refused": false,
+    "cited": [
+      2,
+      3,
+      4
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Le travail de nuit",
+        "url": "https://travail-emploi.gouv.fr/le-travail-de-nuit",
+        "text": "Quelles sont les contreparties et les garanties accordées aux travailleurs de nuit ? Repos compensateur et, le cas échéant, compensation salariale\nLe travailleur de nuit bénéficie de contreparties au titre des périodes de travail de nuit pendant lesquelles il est employé, sous forme de repos compensateur et, le cas échéant, sous forme de compensation salariale. Cette disposition est d’ordre public ;",
+        "score": 0.918,
+        "chunk_id": "article374521-38"
+      },
+      {
+        "number": 2,
+        "title": "Le travail de nuit",
+        "url": "https://travail-emploi.gouv.fr/le-travail-de-nuit",
+        "text": "Par exception, pour les activités de production rédactionnelle et industrielle de presse, de radio, de télévision, de production et d'exploitation cinématographiques, de spectacle vivant et de discothèque, lorsque la durée effective du travail de nuit est inférieure à la durée légale (35 h/semaine), la contrepartie n’est pas obligatoirement donnée sous forme de repos compensateur.L’accord d'entreprise ou d'établissement ou, à défaut, la convention ou l’accord collectif de branche qui met en place le travail de nuit prévoit les contreparties applicables, sous forme de repos compensateur et, le cas échéant, sous forme de compensation salariale. En d’autres termes, la contrepartie sous forme de repos compensateur, intégralement rémunéré, est obligatoire ; elle ne peut être remplacée par une prime ou une contrepartie financière quelconque ; en revanche, elle peut être complétée par une compensation salariale.\nRetour sur un poste de jour",
+        "score": 0.908,
+        "chunk_id": "article374521-69"
+      },
+      {
+        "number": 3,
+        "title": "Le travail de nuit",
+        "url": "https://travail-emploi.gouv.fr/le-travail-de-nuit",
+        "text": "Par exception, pour les activités de production rédactionnelle et industrielle de presse, de radio, de télévision, de production et d'exploitation cinématographiques, de spectacle vivant et de discothèque, lorsque la durée effective du travail de nuit est inférieure à la durée légale (35 h/semaine), la contrepartie n’est pas obligatoirement donnée sous forme de repos compensateur. L’accord d'entreprise ou d'établissement ou, à défaut, la convention ou l’accord collectif de branche qui met en place le travail de nuit prévoit les contreparties applicables, sous forme de repos compensateur et, le cas échéant, sous forme de compensation salariale. En d’autres termes, la contrepartie sous forme de repos compensateur, intégralement rémunéré, est obligatoire ; elle ne peut être remplacée par une prime ou une contrepartie financière quelconque ; en revanche, elle peut être complétée par une compensation salariale. Retour sur un poste de jour",
+        "score": 0.9075,
+        "chunk_id": "article374521-39"
+      },
+      {
+        "number": 4,
+        "title": "Salariés détachés : vos droits",
+        "url": "https://travail-emploi.gouv.fr/salaries-detaches-vos-droits",
+        "text": "et industrielle de presse, de radio, de télévision, de production et d'exploitation cinématographiques, de spectacles vivants et de discothèque).\nEst considéré comme travailleur de nuit tout salarié qui accomplit :\nSoit au moins 3 heures de travail de nuit quotidiennes, à raison d'au moins 2 fois par semaine ;\nSoit 270 heures de nuit par an (ou autre durée annuelle fixée par accord collectif étendu).\nLa durée quotidienne du travail de nuit ne doit pas excéder 8 heures consécutives (sauf stipulations conventionnelles contraires ou équipes de suppléance). Des contreparties, accordées sous forme de repos compensateur ou de compensation salariale, sont prévues par une convention collective.\nLe recours au travail de nuit doit :\nRester exceptionnel ;\nPrendre en compte les impératifs de protection de la sécurité et la santé des travailleurs ;\nÊtre justifié par la nécessité d'assurer la continuité de l'activité économique ou des services d'utilité sociale.",
+        "score": 0.8986,
+        "chunk_id": "article375980-12"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.021,
+      "generation_s": 24.689,
+      "total_s": 24.71
+    },
+    "usage": {
+      "prompt_tokens": 1005,
+      "completion_tokens": 127
+    },
+    "expected_doc": "article374521",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Quel est le taux de majoration des heures supplémentaires ?",
+    "answer": "Le taux de majoration des heures supplémentaires varie selon la situation :  \n- Au-delà de la durée légale hebdomadaire (35 heures), les huit premières heures supplémentaires sont majorées de 25 % [3].  \n- Les heures suivantes (au-delà de la 9e heure) sont majorées de 50 % [3].  \n- Dans les entreprises où la durée hebdomadaire de travail excède 35 heures, la majoration peut être fixée à 10 % par accord collectif ou conventionnel, mais ne peut pas être inférieure à ce seuil [3].  \n- Pour les heures supplémentaires au-delà de 40 heures hebdomadaires (moyenne sur huit semaines), le taux est de 25 % jusqu’à la 48e heure, puis de 50 % jusqu’à la 50e heure [4].  \n\nCes taux sont régis par l'article L. 3121-31 du Code du travail et par les dispositions de l’article 147 de la CNN [2][3][4].",
+    "refused": false,
+    "cited": [
+      3,
+      4,
+      2
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Les heures supplémentaires : contreparties",
+        "url": "https://travail-emploi.gouv.fr/les-heures-supplementaires-contreparties",
+        "text": "dues sur les heures supplémentaires effectuées par les salariés ;\nle montant de cette déduction varie selon l’effectif occupé par l’employeur.\nLes rémunérations liées à l’accomplissement de ces heures supplémentaires et complémentaires sont également exonérées d’impôt sur le revenu dans une limite annuelle actuellement fixée à 7 500 €.\nToutes les dispositions du code du travail qui prévoient des contreparties à l’accomplissement d’heures supplémentaires sont des dispositions d’ordre public auxquelles il ne peut être dérogé.\nIl en va ainsi :\nDu principe de majoration salariale des heures supplémentaires, le cas échéant remplacée par un repos compensateur ;",
+        "score": 0.895,
+        "chunk_id": "article108889-2"
+      },
+      {
+        "number": 2,
+        "title": "Les heures supplémentaires : contreparties",
+        "url": "https://travail-emploi.gouv.fr/les-heures-supplementaires-contreparties",
+        "text": "pas à ce critère ne doivent pas être pris en compte (pour une illustration, se reporter à l’arrêt de la Cour de cassation du 27 janvier 2016).\nSauf en cas de recours au repos compensateur de remplacement (RCR, voir ci-dessous), les majorations au titre des heures supplémentaires doivent donner lieu au paiement de salaires et non de primes, même d’un montant équivalent (en ce sens, par exemple, voir l’arrêt de la Cour de cassation du 21 septembre 2022).\nL’article L.\n3121-31 du Code du travail (disposition d’ordre public) autorise la mensualisation des heures supplémentaires dans les entreprises dont la durée collective hebdomadaire de travail est supérieure à la durée légale (soit 35 heures).\nDans ces entreprises, la rémunération mensuelle due au salarié peut être calculée en multipliant la rémunération horaire par les 52/12e de la durée hebdomadaire de travail réalisée, sans préjudice des majorations de salaire dues au titre des heures supplémentaires accomplies.",
+        "score": 0.8946,
+        "chunk_id": "article108889-8"
+      },
+      {
+        "number": 3,
+        "title": "Les heures supplémentaires : contreparties",
+        "url": "https://travail-emploi.gouv.fr/les-heures-supplementaires-contreparties",
+        "text": "La Haute Juridiction, afin de se conformer au droit de l’Union européenne, écarte donc en partie l’application des dispositions de l’article L. 3121-28 du Code du travail, au titre desquelles le déclenchement du calcul des heures supplémentaires est subordonné à l’exécution d’un temps de travail effectif. (Cass. Soc. , 10 septembre 2025, n° 23-14. 455 et n° 23-14. 457) Une convention ou un accord collectif d'entreprise ou d'établissement ou, à défaut, une convention ou un accord de branche prévoit le ou les taux de majoration des heures supplémentaires accomplies au-delà de la durée légale ou de la durée considérée comme équivalente. Ce taux ne peut être inférieur à 10 %.À défaut d'accord, les heures supplémentaires accomplies au-delà de la durée légale hebdomadaire (35 heures) ou de la durée considérée comme équivalente donnent lieu à une majoration de salaire de 25 % pour chacune des huit premières heures supplémentaires.\nLes heures suivantes donnent lieu à une majoration de 50 %.",
+        "score": 0.8906,
+        "chunk_id": "article108889-6"
+      },
+      {
+        "number": 4,
+        "title": "Les droits et obligations des salariés du particulier employeur",
+        "url": "https://travail-emploi.gouv.fr/les-droits-et-obligations-des-salaries-du-particulier-employeur",
+        "text": "supplémentaires sont celles effectuées au-delà d'une moyenne de 40 heures de travail effectif hebdomadaire calculée sur huit semaines consécutives.\nLes heures supplémentaires, telles que définies ci-dessus, ouvrent droit selon les dispositions du contrat de travail, à une majoration salariale ou à un repos compensateur majoré dans les mêmes proportions (25 % au-delà de la 40e heure jusqu'à la 48e heure de travail incluse, 50 % au-delà de la 48e heure de travail et jusqu'à la 50e heure de travail incluse).\nLes dispositions applicables figurent à l’article 147 de la CNN.\nPosséder une couverture sociale",
+        "score": 0.8883,
+        "chunk_id": "article112732-21"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.03,
+      "generation_s": 42.575,
+      "total_s": 42.606
+    },
+    "usage": {
+      "prompt_tokens": 1134,
+      "completion_tokens": 255
+    },
+    "expected_doc": "article108889",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Est-il autorisé de vapoter dans un bureau collectif ?",
+    "answer": "Non, il n'est pas autorisé de vapoter dans un bureau collectif. L'interdiction de fumer et de vapoter s'applique dans les lieux à usage collectif, notamment les bureaux, qu'ils soient collectifs ou individuels [2]. Cette interdiction vise à protéger contre les risques liés au tabagisme passif, y compris le vapotage [4]. Le Code de la santé publique prévoit une interdiction totale de fumer et de vapoter dans les lieux à usage collectif, tels que les bureaux collectifs [1][4]. L'employeur doit donc faire respecter cette interdiction dans les locaux affectés à l'ensemble des salariés [1].",
+    "refused": false,
+    "cited": [
+      2,
+      4,
+      1
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "L'interdiction de fumer et de vapoter dans les lieux de travail",
+        "url": "https://travail-emploi.gouv.fr/linterdiction-de-fumer-et-de-vapoter-dans-les-lieux-de-travail",
+        "text": "de fumer dans le bureau collectif qu'elle occupait et le rappel de l'interdiction de fumer en sa présence, avaient été insuffisantes et inefficaces.\nCette salariée avait donc pris acte de la rupture du contrat de travail aux torts de l'employeur, en lui reprochant de n'avoir pas prescrit d'interdiction générale et absolue de fumer dans le bureau à usage collectif qu'elle occupait ;\nla Cour de cassation a considéré que cette prise d'acte, qui était justifiée par les manquements de l'employeur à ses obligations, devait produire les effets d'un licenciement sans cause réelle et sérieuse ouvrant droit à dommages-intérêts au profit de la salariée.L'employeur doit ainsi respecter et faire respecter les dispositions du Code de la santé publique ;\nil lui appartient donc de mettre en œuvre l'interdiction de fumer dans l'entreprise et de la faire respecter.\nIl dispose pour ce faire de son pouvoir d'organisation au sein de l'entreprise, et, au besoin, de son pouvoir disciplinaire ;",
+        "score": 0.8899,
+        "chunk_id": "article375123-12"
+      },
+      {
+        "number": 2,
+        "title": "L'interdiction de fumer et de vapoter dans les lieux de travail",
+        "url": "https://travail-emploi.gouv.fr/linterdiction-de-fumer-et-de-vapoter-dans-les-lieux-de-travail",
+        "text": "lors qu'ils ne constituent pas des lieux clos et couverts.S'agissant précisément des lieux de travail, sont ainsi visés par l'interdiction de fumer :\nLes locaux clos et couverts, affectés à l'ensemble des salariés, tels que les locaux d'accueil et de réception, les locaux affectés à la restauration collective, les salles de réunion et de formation, les salles et espaces de repos, les locaux réservés aux loisirs, à la culture et au sport ou encore les locaux sanitaires et médico-sanitaires ;\nLes bureaux, qu'ils soient collectifs ou individuels. S'agissant des bureaux individuels, l'interdiction s'explique par le fait qu'il convient de protéger des risques liés au tabagisme passif toutes les personnes qui pourraient être amenées à passer dans ces bureaux, ou à les occuper, même un bref moment, qu'il s'agisse d'un collègue de travail, d'un client, d'un fournisseur, des agents chargés de la maintenance, de l'entretien, de la propreté etc.",
+        "score": 0.8897,
+        "chunk_id": "article375123-5"
+      },
+      {
+        "number": 3,
+        "title": "L'interdiction de fumer et de vapoter dans les lieux de travail",
+        "url": "https://travail-emploi.gouv.fr/linterdiction-de-fumer-et-de-vapoter-dans-les-lieux-de-travail",
+        "text": "à un usage collectif s'applique, notamment, dans tous les lieux fermés et couverts qui accueillent du public ou qui constituent des lieux de travail.\nC'est donc la prise en compte des deux critères cumulatifs suivants qui permet de délimiter le champ d'application de l'interdiction de fumer dans les lieux de travail :\nLe lieu doit être affecté à un usage collectif ;\nLe lieu doit être clos et couvert.\nInterdiction du vapotage Il est interdit de vapoter (usage de la cigarette électronique) dans :\nLes établissements scolaires et les établissements destinés à l'accueil, à la formation et à l'hébergement des mineurs ;\nLes moyens de transport collectif fermés ;",
+        "score": 0.8869,
+        "chunk_id": "article375123-2"
+      },
+      {
+        "number": 4,
+        "title": "L'interdiction de fumer et de vapoter dans les lieux de travail",
+        "url": "https://travail-emploi.gouv.fr/linterdiction-de-fumer-et-de-vapoter-dans-les-lieux-de-travail",
+        "text": "Dans le but de lutter contre le tabagisme passif (qui est à l'origine de plus de 5 000 décès par an), le Code de la santé publique prévoit l 'interdiction de fumer dans les lieux à usage collectif . Trois objectifs essentiels sont visés : Poser le principe d'une interdiction totale de fumer dans les lieux à usage collectif et notamment sur le lieu de travail ; Définir les conditions strictes de mise à disposition d'emplacements dédiés aux fumeurs ; Renforcer le dispositif de sanctions applicables en cas de manquement aux obligations posées par la réglementation . Cette interdiction concerne également le vapotage dans les lieux de travail .\nÀ savoir !\nL'interdiction de fumer dans les lieux à usage collectif se double d'un effort des pouvoirs publics et des organismes d’Assurance maladie destiné à aider les personnes qui le souhaitent à s'arrêter de fumer.\nÀ ce titre, les substituts nicotiniques (patch, gomme, pastille, etc.",
+        "score": 0.8784,
+        "chunk_id": "article375123-0"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.025,
+      "generation_s": 32.102,
+      "total_s": 32.127
+    },
+    "usage": {
+      "prompt_tokens": 1201,
+      "completion_tokens": 167
+    },
+    "expected_doc": "article375123",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Quelle est la durée maximale d'un CDD renouvellement compris ?",
+    "answer": "La durée maximale d'un CDD avec renouvellement compris n'est pas précisée dans les extraits fournis. Les textes mentionnent une durée minimale de six mois pour un CDD à terme incertain [1][2], et une durée maximale de 36 mois pour un CDD à objet défini [3], mais aucune information sur la durée maximale totale incluant les renouvellements n'est fournie. Je ne sais pas : les documents disponibles ne couvrent pas cette question.",
+    "refused": true,
+    "cited": [],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Le contrat à durée déterminée (CDD)",
+        "url": "https://travail-emploi.gouv.fr/le-contrat-duree-determinee-cdd",
+        "text": "minimale s'il est à terme incertain. (3) Le contrat doit être conclu pour une durée qui ne peut être inférieure à six mois. Renouvellement du contrat\nUne convention ou un accord de branche étendu peut fixer le nombre maximal de renouvellements possibles pour un contrat de travail à durée déterminée. Ce nombre ne peut avoir ni pour objet ni pour effet de pourvoir durablement un emploi lié à l'activité normale et permanente de l'entreprise. Les conditions de renouvellement sont stipulées dans le contrat ou font l'objet d'un avenant soumis au salarié avant le terme initialement prévu. Fixation du nombre de renouvellements par convention ou accord de branche",
+        "score": 0.9112,
+        "chunk_id": "article108282-56"
+      },
+      {
+        "number": 2,
+        "title": "Le contrat à durée déterminée (CDD)",
+        "url": "https://travail-emploi.gouv.fr/le-contrat-duree-determinee-cdd",
+        "text": "minimale s'il est à terme incertain. (3) Le contrat doit être conclu pour une durée qui ne peut être inférieure à six mois.\nRenouvellement du contrat\nUne convention ou un accord de branche étendu peut fixer le nombre maximal de renouvellements possibles pour un contrat de travail à durée déterminée. Ce nombre ne peut avoir ni pour objet ni pour effet de pourvoir durablement un emploi lié à l'activité normale et permanente de l'entreprise.\nLes conditions de renouvellement sont stipulées dans le contrat ou font l'objet d'un avenant soumis au salarié avant le terme initialement prévu.\nFixation du nombre de renouvellements par convention ou accord de branche",
+        "score": 0.9112,
+        "chunk_id": "article108282-137"
+      },
+      {
+        "number": 3,
+        "title": "Le contrat à durée déterminée (CDD)",
+        "url": "https://travail-emploi.gouv.fr/le-contrat-duree-determinee-cdd",
+        "text": "de cet objet. Dans le cas contraire, le contrat reprend dès la fin de la suspension et se poursuit jusqu'à la réalisation de l'objet du contrat.\nLe CDD à objet défini est conclu pour une durée minimale de 18 mois et une durée maximale de 36 mois. Il ne peut pas être renouvelé ; il fait l'objet d'une fiche spécifique à laquelle on se reportera.\nLe contrat vendanges obéit à un régime particulier détaillé dans la fiche qui lui est consacrée.\nPar ailleurs, la durée du CDD obéit à des règles particulières de prorogation pour certains salariés exposés dans le cadre de leur travail à des rayonnements ionisants ; les dispositions applicables figurent à l'article L. 1243-12 du Code du travail.\nFixation de la durée totale du CDD par convention ou accord de branche étendu",
+        "score": 0.9089,
+        "chunk_id": "article108282-132"
+      },
+      {
+        "number": 4,
+        "title": "Le contrat à durée déterminée (CDD)",
+        "url": "https://travail-emploi.gouv.fr/le-contrat-duree-determinee-cdd",
+        "text": "un complément de formation professionnelle (contrat de professionnalisation...)\nDurée fixée par la loi ou le règlement pour chaque type de contrat\nImpossible(1) Le contrat de date à date peut être renouvelé une ou deux fois pour une durée qui peut être inférieure, égale ou supérieure à la durée initiale du contrat. (2) Le contrat doit comporter une durée minimale s'il est à terme incertain. (3) Le contrat doit être conclu pour une durée qui ne peut être inférieure à six mois. Renouvellement du contrat",
+        "score": 0.9042,
+        "chunk_id": "article108282-55"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.024,
+      "generation_s": 21.129,
+      "total_s": 21.153
+    },
+    "usage": {
+      "prompt_tokens": 895,
+      "completion_tokens": 113
+    },
+    "expected_doc": "article108282",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "En quoi consiste la journée de solidarité ?",
+    "answer": "La journée de solidarité consiste en une journée de travail supplémentaire, en principe non rémunérée [1][4]. Elle est destinée au financement d’actions en faveur de l’autonomie des personnes âgées ou handicapées [1][4]. Cette journée concerne tous les salariés relevant du code du travail [3]. Elle peut être fractionnée en heures [1]. Les modalités d’accomplissement sont fixées par convention ou accord collectif, ou par accord de branche [2][3].",
+    "refused": false,
+    "cited": [
+      1,
+      4,
+      3,
+      2
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "La journée de solidarité",
+        "url": "https://travail-emploi.gouv.fr/la-journee-de-solidarite",
+        "text": "La journée de solidarité , qui consiste en une journée de travail supplémentaire (qui peut éventuellement être fractionnée en heures), est destinée au financement d’actions en faveur de l’autonomie des personnes âgées ou handicapées . Cette journée ne donne en principe pas lieu à rémunération supplémentaire, des dispositions étant toutefois prévues pour que les salariés changeant d’employeur en cours d’année n’aient pas à effectuer plusieurs journées de solidarité dans l’année.",
+        "score": 0.9098,
+        "chunk_id": "article374518-0"
+      },
+      {
+        "number": 2,
+        "title": "La journée de solidarité",
+        "url": "https://travail-emploi.gouv.fr/la-journee-de-solidarite",
+        "text": "de se prononcer sur les conditions dans lesquelles ces jeunes salariés effectueront cette journée. Des modalités fixées par accord collectif ...\nLes modalités d'accomplissement de la journée de solidarité sont fixées par convention ou accord d'entreprise ou d'établissement ou, à défaut, par accord de branche.",
+        "score": 0.8953,
+        "chunk_id": "article374518-3"
+      },
+      {
+        "number": 3,
+        "title": "La journée de solidarité",
+        "url": "https://travail-emploi.gouv.fr/la-journee-de-solidarite",
+        "text": "»), le tout étant destiné à financer des actions en faveur de l’autonomie des personnes âgées ou handicapées. Ces dispositions sont d’ordre public.\nLa journée de solidarité concerne tous les salariés relevant du code du travail (et ceux relevant du code rural). Toutefois, s’agissant des salariés de moins de 18 ans, il convient de tenir compte des dispositions particulières régissant le travail des mineurs. Ainsi, si la journée de solidarité est fixée un jour férié, elle ne concernera pas les jeunes travailleurs, puisque, sauf rares exceptions, le travail des salariés de moins de 18 ans est interdit pendant les jours fériés. Si un accord collectif fixe un jour non férié comme journée de solidarité, il appartient aux partenaires sociaux de se prononcer sur les conditions dans lesquelles ces jeunes salariés effectueront cette journée. Des modalités fixées par accord collectif ...",
+        "score": 0.8938,
+        "chunk_id": "article374518-2"
+      },
+      {
+        "number": 4,
+        "title": "La journée de solidarité",
+        "url": "https://travail-emploi.gouv.fr/la-journee-de-solidarite",
+        "text": "À savoir ! S’agissant des règles applicables à la Journée de solidarité, il convient de distinguer les domaines relevant de l’ordre public, c’est-à-dire ceux pour lesquels le législateur fixe des règles auxquelles il n’est pas possible de déroger, et ceux pour lesquels les règles pourront être fixées par convention ou accord collectif d'entreprise ou, à défaut, une convention ou un accord de branche. Des dispositions dites « supplétives » sont prévues et s’appliquent en cas d’absence de convention ou d’accord collectif fixant ces règles. La journée de solidarité consiste, pour les salariés, en une journée de travail supplémentaire, en principe non rémunérée. Pour les employeurs, elle se traduit par une contribution mise à leur charge (la « contribution solidarité autonomie » ; « CSA »), le tout étant destiné à financer des actions en faveur de l’autonomie des personnes âgées ou handicapées. Ces dispositions sont d’ordre public.",
+        "score": 0.8888,
+        "chunk_id": "article374518-1"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.023,
+      "generation_s": 21.778,
+      "total_s": 21.8
+    },
+    "usage": {
+      "prompt_tokens": 879,
+      "completion_tokens": 118
+    },
+    "expected_doc": "article374518",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Un salarié peut-il quitter son poste s'il estime être en danger grave et imminent ?",
+    "answer": "Oui, un salarié peut quitter son poste s'il estime qu'il est en danger grave et imminent pour sa vie ou sa santé [2]. Ce droit, appelé droit de retrait, est individuel et subjectif [2]. Il doit être exercé en alertant l'employeur de la situation [2]. Ce droit ne peut pas créer un danger pour autrui, notamment pour des usagers [2].",
+    "refused": false,
+    "cited": [
+      2
+    ],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Responsabilité de l’employeur - Droit de retrait",
+        "url": "https://travail-emploi.gouv.fr/responsabilite-de-lemployeur-droit-de-retrait",
+        "text": "faute grave, mais peut constituer une cause réelle et sérieuse de licenciement. Ces dispositions s’exercent le cas échéant sous le contrôle du juge.\nQu’est-ce qu’un danger grave et imminent ?L’appréciation se fait au cas par cas. Peut être considéré comme « grave » tout danger susceptible de produire un accident ou une maladie entraînant la mort ou paraissant devoir entraîner une incapacité permanente ou temporaire prolongée et comme « imminent », tout danger susceptible de se réaliser brutalement dans un délai rapproché.",
+        "score": 0.8803,
+        "chunk_id": "article377803-10"
+      },
+      {
+        "number": 2,
+        "title": "Responsabilité de l’employeur - Droit de retrait",
+        "url": "https://travail-emploi.gouv.fr/responsabilite-de-lemployeur-droit-de-retrait",
+        "text": "sont les règles générales relatives à l’exercice du droit de retrait ?\nDans quelles conditions un salarié peut-il exercer son droit de retrait ?\nEn vertu des articles L. 4131-1 et suivants du Code du travail, un travailleur peut se retirer d’une situation de travail dont il a un motif raisonnable de penser qu'elle présente un danger grave et imminent pour sa vie ou sa santé. Il doit alerter l’employeur de cette situation. Il s’agit d’un droit individuel et subjectif.\nIl convient de souligner que le droit de retrait vise une situation particulière de travail et non une situation générale de pandémie.\nLe droit de retrait doit être exercé de telle manière qu’il ne puisse créer pour autrui une nouvelle situation de danger grave et imminent (article L. 4132-1 du Code du travail). Cela implique que le retrait ne peut s’effectuer si le risque concerne des personnes extérieures à l’entreprise, notamment des usagers (circulaire DRT n° 93/15 du 26 mars 1993).",
+        "score": 0.8729,
+        "chunk_id": "article377803-7"
+      },
+      {
+        "number": 3,
+        "title": "La reconnaissance de l'inaptitude médicale au travail et ses conséquences",
+        "url": "https://travail-emploi.gouv.fr/la-reconnaissance-de-linaptitude-medicale-au-travail-et-ses-consequences",
+        "text": "c'est Honorine et aujourd'hui je vais vous présenter l'inaptitude médicale et ses conséquences, un épisode d'une série consacrée au droit du travail.\nLa constatation de l'inaptitude d'un salarié résulte d'une procédure spécifique décrite dans le Code du travail.\nElle entraîne des conséquences pour l'employeur et pour le salarié.\nCommençons par dire que seul le médecin du travail est compétent pour constater l'inaptitude d'un salarié à son poste de travail.\nIl faut donc distinguer l'inaptitude de l'incapacité de travail et de l'invalidité.\nCes notions qui relèvent de la compétence du médecin conseil de la caisse d'assurance maladie.\nPrécisons ensuite que l'inaptitude du salarié peut être la conséquence d'une maladie ou d'un accident professionnel, mais aussi d'une maladie ou d'un accident qui ne sont pas liés au travail.\nCette distinction a une incidence sur l'indemnité qui sera versée si la procédure de licenciement pour inaptitude est engagée.",
+        "score": 0.8718,
+        "chunk_id": "article376069-3"
+      },
+      {
+        "number": 4,
+        "title": "La démission",
+        "url": "https://travail-emploi.gouv.fr/la-demission",
+        "text": "de démissionner.\nLa démission ne peut être exigée par avance, par exemple, lors de la signature du contrat de travail ou au cours de son exécution.\nEn cas d’absence de l’entreprise sans motif légitime (par exemple, un arrêt de travail), ou d’absence de reprise du travail après un arrêt de travail, il n’est pas possible pour l’employeur de considérer le salarié comme immédiatement démissionnaire.\nDans cette hypothèse, l’employeur peut engager la procédure de présomption de démission pour abandon de poste volontaire, en suivant les règles posées par l’article R.\n1237-13 du Code du travail.A ce titre, il doit, notamment, s’il entend faire valoir cette présomption de démission, mettre en demeure le salarié, par lettre recommandée ou par lettre remise en main-propre contre décharge, de justifier son absence et de reprendre son poste.",
+        "score": 0.8685,
+        "chunk_id": "article101095-8"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.066,
+      "generation_s": 20.951,
+      "total_s": 21.017
+    },
+    "usage": {
+      "prompt_tokens": 1096,
+      "completion_tokens": 90
+    },
+    "expected_doc": "article377803",
+    "in_scope": true,
+    "hit": true,
+    "cited_ok": true
+  },
+  {
+    "question": "Quel est le taux de TVA applicable à la restauration sur place ?",
+    "answer": "Je ne sais pas : les documents disponibles ne couvrent pas cette question.",
+    "refused": true,
+    "cited": [],
+    "sources": [
+      {
+        "number": 1,
+        "title": "La prise en charge des frais de transport par l'employeur",
+        "url": "https://travail-emploi.gouv.fr/la-prise-en-charge-des-frais-de-transport-par-lemployeur",
+        "text": "régies et les autres personnes mentionnées au II de l'article 7 de la loi n° 82-1153 du 30 décembre 1982 d'orientation des transports intérieurs ;\nLes cartes et abonnements mensuels, hebdomadaires ou à renouvellement tacite à nombre de voyages limité délivrés par la RATP, la SNCF, les entreprises de l'Organisation professionnelle des transports d'Île-de-France ainsi que par les entreprises de transport public, les régies et les autres personnes mentionnées au II de l'article 7 de la loi n° 82-1153 du 30 décembre 1982 précitée ;\nLes abonnements à un service public de location de vélos.\nLe montant de la prise en charge et les trajets couverts\nLa prise en charge par l'employeur des titres d'abonnement est égale à 50 % du coût de ces titres pour le salarié. Elle s’effectue sur la base des tarifs 2e classe.",
+        "score": 0.8377,
+        "chunk_id": "article109185-6"
+      },
+      {
+        "number": 2,
+        "title": "Loi Pacte et Epargne salariale : Questions-Réponses",
+        "url": "https://travail-emploi.gouv.fr/loi-pacte-et-epargne-salariale-questions-reponses",
+        "text": "le 1er janvier 2020 continuent-elles de bénéficier du taux de 8 % ?\nOUI.\nUne entreprise qui bénéficiait du taux de 8 % en application de l’article L.\n137-16 du code de la sécurité sociale dans sa version en vigueur au 31 décembre 2018 et aurait été assujettie au taux de 20 % en 2019 au regard des nouvelles dispositions des articles L.\n137-15 et L.\n137-16 du code de la sécurité sociale continuera néanmoins de bénéficier du taux de 8 % jusqu’au terme de la période de 6 ans.\nCes dispositions sont applicables pour la participation et l’intéressement.\nPar exemple, une entreprise a mis volontairement en place un accord de participation au titre de l’année 2017 et bénéficiait à ce titre du taux réduit de 8 %.\nAu regard des anciennes dispositions de l’article L.",
+        "score": 0.8359,
+        "chunk_id": "article377588-17"
+      },
+      {
+        "number": 3,
+        "title": "Salariés détachés : vos droits",
+        "url": "https://travail-emploi.gouv.fr/salaries-detaches-vos-droits",
+        "text": "aux repas des intéressés. Les lits ne peuvent pas être superposés.L'hébergement destiné au sommeil des hommes et des femmes doit être séparé.\nLorsque le nombre de travailleurs saisonniers est supérieur à trois, ceux-ci disposent de locaux destinés aux repas comportant une pièce à usage de cuisine et une pièce à usage de réfectoire dont la superficie minimale est de 7 m2 pour un travailleur saisonnier, majorée de 2 m2 par personne supplémentaire.\nLorsque l'hébergement ne comporte pas d'installations sanitaires intérieures, une salle d'eau comportant des lavabos aménagés à raison d'un lavabo pour trois personnes doit être mise à disposition. Elle comporte également des douches à raison d'une cabine pour six personnes. Des cabinets d'aisances sont aménagés à raison d'un pour six personnes. Les douches, les lavabos et les cabinets d'aisances sont séparés pour les hommes et les femmes.",
+        "score": 0.8344,
+        "chunk_id": "article375980-50"
+      },
+      {
+        "number": 4,
+        "title": "Épargne salariale, partage de la valeur : principes généraux",
+        "url": "https://travail-emploi.gouv.fr/epargne-salariale-partage-de-la-valeur-principes-generaux",
+        "text": "de l'entreprise - flyer 05 (PDF - 458. 54 Ko) L'essentiel sur les dispositifs de partage de la valeur en France - flyer 06 (PDF - 818. 46 Ko)\nServices en ligne Échanger avec le bon conseiller pour votre entreprise sur Conseillers-Entreprises Service Public Loi Pacte et Epargne salariale : Questions-Réponses Les ministères du Travail, des Solidarités et de la Santé et de l’Economie et des Finances, publient un questions-réponses suite... Publié le 26 décembre 2019 Échanger avec le bon conseiller pour votre entreprise sur Conseillers-Entreprises Service Public",
+        "score": 0.8337,
+        "chunk_id": "article376439-37"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.023,
+      "generation_s": 11.693,
+      "total_s": 11.716
+    },
+    "usage": {
+      "prompt_tokens": 1117,
+      "completion_tokens": 17
+    },
+    "expected_doc": null,
+    "in_scope": false,
+    "hit": null,
+    "cited_ok": null
+  },
+  {
+    "question": "Comment déclarer des revenus fonciers sur sa déclaration d'impôt ?",
+    "answer": "Je ne sais pas : les documents disponibles ne couvrent pas cette question.",
+    "refused": true,
+    "cited": [],
+    "sources": [
+      {
+        "number": 1,
+        "title": "Les organismes de services à la personne",
+        "url": "https://travail-emploi.gouv.fr/les-organismes-de-services-la-personne",
+        "text": "relais « assistants maternels »), etc. Sur ce point, on peut se reporter à la circulaire du 11 avril 2019 citée en référence. Pour la déclaration\nLes règles et les procédures de déclaration sont prévues par les articles L. 7232-1-1, L. 7232-1-2 et R. 7232-18 à R. 7232-22 du Code du travail. La déclaration permet aux personnes morales ou aux entrepreneurs individuels d’ouvrir droit au crédit d’impôt prévu par l’article 199 sexdecies du Code général des impôts et, selon les cas, au taux réduit de TVA prévu au i de l’article 279 ou au D de l’article 278-0 bis du même code pour certaines de leurs activités agréées), ainsi qu’aux exonérations de cotisations sociales mentionnées à l’article L. 241-10 du Code de la sécurité sociale.\nLa déclaration concerne aussi bien les activités nécessitant un agrément préalable tel que précisé précédemment que les activités qui peuvent s’exercer librement.",
+        "score": 0.8543,
+        "chunk_id": "article115944-20"
+      },
+      {
+        "number": 2,
+        "title": "Emplois à domicile : crédit d'impôt et exonération de charges patronales",
+        "url": "https://travail-emploi.gouv.fr/emplois-domicile-credit-dimpot-et-exoneration-de-charges-patronales",
+        "text": "en France, du contribuable ou d'un de ses ascendants remplissant les conditions pour bénéficier de l'allocation personnalisée d'autonomie (APA).\nPour bénéficier du crédit d'impôt, il suffit d'inscrire dans la déclaration de revenus les sommes dépensées (salaires + charges et/ou montant facturé par l'association, l'entreprise ou l'organisme) et de joindre l'attestation annuelle transmise par l'URSSAF et/ou la facture de l'association, organisme ou entreprise. Les dépenses effectivement exposées par le contribuable, prises en compte pour le calcul du crédit d’impôt, sont retenues dans la limite de 12 000 € (soit un crédit d'impôt maximal de 6 000 €). Ce plafond est porté à 15 000 € (soit un avantage maximal de 7 500 €) pour la première année d'imposition pour laquelle le contribuable bénéficie de cet avantage au titre de l’emploi direct d’un salarié.",
+        "score": 0.8466,
+        "chunk_id": "article112737-2"
+      },
+      {
+        "number": 3,
+        "title": "Les organismes de services à la personne",
+        "url": "https://travail-emploi.gouv.fr/les-organismes-de-services-la-personne",
+        "text": "À savoir ! Pour les services qui ne sont pas destinés aux personnes dites « vulnérables » (enfants de moins de 3 ans, personnes âgées, personnes handicapées), un régime déclaratif simple auprès de l'autorité compétente s’applique. Cette procédure de déclaration est indispensable pour ouvrir droit aux avantages fiscaux et sociaux des services à la personne. Pour les services destinés aux personnes dites « vulnérables », l’organisme doit obligatoirement faire l’objet d’un agrément préalable par l’autorité administrative. Cette réglementation fait l’objet d’une présentation détaillée (champ d’application, procédure, obligations des organismes, etc. ) dans la circulaire du 11 avril 2019 citée en référence, à laquelle on pourra utilement se reporter. Les services à la personne portent sur les activités suivantes (art. L. 7231-1 du Code du travail ; pour le détail, voir ci-dessous) :",
+        "score": 0.8464,
+        "chunk_id": "article115944-1"
+      },
+      {
+        "number": 4,
+        "title": "Emplois à domicile : crédit d'impôt et exonération de charges patronales",
+        "url": "https://travail-emploi.gouv.fr/emplois-domicile-credit-dimpot-et-exoneration-de-charges-patronales",
+        "text": "sur :les rémunérations déclarées et les cotisations sociales correspondantes ;le montant des factures émises par l'organisme ou l'entreprise agréé.\nLes aides dont le particulier a éventuellement bénéficié (aide financière du comité d'entreprise, du comité social et économique ou de l'entreprise) sont exonérées d'impôt sur le revenu, mais doivent être déduites de la base de calcul de l'avantage fiscal.",
+        "score": 0.8454,
+        "chunk_id": "article112737-6"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.024,
+      "generation_s": 11.465,
+      "total_s": 11.489
+    },
+    "usage": {
+      "prompt_tokens": 1107,
+      "completion_tokens": 17
+    },
+    "expected_doc": null,
+    "in_scope": false,
+    "hit": null,
+    "cited_ok": null
+  },
+  {
+    "question": "Quelle est la capitale de l'Australie ?",
+    "answer": "Je ne sais pas : les documents disponibles ne couvrent pas cette question.",
+    "refused": true,
+    "cited": [],
+    "sources": [
+      {
+        "number": 1,
+        "title": "L'activité partielle (AP)",
+        "url": "https://travail-emploi.gouv.fr/questions-reponses-lactivite-partielle-le-chomage-partiel",
+        "text": "partielle\nNuméro vert : 0800 705 800 pour la métropole et les Outre-mer.\nMétropole : de 08h30 à 12h00 et de 13h30 à 17h00 du lundi au vendredi\nOutre-mer du lundi au vendredi :o Antilles : de 8h30 à 12h30 (heure locale)o Guyane : de 07h00 à 8h00 et de 9h30 à 13h00 (heure locale)o La Réunion : de 11h30 à 15h00 et de 16h30 à 20h00 (heure locale)o Mayotte : de 10h30 à 14h00 et de 15h30 à 19h00 (heure locale)",
+        "score": 0.7789,
+        "chunk_id": "article377808-139"
+      },
+      {
+        "number": 2,
+        "title": "L'activité partielle (AP)",
+        "url": "https://travail-emploi.gouv.fr/questions-reponses-lactivite-partielle-le-chomage-partiel",
+        "text": "partielle\nNuméro vert : 0800 705 800 pour la métropole et les Outre-mer. Métropole : de 08h30 à 12h00 et de 13h30 à 17h00 du lundi au vendredi\nOutre-mer du lundi au vendredi :o Antilles : de 8h30 à 12h30 (heure locale)o Guyane : de 07h00 à 8h00 et de 9h30 à 13h00 (heure locale)o La Réunion : de 11h30 à 15h00 et de 16h30 à 20h00 (heure locale)o Mayotte : de 10h30 à 14h00 et de 15h30 à 19h00 (heure locale) Montant de l’allocation d’activité partielle versée par l’agence des services et de paiement (ASP) à l’employeur Le taux de l’allocation horaire versée à l’employeur est de 36 % du salaire brut antérieur du salarié, dans la limite de 36 % de 4,5 SMIC, avec un plancher de 8,57 euros (montant applicable aux demandes d’indemnisation relatives aux heures non travaillées à compter du 1er novembre 2024).",
+        "score": 0.7713,
+        "chunk_id": "article377808-131"
+      },
+      {
+        "number": 3,
+        "title": "L'activité partielle de longue durée (APLD)",
+        "url": "https://travail-emploi.gouv.fr/lactivite-partielle-de-longue-duree-apld",
+        "text": "(PDF - 88.\n53 Ko) Distributeurs conseils hors domicile (DCHD) (PDF - 95.\n93 Ko) Editions de livres, de phonogrammes et de musiques (PDF - 516.\n97 Ko) Enseignement privé indépendant (PDF - 96.\n17 Ko) Entreprises d’expédition et d’exportation de fruits et légumes (PDF - 92.\n49 Ko) Evénementiel ETSCE (PDF - 134.\n79 Ko) Expertise automobile (avenant) (PDF - 85.\n75 Ko) Expertise automobile (PDF - 143.\n04 Ko) Exploitation cinématographique (PDF - 96.\n64 Ko) Espaces de loisirs, d’attractions et culturels (PDF - 124.\n42 Ko) Fabrication ameublement (PDF - 93.\n53 Ko) Fleuriste (PDF - 629 Ko) Hôtellerie de plein air (PDF - 110.\n31 Ko) Hôtels, cafés, restaurants (PDF - 96.\n79 Ko) Huissiers de justice (PDF - 126.\n73 Ko) Immobilier (PDF - 154.\n43 Ko) Imprimerie et industries graphiques (PDF - 209.\n27 Ko) Industrie de la chaussure et des articles chaussants (PDF - 53.\n63 Ko) Industrie textile (PDF - 103.",
+        "score": 0.7696,
+        "chunk_id": "article378059-219"
+      },
+      {
+        "number": 4,
+        "title": "L'activité partielle de longue durée (APLD)",
+        "url": "https://travail-emploi.gouv.fr/lactivite-partielle-de-longue-duree-apld",
+        "text": "(PDF - 88.\n53 Ko) Distributeurs conseils hors domicile (DCHD) (PDF - 95.\n93 Ko) Editions de livres, de phonogrammes et de musiques (PDF - 516.\n97 Ko) Enseignement privé indépendant (PDF - 96.\n17 Ko) Entreprises d’expédition et d’exportation de fruits et légumes (PDF - 92.\n49 Ko) Evénementiel ETSCE (PDF - 134.\n79 Ko) Expertise automobile (avenant) (PDF - 85.\n75 Ko) Expertise automobile (PDF - 143.\n04 Ko) Exploitation cinématographique (PDF - 96.\n64 Ko) Espaces de loisirs, d’attractions et culturels (PDF - 124.\n42 Ko) Fabrication ameublement (PDF - 93.\n53 Ko) Fleuriste (PDF - 629 Ko) Hôtellerie de plein air (PDF - 110.\n31 Ko) Hôtels, cafés, restaurants (PDF - 96.\n79 Ko) Huissiers de justice (PDF - 126.\n73 Ko) Immobilier (PDF - 154.\n43 Ko) Imprimerie et industries graphiques (PDF - 209.\n27 Ko) Industrie de la chaussure et des articles chaussants (PDF - 53.\n63 Ko) Industrie textile (PDF - 103.",
+        "score": 0.7696,
+        "chunk_id": "article378059-172"
+      }
+    ],
+    "timings": {
+      "retrieval_s": 0.024,
+      "generation_s": 15.934,
+      "total_s": 15.958
+    },
+    "usage": {
+      "prompt_tokens": 1484,
+      "completion_tokens": 17
+    },
+    "expected_doc": null,
+    "in_scope": false,
+    "hit": null,
+    "cited_ok": null
+  }
+]

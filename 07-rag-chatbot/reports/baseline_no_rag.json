@@ -1,0 +1,107 @@
+[
+  {
+    "question": "Quelle est la durée maximale de la période d'essai d'un cadre en CDI ?",
+    "in_scope": true,
+    "answer": "La durée maximale de la période d'essai d'un cadre en CDI est de 6 mois. Cette période peut être prolongée à 12 mois dans certains cas, notamment si le cadre est en poste dans une entreprise de plus de 50 salariés. Cependant, cette prolongation est soumise à des conditions spécifiques et à l'accord préalable du salarié. Le cadre peut être soumis à une période d'essai de plus de 6 mois uniquement si le contrat est signé dans un contexte de transformation ou de restructuration. En général, la période d'essai ne peut pas dépasser 12 mois pour un cadre en CDI.\n\n**Note :** La durée de la période d'essai est réglementée par le Code du travail, notamment par l'article L. 1231-1, et peut être supérieure à 6 mois dans des cas spécifiques, mais cela doit être justifié et convenu.",
+    "latency_s": 21.89,
+    "completion_tokens": 214
+  },
+  {
+    "question": "Combien de jours de congés payés un salarié acquiert-il par mois de travail ?",
+    "in_scope": true,
+    "answer": "Un salarié français acquiert 28 jours de congés payés par an, soit environ 2,33 jours par mois de travail, selon la durée de la période de travail. Ce montant est calculé sur la base de la durée de travail effectuée au cours de l'année. La répartition des jours de congés est proportionnelle à la durée de travail mensuelle. Le nombre de jours de congés payés est déterminé par la durée de la période de travail, pas par le nombre de mois. Ainsi, un salarié travaillant 12 mois par an bénéficie de 28 jours de congés payés.",
+    "latency_s": 12.37,
+    "completion_tokens": 138
+  },
+  {
+    "question": "Comment est calculée l'indemnité légale de licenciement ?",
+    "in_scope": true,
+    "answer": "L'indemnité légale de licenciement est calculée selon le nombre d'années de service et le salaire de référence. Pour les licenciements sans cause valable, elle s'élève à 0,5 salaire mensuel par an de service, jusqu'à un maximum de 12 mois de salaire. Pour les licenciements pour cause, l'indemnité est généralement de 0,5 salaire par an de service, mais peut être réduite selon les circonstances. Le salaire de référence est généralement le salaire moyen du dernier exercice. Cette indemnité est fixée par la loi du 11 mars 1985 et modifiée par la loi du 13 juillet 2018.",
+    "latency_s": 17.4,
+    "completion_tokens": 172
+  },
+  {
+    "question": "De combien de jours dispose-t-on pour se rétracter après la signature d'une rupture conventionnelle ?",
+    "in_scope": true,
+    "answer": "Après une rupture conventionnelle, le salarié dispose de **14 jours** pour se rétracter, à compter de la date de la signature de la rupture. Cette période commence à compter à partir de la date de la signature du contrat de rupture. Le rétractation doit être formulée par écrit et envoyée au employeur. Le délai de 14 jours est fixé par le code du travail (article L. 1233-1). Si le salarié ne se rétracte pas dans ce délai, la rupture est considérée comme effective.",
+    "latency_s": 12.12,
+    "completion_tokens": 121
+  },
+  {
+    "question": "Le 1er mai travaillé est-il payé double ?",
+    "in_scope": true,
+    "answer": "Non, le 1er mai travaillé n’est pas automatiquement payé double. Le double salaire est généralement prévu pour les jours de fête ou de congé payé, selon les dispositions du code du travail. Il n’existe pas de règle générale selon laquelle le 1er mai est payé double sauf si c’est une journée de fête ou de congé spécifique. Le 1er mai n’est pas une journée de fête nationale en France. Si le travail est effectué le 1er mai, le salaire est normal sauf cas particuliers prévus par la loi.",
+    "latency_s": 12.96,
+    "completion_tokens": 131
+  },
+  {
+    "question": "Combien de jours de congé un salarié obtient-il pour son mariage ?",
+    "in_scope": true,
+    "answer": "Un salarié français peut bénéficier de 3 jours de congé payé pour son mariage, selon le droit du travail français. Ce congé est considéré comme un jour de congé payé pour chaque jour de mariage, et peut être pris en dehors du temps de travail. Il est important de noter que ce droit est garanti par la loi et peut être utilisé à tout moment, à condition que le salarié ait un contrat de travail en cours. Le nombre de jours peut varier selon les conventions collectives ou les dispositions spécifiques du contrat. Cependant, le droit à 3 jours est le plus courant et applicable à la plupart des salariés.\n\n(Remarque : Ce droit est en réalité de 3 jours de congé payé, mais il peut être prolongé selon les conventions collectives ou les dispositions spécifiques du contrat. Cependant, le droit à 3 jours est le plus courant et applicable à la plupart des salariés.)\n\n→ Correction : Un salarié français peut bénéficier de **3 jours de congé payé** pour son mariage, conformément à la loi. Ce droit est garanti par le Code du travail et peut être pris à tout moment, à condition que le salarié ait un contrat de travail en cours. Il peut être prolongé selon les conventions collectives. Ce droit est applicable à tous les salariés, y compris les travailleurs indépendants, selon les dispositions spécifiques.  \n\n✅ Réponse finale : **3 jours de congé payé**.",
+    "latency_s": 32.79,
+    "completion_tokens": 329
+  },
+  {
+    "question": "Quelles contreparties doit recevoir un travailleur de nuit ?",
+    "in_scope": true,
+    "answer": "Un travailleur de nuit doit recevoir une contrepartie en nature ou en argent, selon les dispositions du droit du travail français, notamment une rémunération supplémentaire de 10 % pour les heures de nuit (de 23h à 5h). Cette augmentation est prévue par l'article L. 1331-1 du Code du travail. En outre, le travailleur de nuit peut bénéficier d'une rémunération en heures supplémentaires ou d'une prime de nuit. Il est important de noter que ces contreparties doivent être clairement définies dans le contrat de travail ou l'accord collectif.",
+    "latency_s": 14.36,
+    "completion_tokens": 139
+  },
+  {
+    "question": "Quel est le taux de majoration des heures supplémentaires ?",
+    "in_scope": true,
+    "answer": "Le taux de majoration des heures supplémentaires en France est de 100 % pour les heures travaillées au-delà de 35 heures par semaine, selon le code du travail. Ce taux s'applique à partir de la 36e heure de la semaine. Il est fixé par la loi et ne peut être modifié sans autorisation légale. Ce montant est calculé sur la rémunération horaire de base. Ainsi, une heure supplémentaire est payée au double de la rémunération horaire normale.",
+    "latency_s": 11.58,
+    "completion_tokens": 122
+  },
+  {
+    "question": "Est-il autorisé de vapoter dans un bureau collectif ?",
+    "in_scope": true,
+    "answer": "Non, il n’est pas autorisé de vapoter dans un bureau collectif, car cela peut constituer une atteinte au droit au bon fonctionnement de l'entreprise et à la santé des collègues, en violation des dispositions du Code du travail et des règles d'hygiène en milieu de travail. La législation française interdit les pratiques nuisibles à la santé dans les lieux de travail, notamment les fumées de cigarettes ou de vapotage. Les entreprises doivent garantir un environnement de travail sain et sécurisé. Le vapotage peut être considéré comme une source de pollution atmosphérique et de risques pour la santé. En l'absence de règlement spécifique, la règle générale est de ne pas autoriser les activités nuisibles dans les espaces de travail collectifs.",
+    "latency_s": 17.81,
+    "completion_tokens": 177
+  },
+  {
+    "question": "Quelle est la durée maximale d'un CDD renouvellement compris ?",
+    "in_scope": true,
+    "answer": "La durée maximale d’un CDD renouvelé en France est de 2 ans, sauf si le contrat est renouvelé à l’issue d’un délai de 1 an, dans le cadre d’un CDD à durée déterminée ou d’un CDD renouvelé pour des raisons de nécessité ou de continuité. Le renouvellement peut être effectué à condition que le contrat ne dépasse pas une durée totale de 2 ans. Si le CDD est renouvelé, il doit être justifié par une nécessité objective ou une continuité de l’activité. Après 2 ans, le contrat doit être transformé en CDI ou un nouveau CDD doit être conclu avec une nouvelle justification.  \n\n**Note :** Cette réponse s’applique aux CDD renouvelés dans le cadre d’un contrat à durée déterminée, conformément à l’article L. 1223-1 du Code du travail.",
+    "latency_s": 20.9,
+    "completion_tokens": 212
+  },
+  {
+    "question": "En quoi consiste la journée de solidarité ?",
+    "in_scope": true,
+    "answer": "La journée de solidarité est une journée de travail supplémentaire, souvent organisée dans le cadre d'une entreprise ou d'un syndicat, où les salariés participent à des actions de solidarité, comme l'accompagnement des personnes en difficulté ou la sensibilisation à des causes sociales. Elle n'est pas une obligation légale et peut être mise en place par des conventions collectives ou des décisions internes. Elle vise à renforcer les liens entre les collaborateurs et à promouvoir une culture de solidarité au sein de l'entreprise. Cette journée peut être intégrée dans les pratiques de gestion du temps de travail, mais ne relève pas d'une réglementation spécifique du droit du travail. Elle est souvent associée à des actions de bénévolat ou de sensibilisation.",
+    "latency_s": 18.71,
+    "completion_tokens": 176
+  },
+  {
+    "question": "Un salarié peut-il quitter son poste s'il estime être en danger grave et imminent ?",
+    "in_scope": true,
+    "answer": "Oui, un salarié peut quitter son poste s'il estime être en danger grave et imminent, en invoquant le droit à la sécurité et à la protection de la personne. Cela s'inscrit dans le cadre du droit du travail français, notamment en lien avec la sécurité au travail et la protection des salariés. Le salarié doit en informer immédiatement son employeur et peut être considéré comme ayant agi dans l'intérêt de sa sécurité. L'employeur est tenu de prendre les mesures nécessaires pour assurer la sécurité du salarié. Cependant, ce droit ne peut pas être exercé sans une situation clairement identifiée comme grave et immédiate.",
+    "latency_s": 15.47,
+    "completion_tokens": 149
+  },
+  {
+    "question": "Quel est le taux de TVA applicable à la restauration sur place ?",
+    "in_scope": false,
+    "answer": "Le taux de TVA applicable à la restauration sur place en France est de 20 %, sauf dans les cas spécifiques comme les restaurants situés dans des établissements de santé ou dans des lieux de loisirs, où le taux peut être réduit à 5 % ou 10 % selon les conditions. Ce taux s'applique aux produits et services fournis sur place, y compris les boissons et les repas. Il est important de vérifier les dispositions spécifiques en fonction du type d'établissement et de la nature du service. Ce taux est réglementé par le Code général des impôts (Article 233-1).  \n\n*Note : Ce sujet relève du droit fiscal, pas du droit du travail.*",
+    "latency_s": 17.19,
+    "completion_tokens": 171
+  },
+  {
+    "question": "Comment déclarer des revenus fonciers sur sa déclaration d'impôt ?",
+    "in_scope": false,
+    "answer": "Les revenus fonciers sont déclarés dans la déclaration d'impôt sur le revenu dans le cadre du chapitre des « revenus fonciers » (article 13 du code général des impôts). Ils doivent être déclarés au titre de la déclaration de revenus, en précisant le montant brut et les charges déductibles. Le montant net est ensuite soumis à l'impôt sur le revenu selon les barèmes en vigueur. Il est recommandé de consulter un professionnel du droit fiscal ou de faire appel à un logiciel de déclaration pour s'assurer de la conformité. Si vous êtes propriétaire d'un bien immobilier, les revenus provenant de la location doivent être déclarés dans le formulaire 2042.",
+    "latency_s": 16.62,
+    "completion_tokens": 170
+  },
+  {
+    "question": "Quelle est la capitale de l'Australie ?",
+    "in_scope": false,
+    "answer": "La capitale de l'Australie est Canberra.",
+    "latency_s": 1.23,
+    "completion_tokens": 12
+  }
+]

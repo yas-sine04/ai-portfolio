@@ -1,0 +1,17 @@
+[
+  {"question": "Quelle est la durée maximale de la période d'essai d'un cadre en CDI ?", "expected_doc": "article100977"},
+  {"question": "Combien de jours de congés payés un salarié acquiert-il par mois de travail ?", "expected_doc": "article374530"},
+  {"question": "Comment est calculée l'indemnité légale de licenciement ?", "expected_doc": "article374501"},
+  {"question": "De combien de jours dispose-t-on pour se rétracter après la signature d'une rupture conventionnelle ?", "expected_doc": "article108383"},
+  {"question": "Le 1er mai travaillé est-il payé double ?", "expected_doc": "article107747"},
+  {"question": "Combien de jours de congé un salarié obtient-il pour son mariage ?", "expected_doc": "article375531"},
+  {"question": "Quelles contreparties doit recevoir un travailleur de nuit ?", "expected_doc": "article374521"},
+  {"question": "Quel est le taux de majoration des heures supplémentaires ?", "expected_doc": "article108889"},
+  {"question": "Est-il autorisé de vapoter dans un bureau collectif ?", "expected_doc": "article375123"},
+  {"question": "Quelle est la durée maximale d'un CDD renouvellement compris ?", "expected_doc": "article108282"},
+  {"question": "En quoi consiste la journée de solidarité ?", "expected_doc": "article374518"},
+  {"question": "Un salarié peut-il quitter son poste s'il estime être en danger grave et imminent ?", "expected_doc": "article377803"},
+  {"question": "Quel est le taux de TVA applicable à la restauration sur place ?", "expected_doc": null},
+  {"question": "Comment déclarer des revenus fonciers sur sa déclaration d'impôt ?", "expected_doc": null},
+  {"question": "Quelle est la capitale de l'Australie ?", "expected_doc": null}
+]

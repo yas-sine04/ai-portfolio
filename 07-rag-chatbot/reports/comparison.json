@@ -1,0 +1,19 @@
+{
+  "rag": {
+    "correct": 8,
+    "partiel": 1,
+    "refus": 2,
+    "incorrect": 1
+  },
+  "sans_rag": {
+    "correct": 0,
+    "partiel": 2,
+    "refus": 0,
+    "incorrect": 10
+  },
+  "refus_hors_perimetre": {
+    "rag": 3,
+    "sans_rag": 0,
+    "n": 3
+  }
+}

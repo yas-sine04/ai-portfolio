@@ -33,6 +33,11 @@ jobs:
             install: >-
               pip install -r 06-churn-scoring-api/requirements.txt &&
               pip install -e 01-churn-prediction -e 04-churn-explainability -e "06-churn-scoring-api[dev]"
+          - project: 07-rag-chatbot
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e "07-rag-chatbot[dev]"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

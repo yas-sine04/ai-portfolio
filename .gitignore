@@ -10,3 +10,4 @@ models/*.txt
 mlruns/
 .ipynb_checkpoints/
 .venv-dbt/
+models_cache/

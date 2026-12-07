@@ -1,0 +1,18 @@
+{
+  "n_questions": 15,
+  "n_in_scope": 12,
+  "n_out_of_scope": 3,
+  "hit_at_k": 0.9166666666666666,
+  "answered_in_scope": 0.8333333333333334,
+  "cited_when_answered": 1.0,
+  "refusal_out_of_scope": 1.0,
+  "latency_p50_s": 21.153,
+  "latency_max_s": 42.606,
+  "retrieval_p50_ms": 25.0,
+  "prompt_tokens_mean": 1128.0666666666666,
+  "completion_tokens_mean": 96.93333333333334,
+  "review_correct": 8,
+  "review_partiel": 1,
+  "review_incorrect": 1,
+  "review_refus": 2
+}

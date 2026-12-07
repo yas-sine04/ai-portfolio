@@ -13,8 +13,9 @@ production. Chaque projet est testé, reproductible et documenté avec des résu
 | 04 | [Explicabilité du churn](04-churn-explainability) | SHAP regroupé par concept métier, raisons en langage clair, **analyse d'erreurs et équité** | Angle mort détecté : contrats longs |
 | 05 | [Entrepôt de données retail](05-data-pipeline) | **dbt + DuckDB**, contrats de données, table incrémentale, 47 tests de qualité | 47 M lignes en 40 s, 0 test en échec |
 | 06 | ⭐ [API de scoring de churn](06-churn-scoring-api) | **FastAPI + Docker**, validation stricte, Prometheus, tests de non-régression et de charge | 90 req/s · 10 ms par prédiction |
+| 07 | [Chatbot RAG droit du travail](07-rag-chatbot) | 260 fiches officielles, **E5 + Qdrant + LLM local** (llama.cpp), citations, refus, streaming | 8/12 réponses correctes vs 0/12 sans RAG · 3/3 refus hors sujet |
 
-**56 tests automatisés** au total, exécutés par la CI GitHub Actions (plus un build et un smoke test
+**74 tests automatisés** au total, exécutés par la CI GitHub Actions (plus un build et un smoke test
 de l'image Docker).
 
 ## Compétences démontrées
