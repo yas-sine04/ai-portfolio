@@ -38,6 +38,11 @@ jobs:
             install: >-
               pip install torch --index-url https://download.pytorch.org/whl/cpu &&
               pip install -e "07-rag-chatbot[dev]"
+          - project: 08-advanced-rag
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e 07-rag-chatbot -e "08-advanced-rag[dev]"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

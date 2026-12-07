@@ -1,0 +1,13 @@
+{
+  "n_questions": 10,
+  "chunking": "recursive",
+  "candidates": 20,
+  "mmarco-minilm": {
+    "latency_p50_s": 0.75,
+    "latency_max_s": 0.85
+  },
+  "bge-reranker-m3": {
+    "latency_p50_s": 6.92,
+    "latency_max_s": 7.49
+  }
+}

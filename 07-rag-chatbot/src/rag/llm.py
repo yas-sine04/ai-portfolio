@@ -41,8 +41,12 @@ class OpenAICompatibleLLM:
                                    headers={"Authorization": f"Bearer {api_key}"}, trust_env=not local)
 
     def chat(self, messages: list[dict], max_tokens: int = 400, temperature: float = 0.0,
-             retries: int = 2) -> LLMResponse:
+             retries: int = 2, response_format: dict | None = None) -> LLMResponse:
+        """`response_format` (facultatif) est transmis tel quel : {"type": "json_schema", ...} active le
+        décodage contraint par grammaire sur llama.cpp, vLLM ou l'API OpenAI."""
         body = {"model": self.model, "messages": messages, "max_tokens": max_tokens, "temperature": temperature}
+        if response_format:
+            body["response_format"] = response_format
         for attempt in range(retries + 1):
             t = time.perf_counter()
             try:
@@ -89,6 +93,15 @@ class FakeLLM:
         self.answer = answer
         self.calls: list[list[dict]] = []
 
-    def chat(self, messages, max_tokens=400, temperature=0.0) -> LLMResponse:
+    def chat(self, messages, max_tokens=400, temperature=0.0, **kwargs) -> LLMResponse:
         self.calls.append(messages)
         return LLMResponse(self.answer or "Selon la fiche, la réponse est oui [1].", 100, 10, 0.01, "fake")
+
+    def stream(self, messages, max_tokens=400, temperature=0.0, **kwargs) -> Iterator[str]:
+        self.calls.append(messages)
+        text = self.answer or "Selon la fiche, la réponse est oui [1]."
+        for i, word in enumerate(text.split(" ")):
+            yield word if i == 0 else " " + word
+
+    def health(self) -> bool:
+        return True
