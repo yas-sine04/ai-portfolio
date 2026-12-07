@@ -1,0 +1,22 @@
+[project]
+name = "churn"
+version = "1.0.0"
+description = "Prédiction du churn client (Telco) avec optimisation du seuil par le profit"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0", "numpy", "scikit-learn>=1.4", "xgboost>=2.0", "lightgbm>=4.0",
+  "matplotlib", "joblib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/processed/
+*.egg-info/
+models/*.joblib
+models/*.txt
+mlruns/
+.ipynb_checkpoints/

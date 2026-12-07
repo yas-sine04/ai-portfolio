@@ -1,0 +1,20 @@
+[project]
+name = "fraud"
+version = "1.0.0"
+description = "Détection de fraude bancaire sur données très déséquilibrées (0,17 % de fraudes)"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy", "scikit-learn>=1.4", "lightgbm>=4.0", "xgboost>=2.0",
+                "imbalanced-learn>=0.12", "matplotlib", "joblib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
