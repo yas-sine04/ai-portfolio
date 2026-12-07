@@ -1,0 +1,4 @@
+retail_dw/target/
+retail_dw/logs/
+retail_dw/dbt_packages/
+logs/

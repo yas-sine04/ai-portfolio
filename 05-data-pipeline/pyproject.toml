@@ -1,0 +1,20 @@
+[project]
+name = "retail-pipeline"
+version = "1.0.0"
+description = "Entrepôt de données retail (M5) : ingestion avec contrats de données + dbt/DuckDB + tests"
+requires-python = ">=3.10,<3.13"
+dependencies = ["duckdb>=1.0", "dbt-core>=1.10", "dbt-duckdb>=1.9", "pandas>=2.0", "pyarrow"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

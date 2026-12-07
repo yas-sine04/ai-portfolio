@@ -1,0 +1,37 @@
+{
+  "ingest": {
+    "items": {
+      "status": "skipped"
+    },
+    "sales": {
+      "status": "skipped"
+    },
+    "prices": {
+      "status": "skipped"
+    },
+    "holidays": {
+      "status": "loaded",
+      "rows": 167
+    }
+  },
+  "ingest_s": 0.3,
+  "dbt": {
+    "counts": {
+      "test:pass": 47,
+      "model:success": 14
+    },
+    "elapsed_s": 89.0
+  },
+  "dbt_s": 40.4,
+  "row_counts": {
+    "dim_date": 1941,
+    "dim_stores": 10,
+    "dim_products": 3049,
+    "mart_store_weekly": 2770,
+    "mart_promo_uplift": 7,
+    "mart_abc_products": 30490,
+    "mart_snap_effect": 9,
+    "fct_sales_daily": 46796220
+  },
+  "total_s": 40.9
+}

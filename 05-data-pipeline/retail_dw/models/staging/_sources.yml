@@ -1,0 +1,26 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Données brutes M5 (Walmart) chargées par pipeline/ingest.py après validation des contrats.
+    schema: raw
+    tables:
+      - name: items
+        description: Référentiel article x magasin.
+        columns:
+          - name: item_id
+            data_tests: [unique, not_null]
+      - name: sales
+        description: Ventes journalières (unités) par article x magasin.
+        columns:
+          - name: item_id
+            data_tests:
+              - not_null
+              - relationships:
+                  arguments: {to: "source('raw', 'items')", field: item_id}
+          - name: demand
+            data_tests: [not_null, non_negative]
+      - name: prices
+        description: Prix de vente et jours SNAP. Le prix est nul tant que l'article n'est pas référencé.
+      - name: holidays
+        description: Événements calendaires (fêtes, événements sportifs, religieux).

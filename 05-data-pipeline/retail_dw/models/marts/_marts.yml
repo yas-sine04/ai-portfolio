@@ -1,0 +1,79 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Calendrier (une ligne par jour) avec événements.
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+
+  - name: dim_stores
+    description: Magasins.
+    columns:
+      - name: store_id
+        data_tests: [unique, not_null]
+
+  - name: dim_products
+    description: Produits (SKU) tous magasins confondus.
+    columns:
+      - name: sku_id
+        data_tests: [unique, not_null]
+
+  - name: fct_sales_daily
+    description: Faits de vente au grain article x magasin x jour (incrémentale).
+    data_tests:
+      - unique_combination:
+          arguments: {columns: ['item_id', 'sales_date']}
+      - expression_is_true:
+          arguments: {expression: "abs(revenue - units * sell_price) < 0.01"}
+    columns:
+      - name: store_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: "ref('dim_stores')", field: store_id}
+      - name: sales_date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: "ref('dim_date')", field: date_day}
+      - name: sku_id
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('dim_products')", field: sku_id}
+      - name: units
+        data_tests: [not_null, non_negative]
+
+  - name: mart_store_weekly
+    description: KPIs hebdomadaires par magasin (CA, unités, part promo, croissance N-1).
+    data_tests:
+      - unique_combination:
+          arguments: {columns: ['store_id', 'week_start']}
+    columns:
+      - name: promo_revenue_share
+        data_tests:
+          - between:
+              arguments: {min_value: 0, max_value: 1}
+
+  - name: mart_promo_uplift
+    description: Hausse des ventes en promotion par rayon (comparaison intra-article).
+    columns:
+      - name: dept_id
+        data_tests: [unique, not_null]
+
+  - name: mart_abc_products
+    description: Classification ABC des articles par magasin sur 365 jours glissants.
+    data_tests:
+      - unique_combination:
+          arguments: {columns: ['store_id', 'item_id']}
+    columns:
+      - name: abc_class
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['A', 'B', 'C']}
+
+  - name: mart_snap_effect
+    description: Effet des jours SNAP sur les ventes par État et catégorie.
+    data_tests:
+      - unique_combination:
+          arguments: {columns: ['state_id', 'cat_id']}

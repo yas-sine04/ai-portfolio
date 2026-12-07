@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_items
+    description: Article x magasin, une ligne par item_id.
+    columns:
+      - name: item_id
+        data_tests: [unique, not_null]
+      - name: state_id
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['CA', 'TX', 'WI']}
+      - name: cat_id
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['FOODS', 'HOBBIES', 'HOUSEHOLD']}
+  - name: stg_sales
+    description: Ventes journalières typées.
+    data_tests:
+      - unique_combination:
+          arguments: {columns: ['item_id', 'sales_date']}
+    columns:
+      - name: units
+        data_tests: [not_null, non_negative]
+  - name: stg_prices
+    data_tests:
+      - unique_combination:
+          arguments: {columns: ['item_id', 'price_date']}
+    columns:
+      - name: sell_price
+        data_tests:
+          - between:
+              arguments: {min_value: 0.01, max_value: 1000}
+              config: {where: "sell_price is not null"}
+  - name: stg_holidays
+    columns:
+      - name: holiday_date
+        data_tests: [unique, not_null]

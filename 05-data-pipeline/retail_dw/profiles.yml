@@ -1,0 +1,9 @@
+retail_dw:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('RETAIL_DW_PATH', '../../data/processed/retail_dw.duckdb') }}"
+      threads: 4
+      settings:
+        memory_limit: "8GB"

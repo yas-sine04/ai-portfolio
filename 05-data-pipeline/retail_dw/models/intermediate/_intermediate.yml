@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: int_item_reference_price
+    description: Prix médian de chaque article (référence pour détecter les promotions).
+    columns:
+      - name: item_id
+        data_tests: [unique, not_null]
+      - name: reference_price
+        data_tests: [not_null]
+  - name: int_sales_enriched
+    description: Ventes enrichies (prix, CA, promo, SNAP), restreintes aux jours de référencement.
+    columns:
+      - name: revenue
+        data_tests: [not_null, non_negative]
