@@ -1,0 +1,9 @@
+# Déploiement Render (offre gratuite) : connecter le dépôt GitHub, Render détecte ce fichier.
+services:
+  - type: web
+    name: churn-scoring-api
+    runtime: docker
+    dockerfilePath: ./06-churn-scoring-api/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health

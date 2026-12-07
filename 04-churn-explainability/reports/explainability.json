@@ -39,36 +39,36 @@
     "nombre de services": 0.0114
   },
   "global_importance_permutation_pr_auc": {
-    "tenure": 0.0879,
-    "is_month_to_month": 0.0348,
-    "contract": 0.0343,
-    "online_security": 0.018,
-    "total_charges": 0.0169,
-    "tech_support": 0.0164,
-    "internet_service": 0.0137,
-    "paperless_billing": 0.0058,
-    "tenure_bucket": 0.0049,
-    "senior_citizen": 0.0017,
-    "payment_method": 0.0015,
-    "online_backup": 0.0014,
-    "phone_service": 0.0009,
-    "streaming_movies": 0.0008,
-    "multiple_lines": 0.0005,
-    "dependents": 0.0002,
-    "partner": 0.0,
-    "device_protection": -0.0001,
-    "gender": -0.0001,
-    "n_services": -0.0003,
-    "avg_monthly_spend": -0.0006,
-    "streaming_tv": -0.0008,
-    "monthly_charges": -0.0013,
-    "auto_payment": -0.0017
+    "tenure": 0.0843,
+    "is_month_to_month": 0.0398,
+    "contract": 0.0327,
+    "online_security": 0.0199,
+    "total_charges": 0.0192,
+    "internet_service": 0.0179,
+    "tech_support": 0.017,
+    "tenure_bucket": 0.0077,
+    "paperless_billing": 0.0067,
+    "online_backup": 0.0034,
+    "payment_method": 0.0033,
+    "multiple_lines": 0.0013,
+    "phone_service": 0.0013,
+    "senior_citizen": 0.0013,
+    "avg_monthly_spend": 0.0013,
+    "streaming_movies": 0.0011,
+    "gender": 0.0004,
+    "n_services": 0.0004,
+    "dependents": 0.0003,
+    "partner": 0.0003,
+    "device_protection": 0.0,
+    "auto_payment": -0.0009,
+    "monthly_charges": -0.0011,
+    "streaming_tv": -0.0012
   },
-  "spearman_shap_vs_permutation": 0.6721739130434783,
+  "spearman_shap_vs_permutation": 0.7417391304347826,
   "local_explanations": {
     "risque élevé": {
       "customer_index": 3380,
-      "proba": 0.8552303567276157,
+      "proba": 0.861959370533708,
       "actual_churn": 1,
       "reasons": [
         {
@@ -98,62 +98,62 @@
       ]
     },
     "cas limite": {
-      "customer_index": 6853,
-      "proba": 0.3699568448837334,
-      "actual_churn": 1,
+      "customer_index": 3955,
+      "proba": 0.3597251484732065,
+      "actual_churn": 0,
       "reasons": [
         {
           "concept": "engagement (contrat)",
           "feature": "is_month_to_month",
           "value": 1,
-          "impact_log_odds": 0.5159,
+          "impact_log_odds": 0.5378,
           "direction": "augmente",
           "text": "Contrat sans engagement : oui (augmente le risque)"
         },
         {
-          "concept": "prix",
-          "feature": "avg_monthly_spend",
-          "value": 111.38611111111112,
-          "impact_log_odds": 0.4585,
+          "concept": "services de protection",
+          "feature": "tech_support",
+          "value": "No",
+          "impact_log_odds": 0.5017,
           "direction": "augmente",
-          "text": "Dépense mensuelle moyenne : 111 $ (augmente le risque)"
+          "text": "Support technique : non (augmente le risque)"
         },
         {
-          "concept": "ancienneté",
-          "feature": "tenure",
-          "value": 54,
-          "impact_log_odds": -0.3562,
-          "direction": "diminue",
-          "text": "Ancienneté : 54 mois (diminue le risque)"
+          "concept": "facturation et paiement",
+          "feature": "payment_method",
+          "value": "Electronic check",
+          "impact_log_odds": 0.4374,
+          "direction": "augmente",
+          "text": "Moyen de paiement : chèque électronique (augmente le risque)"
         }
       ]
     },
     "risque faible": {
-      "customer_index": 3982,
-      "proba": 0.008983179538469879,
+      "customer_index": 1277,
+      "proba": 0.008185727503009095,
       "actual_churn": 0,
       "reasons": [
         {
           "concept": "engagement (contrat)",
           "feature": "contract",
           "value": "Two year",
-          "impact_log_odds": -1.0915,
+          "impact_log_odds": -1.099,
           "direction": "diminue",
           "text": "Type de contrat : 2 ans (diminue le risque)"
         },
         {
           "concept": "ancienneté",
           "feature": "tenure",
-          "value": 71,
-          "impact_log_odds": -0.6553,
+          "value": 72,
+          "impact_log_odds": -0.7233,
           "direction": "diminue",
-          "text": "Ancienneté : 71 mois (diminue le risque)"
+          "text": "Ancienneté : 72 mois (diminue le risque)"
         },
         {
           "concept": "services de protection",
           "feature": "online_security",
           "value": "No internet service",
-          "impact_log_odds": -0.4285,
+          "impact_log_odds": -0.4283,
           "direction": "diminue",
           "text": "Sécurité en ligne : pas d'internet (diminue le risque)"
         }
@@ -162,54 +162,54 @@
   },
   "false_negative_profile": {
     "faux négatifs (churners manqués)": {
-      "tenure": 30.2,
-      "monthly_charges": 64.7,
-      "n_services": 2.1
+      "tenure": 30.1,
+      "monthly_charges": 64.9,
+      "n_services": 2.2
     },
     "vrais positifs": {
-      "tenure": 11.0,
-      "monthly_charges": 76.0,
+      "tenure": 11.4,
+      "monthly_charges": 75.7,
       "n_services": 1.5
     },
     "faux positifs": {
-      "tenure": 17.3,
-      "monthly_charges": 77.4,
+      "tenure": 17.9,
+      "monthly_charges": 77.6,
       "n_services": 1.7
     }
   },
   "false_negative_contract_mix": {
-    "Month-to-month": 0.598,
-    "One year": 0.318,
-    "Two year": 0.084
+    "Month-to-month": 0.574,
+    "One year": 0.337,
+    "Two year": 0.089
   },
   "segments": [
     {
       "segment": "contract=Month-to-month",
       "n": 773,
       "churn_rate": 0.426,
-      "predicted_rate": 0.594,
+      "predicted_rate": 0.607,
       "mean_proba": 0.43,
-      "roc_auc": 0.76,
-      "recall": 0.805,
-      "precision": 0.577
+      "roc_auc": 0.759,
+      "recall": 0.824,
+      "precision": 0.578
     },
     {
       "segment": "contract=One year",
       "n": 300,
       "churn_rate": 0.12,
-      "predicted_rate": 0.013,
-      "mean_proba": 0.105,
+      "predicted_rate": 0.017,
+      "mean_proba": 0.106,
       "roc_auc": 0.752,
       "recall": 0.056,
-      "precision": 0.5
+      "precision": 0.4
     },
     {
       "segment": "contract=Two year",
       "n": 336,
       "churn_rate": 0.027,
       "predicted_rate": 0.0,
-      "mean_proba": 0.034,
-      "roc_auc": 0.766,
+      "mean_proba": 0.033,
+      "roc_auc": 0.765,
       "recall": 0.0,
       "precision": 0.0
     },
@@ -217,41 +217,41 @@
       "segment": "internet_service=DSL",
       "n": 484,
       "churn_rate": 0.2,
-      "predicted_rate": 0.207,
-      "mean_proba": 0.195,
-      "roc_auc": 0.828,
-      "recall": 0.577,
-      "precision": 0.56
+      "predicted_rate": 0.202,
+      "mean_proba": 0.194,
+      "roc_auc": 0.827,
+      "recall": 0.567,
+      "precision": 0.561
     },
     {
       "segment": "internet_service=Fiber optic",
       "n": 613,
       "churn_rate": 0.411,
-      "predicted_rate": 0.584,
-      "mean_proba": 0.419,
+      "predicted_rate": 0.599,
+      "mean_proba": 0.421,
       "roc_auc": 0.79,
-      "recall": 0.829,
-      "precision": 0.584
+      "recall": 0.845,
+      "precision": 0.58
     },
     {
       "segment": "internet_service=No",
       "n": 312,
       "churn_rate": 0.08,
-      "predicted_rate": 0.016,
+      "predicted_rate": 0.029,
       "mean_proba": 0.074,
-      "roc_auc": 0.888,
-      "recall": 0.08,
-      "precision": 0.4
+      "roc_auc": 0.887,
+      "recall": 0.2,
+      "precision": 0.556
     },
     {
       "segment": "tenure_bucket=0-6m",
       "n": 311,
       "churn_rate": 0.556,
-      "predicted_rate": 0.711,
-      "mean_proba": 0.515,
-      "roc_auc": 0.77,
-      "recall": 0.855,
-      "precision": 0.67
+      "predicted_rate": 0.723,
+      "mean_proba": 0.516,
+      "roc_auc": 0.771,
+      "recall": 0.873,
+      "precision": 0.671
     },
     {
       "segment": "tenure_bucket=1-2y",
@@ -260,28 +260,28 @@
       "predicted_rate": 0.437,
       "mean_proba": 0.306,
       "roc_auc": 0.821,
-      "recall": 0.8,
-      "precision": 0.533
+      "recall": 0.783,
+      "precision": 0.522
     },
     {
       "segment": "tenure_bucket=2-4y",
       "n": 304,
       "churn_rate": 0.211,
-      "predicted_rate": 0.237,
-      "mean_proba": 0.202,
+      "predicted_rate": 0.24,
+      "mean_proba": 0.2,
       "roc_auc": 0.799,
-      "recall": 0.562,
-      "precision": 0.5
+      "recall": 0.578,
+      "precision": 0.507
     },
     {
       "segment": "tenure_bucket=4y+",
       "n": 450,
       "churn_rate": 0.078,
-      "predicted_rate": 0.044,
-      "mean_proba": 0.094,
+      "predicted_rate": 0.058,
+      "mean_proba": 0.095,
       "roc_auc": 0.834,
-      "recall": 0.171,
-      "precision": 0.3
+      "recall": 0.257,
+      "precision": 0.346
     },
     {
       "segment": "tenure_bucket=6-12m",
@@ -289,7 +289,7 @@
       "churn_rate": 0.304,
       "predicted_rate": 0.435,
       "mean_proba": 0.347,
-      "roc_auc": 0.723,
+      "roc_auc": 0.721,
       "recall": 0.69,
       "precision": 0.483
     },
@@ -297,11 +297,11 @@
       "segment": "payment_method=Bank transfer (automatic)",
       "n": 300,
       "churn_rate": 0.19,
-      "predicted_rate": 0.147,
+      "predicted_rate": 0.153,
       "mean_proba": 0.159,
       "roc_auc": 0.871,
-      "recall": 0.491,
-      "precision": 0.636
+      "recall": 0.526,
+      "precision": 0.652
     },
     {
       "segment": "payment_method=Credit card (automatic)",
@@ -309,7 +309,7 @@
       "churn_rate": 0.165,
       "predicted_rate": 0.178,
       "mean_proba": 0.166,
-      "roc_auc": 0.86,
+      "roc_auc": 0.858,
       "recall": 0.608,
       "precision": 0.564
     },
@@ -317,101 +317,101 @@
       "segment": "payment_method=Electronic check",
       "n": 474,
       "churn_rate": 0.435,
-      "predicted_rate": 0.624,
-      "mean_proba": 0.446,
-      "roc_auc": 0.786,
-      "recall": 0.845,
-      "precision": 0.588
+      "predicted_rate": 0.639,
+      "mean_proba": 0.447,
+      "roc_auc": 0.784,
+      "recall": 0.859,
+      "precision": 0.584
     },
     {
       "segment": "payment_method=Mailed check",
       "n": 326,
       "churn_rate": 0.184,
-      "predicted_rate": 0.209,
+      "predicted_rate": 0.215,
       "mean_proba": 0.198,
-      "roc_auc": 0.832,
-      "recall": 0.567,
+      "roc_auc": 0.833,
+      "recall": 0.583,
       "precision": 0.5
     },
     {
       "segment": "senior_citizen=No",
       "n": 1187,
       "churn_rate": 0.233,
-      "predicted_rate": 0.281,
+      "predicted_rate": 0.289,
       "mean_proba": 0.24,
       "roc_auc": 0.851,
-      "recall": 0.674,
-      "precision": 0.559
+      "recall": 0.692,
+      "precision": 0.557
     },
     {
       "segment": "senior_citizen=Yes",
       "n": 222,
       "churn_rate": 0.441,
-      "predicted_rate": 0.586,
-      "mean_proba": 0.408,
-      "roc_auc": 0.79,
-      "recall": 0.827,
-      "precision": 0.623
+      "predicted_rate": 0.59,
+      "mean_proba": 0.409,
+      "roc_auc": 0.789,
+      "recall": 0.837,
+      "precision": 0.626
     },
     {
       "segment": "gender=Female",
       "n": 687,
       "churn_rate": 0.281,
-      "predicted_rate": 0.328,
+      "predicted_rate": 0.339,
       "mean_proba": 0.266,
-      "roc_auc": 0.848,
-      "recall": 0.694,
-      "precision": 0.596
+      "roc_auc": 0.847,
+      "recall": 0.72,
+      "precision": 0.597
     },
     {
       "segment": "gender=Male",
       "n": 722,
       "churn_rate": 0.251,
-      "predicted_rate": 0.33,
-      "mean_proba": 0.266,
+      "predicted_rate": 0.334,
+      "mean_proba": 0.267,
       "roc_auc": 0.852,
-      "recall": 0.735,
-      "precision": 0.559
+      "recall": 0.74,
+      "precision": 0.556
     },
     {
       "segment": "partner=No",
       "n": 736,
       "churn_rate": 0.337,
-      "predicted_rate": 0.444,
+      "predicted_rate": 0.451,
       "mean_proba": 0.334,
       "roc_auc": 0.828,
-      "recall": 0.782,
-      "precision": 0.593
+      "recall": 0.79,
+      "precision": 0.59
     },
     {
       "segment": "partner=Yes",
       "n": 673,
       "churn_rate": 0.187,
-      "predicted_rate": 0.202,
-      "mean_proba": 0.191,
-      "roc_auc": 0.856,
-      "recall": 0.579,
-      "precision": 0.537
+      "predicted_rate": 0.211,
+      "mean_proba": 0.192,
+      "roc_auc": 0.855,
+      "recall": 0.611,
+      "precision": 0.542
     },
     {
       "segment": "dependents=No",
       "n": 978,
       "churn_rate": 0.31,
-      "predicted_rate": 0.406,
+      "predicted_rate": 0.413,
       "mean_proba": 0.315,
       "roc_auc": 0.836,
-      "recall": 0.759,
+      "recall": 0.772,
       "precision": 0.579
     },
     {
       "segment": "dependents=Yes",
       "n": 431,
       "churn_rate": 0.165,
-      "predicted_rate": 0.153,
-      "mean_proba": 0.155,
-      "roc_auc": 0.854,
-      "recall": 0.521,
-      "precision": 0.561
+      "predicted_rate": 0.162,
+      "mean_proba": 0.156,
+      "roc_auc": 0.853,
+      "recall": 0.549,
+      "precision": 0.557
     }
   ]
 }

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Churn Scoring · démo</title>
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --blue:#2563eb;
+          --red:#dc2626; --amber:#d97706; --green:#16a34a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:28px 32px 8px; max-width:1100px; margin:auto; }
+  h1 { margin:0; font-size:24px; } header p { color:var(--muted); margin:4px 0 0; }
+  main { display:grid; grid-template-columns: 1.3fr 1fr; gap:20px; padding:20px 32px 40px; max-width:1100px; margin:auto; }
+  @media (max-width: 860px) { main { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px 16px; }
+  label { font-size:13px; color:var(--muted); display:block; margin-bottom:4px; }
+  select, input { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; font:inherit; background:#fff; }
+  button { margin-top:16px; width:100%; padding:11px; border:0; border-radius:8px; background:var(--blue); color:#fff; font-weight:600; font:inherit; cursor:pointer; }
+  button:hover { filter:brightness(1.08); }
+  .prob { font-size:52px; font-weight:700; letter-spacing:-1px; }
+  .bar { height:10px; border-radius:6px; background:var(--line); overflow:hidden; margin:8px 0 4px; position:relative; }
+  .bar > div { height:100%; transition: width .4s; }
+  .tick { position:absolute; top:-3px; width:2px; height:16px; background:var(--ink); }
+  .pill { display:inline-block; padding:3px 10px; border-radius:99px; font-size:13px; font-weight:600; }
+  ul { padding-left:0; list-style:none; margin:10px 0 0; } li { padding:8px 0; border-top:1px solid var(--line); }
+  .up { color:var(--red); } .down { color:var(--green); }
+  .muted { color:var(--muted); font-size:13px; } .err { color:var(--red); white-space:pre-wrap; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Score de risque de churn</h1>
+  <p>Démo de l'API : LightGBM calibré, seuil optimisé pour le profit, explications SHAP.
+     <a href="/docs">Documentation OpenAPI</a></p>
+</header>
+<main>
+  <form class="card" id="f">
+    <div class="grid">
+      <div><label>Type de contrat</label><select name="contract">
+        <option>Month-to-month</option><option>One year</option><option>Two year</option></select></div>
+      <div><label>Ancienneté (mois)</label><input name="tenure" type="number" min="0" max="120" value="3"></div>
+      <div><label>Facture mensuelle ($)</label><input name="monthly_charges" type="number" step="0.01" min="1" value="85"></div>
+      <div><label>Internet</label><select name="internet_service">
+        <option>Fiber optic</option><option>DSL</option><option>No</option></select></div>
+      <div><label>Sécurité en ligne</label><select name="online_security"><option>No</option><option>Yes</option></select></div>
+      <div><label>Support technique</label><select name="tech_support"><option>No</option><option>Yes</option></select></div>
+      <div><label>Streaming TV</label><select name="streaming_tv"><option>Yes</option><option>No</option></select></div>
+      <div><label>Moyen de paiement</label><select name="payment_method">
+        <option>Electronic check</option><option>Mailed check</option>
+        <option>Bank transfer (automatic)</option><option>Credit card (automatic)</option></select></div>
+      <div><label>Client senior</label><select name="senior_citizen"><option value="false">Non</option><option value="true">Oui</option></select></div>
+      <div><label>En couple</label><select name="partner"><option>No</option><option>Yes</option></select></div>
+    </div>
+    <button type="submit">Calculer le risque</button>
+    <p class="muted">Les champs non affichés prennent des valeurs par défaut (voir le code de la page).</p>
+  </form>
+  <section class="card" id="out"><p class="muted">Renseignez le profil puis lancez le calcul.</p></section>
+</main>
+<script>
+const form = document.getElementById("f"), out = document.getElementById("out");
+const color = { "faible": "var(--green)", "moyen": "var(--amber)", "élevé": "var(--red)" };
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const v = Object.fromEntries(new FormData(form));
+  const noNet = v.internet_service === "No";
+  const svc = (x) => noNet ? "No internet service" : x;
+  const body = {
+    customer_id: "demo", gender: "Female", senior_citizen: v.senior_citizen === "true", partner: v.partner,
+    dependents: "No", tenure: +v.tenure, phone_service: "Yes", multiple_lines: "No",
+    internet_service: v.internet_service, online_security: svc(v.online_security), online_backup: svc("No"),
+    device_protection: svc("No"), tech_support: svc(v.tech_support), streaming_tv: svc(v.streaming_tv),
+    streaming_movies: svc("No"), contract: v.contract, paperless_billing: "Yes",
+    payment_method: v.payment_method, monthly_charges: +v.monthly_charges,
+  };
+  out.innerHTML = '<p class="muted">Calcul…</p>';
+  const r = await fetch("/predict?explain=true", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const d = await r.json();
+  if (!r.ok) { out.innerHTML = `<p class="err">${JSON.stringify(d.detail, null, 2)}</p>`; return; }
+  const pct = Math.round(d.churn_probability * 100);
+  out.innerHTML = `
+    <div class="muted">Probabilité de résiliation</div>
+    <div class="prob" style="color:${color[d.risk_level]}">${pct} %</div>
+    <div class="bar"><div style="width:${pct}%;background:${color[d.risk_level]}"></div>
+      <span class="tick" style="left:${d.threshold * 100}%"></span></div>
+    <div class="muted">Le trait vertical marque le seuil de décision (${Math.round(d.threshold * 100)} %)</div>
+    <p><span class="pill" style="background:${color[d.risk_level]}22;color:${color[d.risk_level]}">Risque ${d.risk_level}</span>
+       &nbsp;<strong>${d.contact_recommended ? "Contacter avec une offre de rétention" : "Pas d'action recommandée"}</strong></p>
+    <div class="muted">Principales raisons</div>
+    <ul>${(d.reasons || []).map(x => `<li class="${x.direction === "augmente" ? "up" : "down"}">${x.direction === "augmente" ? "▲" : "▼"} ${x.text}</li>`).join("")}</ul>
+    <p class="muted">Version du modèle : ${d.model_version}</p>`;
+});
+</script>
+</body>
+</html>

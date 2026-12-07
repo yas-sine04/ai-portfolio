@@ -125,8 +125,10 @@ def main(n_iter: int = 20) -> dict:
 
     # La pondération des classes déforme les probabilités : on calibre (Platt, CV interne)
     # pour que l'API renvoie de vraies probabilités exploitables par le métier.
+    # ensemble=False : un seul modèle + un calibrateur appris sur des prédictions out-of-fold,
+    # au lieu de 5 copies du pipeline (latence d'inférence divisée par ~5 dans l'API).
     uncalibrated = clone(best_pipe)
-    best_pipe = CalibratedClassifierCV(best_pipe, method="sigmoid", cv=5)
+    best_pipe = CalibratedClassifierCV(best_pipe, method="sigmoid", cv=5, ensemble=False)
 
     # 2) Seuil métier choisi sur des prédictions out-of-fold du TRAIN (pas de fuite vers le test)
     oof = cross_val_predict(best_pipe, X_train, y_train, cv=cv, method="predict_proba", n_jobs=-1)[:, 1]

@@ -10,13 +10,13 @@
 | Métrique | Valeur |
 |---|---|
 | ROC-AUC | **0,849** |
-| PR-AUC (base aléatoire : 0,265) | **0,662** |
+| PR-AUC (base aléatoire : 0,265) | **0,664** |
 | Lift sur le top 10 % des scores | **×2,85** |
-| Rappel / précision au seuil métier (0,37) | 71 % / 58 % |
+| Rappel / précision au seuil métier (0,36) | 73 % / 58 % |
 | Brier score (calibration) | 0,162 → **0,134** après calibration |
-| **Profit de la campagne** | **+38 900 $** (contre −26 600 $ si on contacte tout le monde) |
+| **Profit de la campagne** | **+39 400 $** (contre −26 600 $ si on contacte tout le monde) |
 
-Le seuil optimisé pour le profit rapporte **+12 %** de plus que le seuil par défaut de 0,5 (34 600 $).
+Le seuil optimisé pour le profit rapporte **+16 %** de plus que le seuil par défaut de 0,5 (33 800 $).
 
 ![Évaluation](reports/figures/evaluation.png)
 
@@ -32,6 +32,8 @@ Le seuil optimisé pour le profit rapporte **+12 %** de plus que le seuil par d�
    train uniquement, avec la PR-AUC comme critère (adaptée au déséquilibre 26/74).
 4. **Calibration** : la pondération des classes (`scale_pos_weight`) déforme les probabilités. Une
    calibration de Platt les rend fiables, ce qui compte quand l'API renvoie « 63 % de risque ».
+   On utilise `ensemble=False` (un modèle et un calibrateur, plutôt que 5 copies) : la latence de
+   l'API est divisée par 5 pour une qualité identique.
 5. **Seuil métier** : il est choisi sur les prédictions *out-of-fold* du train (pas de fuite vers le
    test), en maximisant le profit de la campagne :
    `profit = Σ (churners contactés × facture × 12 mois × 35 % de succès) − 100 $ × nb de contacts`

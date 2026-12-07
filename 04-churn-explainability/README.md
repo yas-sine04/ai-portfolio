@@ -45,7 +45,7 @@ Client à 86 % de risque (est réellement parti) :
 - **Vérification d'exactitude.** Valeur de base + Σ SHAP = log-odds du modèle, avec une erreur
   maximale de 8·10⁻⁸ sur tout le jeu de test.
 - **Deux méthodes indépendantes** : SHAP (contribution aux prédictions) et permutation (impact sur la
-  performance). Corrélation de rang de Spearman : 0,67. Elles divergent sur les variables corrélées :
+  performance). Corrélation de rang de Spearman : 0,74. Elles divergent sur les variables corrélées :
   permuter `contract` seul ne coûte presque rien car `is_month_to_month` porte la même information.
 - **Calibration et SHAP.** Les explications sont calculées sur le modèle non calibré. La calibration
   sigmoïde est monotone, donc l'ordre des risques et le sens de chaque contribution sont préservés.
@@ -54,13 +54,13 @@ Client à 86 % de risque (est réellement parti) :
 
 | Segment | n | Taux de churn | Rappel | Précision |
 |---|---|---|---|---|
-| Contrat sans engagement | 773 | 42,6 % | **80 %** | 58 % |
-| Contrat 1 an | 300 | 12,0 % | **6 %** | 50 % |
+| Contrat sans engagement | 773 | 42,6 % | **82 %** | 58 % |
+| Contrat 1 an | 300 | 12,0 % | **6 %** | 40 % |
 | Contrat 2 ans | 336 | 2,7 % | **0 %** | — |
-| Ancienneté 0-6 mois | 311 | 55,6 % | 86 % | 67 % |
-| Ancienneté 4 ans et plus | 450 | 7,8 % | 17 % | 30 % |
+| Ancienneté 0-6 mois | 311 | 55,6 % | 87 % | 67 % |
+| Ancienneté 4 ans et plus | 450 | 7,8 % | 26 % | 35 % |
 
-**Constat :** le modèle **ne détecte presque aucun churner sous contrat long**. 40 % des churners
+**Constat :** le modèle **ne détecte presque aucun churner sous contrat long**. 43 % des churners
 manqués ont un contrat d'un ou deux ans. Ils ont en moyenne 30 mois d'ancienneté, contre 11 pour les
 churners détectés. Le classement *à l'intérieur* de ces segments reste correct (ROC-AUC ~0,76), mais le
 seuil global ne les atteint jamais.
@@ -68,9 +68,9 @@ seuil global ne les atteint jamais.
 **Recommandation :** utiliser un seuil (ou un modèle) dédié aux contrats longs, à cibler avant la date
 d'échéance du contrat. Cette variable manque au jeu de données et serait la plus utile à ajouter.
 
-**Équité :** les performances sont proches entre hommes et femmes (rappel 73 % contre 69 %, ROC-AUC
+**Équité :** les performances sont proches entre hommes et femmes (rappel 74 % contre 72 %, ROC-AUC
 0,85 contre 0,85). Les seniors ont un taux de churn réellement plus élevé (44 % contre 23 %). Le
-modèle les signale davantage, avec une précision comparable (62 % contre 56 %).
+modèle les signale davantage, avec une précision comparable (63 % contre 56 %).
 
 ## Lancer le projet
 

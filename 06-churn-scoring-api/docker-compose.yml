@@ -1,0 +1,12 @@
+# docker compose up --build   (depuis ce dossier)
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: 06-churn-scoring-api/Dockerfile
+    image: churn-api:1.0
+    ports: ["8000:8000"]
+    environment:
+      LOG_LEVEL: INFO
+      PREDICTION_LOG: /tmp/predictions.jsonl
+    restart: unless-stopped

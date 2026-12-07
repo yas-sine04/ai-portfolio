@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    name: ${{ matrix.project }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - project: 01-churn-prediction
+            python: "3.13"
+            install: pip install -e "01-churn-prediction[dev]"
+          - project: 02-fraud-detection
+            python: "3.13"
+            install: pip install -e "02-fraud-detection[dev]"
+          - project: 03-sales-forecasting
+            python: "3.13"
+            install: pip install -e "03-sales-forecasting[dev]"
+          - project: 04-churn-explainability
+            python: "3.13"
+            install: pip install -e 01-churn-prediction -e "04-churn-explainability[dev]"
+          - project: 05-data-pipeline
+            python: "3.12"
+            install: pip install -e "05-data-pipeline[dev]"
+          - project: 06-churn-scoring-api
+            python: "3.13"
+            install: >-
+              pip install -r 06-churn-scoring-api/requirements.txt &&
+              pip install -e 01-churn-prediction -e 04-churn-explainability -e "06-churn-scoring-api[dev]"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - name: Install
+        run: ${{ matrix.install }}
+      - name: Test
+        working-directory: ${{ matrix.project }}
+        run: python -m pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: tests
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build API image
+        run: docker build -f 06-churn-scoring-api/Dockerfile -t churn-api:ci .
+      - name: Smoke test
+        run: |
+          docker run -d --name api -p 8000:8000 churn-api:ci
+          for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 1; done
+          curl -sf localhost:8000/model/info

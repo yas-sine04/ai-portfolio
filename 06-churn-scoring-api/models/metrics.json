@@ -1,0 +1,26 @@
+{
+  "model": "lightgbm",
+  "test_metrics": {
+    "roc_auc": 0.8490376914929345,
+    "pr_auc": 0.6644092795061289,
+    "brier": 0.13444334766304722,
+    "threshold": 0.36,
+    "precision": 0.5759493670886076,
+    "recall": 0.7299465240641712,
+    "f1": 0.6438679245283019,
+    "confusion_matrix": {
+      "tn": 834,
+      "fp": 201,
+      "fn": 101,
+      "tp": 273
+    },
+    "campaign_profit_usd": {
+      "model_at_optimal_threshold": 39370.53,
+      "model_at_0.5": 33838.95,
+      "contact_everyone": -26597.420000000013,
+      "contact_nobody": 0.0
+    },
+    "lift_top_decile": 2.8524446142093196,
+    "brier_before_calibration": 0.16208436056846032
+  }
+}

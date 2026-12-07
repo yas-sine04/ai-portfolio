@@ -17,39 +17,39 @@ divertissement             0.117
 téléphonie                 0.083
 profil du foyer            0.047
 nombre de services         0.011
-Corrélation de rang SHAP / permutation : 0.67
+Corrélation de rang SHAP / permutation : 0.74
                                  segment    n  churn_rate  roc_auc  recall  precision
-                 contract=Month-to-month  773       0.426    0.760   0.805      0.577
-                       contract=One year  300       0.120    0.752   0.056      0.500
-                       contract=Two year  336       0.027    0.766   0.000      0.000
-                    internet_service=DSL  484       0.200    0.828   0.577      0.560
-            internet_service=Fiber optic  613       0.411    0.790   0.829      0.584
-                     internet_service=No  312       0.080    0.888   0.080      0.400
-                      tenure_bucket=0-6m  311       0.556    0.770   0.855      0.670
-                      tenure_bucket=1-2y  206       0.291    0.821   0.800      0.533
-                      tenure_bucket=2-4y  304       0.211    0.799   0.562      0.500
-                       tenure_bucket=4y+  450       0.078    0.834   0.171      0.300
-                     tenure_bucket=6-12m  138       0.304    0.723   0.690      0.483
-payment_method=Bank transfer (automatic)  300       0.190    0.871   0.491      0.636
-  payment_method=Credit card (automatic)  309       0.165    0.860   0.608      0.564
-         payment_method=Electronic check  474       0.435    0.786   0.845      0.588
-             payment_method=Mailed check  326       0.184    0.832   0.567      0.500
-                       senior_citizen=No 1187       0.233    0.851   0.674      0.559
-                      senior_citizen=Yes  222       0.441    0.790   0.827      0.623
-                           gender=Female  687       0.281    0.848   0.694      0.596
-                             gender=Male  722       0.251    0.852   0.735      0.559
-                              partner=No  736       0.337    0.828   0.782      0.593
-                             partner=Yes  673       0.187    0.856   0.579      0.537
-                           dependents=No  978       0.310    0.836   0.759      0.579
-                          dependents=Yes  431       0.165    0.854   0.521      0.561
+                 contract=Month-to-month  773       0.426    0.759   0.824      0.578
+                       contract=One year  300       0.120    0.752   0.056      0.400
+                       contract=Two year  336       0.027    0.765   0.000      0.000
+                    internet_service=DSL  484       0.200    0.827   0.567      0.561
+            internet_service=Fiber optic  613       0.411    0.790   0.845      0.580
+                     internet_service=No  312       0.080    0.887   0.200      0.556
+                      tenure_bucket=0-6m  311       0.556    0.771   0.873      0.671
+                      tenure_bucket=1-2y  206       0.291    0.821   0.783      0.522
+                      tenure_bucket=2-4y  304       0.211    0.799   0.578      0.507
+                       tenure_bucket=4y+  450       0.078    0.834   0.257      0.346
+                     tenure_bucket=6-12m  138       0.304    0.721   0.690      0.483
+payment_method=Bank transfer (automatic)  300       0.190    0.871   0.526      0.652
+  payment_method=Credit card (automatic)  309       0.165    0.858   0.608      0.564
+         payment_method=Electronic check  474       0.435    0.784   0.859      0.584
+             payment_method=Mailed check  326       0.184    0.833   0.583      0.500
+                       senior_citizen=No 1187       0.233    0.851   0.692      0.557
+                      senior_citizen=Yes  222       0.441    0.789   0.837      0.626
+                           gender=Female  687       0.281    0.847   0.720      0.597
+                             gender=Male  722       0.251    0.852   0.740      0.556
+                              partner=No  736       0.337    0.828   0.790      0.590
+                             partner=Yes  673       0.187    0.855   0.611      0.542
+                           dependents=No  978       0.310    0.836   0.772      0.579
+                          dependents=Yes  431       0.165    0.853   0.549      0.557
                  faux négatifs (churners manqués)  vrais positifs  faux positifs
-tenure                                       30.2            11.0           17.3
-monthly_charges                              64.7            76.0           77.4
-n_services                                    2.1             1.5            1.7
+tenure                                       30.1            11.4           17.9
+monthly_charges                              64.9            75.7           77.6
+n_services                                    2.2             1.5            1.7
 {
  "risque élevé": {
   "customer_index": 3380,
-  "proba": 0.8552303567276157,
+  "proba": 0.861959370533708,
   "actual_churn": 1,
   "reasons": [
    {
@@ -79,62 +79,62 @@ n_services                                    2.1             1.5            1.7
   ]
  },
  "cas limite": {
-  "customer_index": 6853,
-  "proba": 0.3699568448837334,
-  "actual_churn": 1,
+  "customer_index": 3955,
+  "proba": 0.3597251484732065,
+  "actual_churn": 0,
   "reasons": [
    {
     "concept": "engagement (contrat)",
     "feature": "is_month_to_month",
     "value": 1,
-    "impact_log_odds": 0.5159,
+    "impact_log_odds": 0.5378,
     "direction": "augmente",
     "text": "Contrat sans engagement : oui (augmente le risque)"
    },
    {
-    "concept": "prix",
-    "feature": "avg_monthly_spend",
-    "value": 111.38611111111112,
-    "impact_log_odds": 0.4585,
+    "concept": "services de protection",
+    "feature": "tech_support",
+    "value": "No",
+    "impact_log_odds": 0.5017,
     "direction": "augmente",
-    "text": "Dépense mensuelle moyenne : 111 $ (augmente le risque)"
+    "text": "Support technique : non (augmente le risque)"
    },
    {
-    "concept": "ancienneté",
-    "feature": "tenure",
-    "value": 54,
-    "impact_log_odds": -0.3562,
-    "direction": "diminue",
-    "text": "Ancienneté : 54 mois (diminue le risque)"
+    "concept": "facturation et paiement",
+    "feature": "payment_method",
+    "value": "Electronic check",
+    "impact_log_odds": 0.4374,
+    "direction": "augmente",
+    "text": "Moyen de paiement : chèque électronique (augmente le risque)"
    }
   ]
  },
  "risque faible": {
-  "customer_index": 3982,
-  "proba": 0.008983179538469879,
+  "customer_index": 1277,
+  "proba": 0.008185727503009095,
   "actual_churn": 0,
   "reasons": [
    {
     "concept": "engagement (contrat)",
     "feature": "contract",
     "value": "Two year",
-    "impact_log_odds": -1.0915,
+    "impact_log_odds": -1.099,
     "direction": "diminue",
     "text": "Type de contrat : 2 ans (diminue le risque)"
    },
    {
     "concept": "ancienneté",
     "feature": "tenure",
-    "value": 71,
-    "impact_log_odds": -0.6553,
+    "value": 72,
+    "impact_log_odds": -0.7233,
     "direction": "diminue",
-    "text": "Ancienneté : 71 mois (diminue le risque)"
+    "text": "Ancienneté : 72 mois (diminue le risque)"
    },
    {
     "concept": "services de protection",
     "feature": "online_security",
     "value": "No internet service",
-    "impact_log_odds": -0.4285,
+    "impact_log_odds": -0.4283,
     "direction": "diminue",
     "text": "Sécurité en ligne : pas d'internet (diminue le risque)"
    }

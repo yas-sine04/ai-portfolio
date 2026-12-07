@@ -1,0 +1,2 @@
+{"explain": false, "requests": 2000, "concurrency": 8, "errors": 0, "throughput_rps": 89.9, "p50_ms": 79.9, "p95_ms": 153.6, "p99_ms": 179.6}
+{"explain": true, "requests": 2000, "concurrency": 8, "errors": 0, "throughput_rps": 42.4, "p50_ms": 100.8, "p95_ms": 398.5, "p99_ms": 458.2}

@@ -5,7 +5,8 @@ __pycache__/
 data/raw/
 data/processed/
 *.egg-info/
-models/*.joblib
+# Les petits modèles (< 2 Mo) sont versionnés volontairement : l API et la CI en ont besoin.
 models/*.txt
 mlruns/
 .ipynb_checkpoints/
+.venv-dbt/
