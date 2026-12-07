@@ -50,7 +50,7 @@ n'en font que 5 %. Ces articles C sont les candidats au déréférencement.
 | Texas | +16 % | +2 à +3 % |
 | Californie | +10 % | +3 à +4 % |
 
-Le Wisconsin concentre ses jours SNAP sur une fenêtre plus courte, d'où un pic plus marqué.
+L'effet est spécifique à l'alimentaire et varie fortement selon l'État.
 → Les stocks alimentaires doivent être planifiés selon le calendrier SNAP de chaque État.
 
 **Promotions** (prix < 95 % du prix médian de l'article, comparaison de chaque article avec lui-même) :
