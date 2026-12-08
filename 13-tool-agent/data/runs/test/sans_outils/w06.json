@@ -1,0 +1,12 @@
+{
+ "question": "En quelle année l'école de médecine de Montpellier a-t-elle reçu une reconnaissance pontificale ?",
+ "answer": "L'école de médecine de Montpellier a reçu une reconnaissance pontificale en 1246. Cette reconnaissance a été accordée par le pape, marquant ainsi l'officialisation de l'établissement comme une école de médecine autorisée par l'Église.\n\nRÉPONSE : 1246",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 134,
+ "completion_tokens": 74,
+ "latency_s": 11.055946184000277,
+ "stop_reason": "réponse",
+ "id": "w06",
+ "correct": false
+}

@@ -1,0 +1,1 @@
+{"params": {"action": "query", "prop": "extracts|revisions", "explaintext": 1, "redirects": 1, "rvprop": "ids", "titles": "Année fondation Decathlon", "format": "json", "formatversion": 2}, "response": {"batchcomplete": true, "query": {"pages": [{"ns": 0, "title": "Année fondation Decathlon", "missing": true}]}}}

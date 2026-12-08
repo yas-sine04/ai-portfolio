@@ -1,0 +1,27 @@
+{
+ "question": "Parmi les clients en contrat de deux ans, quelle part (en %) paie par virement bancaire automatique ?",
+ "answer": "RÉPONSE : 33.27",
+ "steps": [
+  {
+   "tool": "sql_schema",
+   "arguments": "{}",
+   "output": "Table clients (7043 lignes)\n  - customerID (VARCHAR) : identifiant du client\n  - gender (VARCHAR) ; valeurs : 'Female', 'Male'\n  - SeniorCitizen (BIGINT) : 1 si le client a 65 ans ou plus, sinon 0\n  - Partner (BOOLEAN)\n  - Dependents (BOOLEAN)\n  - tenure (BIGINT) : ancienneté en mois\n  - PhoneService (BOOLEAN)\n  - MultipleLines (VARCHAR) ; valeurs : 'No', 'No phone service', 'Yes'\n  - InternetService (VARCHAR) : type d'accès internet ; valeurs : 'DSL', 'Fiber optic', 'No'\n  - OnlineSecurity (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - OnlineBackup (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - DeviceProtection (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - TechSupport (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - StreamingTV (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - StreamingMovies (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - Contract (VARCHAR) : type de contrat ; valeurs : 'Month-to-month', 'One year', 'Two year'\n  - PaperlessBilling (BOOLEAN)\n  - PaymentMethod (VARCHAR) : moyen de paiement ; valeurs : 'Bank transfer (automatic)', 'Credit card (automatic)', 'Electronic check', 'Mailed check'\n  - MonthlyCharges (DOUBLE) : montant facturé chaque mois (dollars)\n  - TotalCharges (DOUBLE) : montant total facturé depuis l'arrivée (dollars ; NULL pour 11 nouveaux clients)\n  - Churn (BOOLEAN) : true si le client a résilié son abonnement (churn)",
+   "ok": true,
+   "latency_s": 0.023
+  },
+  {
+   "tool": "sql_requete",
+   "arguments": "{\"requete\": \"SELECT (SUM(CASE WHEN PaymentMethod = 'Bank transfer (automatic)' THEN 1 ELSE 0 END) * 100.0 / COUNT(*)) AS percentage FROM clients WHERE Contract = 'Two year'\"}",
+   "output": "percentage\n33.2743362832",
+   "ok": true,
+   "latency_s": 0.004
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 4005,
+ "completion_tokens": 93,
+ "latency_s": 25.410935367999627,
+ "stop_reason": "réponse",
+ "id": "s10",
+ "correct": true
+}

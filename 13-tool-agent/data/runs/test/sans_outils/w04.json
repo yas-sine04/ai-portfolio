@@ -1,0 +1,12 @@
+{
+ "question": "À quelle date exacte la ligne 14 du métro de Paris a-t-elle été inaugurée ?",
+ "answer": "La ligne 14 du métro de Paris n'existe pas. Il n'y a pas de ligne 14 dans le réseau du métro de Paris. Le réseau actuel comprend les lignes 1 à 14, mais la ligne 14 n'est pas une ligne existante. En réalité, la ligne 14 est une ligne proposée ou projetée, mais elle n'a jamais été inaugurée.\n\nRÉPONSE : La ligne 14 du métro de Paris n'a jamais été inaugurée.",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 133,
+ "completion_tokens": 112,
+ "latency_s": 17.363271593999343,
+ "stop_reason": "réponse",
+ "id": "w04",
+ "correct": false
+}

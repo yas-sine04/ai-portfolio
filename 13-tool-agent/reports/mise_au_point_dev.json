@@ -1,0 +1,16 @@
+{
+ "jeu": "dev (7 questions, distinctes du benchmark)",
+ "iterations": [
+  {"version": "v1", "changement": "prompt initial", "agent": "5/7", "sans_outils": "2/7",
+   "echecs_agent": {"d06": "lit « L'architecte du viaduc est le britannique Norman Foster » puis répond Michel Virlogeux (mémoire)",
+                    "d07": "prend 300 m de mémoire au lieu de chercher la hauteur"}},
+  {"version": "v2", "changement": "+ chercher les faits avant un calcul ; les résultats d'outils priment sur la mémoire", "agent": "5/7",
+   "echecs_agent": {"d02": "recopie 89.1475 en 8914.75", "d06": "Virlogeux"}},
+  {"version": "v3", "changement": "+ recopier la phrase-preuve avant de répondre", "agent": "5/7",
+   "echecs_agent": {"d02": "écrit 89,15 puis RÉPONSE : 8915 (virgule prise pour un séparateur de milliers)",
+                    "d06": "invente une citation « Conçu par Michel Virlogeux »"},
+   "decision": "abandonné (aucun gain, citations inventées)"},
+  {"version": "v4 (retenue)", "changement": "v2 + format des nombres : « point comme séparateur décimal » au lieu de « sans séparateur de milliers » (appliqué aussi au prompt sans outils)",
+   "agent": "6/7", "sans_outils": "3/7", "echecs_agent": {"d06": "Virlogeux"}}
+ ]
+}

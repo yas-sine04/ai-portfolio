@@ -1,0 +1,12 @@
+{
+ "question": "Un salaire passe de 2 340 € à 2 527,20 €. Quelle est la hausse, en pourcentage ?",
+ "answer": "Pour calculer la hausse en pourcentage, on utilise la formule suivante :\n\n\\[\n\\text{Hausse en pourcentage} = \\left( \\frac{\\text{Nouvelle valeur} - \\text{Valeur initiale}}{\\text{Valeur initiale}} \\right) \\times 100\n\\]\n\nIci :\n- Valeur initiale = 2 340 €\n- Nouvelle valeur = 2 527,20 €\n\nCalculons la différence :\n\n\\[\n2\\ 527,20 - 2\\ 340 = 187,20\n\\]\n\nPuis la hausse en pourcentage :\n\n\\[\n\\frac{187,20}{2\\ 340} \\times 100 = 0,08 \\times 100 = 8\\%\n\\]\n\nRÉPONSE : 8%",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 145,
+ "completion_tokens": 203,
+ "latency_s": 27.577483371999733,
+ "stop_reason": "réponse",
+ "id": "c07",
+ "correct": true
+}

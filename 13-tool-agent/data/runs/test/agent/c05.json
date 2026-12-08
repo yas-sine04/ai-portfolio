@@ -1,0 +1,20 @@
+{
+ "question": "Combien font 17,5 % de 8 432 ?",
+ "answer": "RÉPONSE : 1475.6",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"8432 * 0.175\"}",
+   "output": "8432 * 0.175 = 1475.6",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2054,
+ "completion_tokens": 43,
+ "latency_s": 10.139283559999967,
+ "stop_reason": "réponse",
+ "id": "c05",
+ "correct": true
+}

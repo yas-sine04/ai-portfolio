@@ -1,0 +1,12 @@
+{
+ "question": "En quelle année a commencé la construction du château de Chambord ?",
+ "answer": "Le château de Chambord a été commencé en 1519 par François Ier. Il s'agit d'un des premiers exemples de château de style Renaissance en France.\n\nRÉPONSE : 1519",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 127,
+ "completion_tokens": 55,
+ "latency_s": 7.680838754999968,
+ "stop_reason": "réponse",
+ "id": "w09",
+ "correct": true
+}

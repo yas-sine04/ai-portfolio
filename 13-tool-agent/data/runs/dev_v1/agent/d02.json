@@ -1,0 +1,20 @@
+{
+ "question": "Quel est le prix TTC d'un article à 84,50 € HT avec une TVA de 5,5 %, au centime près ?",
+ "answer": "RÉPONSE : 89.15",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"84.50 * 1.055\"}",
+   "output": "84.50 * 1.055 = 89.1475",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 1925,
+ "completion_tokens": 43,
+ "latency_s": 12.559142576999875,
+ "stop_reason": "réponse",
+ "id": "d02",
+ "correct": true
+}

@@ -1,0 +1,12 @@
+{
+ "question": "Qui a créé l'entreprise Decathlon ?",
+ "answer": "Decathlon a été fondée en 1976 par Pierre Fournier, qui a lancé l'entreprise en France avec l'idée de proposer des produits de sport accessibles et de qualité pour le grand public. Il a créé Decathlon en s'appuyant sur une vision de proximité et d'accessibilité du sport.\n\nRÉPONSE : Pierre Fournier",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 119,
+ "completion_tokens": 82,
+ "latency_s": 13.109993576000306,
+ "stop_reason": "réponse",
+ "id": "w03",
+ "correct": false
+}

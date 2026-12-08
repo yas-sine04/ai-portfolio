@@ -1,0 +1,27 @@
+{
+ "question": "Quelle est l'ancienneté moyenne, en mois, des clients qui ont résilié (à 0,1 près) ?",
+ "answer": "RÉPONSE : 18.0",
+ "steps": [
+  {
+   "tool": "sql_schema",
+   "arguments": "{}",
+   "output": "Table clients (7043 lignes)\n  - customerID (VARCHAR) : identifiant du client\n  - gender (VARCHAR) ; valeurs : 'Female', 'Male'\n  - SeniorCitizen (BIGINT) : 1 si le client a 65 ans ou plus, sinon 0\n  - Partner (BOOLEAN)\n  - Dependents (BOOLEAN)\n  - tenure (BIGINT) : ancienneté en mois\n  - PhoneService (BOOLEAN)\n  - MultipleLines (VARCHAR) ; valeurs : 'No', 'No phone service', 'Yes'\n  - InternetService (VARCHAR) : type d'accès internet ; valeurs : 'DSL', 'Fiber optic', 'No'\n  - OnlineSecurity (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - OnlineBackup (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - DeviceProtection (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - TechSupport (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - StreamingTV (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - StreamingMovies (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - Contract (VARCHAR) : type de contrat ; valeurs : 'Month-to-month', 'One year', 'Two year'\n  - PaperlessBilling (BOOLEAN)\n  - PaymentMethod (VARCHAR) : moyen de paiement ; valeurs : 'Bank transfer (automatic)', 'Credit card (automatic)', 'Electronic check', 'Mailed check'\n  - MonthlyCharges (DOUBLE) : montant facturé chaque mois (dollars)\n  - TotalCharges (DOUBLE) : montant total facturé depuis l'arrivée (dollars ; NULL pour 11 nouveaux clients)\n  - Churn (BOOLEAN) : true si le client a résilié son abonnement (churn)",
+   "ok": true,
+   "latency_s": 0.02
+  },
+  {
+   "tool": "sql_requete",
+   "arguments": "{\"requete\": \"SELECT AVG(tenure) AS moyenne_ancienneté FROM clients WHERE Churn = true\"}",
+   "output": "moyenne_ancienneté\n17.9791332263",
+   "ok": true,
+   "latency_s": 0.003
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 4005,
+ "completion_tokens": 69,
+ "latency_s": 23.328233652000108,
+ "stop_reason": "réponse",
+ "id": "s06",
+ "correct": true
+}

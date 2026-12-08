@@ -1,0 +1,12 @@
+{
+ "question": "En quelle année l'entreprise Michelin a-t-elle été créée ?",
+ "answer": "L'entreprise Michelin a été créée en 1889.  \nRÉPONSE : 1889",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 126,
+ "completion_tokens": 28,
+ "latency_s": 4.600528437000321,
+ "stop_reason": "réponse",
+ "id": "w01",
+ "correct": true
+}

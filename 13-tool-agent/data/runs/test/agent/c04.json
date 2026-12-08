@@ -1,0 +1,20 @@
+{
+ "question": "Un article coûte 249,90 € TTC avec une TVA de 20 %. Quel est son prix hors taxes, au centime près ?",
+ "answer": "RÉPONSE : 208.25",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"249.90 / 1.20\"}",
+   "output": "249.90 / 1.20 = 208.25",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2094,
+ "completion_tokens": 44,
+ "latency_s": 11.812050865999936,
+ "stop_reason": "réponse",
+ "id": "c04",
+ "correct": true
+}

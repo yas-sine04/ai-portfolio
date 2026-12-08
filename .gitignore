@@ -13,3 +13,4 @@ mlruns/
 models_cache/
 # Journal d usage local de l assistant (projet 12)
 *.sqlite
+.venv-cv/

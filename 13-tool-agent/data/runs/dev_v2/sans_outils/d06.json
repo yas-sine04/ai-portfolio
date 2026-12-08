@@ -1,0 +1,12 @@
+{
+ "question": "Quel architecte a conçu le viaduc de Millau ?",
+ "answer": "Le viaduc de Millau a été conçu par l'architecte français Norman Foster, en collaboration avec l'ingénieur français Michel Virlogeux. Cependant, il est important de préciser que l'architecte principal du projet, en tant que chef de projet architectural, est **Norman Foster**.\n\nRÉPONSE : 123456789",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 120,
+ "completion_tokens": 87,
+ "latency_s": 12.637009112999976,
+ "stop_reason": "réponse",
+ "id": "d06",
+ "correct": false
+}

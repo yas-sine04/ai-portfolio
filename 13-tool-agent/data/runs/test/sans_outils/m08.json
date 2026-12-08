@@ -1,0 +1,12 @@
+{
+ "question": "Combien d'années séparent l'inauguration du musée du Louvre de la mise en service de la gare de Lyon-Part-Dieu ?",
+ "answer": "L'inauguration du musée du Louvre a eu lieu en 1793.\n\nLa gare de Lyon-Part-Dieu a été mise en service en 1966.\n\nLa différence entre ces deux dates est de :  \n1966 - 1793 = 173 ans.\n\nRÉPONSE : 173",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 145,
+ "completion_tokens": 79,
+ "latency_s": 12.937183453000216,
+ "stop_reason": "réponse",
+ "id": "m08",
+ "correct": false
+}

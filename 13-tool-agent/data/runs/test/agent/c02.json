@@ -1,0 +1,20 @@
+{
+ "question": "Quelle est la racine carrée de 7 529 536 ?",
+ "answer": "RÉPONSE : 2744",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"sqrt(7529536)\"}",
+   "output": "sqrt(7529536) = 2744",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2056,
+ "completion_tokens": 40,
+ "latency_s": 9.99482322699987,
+ "stop_reason": "réponse",
+ "id": "c02",
+ "correct": true
+}

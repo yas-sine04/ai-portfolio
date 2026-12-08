@@ -1,0 +1,12 @@
+{
+ "question": "Combien font 17,5 % de 8 432 ?",
+ "answer": "Pour calculer 17,5 % de 8 432, on multiplie 8 432 par 17,5 et on divise par 100.\n\n17,5 % = 17,5 / 100 = 0,175\n\nDonc :\n\n8 432 × 0,175 = ?\n\nCalculons :\n\n8 432 × 0,175 = 8 432 × (0,1 + 0,07 + 0,005)  \n= 8 432 × 0,1 = 843,2  \n+ 8 432 × 0,07 = 590,24  \n+ 8 432 × 0,005 = 42,16\n\nAjoutons :\n\n843,2 + 590,24 = 1 433,44  \n1 433,44 + 42,16 = 1 475,6\n\nRÉPONSE : 1475,6",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 127,
+ "completion_tokens": 256,
+ "latency_s": 40.697398962999614,
+ "stop_reason": "réponse",
+ "id": "c05",
+ "correct": true
+}

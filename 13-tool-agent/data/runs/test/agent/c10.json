@@ -1,0 +1,20 @@
+{
+ "question": "Quelle est la moyenne de 12,5 ; 17,25 ; 9,75 ; 14 et 11,5 ?",
+ "answer": "La moyenne de 12,5 ; 17,25 ; 9,75 ; 14 et 11,5 est calculée en sommant les valeurs et en divisant par le nombre de valeurs.\n\nSomme = 12,5 + 17,25 + 9,75 + 14 + 11,5 = 65  \nNombre de valeurs = 5  \nMoyenne = 65 / 5 = 13\n\nRÉPONSE : 13.00",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"12.5 + 17.25 + 9.75 + 14 + 11.5 / 5\"}",
+   "output": "12.5 + 17.25 + 9.75 + 14 + 11.5 / 5 = 55.8",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2128,
+ "completion_tokens": 169,
+ "latency_s": 34.56209224899976,
+ "stop_reason": "réponse",
+ "id": "c10",
+ "correct": true
+}

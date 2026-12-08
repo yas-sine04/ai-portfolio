@@ -1,0 +1,12 @@
+{
+ "question": "Quelle est la mensualité d'un prêt de 200 000 € sur 20 ans au taux annuel de 3,6 % (taux mensuel = taux annuel / 12), au centime près ?",
+ "answer": "Pour calculer la mensualité d'un prêt, on utilise la formule de l'annuité :\n\n\\[\nM = P \\times \\frac{r(1+r)^n}{(1+r)^n - 1}\n\\]\n\nOù :  \n- \\( M \\) est la mensualité  \n- \\( P = 200\\,000 \\) € (montant du prêt)  \n- \\( r \\) est le taux mensuel  \n- \\( n \\) est le nombre de mensualités\n\n### Étape 1 : Calcul du taux mensuel\nTaux annuel = 3,6 % → taux mensuel = \\( \\frac{3,6\\%}{12} = \\frac{0,036}{12} = 0,003 \\)\n\n### Étape 2 : Nombre de mensualités\n20 ans = \\( 20 \\times 12 = 240 \\) mensualités\n\n### Étape 3 : Appliquer la formule\n\n\\[\nM = 200\\,000 \\times \\frac{0{,}003(1+0{,}003)^{240}}{(1+0{,}003)^{240} - 1}\n\\]\n\nCalculons \\( (1+0{,}003)^{240} \\) :\n\n\\[\n(1{,}003)^{240} \\approx e^{240 \\times \\ln(1{,}003)} \\approx e^{240 \\times 0{,}0029955} \\approx e^{0{,}0719} \\approx 1{,}0747\n\\]\n\n(On peut aussi utiliser une calculatrice : \\( 1{,}003^{240} \\approx 1{,}0747 \\))\n\nDonc :\n\n\\[\nM = 200\\,000 \\times \\frac{0{,}003 \\times 1{,}0747}{1{,}0747 - 1} = 200\\,000 \\times \\frac{0{,}0032241}{0{,}0747}\n\\]\n\n\\[\n\\frac{0{,}0032241}{0{,}0747} \\approx 0{,}0432\n\\]\n\n\\[\nM \\approx 200\\,000 \\times 0{,}0432 = 8\\,640 \\text{ €}",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 166,
+ "completion_tokens": 600,
+ "latency_s": 94.65905815800033,
+ "stop_reason": "réponse",
+ "id": "c08",
+ "correct": false
+}

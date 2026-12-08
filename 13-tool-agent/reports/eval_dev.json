@@ -1,0 +1,180 @@
+{
+ "set": "dev",
+ "n": 7,
+ "modes": {
+  "agent": {
+   "accuracy": 0.8571428571428571,
+   "correct": 6,
+   "ci95": [
+    0.48686549668097007,
+    0.9743210440510253
+   ],
+   "latency_median_s": 21.983481169000243,
+   "latency_p90_s": 23.778773998999895,
+   "llm_calls_mean": 2.7142857142857144,
+   "tokens_mean": 3528.5714285714284,
+   "stopped_by_limit": 0
+  },
+  "sans_outils": {
+   "accuracy": 0.42857142857142855,
+   "correct": 3,
+   "ci95": [
+    0.15821692226262685,
+    0.7495457695909742
+   ],
+   "latency_median_s": 19.341900125999928,
+   "latency_p90_s": 54.87993796000001,
+   "llm_calls_mean": 1,
+   "tokens_mean": 325.2857142857143,
+   "stopped_by_limit": 0
+  }
+ },
+ "categories": {
+  "calcul": {
+   "agent": {
+    "correct": 2,
+    "n": 2,
+    "ci95": [
+     0.34237195288961925,
+     1.0
+    ]
+   },
+   "sans_outils": {
+    "correct": 2,
+    "n": 2,
+    "ci95": [
+     0.34237195288961925,
+     1.0
+    ]
+   }
+  },
+  "sql": {
+   "agent": {
+    "correct": 2,
+    "n": 2,
+    "ci95": [
+     0.34237195288961925,
+     1.0
+    ]
+   },
+   "sans_outils": {
+    "correct": 0,
+    "n": 2,
+    "ci95": [
+     0.0,
+     0.6576280471103807
+    ]
+   }
+  },
+  "wikipedia": {
+   "agent": {
+    "correct": 1,
+    "n": 2,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   },
+   "sans_outils": {
+    "correct": 1,
+    "n": 2,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   }
+  },
+  "multi": {
+   "agent": {
+    "correct": 1,
+    "n": 1,
+    "ci95": [
+     0.20654329147389294,
+     1.0
+    ]
+   },
+   "sans_outils": {
+    "correct": 0,
+    "n": 1,
+    "ci95": [
+     0.0,
+     0.7934567085261071
+    ]
+   }
+  }
+ },
+ "mcnemar": {
+  "agent_seul": [
+   "d03",
+   "d04",
+   "d05",
+   "d07"
+  ],
+  "sans_outils_seul": [
+   "d06"
+  ],
+  "p": 0.375
+ },
+ "tools": {
+  "calls": 12,
+  "calls_by_tool": {
+   "calculatrice": 3,
+   "sql_schema": 2,
+   "sql_requete": 2,
+   "wikipedia_recherche": 3,
+   "wikipedia_lire": 2
+  },
+  "errors": 0,
+  "errors_by_tool": {},
+  "duplicates": 0,
+  "expected_tools_used": 6,
+  "accuracy_if_expected_used": 0.8333333333333334,
+  "no_tool_answers": []
+ },
+ "failures": {
+  "agent": [
+   {
+    "id": "d06",
+    "category": "wikipedia",
+    "gold": [
+     "norman foster"
+    ],
+    "answer": "Michel Virlogeux",
+    "tools": [
+     "wikipedia_recherche",
+     "wikipedia_lire"
+    ]
+   }
+  ],
+  "sans_outils": [
+   {
+    "id": "d03",
+    "category": "sql",
+    "gold": 2019.0,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "d04",
+    "category": "sql",
+    "gold": 42.044807,
+    "answer": "6,5",
+    "tools": []
+   },
+   {
+    "id": "d05",
+    "category": "wikipedia",
+    "gold": 330.0,
+    "answer": "310",
+    "tools": []
+   },
+   {
+    "id": "d07",
+    "category": "multi",
+    "gold": 1082.677165,
+    "answer": "1017",
+    "tools": []
+   }
+  ]
+ }
+}

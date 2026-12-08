@@ -1,0 +1,452 @@
+{
+ "set": "test",
+ "n": 44,
+ "modes": {
+  "agent": {
+   "accuracy": 0.9090909090909091,
+   "correct": 40,
+   "ci95": [
+    0.7884048060208251,
+    0.9640783885211635
+   ],
+   "latency_median_s": 27.347458744999813,
+   "latency_p90_s": 96.49691053399965,
+   "llm_calls_mean": 2.8181818181818183,
+   "tokens_mean": 4063.818181818182,
+   "stopped_by_limit": 1,
+   "no_answer_line": [
+    "w07"
+   ]
+  },
+  "sans_outils": {
+   "accuracy": 0.29545454545454547,
+   "correct": 13,
+   "ci95": [
+    0.18155360887243294,
+    0.4422047938565727
+   ],
+   "latency_median_s": 17.232363443499708,
+   "latency_p90_s": 49.52114809699924,
+   "llm_calls_mean": 1,
+   "tokens_mean": 313.97727272727275,
+   "stopped_by_limit": 0,
+   "no_answer_line": [
+    "c08",
+    "c09",
+    "c11",
+    "w10"
+   ]
+  }
+ },
+ "categories": {
+  "calcul": {
+   "agent": {
+    "correct": 12,
+    "n": 12,
+    "ci95": [
+     0.7574992425007574,
+     1.0
+    ]
+   },
+   "sans_outils": {
+    "correct": 7,
+    "n": 12,
+    "ci95": [
+     0.3195073356553728,
+     0.8067425380947535
+    ]
+   }
+  },
+  "sql": {
+   "agent": {
+    "correct": 12,
+    "n": 12,
+    "ci95": [
+     0.7574992425007574,
+     1.0
+    ]
+   },
+   "sans_outils": {
+    "correct": 0,
+    "n": 12,
+    "ci95": [
+     0.0,
+     0.2425007574992425
+    ]
+   }
+  },
+  "wikipedia": {
+   "agent": {
+    "correct": 10,
+    "n": 12,
+    "ci95": [
+     0.5519636426153274,
+     0.9530358523851776
+    ]
+   },
+   "sans_outils": {
+    "correct": 4,
+    "n": 12,
+    "ci95": [
+     0.13811783989736134,
+     0.609382412602386
+    ]
+   }
+  },
+  "multi": {
+   "agent": {
+    "correct": 6,
+    "n": 8,
+    "ci95": [
+     0.40926987910258916,
+     0.9285223111419724
+    ]
+   },
+   "sans_outils": {
+    "correct": 2,
+    "n": 8,
+    "ci95": [
+     0.07147768885802763,
+     0.5907301208974108
+    ]
+   }
+  }
+ },
+ "mcnemar": {
+  "agent_seul": [
+   "c01",
+   "c03",
+   "c08",
+   "c09",
+   "c11",
+   "s01",
+   "s02",
+   "s03",
+   "s04",
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s09",
+   "s10",
+   "s11",
+   "s12",
+   "w02",
+   "w03",
+   "w04",
+   "w10",
+   "w11",
+   "w12",
+   "m02",
+   "m04",
+   "m05",
+   "m08"
+  ],
+  "sans_outils_seul": [],
+  "p": 1.4901161193847656e-08
+ },
+ "mcnemar_sans_base": {
+  "n": 28,
+  "agent": 26,
+  "sans_outils": 13,
+  "agent_seul": 13,
+  "sans_outils_seul": 0,
+  "p": 0.000244140625
+ },
+ "tools": {
+  "calls": 88,
+  "calls_by_tool": {
+   "calculatrice": 13,
+   "sql_schema": 16,
+   "sql_requete": 16,
+   "wikipedia_recherche": 22,
+   "wikipedia_lire": 21
+  },
+  "errors": 4,
+  "errors_by_tool": {
+   "wikipedia_lire": 4
+  },
+  "duplicates": 0,
+  "expected_tools_used": 36,
+  "accuracy_if_expected_used": 0.9444444444444444,
+  "no_tool_answers": [
+   "w07"
+  ]
+ },
+ "failures": {
+  "agent": [
+   {
+    "id": "w06",
+    "category": "wikipedia",
+    "gold": 1220.0,
+    "answer": "L'année de la reconnaissance pontificale de l'école de médecine de Montpellier n'est pas indiquée dans les sources dispo",
+    "tools": [
+     "wikipedia_recherche",
+     "wikipedia_lire"
+    ]
+   },
+   {
+    "id": "w07",
+    "category": "wikipedia",
+    "gold": 12464.0,
+    "answer": "wikipedia_recherche{\"requete\": \"population ville Mende recensement 2023\"}",
+    "tools": []
+   },
+   {
+    "id": "m01",
+    "category": "multi",
+    "gold": 15.081855,
+    "answer": "34.4",
+    "tools": [
+     "sql_schema",
+     "sql_requete"
+    ]
+   },
+   {
+    "id": "m03",
+    "category": "multi",
+    "gold": 1669570.2,
+    "answer": "1669569.48",
+    "tools": [
+     "sql_schema",
+     "sql_requete",
+     "calculatrice"
+    ]
+   }
+  ],
+  "sans_outils": [
+   {
+    "id": "c01",
+    "category": "calcul",
+    "gold": 352236667.0,
+    "answer": "352738367",
+    "tools": []
+   },
+   {
+    "id": "c03",
+    "category": "calcul",
+    "gold": 25623.952053,
+    "answer": "26017,50",
+    "tools": []
+   },
+   {
+    "id": "c08",
+    "category": "calcul",
+    "gold": 1170.222934,
+    "answer": "M \\approx 200\\,000 \\times 0{,}0432 = 8\\,640 \\text{ €}",
+    "tools": []
+   },
+   {
+    "id": "c09",
+    "category": "calcul",
+    "gold": 39.0,
+    "answer": "D'abord, on calcule les puissances de",
+    "tools": []
+   },
+   {
+    "id": "c11",
+    "category": "calcul",
+    "gold": 1099511627776.0,
+    "answer": "- Total = \\( 21.474.836.480 + 4.2",
+    "tools": []
+   },
+   {
+    "id": "s01",
+    "category": "sql",
+    "gold": 7043.0,
+    "answer": "Données insuffisantes",
+    "tools": []
+   },
+   {
+    "id": "s02",
+    "category": "sql",
+    "gold": 1869.0,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "s03",
+    "category": "sql",
+    "gold": 42.709677,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "s04",
+    "category": "sql",
+    "gold": 41.892765,
+    "answer": "2.0",
+    "tools": []
+   },
+   {
+    "id": "s05",
+    "category": "sql",
+    "gold": 79.820359,
+    "answer": "0.00",
+    "tools": []
+   },
+   {
+    "id": "s06",
+    "category": "sql",
+    "gold": 17.979133,
+    "answer": "données manquantes",
+    "tools": []
+   },
+   {
+    "id": "s07",
+    "category": "sql",
+    "gold": [
+     "electronic check",
+     "cheque electronique"
+    ],
+    "answer": "Données insuffisantes",
+    "tools": []
+   },
+   {
+    "id": "s08",
+    "category": "sql",
+    "gold": 1526.0,
+    "answer": "Données insuffisantes",
+    "tools": []
+   },
+   {
+    "id": "s09",
+    "category": "sql",
+    "gold": 316985.75,
+    "answer": "0.00",
+    "tools": []
+   },
+   {
+    "id": "s10",
+    "category": "sql",
+    "gold": 33.274336,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "s11",
+    "category": "sql",
+    "gold": 1940.0,
+    "answer": "données insuffisantes",
+    "tools": []
+   },
+   {
+    "id": "s12",
+    "category": "sql",
+    "gold": 8684.8,
+    "answer": "15000.00",
+    "tools": []
+   },
+   {
+    "id": "w02",
+    "category": "wikipedia",
+    "gold": [
+     "jean vilar"
+    ],
+    "answer": "Jean Cocteau",
+    "tools": []
+   },
+   {
+    "id": "w03",
+    "category": "wikipedia",
+    "gold": [
+     "michel leclercq"
+    ],
+    "answer": "Pierre Fournier",
+    "tools": []
+   },
+   {
+    "id": "w04",
+    "category": "wikipedia",
+    "gold": [
+     "15 octobre 1998"
+    ],
+    "answer": "La ligne 14 du métro de Paris n'a jamais été inaugurée.",
+    "tools": []
+   },
+   {
+    "id": "w06",
+    "category": "wikipedia",
+    "gold": 1220.0,
+    "answer": "1246",
+    "tools": []
+   },
+   {
+    "id": "w07",
+    "category": "wikipedia",
+    "gold": 12464.0,
+    "answer": "23 000",
+    "tools": []
+   },
+   {
+    "id": "w10",
+    "category": "wikipedia",
+    "gold": [
+     "jacques rosay"
+    ],
+    "answer": "Après vérification",
+    "tools": []
+   },
+   {
+    "id": "w11",
+    "category": "wikipedia",
+    "gold": [
+     "13 juin 1983"
+    ],
+    "answer": "01.04.1960",
+    "tools": []
+   },
+   {
+    "id": "w12",
+    "category": "wikipedia",
+    "gold": [
+     "aout 1793"
+    ],
+    "answer": "mai 1793",
+    "tools": []
+   },
+   {
+    "id": "m01",
+    "category": "multi",
+    "gold": 15.081855,
+    "answer": "3,0",
+    "tools": []
+   },
+   {
+    "id": "m02",
+    "category": "multi",
+    "gold": 33.397961,
+    "answer": "0.00",
+    "tools": []
+   },
+   {
+    "id": "m03",
+    "category": "multi",
+    "gold": 1669570.2,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "m04",
+    "category": "multi",
+    "gold": 56.409732,
+    "answer": "Données manquantes",
+    "tools": []
+   },
+   {
+    "id": "m05",
+    "category": "multi",
+    "gold": 87.0,
+    "answer": "82",
+    "tools": []
+   },
+   {
+    "id": "m08",
+    "category": "multi",
+    "gold": 190.0,
+    "answer": "173",
+    "tools": []
+   }
+  ]
+ }
+}

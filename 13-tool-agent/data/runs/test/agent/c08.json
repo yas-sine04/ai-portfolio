@@ -1,0 +1,20 @@
+{
+ "question": "Quelle est la mensualité d'un prêt de 200 000 € sur 20 ans au taux annuel de 3,6 % (taux mensuel = taux annuel / 12), au centime près ?",
+ "answer": "RÉPONSE : 1170.22",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"200000 * (0.036 / 12) * (1 + 0.036 / 12) ** (20 * 12) / ((1 + 0.036 / 12) ** (20 * 12) - 1)\"}",
+   "output": "200000 * (0.036 / 12) * (1 + 0.036 / 12) ** (20 * 12) / ((1 + 0.036 / 12) ** (20 * 12) - 1) = 1170.222934",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2255,
+ "completion_tokens": 103,
+ "latency_s": 23.379760400999658,
+ "stop_reason": "réponse",
+ "id": "c08",
+ "correct": true
+}

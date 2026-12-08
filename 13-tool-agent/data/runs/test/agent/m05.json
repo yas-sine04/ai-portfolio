@@ -1,0 +1,83 @@
+{
+ "question": "Combien d'années séparent la création de Michelin de celle de Decathlon ?",
+ "answer": "La société Michelin a été fondée en 1889.  \nDecathlon a été fondée en 1976.  \n\nLa différence entre ces deux dates est de :  \n1976 - 1889 = 87 ans.  \n\nRÉPONSE : 87",
+ "steps": [
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"création Michelin\"}",
+   "output": "- Michelin : Pour les articles homonymes, voir Michelin (homonymie). Michelin est une entreprise française, leader mondial de fabrication de pneumatiques. L'entreprise\n- Guide Michelin : Pour les articles homonymes, voir Michelin (homonymie). Le Guide Michelin, souvent surnommé Guide rouge, est un guide gastronomique hôtelier et touristique\n- Édouard Michelin (1859-1940) : André Michelin, à l'application du pneumatique aux cycles, motos, avions, automobiles et à la création de la société Michelin & Cie. Édouard Michelin est\n- Famille Michelin : Famille Michelin La famille Michelin est une famille française d'industriels originaire de Troyes qui a fondé et qui possède la société Michelin. Cette\n- Sylvain Guillemot : de l'Auberge du Pont d'Acigné à Noyal-sur-Vilaine, une étoile au Guide Michelin, il a été doublement étoilé de 2013 à 2015. Sylvain Guillemot est né en",
+   "ok": true,
+   "latency_s": 23.076
+  },
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"création Decathlon\"}",
+   "output": "- Decathlon (entreprise) : Pour les articles homonymes, voir Décathlon (homonymie). Decathlon est une entreprise française spécialisée dans la conception et la distribution d'articles\n- Décathlon : homonymes, voir Décathlon (homonymie). Décathlon Le 1 500 m, 10e et dernière épreuve du décathlon, lors des championnats du monde 2019. Le décathlon (du grec :\n- Équipe cycliste masculine Decathlon CMA CGM : Decathlon CMA CGM Logo de l'équipe depuis 2026. Ne doit pas être confondu avec Équipe cycliste féminine Decathlon CMA CGM ou Équipe cycliste Decathlon\n- Association familiale Mulliez : Miguet 2015, p. 50. Boucher 2013, p. 25. « Retour sur la création de Decathlon en 1976 », sur Decathlon.fr (consulté le 25 avril 2017). Lagoutte 2009, p. 95\n- Record du monde du décathlon : plus général, voir Records du monde d'athlétisme. Le record du monde du décathlon est actuellement détenu par le Français Kevin Mayer qui établit la performance",
+   "ok": true,
+   "latency_s": 0.576
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Création Michelin\"}",
+   "output": "ERREUR : aucun article intitulé « Création Michelin » : utilisez d'abord wikipedia_recherche",
+   "ok": false,
+   "latency_s": 34.689
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Création Decathlon\"}",
+   "output": "ERREUR : aucun article intitulé « Création Decathlon » : utilisez d'abord wikipedia_recherche",
+   "ok": false,
+   "latency_s": 0.698
+  },
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"année fondation Michelin\"}",
+   "output": "- Michelin : Pour les articles homonymes, voir Michelin (homonymie). Michelin est une entreprise française, leader mondial de fabrication de pneumatiques. L'entreprise\n- Yoann Conte : est un chef cuisinier français, doublement étoilé au Guide Michelin, élu cuisinier de l'année 2024 au Gault&Millau. Il dirige l’établissement depuis 2010\n- ASM Clermont Auvergne : par Marcel Michelin, fils d'André Michelin (le cofondateur de la société française des pneumatiques Michelin avec son frère Édouard Michelin). Le club\n- Bernard Loiseau : trois étoiles au Guide Michelin, et 19,5/20 au Gault et Millau, il est un des cuisiniers français les plus médiatiques des années 1980 et 1990. Bernard\n- Guide Michelin : pneumatiques Michelin, qui en est toujours l'éditeur, et le revendique en ornant sa couverture du célèbre Bibendum. Le guide rouge sélectionne chaque année, selon",
+   "ok": true,
+   "latency_s": 0.534
+  },
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"année fondation Decathlon\"}",
+   "output": "- Decathlon (entreprise) : Pour les articles homonymes, voir Décathlon (homonymie). Decathlon est une entreprise française spécialisée dans la conception et la distribution d'articles\n- Équipe cycliste masculine Decathlon CMA CGM : Decathlon CMA CGM Logo de l'équipe depuis 2026. Ne doit pas être confondu avec Équipe cycliste féminine Decathlon CMA CGM ou Équipe cycliste Decathlon\n- Décathlon : homonymes, voir Décathlon (homonymie). Décathlon Le 1 500 m, 10e et dernière épreuve du décathlon, lors des championnats du monde 2019. Le décathlon (du grec :\n- Association familiale Mulliez : vitesse et sans permis de construire. Articles détaillés : Flunch, Pimkie, Decathlon (entreprise), Kiabi, Leroy Merlin et Norauto. Éric Derville, mari de Jeannette\n- Simond (entreprise) : marque française d'alpinisme fondée vers 1870 par Adolphe Simond. Elle est, depuis 2008, la propriété du groupe français Decathlon qui a décidé de conserver",
+   "ok": true,
+   "latency_s": 0.848
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Année fondation Michelin\", \"recherche\": \"année de création\"}",
+   "output": "ERREUR : aucun article intitulé « Année fondation Michelin » : utilisez d'abord wikipedia_recherche",
+   "ok": false,
+   "latency_s": 13.787
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Année fondation Decathlon\", \"recherche\": \"année de création\"}",
+   "output": "ERREUR : aucun article intitulé « Année fondation Decathlon » : utilisez d'abord wikipedia_recherche",
+   "ok": false,
+   "latency_s": 0.676
+  },
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"date de création Michelin\"}",
+   "output": "- Guide Michelin : Pour les articles homonymes, voir Michelin (homonymie). Le Guide Michelin, souvent surnommé Guide rouge, est un guide gastronomique hôtelier et touristique\n- ASM Clermont Auvergne : par Marcel Michelin, fils d'André Michelin (le cofondateur de la société française des pneumatiques Michelin avec son frère Édouard Michelin). Le club\n- Étoile Michelin : plus général, voir Guide Michelin. L'étoile Michelin est un système de notation des restaurants, désirant distinguer une cuisine de qualité. Cette distinction\n- Guy Savoy : le 6e arrondissement de Paris, à la Monnaie de Paris, est doublement étoilé au Guide Michelin depuis 1985 et triplement étoilé de 2002 à 2022. Le 20 mai\n- Fabrication de pneumatiques : multinationale cotée au CAC 40. En 2012, Michelin était le second fabricant mondial de pneumatique. Le groupe Michelin utilise plus de deux cents composants pour la",
+   "ok": true,
+   "latency_s": 0.631
+  },
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"date de création Decathlon\"}",
+   "output": "- Decathlon (entreprise) : voir Décathlon (homonymie). Decathlon est une entreprise française spécialisée dans la conception et la distribution d'articles de sport et de loisirs\n- Décathlon : homonymes, voir Décathlon (homonymie). Décathlon Le 1 500 m, 10e et dernière épreuve du décathlon, lors des championnats du monde 2019. Le décathlon (du grec :\n- Record du monde du décathlon : d'athlétisme. Le record du monde du décathlon est actuellement détenu par le Français Kevin Mayer qui établit la performance de 9 126 points les 15 et 16 septembre\n- Équipe cycliste masculine Decathlon CMA CGM : Decathlon CMA CGM Logo de l'équipe depuis 2026. Ne doit pas être confondu avec Équipe cycliste féminine Decathlon CMA CGM ou Équipe cycliste Decathlon\n- B'Twin : avant 2012. Logo depuis 2012. Decathlon commence à vendre des vélos sous marque blanche en 1976, année de la création de l'enseigne. Au départ détaillant",
+   "ok": true,
+   "latency_s": 0.628
+  }
+ ],
+ "llm_calls": 7,
+ "prompt_tokens": 14462,
+ "completion_tokens": 344,
+ "latency_s": 234.81021826300002,
+ "stop_reason": "limite d'étapes",
+ "id": "m05",
+ "correct": true
+}

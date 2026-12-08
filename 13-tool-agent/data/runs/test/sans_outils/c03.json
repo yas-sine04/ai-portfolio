@@ -1,0 +1,12 @@
+{
+ "question": "Un capital de 15 000 € est placé à 3,2 % par an avec intérêts composés annuellement. Que vaut-il après 17 ans, au centime près ?",
+ "answer": "La formule des intérêts composés est :\n\n\\[\nC = C_0 \\times (1 + r)^t\n\\]\n\noù :  \n- \\( C_0 = 15\\ 000 \\) € (capital initial)  \n- \\( r = 3,2\\% = 0,032 \\) (taux annuel)  \n- \\( t = 17 \\) ans  \n\nCalculons :\n\n\\[\nC = 15\\ 000 \\times (1 + 0,032)^{17} = 15\\ 000 \\times (1,032)^{17}\n\\]\n\nCalcul de \\( (1,032)^{17} \\) :\n\nOn utilise une calculatrice ou une approximation :\n\n\\( 1,032^{17} \\approx 1,7345 \\) (en arrondissant à 4 décimales)\n\nDonc :\n\n\\[\nC \\approx 15\\ 000 \\times 1,7345 = 26\\ 017,50\n\\]\n\nRÉPONSE : 26017,50",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 157,
+ "completion_tokens": 263,
+ "latency_s": 36.40893221599981,
+ "stop_reason": "réponse",
+ "id": "c03",
+ "correct": false
+}

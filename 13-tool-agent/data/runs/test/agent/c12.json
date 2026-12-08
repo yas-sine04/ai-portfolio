@@ -1,0 +1,20 @@
+{
+ "question": "Une voiture parcourt 387 km en 4 h 18 min. Quelle est sa vitesse moyenne en km/h, à 0,1 près ?",
+ "answer": "RÉPONSE : 90.0",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"387 / (4 + 18/60)\"}",
+   "output": "387 / (4 + 18/60) = 90",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2096,
+ "completion_tokens": 44,
+ "latency_s": 11.65420323699982,
+ "stop_reason": "réponse",
+ "id": "c12",
+ "correct": true
+}

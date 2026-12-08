@@ -1,0 +1,27 @@
+{
+ "question": "En quelle année l'entreprise Michelin a-t-elle été créée ?",
+ "answer": "L'entreprise Michelin a été créée en 1889, lorsque la raison sociale de la manufacture devient « Michelin et Cie ».\n\nRÉPONSE : 1889",
+ "steps": [
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"entreprise Michelin creation\"}",
+   "output": "- Michelin : homonymes, voir Michelin (homonymie). Michelin est une entreprise française, leader mondial de fabrication de pneumatiques. L'entreprise est créé en 1889\n- Édouard Michelin (1859-1940) : André Michelin, à l'application du pneumatique aux cycles, motos, avions, automobiles et à la création de la société Michelin & Cie. Édouard Michelin est\n- Famille Michelin : Famille Michelin La famille Michelin est une famille française d'industriels originaire de Troyes qui a fondé et qui possède la société Michelin. Cette\n- ViaMichelin : marché des cartes et guides touristiques avec le Guide Michelin et les cartes Michelin, Michelin décide de proposer l'ensemble de ses services sur les\n- BF Goodrich (Michelin) : pneumatiques, appartenant au groupe français Michelin depuis 1990. Fondée en 1870 par Benjamin Franklin Goodrich, l’entreprise est considérée comme l’un des pionniers",
+   "ok": true,
+   "latency_s": 0.567
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Michelin\", \"recherche\": \"création\"}",
+   "output": "Article « Michelin » (révision 241964703)\nPassages contenant les mots recherchés :\n\nAndré et son frère Édouard Michelin reprennent en 1886 l'entreprise familiale Barbier-Daubrée. Cette manufacture auvergnate spécialisée depuis sa création en 1832 dans les tuyaux et courroies de freins pour charrettes, est alors au bord de la faillite. Le 28 mai 1889, la raison sociale de la manufacture devient « Michelin et Cie », société en commandite par actions. L'usine près de la place des Carmes, à Clermont-Ferrand, s'étend sur un terrain de 12 hectares et emploie à cette époque cinquante-deux personnes. Depuis, le siège social est toujours installé au même emplacement.\n\nEn 1998, le centenaire de Bibendum voit, entre autres célébrations, la création d'un Michelin Challenge Bibendum, renouvelé régulièrement depuis. D'audience internationale, il est organisé dans différentes villes du monde, dans l'objectif d'une « mobilité plus durable ».\n\nEn 2013, la direction de l'entreprise Michelin annonce un plan de restructuration entraînant la perte de 730 emplois dans le site de Joué-lès-Tours au premier semestre 2015. Ce site, spécialisé dans la fabrication de pneumatiques pour poids-lourds sera spécialisé dans la production de produits semi-finis, avec le maintien d'environ 200 personnes. Parallèlement à ces suppressions de postes, Michelin annonce un plan d'investissement de 800 millions d'euros en France entre 2013 et 2019, et la création de 170 postes pour le site de La Roche-sur-Yon, spécialisé également dans les pneumatiques pour poids-lourds, afin de porter la capacité de production de 800 000 à 1,6 million d'unités par an.\n\nEn 2015, deux accords signés par le groupe en accord avec le syndicat SUD ouvrent la voie à une refonte de l'organisation du travail. Sur les sites de Roanne et de la Roche-sur-Yon (deux des six usines françaises), les manufacturiers ont signé un accord de « réactivité » et un autre de « compétitivité ». En contrepartie d'une réorganisation du temps de travail, l'avenir des deux sites est assuré avec des investissements du groupe de 80 et 60 millions respectivement dans les sites. Le site de Roanne passe ainsi des 4 × 8 aux 5 × 8 tandis que celui de la Roche passe des 3 × 8 aux 4 × 8. En permettant aux machines de fonctionner six jours sur sept, la productivité augmente et une meilleure réactivité aux demandes clients est permise. En contrepartie, les salariés ont gagné dix-sept jours de repos et jusqu'à deux mois de salaires en plus. Ces deux accords sont signés à la suite des concertations avec les salariés et les syndicats. Une démarche similaire est engagée fin 2015 sur le site de Vannes avec la création de plusieurs groupes de travail pour réfléchir en ce sens.",
+   "ok": true,
+   "latency_s": 0.002
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 4382,
+ "completion_tokens": 100,
+ "latency_s": 40.47637282699998,
+ "stop_reason": "réponse",
+ "id": "w01",
+ "correct": true
+}

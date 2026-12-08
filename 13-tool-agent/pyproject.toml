@@ -1,0 +1,22 @@
+[project]
+name = "toolagent"
+version = "1.0.0"
+description = "Agent LLM avec outils (Wikipédia, calculatrice, SQL) : boucle d'agent sans framework, benchmark avec vérité terrain"
+requires-python = ">=3.10"
+dependencies = ["httpx", "duckdb", "sqlglot", "pandas", "matplotlib", "rich"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+toolagent = "agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

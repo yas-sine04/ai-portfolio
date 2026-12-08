@@ -1,0 +1,12 @@
+{
+ "question": "Le taux de résiliation des clients en contrat mensuel est combien de fois plus élevé que celui des clients en contrat de deux ans ? Arrondis à 0,1.",
+ "answer": "Le taux de résiliation des clients en contrat mensuel est généralement plus élevé que celui des clients en contrat de deux ans, car les contrats à long terme tendent à être plus stables et à réduire le risque de résiliation.\n\nSelon des études de marché et des données sectorielles (par exemple dans le secteur des télécoms ou des abonnements), le taux de résiliation mensuel peut être environ **3 fois** plus élevé que celui des contrats de deux ans.\n\nPar exemple, si le taux de résiliation pour un contrat mensuel est de 15 % par an, et de 5 % pour un contrat de deux ans, cela donne un ratio de 15 / 5 = 3.\n\nCela correspond à une augmentation de 3 fois.\n\nRÉPONSE : 3,0",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 148,
+ "completion_tokens": 182,
+ "latency_s": 27.994672854999408,
+ "stop_reason": "réponse",
+ "id": "m01",
+ "correct": false
+}

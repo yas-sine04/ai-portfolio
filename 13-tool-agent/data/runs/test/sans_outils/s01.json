@@ -1,0 +1,12 @@
+{
+ "question": "Combien de clients compte la base de l'opérateur télécom ?",
+ "answer": "Je ne dispose pas d'informations spécifiques sur la base de clients d'un opérateur télécom sans contexte précis (nom de l'opérateur, date, pays, etc.). Il n'est donc pas possible de donner un nombre exact sans données supplémentaires.\n\nRÉPONSE : Données insuffisantes",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 127,
+ "completion_tokens": 74,
+ "latency_s": 11.92544424099924,
+ "stop_reason": "réponse",
+ "id": "s01",
+ "correct": false
+}

@@ -1,0 +1,12 @@
+{
+ "question": "À quelle date la gare de Lyon-Part-Dieu a-t-elle été mise en service ?",
+ "answer": "La gare de Lyon-Part-Dieu a été mise en service le 1er avril 1960.\n\nRÉPONSE : 01.04.1960",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 131,
+ "completion_tokens": 42,
+ "latency_s": 6.199556587000188,
+ "stop_reason": "réponse",
+ "id": "w11",
+ "correct": false
+}

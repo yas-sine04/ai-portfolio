@@ -1,0 +1,20 @@
+{
+ "question": "Combien font 48 793 × 7 219 ?",
+ "answer": "RÉPONSE : 352236667",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"48793 * 7219\"}",
+   "output": "48793 * 7219 = 352236667",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2059,
+ "completion_tokens": 46,
+ "latency_s": 10.455381118999867,
+ "stop_reason": "réponse",
+ "id": "c01",
+ "correct": true
+}

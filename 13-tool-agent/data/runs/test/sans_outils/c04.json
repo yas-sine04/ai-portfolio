@@ -1,0 +1,12 @@
+{
+ "question": "Un article coûte 249,90 € TTC avec une TVA de 20 %. Quel est son prix hors taxes, au centime près ?",
+ "answer": "On sait que le prix TTC (Taux de TVA inclus) est de 249,90 €, et que la TVA est de 20 %.\n\nSoit \\( x \\) le prix hors taxes.\n\nAlors :\n\\[\nx \\times (1 + 0.20) = 249,90\n\\]\n\\[\n1.20 \\times x = 249,90\n\\]\n\nOn divise les deux côtés par 1.20 :\n\\[\nx = \\frac{249,90}{1.20}\n\\]\n\nCalculons :\n\\[\nx = 208,25\n\\]\n\nRÉPONSE : 208,25",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 146,
+ "completion_tokens": 162,
+ "latency_s": 24.635214324000117,
+ "stop_reason": "réponse",
+ "id": "c04",
+ "correct": true
+}

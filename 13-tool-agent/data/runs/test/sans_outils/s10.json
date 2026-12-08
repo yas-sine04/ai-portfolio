@@ -1,0 +1,12 @@
+{
+ "question": "Parmi les clients en contrat de deux ans, quelle part (en %) paie par virement bancaire automatique ?",
+ "answer": "Il n'y a pas de données fournies dans la question concernant le nombre de clients en contrat de deux ans ou la manière dont ils paient (virement bancaire automatique ou autre). Ainsi, il est impossible de déterminer la part exacte de clients qui paient par virement bancaire automatique.\n\nRÉPONSE : 0",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 137,
+ "completion_tokens": 77,
+ "latency_s": 12.030029820999516,
+ "stop_reason": "réponse",
+ "id": "s10",
+ "correct": false
+}

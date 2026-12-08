@@ -1,0 +1,12 @@
+{
+ "question": "Quel est le taux de résiliation, en pourcentage, des clients ayant un contrat mensuel (sans engagement) ?",
+ "answer": "Le taux de résiliation des clients ayant un contrat mensuel (sans engagement) dépend de données spécifiques fournies par une entreprise ou un marché donné (par exemple, un rapport d'entreprise, une étude de marché ou des données historiques). Or, aucune information spécifique n'est fournie dans la question.\n\nSans données concrètes, il est impossible de déterminer un taux de résiliation précis.\n\nRÉPONSE : 0",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 136,
+ "completion_tokens": 98,
+ "latency_s": 14.727714372999799,
+ "stop_reason": "réponse",
+ "id": "s03",
+ "correct": false
+}

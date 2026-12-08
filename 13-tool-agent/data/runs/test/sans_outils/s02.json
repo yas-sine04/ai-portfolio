@@ -1,0 +1,12 @@
+{
+ "question": "Combien de clients de l'opérateur ont résilié leur abonnement ?",
+ "answer": "La question ne fournit pas d'information spécifique sur le nombre de clients ayant résilié leur abonnement. Il manque des données ou un contexte (comme un rapport, un tableau ou un texte de référence) pour répondre de manière précise.\n\nRÉPONSE : 0",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 129,
+ "completion_tokens": 62,
+ "latency_s": 9.27989902399986,
+ "stop_reason": "réponse",
+ "id": "s02",
+ "correct": false
+}

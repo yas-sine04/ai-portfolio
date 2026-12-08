@@ -1,0 +1,27 @@
+{
+ "question": "Qui pilotait l'Airbus A380 lors de son premier vol ?",
+ "answer": "Jacques Rosay pilotait l'Airbus A380 lors de son premier vol. \n\nRÉPONSE : Jacques Rosay",
+ "steps": [
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"Airbus A380 premier vol pilotage\"}",
+   "output": "- Airbus A380 : « A380 » redirige ici. Pour les autres significations, voir A380 (homonymie). Airbus A380 (caract. A380-800) Un Airbus A380-800 de Emirates, le plus gros\n- Airbus A350 : homonymes, voir A350 (homonymie). Airbus A350 Un Airbus A350-900 d'Air France en approche de l'aéroport de Toronto. L'Airbus A350 est un avion de ligne long-courrier\n- Airbus Commercial Aircraft : Airbus Commercial Aircraft ou Airbus Operations, possédé par Airbus SAS, est un constructeur aéronautique européen dont le siège social se trouve à Blagnac\n- Airbus A340 : A340 (homonymie). Airbus A340 Un A340-300 de Lufthansa, l'un des deux clients de lancement de ce modèle d'avions. Dimensions L'Airbus A340 est un avion\n- Airbus A300-600ST : articles homonymes, voir Beluga. Airbus A300-600ST « Beluga » Airbus A300-600ST, dit « Beluga » à Toulouse en 2014. L'Airbus A300-600ST, également connu sous",
+   "ok": true,
+   "latency_s": 13.13
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Airbus A380\", \"recherche\": \"premier vol pilotage\"}",
+   "output": "Article « Airbus A380 » (révision 242052181)\nPassages contenant les mots recherchés :\n\n=== Premiers essais au sol et premier vol ===\n\nLe premier vol de l'A380 a lieu le 27 avril 2005 à 10 h 29 sur l'aéroport de Toulouse-Blagnac, piloté par Jacques Rosay. L'appareil MSN001 emporte un équipage composé de six personnes (deux pilotes, un mécanicien-navigant et trois ingénieurs), est dépourvu de sièges dans la cabine mais est rempli de ballasts d'eau, censés simuler la masse des passagers et vérifier la stabilité de l'appareil et l'efficacité des commandes. Lors de son décollage et bien que n'étant chargé qu'à 75 %, cet appareil a battu, avec une masse de 421 tonnes, le record mondial du plus lourd engin civil à décoller : l'An-124 affiche 405 tonnes au maximum et l'An-225 Mriya, hexaréacteur développé pour le transport de la navette spatiale Bourane, a une charge maximale de 640 tonnes, record mondial toutes catégories.\n\nLe comportement des passagers durant un vol longue durée ainsi qu'en situation d'urgence a été testé et simulé. Le 26 mars 2006, lors d'un exercice d'évacuation d'urgence, 853 passagers et 20 membres d'équipage ont réussi à évacuer l'avion en 78,04 secondes en utilisant 8 sorties de secours sur 16 (la norme autorise un maximum de 90 secondes avec la moitié des sorties de secours). Le seul incident à déplorer étant une jambe cassée. Trois jours plus tard, l'appareil a reçu les certifications de l'AESA et de la FAA. Le confort et l'ergonomie de l'avion ont été testés lors des premiers vols avec passagers. Le 4 septembre 2006, 474 salariés volontaires d'Airbus ont décollé pour le premier d'une série de quatre vols.\n\nLe 25 août 2006, l'A380 MSN009, cinquième et dernier appareil à rejoindre la flotte des avions d'essai, effectue son premier vol équipé des moteurs GP7200 d'Engine Alliance.",
+   "ok": true,
+   "latency_s": 0.007
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 4382,
+ "completion_tokens": 100,
+ "latency_s": 60.70813602699991,
+ "stop_reason": "réponse",
+ "id": "w10",
+ "correct": true
+}

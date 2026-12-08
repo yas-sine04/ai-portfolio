@@ -1,0 +1,27 @@
+{
+ "question": "À quelle date exacte la ligne 14 du métro de Paris a-t-elle été inaugurée ?",
+ "answer": "RÉPONSE : 15 octobre 1998",
+ "steps": [
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"ligne 14 métro Paris inauguration\"}",
+   "output": "- Ligne 14 du métro de Paris : l'ancienne ligne 14 du métro parisien (1937-1976). La ligne 14 du métro de Paris est l'une des seize lignes du réseau métropolitain de Paris. Elle relie\n- MP 14 : MP 14 Une rame MP 14 sur la ligne 11, à la station Coteaux Beauclair le jour de son inauguration. Le MP 14 (Métro Pneu appel d'offres 2014) est un matériel\n- Grand Paris Express : l'actuelle ligne 11, elle est exploitée par des trains de type métro sur pneumatiques MP 14. Article détaillé : Ligne 14 du métro de Paris. Articles connexes :\n- Métro en France : métros en France comprend six réseaux desservant diverses agglomérations du pays, et trois petites lignes desservant les aéroports de Paris. Le métro\n- Ligne 14 du tramway d'Île-de-France : d'Île-de-France Mobilités. À son inauguration, elle devient la 15e ligne du tramway d'Île-de-France et la 5e ligne de tram-train de la région après le",
+   "ok": true,
+   "latency_s": 0.709
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Ligne 14 du métro de Paris\", \"recherche\": \"date d'inauguration\"}",
+   "output": "Article « Ligne 14 du métro de Paris » (révision 241090211)\nPassages contenant les mots recherchés :\n\nInaugurée le 15 octobre 1998, elle marque à cette époque un tournant, étant la première ligne de métro construite dans la capitale depuis près d'un demi-siècle. Établie à grande profondeur, dotée de stations spacieuses et d'une vitesse commerciale supérieure à celle du réseau historique, elle se distingue dès son origine comme la première ligne parisienne entièrement automatique et la seule à être équipée de rames sur pneumatiques dès sa mise en service.\n\n15 octobre 1998 : inauguration et mise en service de la ligne 14 entre Madeleine et Bibliothèque François-Mitterrand.\n\nL'axe est-ouest parisien est de longue date particulièrement fréquenté. La saturation de la ligne 1 du métro à partir des années 1940 explique pour une large part la création de la ligne A du RER, achevée en 1977. Mais le succès spectaculaire de cette ligne en fait en moins de dix ans l'un des axes les plus fréquentés au monde, au point d'être elle-même saturée à partir de 1983. La région parisienne connaît en effet un fort déséquilibre entre l'est, résidentiel, et l'ouest, où se trouvent les pôles d'emplois, ce qui conduit des millions de Franciliens à transiter tous les jours par cet axe. Le taux de charge des trains, supérieur à 120 % en heure de pointe, ne permet dès lors plus d'assurer le transport des voyageurs dans des conditions acceptables.\n\nLa SNCF propose premièrement de mettre en œuvre la ligne D du RER interconnectée. Envisagé de longue date, ce projet nécessite la création d'un tunnel dédié entre Châtelet - Les Halles et Gare de Lyon, le tronc commun initialement prévu avec la ligne A n'étant plus envisageable par sa fréquentation. Cette opération doit permettre des circulations du nord au sud-est de l'Île-de-France sans rupture de charge et soulager le RER A des passagers en transit.",
+   "ok": true,
+   "latency_s": 0.004
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 4276,
+ "completion_tokens": 88,
+ "latency_s": 35.51436961499985,
+ "stop_reason": "réponse",
+ "id": "w04",
+ "correct": true
+}

@@ -1,0 +1,12 @@
+{
+ "question": "Qui a fondé le Festival d'Avignon ?",
+ "answer": "Le Festival d'Avignon a été fondé par Jean Cocteau en 1947. Il a conçu ce festival comme une plateforme pour la création artistique, en particulier pour les théâtres et les arts du spectacle.\n\nRÉPONSE : Jean Cocteau",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 121,
+ "completion_tokens": 64,
+ "latency_s": 10.162748773000203,
+ "stop_reason": "réponse",
+ "id": "w02",
+ "correct": false
+}

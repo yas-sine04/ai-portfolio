@@ -1,0 +1,27 @@
+{
+ "question": "Qui a fondé le Festival d'Avignon ?",
+ "answer": "RÉPONSE : Jean Vilar a fondé le Festival d'Avignon en 1947.",
+ "steps": [
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"Festival d'Avignon fondé par\"}",
+   "output": "- Festival d'Avignon : confondu avec Festival Off d'Avignon. Le Festival d'Avignon est la plus importante manifestation de théâtre et de spectacle vivant de France. Fondé en septembre\n- Festival Off d'Avignon : doit pas être confondu avec Festival d'Avignon. Le Festival Off Avignon, Festival Off d'Avignon ou « Off » est un festival alternatif de théâtre et de\n- Avignon (film) : revient dans son ancienne troupe et participe de nouveau au célèbre Festival d'Avignon avec une pièce de boulevard intitulée « Ma sœur s'incruste ». Il y\n- Festival du film d'Avignon : recommandations des projets correspondants. Le Festival du film d'Avignon (Avignon Film Festival) est un festival de cinéma annuel créé en 1984. Jusqu’en 2008\n- Avignon : Festival d'Avignon. Depuis 1967, un festival parallèle se développe, le Festival Off d'Avignon, qui affiche aujourd'hui plus de 1500 spectacles par édition",
+   "ok": true,
+   "latency_s": 4.563
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Festival d'Avignon\", \"recherche\": \"fondé par\"}",
+   "output": "Article « Festival d'Avignon » (révision 241233690)\nPassages contenant les mots recherchés :\n\nFondé en septembre 1947 par Jean Vilar avec l'aide de Jean Rouvet, sur la suggestion des marchands de tableaux Yvonne et Christian Zervos, ce festival des arts du spectacle est considéré comme le plus ancien et le plus célèbre de France. À l'origine Semaine d'art dramatique offrant alors trois créations dans trois lieux scéniques différents, cet événement devient en juillet 1954 le Festival d'Avignon.\n\nLa municipalité, qui veut faire renaître la ville par les reconstructions mais aussi la culture à la suite des bombardements d'avril 1944, donne enfin son accord au projet et la cour d'honneur du Palais des papes est aménagée. Jean Vilar peut créer « Une semaine d'art en Avignon » du 4 au 10 septembre 1947. Ce sont 4 800 spectateurs, dont 2 900 payants (le grand nombre d'invités a d'ailleurs été reproché), qui assistent dans trois lieux (la cour d'honneur du Palais des papes, le théâtre municipal et le verger d'Urbain V), à sept représentations des « trois créations » :\n\nMais le festival est le reflet de la transformation du théâtre. Ainsi, en parallèle de la production des institutions dramatiques, théâtres et centres dramatiques nationaux, émerge à partir de 1966 et à l'initiative du Théâtre des Carmes, cofondé par André Benedetto et Bertrand Hurault, un festival « Off », non officiel et indépendant. Seule et sans intention de créer un mouvement, la compagnie d'André Benedetto est rejointe l'année suivante par d'autres troupes.\n\nAvec la multiplication du nombre d'artistes et de spectateurs, évalués aujourd'hui à 600 000 personnes, l'hébergement est également un problème. Dès l'origine du festival, il a fallu trouver des solutions pour accueillir le public des jeunes à Avignon. Les années 1950 ont vu se développer des Rencontres internationales dont l'organisation et l'encadrement ont été confiés aux CEMEA). Ainsi est née, en 1959, l'association Centres de jeunes et de séjour du Festival d'Avignon est fondée par trois partenaires : le Festival d'Avignon, la ville d'Avignon et les CEMEA. L'association a pour objet de donner à des jeunes et des adultes la possibilité d'être accueillis à Avignon dans les conditions telles qu'ils puissent tirer tout le profit possible des spectacles du festival, de l'intérêt culturel présenté par Avignon et ses environs, des échanges de vues entre participants de tous pays.",
+   "ok": true,
+   "latency_s": 0.003
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 4308,
+ "completion_tokens": 92,
+ "latency_s": 41.486972311000045,
+ "stop_reason": "réponse",
+ "id": "w02",
+ "correct": true
+}

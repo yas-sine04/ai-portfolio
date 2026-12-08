@@ -1,0 +1,12 @@
+{
+ "question": "Combien de clients ont à la fois l'option de streaming TV et l'option de streaming de films ?",
+ "answer": "La question ne fournit pas de données spécifiques sur le nombre de clients ayant à la fois l'option de streaming TV et l'option de streaming de films. Sans informations quantitatives ou contextuelles (comme un ensemble de données, un tableau ou une description des abonnements), il est impossible de déterminer un nombre précis.\n\nRÉPONSE : données insuffisantes",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 133,
+ "completion_tokens": 83,
+ "latency_s": 13.006586356999833,
+ "stop_reason": "réponse",
+ "id": "s11",
+ "correct": false
+}

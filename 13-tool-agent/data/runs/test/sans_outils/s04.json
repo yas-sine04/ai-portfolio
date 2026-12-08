@@ -1,0 +1,12 @@
+{
+ "question": "Quel est le taux de résiliation, en pourcentage, des clients abonnés à la fibre optique ?",
+ "answer": "Le taux de résiliation des clients abonnés à la fibre optique varie selon le pays, l'opérateur et la période considérée. Il n'existe pas de données uniques ou officielles mondiales publiées en temps réel pour un taux global précis. Cependant, selon des études récentes en France (par exemple, des rapports de l'ARCEP ou des analyses de marché), le taux de résiliation moyen pour les abonnés à la fibre optique se situe généralement entre 1 % et 3 % par an.\n\nCe taux est généralement faible car la fibre optique est perçue comme un service de haute qualité et peu flexible, et les clients sont souvent fidèles une fois installés.\n\nRÉPONSE : 2.0",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 135,
+ "completion_tokens": 180,
+ "latency_s": 29.6720011540001,
+ "stop_reason": "réponse",
+ "id": "s04",
+ "correct": false
+}

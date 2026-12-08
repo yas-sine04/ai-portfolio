@@ -1,0 +1,12 @@
+{
+ "question": "Quelle est la hauteur de la tour Eiffel avec ses antennes, en mètres ?",
+ "answer": "La tour Eiffel mesure 300 mètres de hauteur sans antennes. Les antennes ajoutent environ 10 mètres. Ainsi, la hauteur totale avec les antennes est de :\n\n300 + 10 = 310 mètres.\n\nRÉPONSE : 310",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 131,
+ "completion_tokens": 71,
+ "latency_s": 10.256087387000207,
+ "stop_reason": "réponse",
+ "id": "d05",
+ "correct": false
+}

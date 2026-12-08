@@ -1,0 +1,12 @@
+{
+ "question": "Quelle est la moyenne de 12,5 ; 17,25 ; 9,75 ; 14 et 11,5 ?",
+ "answer": "Pour trouver la moyenne, on somme toutes les valeurs et on divise par le nombre de valeurs.\n\nSomme des valeurs :  \n12,5 + 17,25 + 9,75 + 14 + 11,5 =  \n(12,5 + 17,25) = 29,75  \n(29,75 + 9,75) = 39,5  \n(39,5 + 14) = 53,5  \n(53,5 + 11,5) = 65\n\nIl y a 5 valeurs.\n\nMoyenne = 65 / 5 = 13\n\nRÉPONSE : 13",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 146,
+ "completion_tokens": 163,
+ "latency_s": 24.99687338900003,
+ "stop_reason": "réponse",
+ "id": "c10",
+ "correct": true
+}

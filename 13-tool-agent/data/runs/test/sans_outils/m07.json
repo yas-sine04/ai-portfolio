@@ -1,0 +1,12 @@
+{
+ "question": "Combien d'années se sont écoulées entre le premier vol du Concorde et celui de l'Airbus A380 ?",
+ "answer": "Le premier vol du Concorde a eu lieu le 23 avril 1969.\n\nLe premier vol de l'Airbus A380 a eu lieu le 27 avril 2005.\n\nPour calculer le nombre d'années entre ces deux dates :\n\n2005 - 1969 = 36 ans.\n\nRÉPONSE : 36",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 141,
+ "completion_tokens": 86,
+ "latency_s": 14.834610647999398,
+ "stop_reason": "réponse",
+ "id": "m07",
+ "correct": true
+}

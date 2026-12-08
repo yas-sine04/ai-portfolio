@@ -1,0 +1,12 @@
+{
+ "question": "Combien de clients de l'opérateur n'ont pas d'accès internet ?",
+ "answer": "La question ne fournit pas d'informations spécifiques sur le nombre total de clients de l'opérateur ou sur le nombre de clients ayant accès à internet. Il est donc impossible de déterminer le nombre de clients sans accès à internet.\n\nRÉPONSE : Données insuffisantes",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 130,
+ "completion_tokens": 69,
+ "latency_s": 11.123031721000189,
+ "stop_reason": "réponse",
+ "id": "s08",
+ "correct": false
+}

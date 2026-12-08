@@ -1,0 +1,27 @@
+{
+ "question": "Quelle est la hauteur de la tour Eiffel avec ses antennes, en mètres ?",
+ "answer": "RÉPONSE : 330",
+ "steps": [
+  {
+   "tool": "wikipedia_recherche",
+   "arguments": "{\"requete\": \"hauteur de la tour eiffel avec antennes\"}",
+   "output": "- Tour Eiffel : Localisation sur la carte de France La tour Eiffel [tuʁɛfɛl] Écouter est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris\n- Liste de répliques et imitations de la tour Eiffel : Les répliques et imitations de la tour Eiffel sont les différentes copies du monument parisien. Elles sont en grande majorité plus petites que l'original\n- Tour de Tokyo : de Minato à Tokyo au Japon. Son principe et son apparence sont fondés sur ceux de la tour Eiffel. Elle a été conçue par l'architecte Tachū Naitō. La tour\n- Histoire de la tour Eiffel : (ancêtre de Météo-France), fait installer, avec l'autorisation de Gustave Eiffel, une petite station d'observation en haut de la tour Eiffel. Avec quatre\n- Chronologie de la tour Eiffel : réalise le tout premier croquis de ce qui deviendra bientôt la tour Eiffel. Été 1884 : Le projet est soumis à Gustave Eiffel qui dit ne pas y porter d'intérêt",
+   "ok": true,
+   "latency_s": 3.763
+  },
+  {
+   "tool": "wikipedia_lire",
+   "arguments": "{\"titre\": \"Tour Eiffel\", \"recherche\": \"hauteur avec antennes\"}",
+   "output": "Article « Tour Eiffel » (révision 241902171)\nPassages contenant les mots recherchés :\n\nLa tour Eiffel [tuʁɛfɛl]  est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement. Son adresse officielle est 5, avenue Anatole-France.\n\nHauteur totale avec antennes (mesure 2022) : 330 mètres\n\nHauteur totale avec antennes (mesure 2000) : 324 mètres\n\nHauteur totale avec antennes (mesure 1994) : 318,70 mètres",
+   "ok": true,
+   "latency_s": 0.008
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 3651,
+ "completion_tokens": 78,
+ "latency_s": 33.54229876299996,
+ "stop_reason": "réponse",
+ "id": "d05",
+ "correct": true
+}

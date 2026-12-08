@@ -1,0 +1,12 @@
+{
+ "question": "Combien vaut 2 puissance 40 ?",
+ "answer": "On cherche la valeur de \\( 2^{40} \\).\n\nOn peut écrire :\n\n\\[\n2^{10} = 1024\n\\]\n\nDonc :\n\n\\[\n2^{40} = (2^{10})^4 = 1024^4\n\\]\n\nCalculons étape par étape :\n\n- \\( 1024^2 = 1024 \\times 1024 = 1.048.576 \\)\n- \\( 1024^4 = (1024^2)^2 = 1.048.576^2 \\)\n\nCalculons \\( 1.048.576^2 \\) :\n\nOn peut utiliser une approximation ou un calcul direct :\n\n\\[\n1.048.576^2 = (1.048576)^2 = 1.099.511.627.776\n\\]\n\nVérification :  \n\\( 2^{10} = 1024 \\)  \n\\( 2^{20} = (2^{10})^2 = 1024^2 = 1.048.576 \\)  \n\\( 2^{30} = 2^{20} \\times 2^{10} = 1.048.576 \\times 1024 = 1.073.741.824 \\)  \n\\( 2^{40} = 2^{30} \\times 2^{10} = 1.073.741.824 \\times 1024 \\)\n\nCalculons :\n\n\\[\n1.073.741.824 \\times 1024\n\\]\n\nOn peut écrire :\n\n\\[\n1.073.741.824 \\times 1000 = 1.073.741.824.000 \\\\\n1.073.741.824 \\times 24 = ?\n\\]\n\nCalculons \\( 1.073.741.824 \\times 24 \\) :\n\n- \\( 1.073.741.824 \\times 20 = 21.474.836.480 \\)\n- \\( 1.073.741.824 \\times 4 = 4.294.967.296 \\)\n- Total = \\( 21.474.836.480 + 4.2",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 122,
+ "completion_tokens": 600,
+ "latency_s": 99.41803281900047,
+ "stop_reason": "réponse",
+ "id": "c11",
+ "correct": false
+}

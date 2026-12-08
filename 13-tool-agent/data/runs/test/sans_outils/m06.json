@@ -1,0 +1,12 @@
+{
+ "question": "Quel âge aurait la mathématicienne Sophie Germain le 1er avril 2026 ?",
+ "answer": "Sophie Germain est née le 1er avril 1776.\n\nPour trouver son âge le 1er avril 2026, on calcule la différence entre 2026 et 1776 :\n\n2026 - 1776 = 250 ans.\n\nRÉPONSE : 250",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 135,
+ "completion_tokens": 79,
+ "latency_s": 13.055701980999402,
+ "stop_reason": "réponse",
+ "id": "m06",
+ "correct": true
+}

@@ -1,0 +1,12 @@
+{
+ "question": "Quelle est l'ancienneté moyenne, en mois, des clients qui ont résilié (à 0,1 près) ?",
+ "answer": "Pour déterminer l'ancienneté moyenne en mois des clients qui ont résilié, il faut :\n\n1. Identifier les clients ayant résilié (c’est-à-dire avec un statut de résiliation).\n2. Pour chacun de ces clients, calculer leur ancienneté en mois (par exemple, la différence entre la date d’inscription et la date de résiliation).\n3. Calculer la moyenne de ces anciennetés.\n4. Arrondir à 0,1 près.\n\nCependant, dans ce contexte, aucune donnée spécifique (comme une base de données ou un tableau de données) n’est fournie. Ainsi, sans données concrètes, il est impossible de calculer une valeur précise.\n\nPar conséquent, la réponse doit être basée sur l’absence de données.\n\nRÉPONSE : données manquantes",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 142,
+ "completion_tokens": 197,
+ "latency_s": 33.21221057599996,
+ "stop_reason": "réponse",
+ "id": "s06",
+ "correct": false
+}

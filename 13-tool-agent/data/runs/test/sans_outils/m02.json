@@ -1,0 +1,12 @@
+{
+ "question": "Quelle est la différence entre le montant mensuel moyen des clients fibre optique et celui des clients DSL, en dollars, au centime près ?",
+ "answer": "La question ne fournit pas de données spécifiques sur les montants mensuels moyens des clients fibre optique ou DSL. Il n'y a pas d'information disponible dans le contexte pour calculer ou estimer cette différence.\n\nRÉPONSE : 0.00",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 141,
+ "completion_tokens": 60,
+ "latency_s": 9.446639589999904,
+ "stop_reason": "réponse",
+ "id": "m02",
+ "correct": false
+}

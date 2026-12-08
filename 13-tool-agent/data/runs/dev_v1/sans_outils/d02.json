@@ -1,0 +1,12 @@
+{
+ "question": "Quel est le prix TTC d'un article à 84,50 € HT avec une TVA de 5,5 %, au centime près ?",
+ "answer": "Pour calculer le prix TTC, on applique la formule :\n\nPrix TTC = Prix HT × (1 + taux de TVA)\n\nIci, le prix HT est 84,50 € et le taux de TVA est 5,5 % = 0,055.\n\nPrix TTC = 84,50 × (1 + 0,055) = 84,50 × 1,055\n\nCalculons :\n\n84,50 × 1,055 =  \n= 84,50 × (1 + 0,05 + 0,005)  \n= 84,50 + (84,50 × 0,05) + (84,50 × 0,005)  \n= 84,50 + 4,225 + 0,4225  \n= 88,7475\n\nArrondi au centime près (au centième de euro) : 88,75 €\n\nRÉPONSE : 8875",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 139,
+ "completion_tokens": 247,
+ "latency_s": 43.10145934299999,
+ "stop_reason": "réponse",
+ "id": "d02",
+ "correct": false
+}

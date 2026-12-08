@@ -1,0 +1,91 @@
+[agent] c01 OK   10.5s calculatrice | 352236667
+[agent] c02 OK   10.0s calculatrice | 2744
+[agent] c03 OK   16.9s calculatrice | 25623.95
+[agent] c04 OK   11.8s calculatrice | 208.25
+[agent] c05 OK   10.1s calculatrice | 1475.6
+[agent] c06 OK   13.7s calculatrice | 2185200
+[agent] c07 OK   12.6s calculatrice | 8
+[agent] c08 OK   23.4s calculatrice | 1170.22
+[agent] c09 OK   10.7s calculatrice | 39
+[agent] c10 OK   34.6s calculatrice | 13.00
+[agent] c11 OK   10.1s calculatrice | 1099511627776
+[agent] c12 OK   11.7s calculatrice | 90.0
+[agent] s01 OK   22.2s sql_schema → sql_requete | 7043
+[agent] s02 OK   23.5s sql_schema → sql_requete | 1869
+[agent] s03 OK   36.5s sql_schema → sql_requete | 42.71
+[agent] s04 OK   29.3s sql_schema → sql_requete | 41.89
+[agent] s05 OK   25.4s sql_schema → sql_requete | 79.82
+[agent] s06 OK   23.3s sql_schema → sql_requete | 18.0
+[agent] s07 OK   21.7s sql_schema → sql_requete | Electronic check
+[agent] s08 OK   22.5s sql_schema → sql_requete | 1526
+[agent] s09 OK   23.8s sql_schema → sql_requete | 316985.75
+[agent] s10 OK   25.4s sql_schema → sql_requete | 33.27
+[agent] s11 OK   22.7s sql_schema → sql_requete | 1940
+[agent] s12 OK   20.4s sql_schema → sql_requete | 8684.80
+[agent] w01 OK   40.5s wikipedia_recherche → wikipedia_lire | 1889
+[agent] w02 OK   41.5s wikipedia_recherche → wikipedia_lire | Jean Vilar a fondé le Festival d'Avignon en 1947.
+[agent] w03 OK   96.5s wikipedia_recherche → wikipedia_lire → wikipedia_lire | Michel Leclercq
+[agent] w04 OK   35.5s wikipedia_recherche → wikipedia_lire | 15 octobre 1998
+[agent] w05 OK   61.9s wikipedia_recherche → wikipedia_lire | 1776
+[agent] w06 NON  62.4s wikipedia_recherche → wikipedia_lire | L'année de la reconnaissance pontificale de l'école de médecine de Mon
+[agent] w07 NON   4.5s — | wikipedia_recherche{"requete": "population ville Mende recensement 202
+[agent] w08 OK   59.0s wikipedia_recherche → wikipedia_lire | Pierre-Paul Riquet
+[agent] w09 OK   45.1s wikipedia_recherche → wikipedia_lire | 1519
+[agent] w10 OK   60.7s wikipedia_recherche → wikipedia_lire | Jacques Rosay
+[agent] w11 OK   51.9s wikipedia_recherche → wikipedia_lire | 13 juin 1983
+[agent] w12 OK   73.5s wikipedia_recherche → wikipedia_lire | août 1793
+[agent] m01 NON 126.3s sql_schema → sql_requete | 34.4
+[agent] m02 OK   35.6s sql_schema → sql_requete | 33.40
+[agent] m03 NON 152.9s sql_schema → sql_requete → calculatrice | 1669569.48
+[agent] m04 OK   31.0s sql_schema → sql_requete | 56.41
+[agent] m05 OK  234.8s wikipedia_recherche → wikipedia_recherche → wikipedia_lire → wikipedia_lire → wikipedia_recherche → wikipedia_recherche → wikipedia_lire → wikipedia_lire → wikipedia_recherche → wikipedia_recherche | 87
+[agent] m06 OK   79.4s wikipedia_recherche → wikipedia_lire | 250
+[agent] m07 OK  150.3s wikipedia_recherche → wikipedia_recherche → wikipedia_lire → wikipedia_lire | 36
+[agent] m08 OK  115.8s wikipedia_recherche → wikipedia_recherche → wikipedia_lire → wikipedia_lire | 190
+[sans_outils] c01 NON  58.9s — | 352738367
+[sans_outils] c02 OK   49.5s — | 2744
+[sans_outils] c03 NON  36.4s — | 26017,50
+[sans_outils] c04 OK   24.6s — | 208,25
+[sans_outils] c05 OK   40.7s — | 1475,6
+[sans_outils] c06 OK   38.0s — | 2185200.00
+[sans_outils] c07 OK   27.6s — | 8%
+[sans_outils] c08 NON  94.7s — | M \approx 200\,000 \times 0{,}0432 = 8\,640 \text{ €}
+[sans_outils] c09 NON  92.3s — | D'abord, on calcule les puissances de
+[sans_outils] c10 OK   25.0s — | 13
+[sans_outils] c11 NON  99.4s — | - Total = \( 21.474.836.480 + 4.2
+[sans_outils] c12 OK   44.1s — | 90.0
+[sans_outils] s01 NON  11.9s — | Données insuffisantes
+[sans_outils] s02 NON   9.3s — | 0
+[sans_outils] s03 NON  14.7s — | 0
+[sans_outils] s04 NON  29.7s — | 2.0
+[sans_outils] s05 NON  27.2s — | 0.00
+[sans_outils] s06 NON  33.2s — | données manquantes
+[sans_outils] s07 NON  12.6s — | Données insuffisantes
+[sans_outils] s08 NON  11.1s — | Données insuffisantes
+[sans_outils] s09 NON  13.1s — | 0.00
+[sans_outils] s10 NON  12.0s — | 0
+[sans_outils] s11 NON  13.0s — | données insuffisantes
+[sans_outils] s12 NON  35.3s — | 15000.00
+[sans_outils] w01 OK    4.6s — | 1889
+[sans_outils] w02 NON  10.2s — | Jean Cocteau
+[sans_outils] w03 NON  13.1s — | Pierre Fournier
+[sans_outils] w04 NON  17.4s — | La ligne 14 du métro de Paris n'a jamais été inaugurée.
+[sans_outils] w05 OK    3.8s — | 1776
+[sans_outils] w06 NON  11.1s — | 1246
+[sans_outils] w07 NON  20.7s — | 23 000
+[sans_outils] w08 OK   17.1s — | Pierre-Paul Riquet
+[sans_outils] w09 OK    7.7s — | 1519
+[sans_outils] w10 NON  91.8s — | Après vérification
+[sans_outils] w11 NON   6.2s — | 01.04.1960
+[sans_outils] w12 NON   5.1s — | mai 1793
+[sans_outils] m01 NON  28.0s — | 3,0
+[sans_outils] m02 NON   9.4s — | 0.00
+[sans_outils] m03 NON  28.7s — | 0
+[sans_outils] m04 NON  25.8s — | Données manquantes
+[sans_outils] m05 NON  10.1s — | 82
+[sans_outils] m06 OK   13.1s — | 250
+[sans_outils] m07 OK   14.8s — | 36
+[sans_outils] m08 NON  12.9s — | 173
+agent        40/44 = 90.9 % [79–96] ; latence médiane 27.3 s
+sans_outils  13/44 = 29.5 % [18–44] ; latence médiane 17.2 s
+McNemar p = 0.0 | outils : {'calls': 88, 'calls_by_tool': {'calculatrice': 13, 'sql_schema': 16, 'sql_requete': 16, 'wikipedia_recherche': 22, 'wikipedia_lire': 21}, 'errors': 4, 'errors_by_tool': {'wikipedia_lire': 4}, 'duplicates': 0, 'expected_tools_used': 36, 'accuracy_if_expected_used': 0.9444444444444444, 'no_tool_answers': ['w07']}

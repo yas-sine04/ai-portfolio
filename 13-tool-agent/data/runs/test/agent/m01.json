@@ -1,0 +1,27 @@
+{
+ "question": "Le taux de résiliation des clients en contrat mensuel est combien de fois plus élevé que celui des clients en contrat de deux ans ? Arrondis à 0,1.",
+ "answer": "Le taux de résiliation pour les clients en contrat mensuel est de 1655 cas sur 1869 clients, soit un taux de :  \n1655 / 1869 ≈ 0.886.\n\nLe taux de résiliation pour les clients en contrat de deux ans est de 48 cas sur 1869 clients, soit un taux de :  \n48 / 1869 ≈ 0.0257.\n\nLe ratio entre le taux de résiliation des contrats mensuels et celui des contrats de deux ans est :  \n0.886 / 0.0257 ≈ 34.4.\n\nRÉPONSE : 34.4",
+ "steps": [
+  {
+   "tool": "sql_schema",
+   "arguments": "{}",
+   "output": "Table clients (7043 lignes)\n  - customerID (VARCHAR) : identifiant du client\n  - gender (VARCHAR) ; valeurs : 'Female', 'Male'\n  - SeniorCitizen (BIGINT) : 1 si le client a 65 ans ou plus, sinon 0\n  - Partner (BOOLEAN)\n  - Dependents (BOOLEAN)\n  - tenure (BIGINT) : ancienneté en mois\n  - PhoneService (BOOLEAN)\n  - MultipleLines (VARCHAR) ; valeurs : 'No', 'No phone service', 'Yes'\n  - InternetService (VARCHAR) : type d'accès internet ; valeurs : 'DSL', 'Fiber optic', 'No'\n  - OnlineSecurity (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - OnlineBackup (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - DeviceProtection (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - TechSupport (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - StreamingTV (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - StreamingMovies (VARCHAR) ; valeurs : 'No', 'No internet service', 'Yes'\n  - Contract (VARCHAR) : type de contrat ; valeurs : 'Month-to-month', 'One year', 'Two year'\n  - PaperlessBilling (BOOLEAN)\n  - PaymentMethod (VARCHAR) : moyen de paiement ; valeurs : 'Bank transfer (automatic)', 'Credit card (automatic)', 'Electronic check', 'Mailed check'\n  - MonthlyCharges (DOUBLE) : montant facturé chaque mois (dollars)\n  - TotalCharges (DOUBLE) : montant total facturé depuis l'arrivée (dollars ; NULL pour 11 nouveaux clients)\n  - Churn (BOOLEAN) : true si le client a résilié son abonnement (churn)",
+   "ok": true,
+   "latency_s": 0.022
+  },
+  {
+   "tool": "sql_requete",
+   "arguments": "{\"requete\": \"SELECT \\n  SUM(CASE WHEN Contract = 'Month-to-month' THEN 1 ELSE 0 END) AS monthly_churn_count,\\n  SUM(CASE WHEN Contract = 'Two year' THEN 1 ELSE 0 END) AS two_year_churn_count,\\n  COUNT(*) AS total_clients\\nFROM clients WHERE Churn = TRUE;\"}",
+   "output": "monthly_churn_count | two_year_churn_count | total_clients\n1655 | 48 | 1869",
+   "ok": true,
+   "latency_s": 0.003
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 4361,
+ "completion_tokens": 482,
+ "latency_s": 126.33358302500028,
+ "stop_reason": "réponse",
+ "id": "m01",
+ "correct": false
+}

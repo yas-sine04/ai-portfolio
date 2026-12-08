@@ -1,0 +1,12 @@
+{
+ "question": "En quelle année est née la mathématicienne Sophie Germain ?",
+ "answer": "Sophie Germain est née en 1776.\n\nRÉPONSE : 1776",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 125,
+ "completion_tokens": 25,
+ "latency_s": 3.806106529000317,
+ "stop_reason": "réponse",
+ "id": "w05",
+ "correct": true
+}

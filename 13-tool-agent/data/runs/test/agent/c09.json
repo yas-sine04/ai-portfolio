@@ -1,0 +1,20 @@
+{
+ "question": "Quel est le reste de la division euclidienne de 123 456 789 par 97 ?",
+ "answer": "RÉPONSE : 39",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"123456789 % 97\"}",
+   "output": "123456789 % 97 = 39",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2078,
+ "completion_tokens": 41,
+ "latency_s": 10.729060215000118,
+ "stop_reason": "réponse",
+ "id": "c09",
+ "correct": true
+}

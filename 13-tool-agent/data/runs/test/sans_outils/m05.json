@@ -1,0 +1,12 @@
+{
+ "question": "Combien d'années séparent la création de Michelin de celle de Decathlon ?",
+ "answer": "Michelin a été fondé en 1894.  \nDecathlon a été fondé en 1976.  \n\nLa différence entre ces deux dates est :  \n1976 - 1894 = 82 ans.\n\nRÉPONSE : 82",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 129,
+ "completion_tokens": 62,
+ "latency_s": 10.06585042000006,
+ "stop_reason": "réponse",
+ "id": "m05",
+ "correct": false
+}

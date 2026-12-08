@@ -1,0 +1,20 @@
+{
+ "question": "Combien de secondes y a-t-il dans 3 semaines, 4 jours et 7 heures ?",
+ "answer": "RÉPONSE : 2185200",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"3*7*24*60*60 + 4*24*60*60 + 7*60*60\"}",
+   "output": "3*7*24*60*60 + 4*24*60*60 + 7*60*60 = 2185200",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2111,
+ "completion_tokens": 66,
+ "latency_s": 13.669291389000136,
+ "stop_reason": "réponse",
+ "id": "c06",
+ "correct": true
+}

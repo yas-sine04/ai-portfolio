@@ -1,0 +1,20 @@
+{
+ "question": "Un salaire passe de 2 340 € à 2 527,20 €. Quelle est la hausse, en pourcentage ?",
+ "answer": "RÉPONSE : 8",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"((2527.20 - 2340) / 2340) * 100\"}",
+   "output": "((2527.20 - 2340) / 2340) * 100 = 8",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2117,
+ "completion_tokens": 54,
+ "latency_s": 12.62637426800029,
+ "stop_reason": "réponse",
+ "id": "c07",
+ "correct": true
+}

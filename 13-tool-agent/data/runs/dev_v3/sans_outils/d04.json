@@ -1,0 +1,12 @@
+{
+ "question": "Quelle est l'ancienneté moyenne, en mois, des clients en contrat d'un an (à 0,1 près) ?",
+ "answer": "Pour déterminer l'ancienneté moyenne en mois des clients en contrat d'un an, il faut comprendre que :\n\n- Un contrat d'un an dure 12 mois.\n- L'ancienneté moyenne d’un client en contrat d’un an dépend de la répartition des contrats au fil du temps.\n\nSi on suppose que les contrats sont signés de manière uniforme au fil du temps (par exemple, chaque mois, un nouveau client commence un contrat d’un an), alors :\n\n- À un moment donné, les clients peuvent être à différents stades de leur contrat (de 0 mois à 12 mois).\n- L’ancienneté moyenne est donc la moyenne des mois passés depuis le début du contrat.\n\nDans ce cas, la moyenne des anciennetés pour un groupe de clients en contrat d’un an est égale à la moyenne des valeurs de 0 à 12 mois.\n\nLa moyenne d’une série uniforme de 0 à 12 mois est :\n\n\\[\n\\text{Moyenne} = \\frac{0 + 1 + 2 + \\dots + 12}{13}\n\\]\n\nLa somme des entiers de 0 à 12 est :\n\n\\[\n\\frac{12 \\times (12 + 1)}{2} = \\frac{12 \\times 13}{2} = 78\n\\]\n\nDonc :\n\n\\[\n\\text{Moyenne} = \\frac{78}{13} = 6\n\\]\n\nAinsi, l'ancienneté moyenne est de 6 mois.\n\nRÉPONSE : 6.0",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 137,
+ "completion_tokens": 368,
+ "latency_s": 63.39974648300017,
+ "stop_reason": "réponse",
+ "id": "d04",
+ "correct": false
+}

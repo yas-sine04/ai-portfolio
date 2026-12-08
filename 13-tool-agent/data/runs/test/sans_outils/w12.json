@@ -1,0 +1,12 @@
+{
+ "question": "En quel mois et quelle année le musée du Louvre a-t-il été inauguré ?",
+ "answer": "Le musée du Louvre a été inauguré en mai 1793.\n\nRÉPONSE : mai 1793",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 129,
+ "completion_tokens": 30,
+ "latency_s": 5.074819736000791,
+ "stop_reason": "réponse",
+ "id": "w12",
+ "correct": false
+}

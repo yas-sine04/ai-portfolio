@@ -1,0 +1,12 @@
+{
+ "question": "Combien d'habitants comptait la ville de Mende au recensement de 2023 ?",
+ "answer": "wikipedia_recherche{\"requete\": \"population ville Mende recensement 2023\"}",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 1003,
+ "completion_tokens": 22,
+ "latency_s": 4.478078044000085,
+ "stop_reason": "réponse",
+ "id": "w07",
+ "correct": false
+}

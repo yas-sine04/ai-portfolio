@@ -1,0 +1,20 @@
+{
+ "question": "Quel est le prix TTC d'un article à 84,50 € HT avec une TVA de 5,5 %, au centime près ?",
+ "answer": "Le prix TTC est de 89,15 € (arrondi au centime près).\n\nPreuve : 84,50 * 1,055 = 89,1475 → arrondi à 89,15.\n\nRÉPONSE : 8915",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"84.50 * 1.055\"}",
+   "output": "84.50 * 1.055 = 89.1475",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 2151,
+ "completion_tokens": 100,
+ "latency_s": 20.687500835000037,
+ "stop_reason": "réponse",
+ "id": "d02",
+ "correct": false
+}

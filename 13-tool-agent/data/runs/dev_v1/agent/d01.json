@@ -1,0 +1,20 @@
+{
+ "question": "Combien font 7 891 × 3 457 ?",
+ "answer": "RÉPONSE : 27279187",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"7891 * 3457\"}",
+   "output": "7891 * 3457 = 27279187",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 1888,
+ "completion_tokens": 44,
+ "latency_s": 10.94495292800002,
+ "stop_reason": "réponse",
+ "id": "d01",
+ "correct": true
+}

@@ -1,0 +1,20 @@
+{
+ "question": "Combien de pieds mesure la tour Eiffel avec ses antennes (1 pied = 0,3048 m) ? Arrondis à l'unité.",
+ "answer": "RÉPONSE : 984",
+ "steps": [
+  {
+   "tool": "calculatrice",
+   "arguments": "{\"expression\": \"300 / 0.3048\"}",
+   "output": "300 / 0.3048 = 984.2519685",
+   "ok": true,
+   "latency_s": 0.0
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 1935,
+ "completion_tokens": 40,
+ "latency_s": 12.424682102000133,
+ "stop_reason": "réponse",
+ "id": "d07",
+ "correct": false
+}

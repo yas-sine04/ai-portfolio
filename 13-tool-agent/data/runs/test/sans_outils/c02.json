@@ -1,0 +1,12 @@
+{
+ "question": "Quelle est la racine carrée de 7 529 536 ?",
+ "answer": "Pour trouver la racine carrée de 7 529 536, on peut essayer de la deviner en observant que ce nombre est proche de 7 500 000.\n\nOn sait que :\n\n- 2700² = 7 290 000  \n- 2740² = (2700 + 40)² = 2700² + 2×2700×40 + 40² = 7 290 000 + 216 000 + 1 600 = 7 507 600  \n- 2750² = 7 562 500 → trop grand  \n- 2740² = 7 507 600  \n- Essayons 2744² :\n\nCalculons 2744² :\n\nOn peut écrire :  \n(2700 + 44)² = 2700² + 2×2700×44 + 44²  \n= 7 290 000 + 237 600 + 1936  \n= 7 290 000 + 237 600 = 7 527 600  \n+ 1936 = 7 529 536 ✅\n\nDonc :  \n2744² = 7 529 536\n\nRÉPONSE : 2744",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 130,
+ "completion_tokens": 365,
+ "latency_s": 49.52114809699924,
+ "stop_reason": "réponse",
+ "id": "c02",
+ "correct": true
+}
