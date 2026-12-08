@@ -14,3 +14,16 @@ models_cache/
 # Journal d usage local de l assistant (projet 12)
 *.sqlite
 .venv-cv/
+.venv-audio/
+# Projet 15 : sorties Ultralytics (le modèle retenu est copié dans models/)
+15-object-detection/runs/
+15-object-detection/data/construction_safety.yaml
+# Projet 18 : index de valeurs (reconstruit), fichiers importés, journal d audit
+18-data-analyst-agent/data/value_index/
+18-data-analyst-agent/data/uploads/
+18-data-analyst-agent/data/audit.jsonl
+# Projet 17 : audio extrait et caches lourds (régénérables)
+17-meeting-assistant/data/audio/
+17-meeting-assistant/data/cache/vad/
+17-meeting-assistant/data/cache/diar/
+15-object-detection/sorties/

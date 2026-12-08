@@ -1,0 +1,9 @@
+{
+ "name": "yolo11n_aug",
+ "model": "yolo11n.pt",
+ "epochs": 30,
+ "imgsz": 640,
+ "batch": 16,
+ "augmentation": true,
+ "duree_min": 108.7
+}
