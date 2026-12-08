@@ -1,0 +1,27 @@
+{
+ "question": "Quelle température maximale a-t-il fait à Valence, dans la Drôme, le 12 octobre 2026 ?",
+ "answer": "RÉPONSE : 20.2°C",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-12\", \"date_fin\": \"2026-10-12\", \"lieu\": \"Valence\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Valence\",\n    \"region\": \"Auvergne-Rhône-Alpes\",\n    \"pays\": \"France\",\n    \"latitude\": 44.9256,\n    \"longitude\": 4.90956,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Valence (Occitanie, France) ; Valence (Nouvelle-Aquitaine, France). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-10-12 → 2026-10-12\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 20.2,\n    \"date_plus_chaude\": \"2026-10-12\",\n    \"temp_min_record_c\": 9.7,\n    \"date_plus_froide\": \"2026-10-12\",\n    \"moyenne_temp_max_c\": 20.2,\n    \"moyenne_temp_min_c\": 9.7,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-12 : couvert ; 20.2/9.7 °C ; 0.0 mm ; vent 19.8 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 1.194
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4886,
+ "completion_tokens": 74,
+ "latency_s": 31.02850616000069,
+ "stop_reason": "réponse",
+ "id": "t05",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 1.1941710650007735
+  }
+ ]
+}

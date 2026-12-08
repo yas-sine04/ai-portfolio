@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la température minimale à Strasbourg le 20 novembre 2026, en °C ?",
+ "answer": "RÉPONSE : 8.9",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-20\", \"date_fin\": \"2026-11-20\", \"lieu\": \"Strasbourg\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Strasbourg\",\n    \"region\": \"Grand Est\",\n    \"pays\": \"France\",\n    \"latitude\": 48.58392,\n    \"longitude\": 7.74553,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Strasbourg (Saskatchewan, Canada). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-11-20 → 2026-11-20\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"jours\": [\n    {\n      \"date\": \"2026-11-20\",\n      \"temps\": \"averses faibles\",\n      \"temp_max_c\": 12.7,\n      \"temp_min_c\": 8.9,\n      \"temp_moy_c\": 10.2,\n      \"precip_mm\": 5.6,\n      \"vent_max_kmh\": 21.3\n    }\n  ],\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 12.7,\n    \"date_plus_chaude\": \"2026-11-20\",\n    \"temp_min_record_c\": 8.9,\n    \"date_plus_froide\": \"2026-11-20\",\n    \"moyenne_temp_max_c\": 12.7,\n    \"moyenne_temp_min_c\": 8.9,\n    \"cumul_precip_mm\": 5.6,\n    \"jours_de_pluie_sup_1mm\": 1\n  }\n}",
+   "ok": true,
+   "latency_s": 32.09
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4236,
+ "completion_tokens": 65,
+ "latency_s": 59.19074105399977,
+ "stop_reason": "réponse",
+ "id": "j02",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 32.089680822000446
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "question": "Quelle est l'altitude de Briançon, en mètres, selon le service de géocodage ?",
+ "answer": "L'altitude de Briançon dans les Hautes-Alpes est de 1301 mètres.  \n\nRÉPONSE : 1301",
+ "steps": [
+  {
+   "tool": "chercher_lieu",
+   "arguments": "{\"nom\": \"Briançon\"}",
+   "output": "{\n  \"requete\": \"Briançon\",\n  \"resultats\": [\n    {\n      \"nom\": \"Briançon\",\n      \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n      \"departement\": \"Hautes-Alpes\",\n      \"pays\": \"France\",\n      \"code_pays\": \"FR\",\n      \"latitude\": 44.89978,\n      \"longitude\": 6.64201,\n      \"altitude_m\": 1301.0,\n      \"population\": 11577,\n      \"fuseau\": \"Europe/Paris\"\n    },\n    {\n      \"nom\": \"Briançon\",\n      \"region\": \"Centre-Val de Loire\",\n      \"departement\": \"Indre-et-Loire\",\n      \"pays\": \"France\",\n      \"code_pays\": \"FR\",\n      \"latitude\": 47.1481,\n      \"longitude\": 0.31402,\n      \"altitude_m\": 35.0,\n      \"population\": null,\n      \"fuseau\": \"Europe/Paris\"\n    },\n    {\n      \"nom\": \"Briançonnet\",\n      \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n      \"departement\": \"Alpes-Maritimes\",\n      \"pays\": \"France\",\n      \"code_pays\": \"FR\",\n      \"latitude\": 43.86468,\n      \"longitude\": 6.75807,\n      \"altitude_m\": 1007.0,\n      \"population\": 178,\n      \"fuseau\": \"Europe/Paris\"\n    }\n  ],\n  \"nombre\": 3\n}",
+   "ok": true,
+   "latency_s": 0.71
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4785,
+ "completion_tokens": 57,
+ "latency_s": 23.61589107600048,
+ "stop_reason": "réponse",
+ "id": "t21",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "chercher_lieu",
+   "ok": true,
+   "s": 0.7100198650005041
+  }
+ ]
+}

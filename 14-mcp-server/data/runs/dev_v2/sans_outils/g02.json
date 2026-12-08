@@ -1,0 +1,12 @@
+{
+ "question": "Dans quelle région administrative se trouve la commune de Mende ?",
+ "answer": "La commune de Mende se trouve dans la région administrative de **Midi-Pyrénées**, qui a été réorganisée en **Occitanie** le 1er janvier 2016.\n\nRÉPONSE : Occitanie",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 156,
+ "completion_tokens": 52,
+ "latency_s": 7.490996387999985,
+ "stop_reason": "réponse",
+ "id": "g02",
+ "correct": true
+}

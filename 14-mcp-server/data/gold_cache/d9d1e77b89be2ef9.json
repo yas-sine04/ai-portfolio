@@ -1,0 +1,1 @@
+{"latitude": 50.638, "longitude": 3.0449998, "generationtime_ms": 0.048160552978515625, "utc_offset_seconds": 3600, "timezone": "Europe/Paris", "timezone_abbreviation": "GMT+1", "elevation": 28.0, "daily_units": {"time": "iso8601", "temperature_2m_max": "\u00b0C"}, "daily": {"time": ["2026-09-20"], "temperature_2m_max": [19.4]}}

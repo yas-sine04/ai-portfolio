@@ -1,0 +1,39 @@
+{
+ "question": "Quel écart de température minimale y avait-il entre Nice et Strasbourg le 25 novembre 2026 (Nice moins Strasbourg) ?",
+ "answer": "Pour déterminer l'écart de température minimale entre Nice et Strasbourg le 25 novembre 2026, on calcule la différence entre la température minimale de Nice et celle de Strasbourg :\n\n- Température minimale à Nice : 11.4 °C  \n- Température minimale à Strasbourg : -1.2 °C  \n\nÉcart = 11.4 - (-1.2) = 12.6 °C\n\nRÉPONSE : 12.6",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-25\", \"date_fin\": \"2026-11-25\", \"lieu\": \"Nice\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Nice\",\n    \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n    \"pays\": \"France\",\n    \"latitude\": 43.70313,\n    \"longitude\": 7.26608,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Nice (Californie, États-Unis). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-11-25 → 2026-11-25\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 14.6,\n    \"date_plus_chaude\": \"2026-11-25\",\n    \"temp_min_record_c\": 11.4,\n    \"date_plus_froide\": \"2026-11-25\",\n    \"moyenne_temp_max_c\": 14.6,\n    \"moyenne_temp_min_c\": 11.4,\n    \"cumul_precip_mm\": 15.1,\n    \"jours_de_pluie_sup_1mm\": 1\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-25 : pluie faible ; 14.6/11.4 °C ; 15.1 mm ; vent 11.8 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.006
+  },
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-25\", \"date_fin\": \"2026-11-25\", \"lieu\": \"Strasbourg\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Strasbourg\",\n    \"region\": \"Grand Est\",\n    \"pays\": \"France\",\n    \"latitude\": 48.58392,\n    \"longitude\": 7.74553,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Strasbourg (Saskatchewan, Canada). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-11-25 → 2026-11-25\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 1.7,\n    \"date_plus_chaude\": \"2026-11-25\",\n    \"temp_min_record_c\": -1.2,\n    \"date_plus_froide\": \"2026-11-25\",\n    \"moyenne_temp_max_c\": 1.7,\n    \"moyenne_temp_min_c\": -1.2,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-25 : couvert ; 1.7/-1.2 °C ; 0.0 mm ; vent 9.6 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.004
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4962,
+ "completion_tokens": 229,
+ "latency_s": 80.22416203899957,
+ "stop_reason": "réponse",
+ "id": "c04",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.005733887999667786
+  },
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.00409117600065656
+  }
+ ]
+}

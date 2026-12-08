@@ -1,0 +1,27 @@
+{
+ "question": "Quel a été le jour le plus froid à Clermont-Ferrand en novembre 2026 (température minimale) ?",
+ "answer": "RÉPONSE : 2026-11-14",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-01\", \"date_fin\": \"2026-11-30\", \"lieu\": \"Clermont-Ferrand\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Clermont-Ferrand\",\n    \"region\": \"Auvergne-Rhône-Alpes\",\n    \"pays\": \"France\",\n    \"latitude\": 45.77969,\n    \"longitude\": 3.08682\n  },\n  \"periode\": \"2026-11-01 → 2026-11-30\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 30,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 19.6,\n    \"date_plus_chaude\": \"2026-11-10\",\n    \"temp_min_record_c\": -3.0,\n    \"date_plus_froide\": \"2026-11-14\",\n    \"moyenne_temp_max_c\": 12.11,\n    \"moyenne_temp_min_c\": 6.36,\n    \"cumul_precip_mm\": 116.5,\n    \"jours_de_pluie_sup_1mm\": 12\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-01 : brouillard ; 10.8/3.4 °C ; 0.0 mm ; vent 13.1 km/h\",\n    \"2026-11-02 : couvert ; 9.7/4.5 °C ; 0.0 mm ; vent 13.1 km/h\",\n    \"2026-11-03 : pluie faible ; 6.2/4.1 °C ; 0.0 mm ; vent 10.5 km/h\",\n    \"2026-11-04 : pluie faible ; 7.6/2.2 °C ; 4.4 mm ; vent 4.8 km/h\",\n    \"2026-11-05 : averses faibles ; 10.7/5.6 °C ; 4.6 mm ; vent 5.2 km/h\",\n    \"2026-11-06 : averses faibles ; 12.8/4.8 °C ; 0.0 mm ; vent 6.7 km/h\",\n    \"2026-11-07 : averses faibles ; 12.4/4.3 °C ; 0.0 mm ; vent 6.9 km/h\",\n    \"2026-11-08 : couvert ; 13.5/3.2 °C ; 0.0 mm ; vent 5.1 km/h\",\n    \"2026-11-09 : pluie faible ; 19.6/9.9 °C ; 0.4 mm ; vent 18.1 km/h\",\n    \"2026-11-10 : pluie modérée ; 19.6/11.0 °C ; 3.2 mm ; vent 11.6 km/h\",\n    \"2026-11-11 : averses faibles ; 19.1/11.1 °C ; 0.4 mm ; vent 18.9 km/h\",\n    \"2026-11-12 : pluie modérée ; 13.1/7.9 °C ; 16.7 mm ; vent 17.5 km/h\",\n    \"2026-11-13 : pluie faible ; 7.9/2.9 °C ; 0.3 mm ; vent 15.9 km/h\",\n    \"2026-11-14 : averses faibles ; 11.1/-3.0 °C ; 0.6 mm ; vent 4.6 km/h\",\n    \"2026-11-15 : averses modérées ; 15.8/9.2 °C ; 3.2 mm ; vent 25.0 km/h\",\n    \"2026-11-16 : pluie faible ; 15.4/10.9 °C ; 0.0 mm ; vent 10.0 km/h\",\n    \"2026-11-17 : averses modérées ; 17.1/13.6 °C ; 9.9 mm ; vent 36.2 km/h\",\n    \"2026-11-18 : averses modérées ; 13.9/10.6 °C ; 18.7 mm ; vent 28.9 km/h\",\n    \"2026-11-19 : orage ; 12.8/9.0 °C ; 33.2 mm ; vent 31.6 km/h\",\n    \"2026-11-20 : averses modérées ; 12.2/9.0 °C ; 5.8 mm ; vent 32.8 km/h\",\n    \"2026-11-21 : averses faibles ; 13.9/6.8 °C ; 0.5 mm ; vent 12.9 km/h\",\n    \"2026-11-22 : averses faibles ; 12.3/8.8 °C ; 9.4 mm ; vent 42.7 km/h\",\n    \"2026-11-23 : couvert ; 11.1/6.7 °C ; 0.0 mm ; vent 29.3 km/h\",\n    \"2026-11-24 : pluie faible ; 9.5/4.5 °C ; 0.2 mm ; vent 7.0 km/h\",\n    \"2026-11-25 : pluie faible ; 12.6/6.8 °C ; 2.8 mm ; vent 9.0 km/h\",\n    \"2026-11-26 : averses faibles ; 9.5/6.0 °C ; 0.0 mm ; vent 9.3 km/h\",\n    \"2026-11-27 : pluie faible ; 7.0/4.4 °C ; 0.3 mm ; vent 6.5 km/h\",\n    \"2026-11-28 : couvert ; 8.5/2.5 °C ; 0.0 mm ; vent 4.1 km/h\",\n    \"2026-11-29 : pluie faible ; 9.7/3.8 °C ; 1.8 mm ; vent 5.0 km/h\",\n    \"2026-11-30 : pluie faible ; 8.0/6.3 °C ; 0.1 mm ; vent 5.9 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.007
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5757,
+ "completion_tokens": 76,
+ "latency_s": 73.47462816599909,
+ "stop_reason": "réponse",
+ "id": "a08",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.006632329999774811
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la vitesse maximale du vent à Marseille le 3 novembre 2026, en km/h ?",
+ "answer": "RÉPONSE : 9.0",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-03\", \"date_fin\": \"2026-11-03\", \"lieu\": \"Marseille\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Marseille\",\n    \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n    \"pays\": \"France\",\n    \"latitude\": 43.29695,\n    \"longitude\": 5.38107,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Marseille (Nord, Haïti) ; Marseille (Nord, Haïti). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-11-03 → 2026-11-03\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 18.8,\n    \"date_plus_chaude\": \"2026-11-03\",\n    \"temp_min_record_c\": 8.4,\n    \"date_plus_froide\": \"2026-11-03\",\n    \"moyenne_temp_max_c\": 18.8,\n    \"moyenne_temp_min_c\": 8.4,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-03 : couvert ; 18.8/8.4 °C ; 0.0 mm ; vent 9.0 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.005
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4494,
+ "completion_tokens": 65,
+ "latency_s": 33.0989929669995,
+ "stop_reason": "réponse",
+ "id": "j04",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.005387503000747529
+  }
+ ]
+}

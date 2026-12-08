@@ -1,0 +1,8 @@
+[agent_mcp] j01 OK   85.8s historique | 32.2 (attendu 32.2)
+[agent_mcp] j02 OK   59.2s historique | 8.9 (attendu 8.9)
+[agent_mcp] j03 OK   26.8s historique | 9.1 (attendu 9.1)
+[agent_mcp] j04 NON  51.8s previsions | Impossible de déterminer la vitesse maximale du vent le 3 no (attendu 9.0)
+[agent_mcp] j05 NON  44.3s historique | Aucune donnée disponible pour cette date futures. (attendu 19.1)
+[agent_mcp] j06 OK   33.0s historique | 29.7 (attendu 29.7)
+[agent_mcp] a01 NON  78.8s historique → calculatrice | 21.1 (attendu 101.3)
+[agent_mcp] a02 NON  59.9s historique | 5 (attendu 13.0)

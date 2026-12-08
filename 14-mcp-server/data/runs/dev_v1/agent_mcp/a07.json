@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la température maximale la plus élevée à Paris entre le 7 septembre et le 30 novembre 2026 ?",
+ "answer": "RÉPONSE : 33.2",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-09-07\", \"date_fin\": \"2026-11-30\", \"lieu\": \"Paris\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Paris\",\n    \"region\": \"Île-de-France\",\n    \"pays\": \"France\",\n    \"latitude\": 48.85341,\n    \"longitude\": 2.3488,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Paris (Texas, États-Unis) ; Paris (Tennessee, États-Unis) ; Paris (Kentucky, États-Unis) ; Paris (Illinois, États-Unis). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-09-07 → 2026-11-30\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 85,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 33.2,\n    \"date_plus_chaude\": \"2026-09-15\",\n    \"temp_min_record_c\": -1.0,\n    \"date_plus_froide\": \"2026-11-28\",\n    \"moyenne_temp_max_c\": 17.42,\n    \"moyenne_temp_min_c\": 10.02,\n    \"cumul_precip_mm\": 145.8,\n    \"jours_de_pluie_sup_1mm\": 19\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-09-07 : couvert ; 28.8/20.3 °C ; 0.0 mm ; vent 14.5 km/h\",\n    \"2026-09-08 : averses faibles ; 26.1/15.1 °C ; 1.8 mm ; vent 22.4 km/h\",\n    \"2026-09-09 : couvert ; 21.2/13.2 °C ; 0.0 mm ; vent 14.0 km/h\",\n    \"2026-09-10 : couvert ; 21.3/11.4 °C ; 0.0 mm ; vent 11.1 km/h\",\n    \"2026-09-11 : averses faibles ; 25.5/14.8 °C ; 0.0 mm ; vent 9.8 km/h\",\n    \"2026-09-12 : couvert ; 25.7/15.2 °C ; 0.0 mm ; vent 9.3 km/h\",\n    \"2026-09-13 : couvert ; 27.1/17.5 °C ; 0.0 mm ; vent 9.4 km/h\",\n    \"2026-09-14 : couvert ; 29.0/18.2 °C ; 0.0 mm ; vent 6.6 km/h\",\n    \"2026-09-15 : couvert ; 33.2/17.9 °C ; 0.0 mm ; vent 21.7 km/h\",\n    \"2026-09-16 : couvert ; 22.2/14.7 °C ; 0.0 mm ; vent 14.5 km/h\",\n    \"2026-09-17 : pluie faible ; 22.0/13.7 °C ; 0.1 mm ; vent 15.5 km/h\",\n    \"2026-09-18 : couvert ; 22.0/13.0 °C ; 0.0 mm ; vent 11.2 km/h\",\n    \"2026-09-19 : couvert ; 25.1/14.0 °C ; 0.0 mm ; vent 11.7 km/h\",\n    \"2026-09-20 : couvert ; 23.3/15.4 °C ; 0.0 mm ; vent 12.2 km/h\",\n    \"2026-09-21 : couvert ; 22.5/12.7 °C ; 0.0 mm ; vent 9.0 km/h\",\n    \"2026-09-22 : ciel clair ; 24.5/12.5 °C ; 0.0 mm ; vent 10.2 km/h\",\n    \"2026-09-23 : couvert ; 26.6/12.9 °C ; 0.0 mm ; vent 8.7 km/h\",\n    \"2026-09-24 : couvert ; 23.2/15.1 °C ; 0.0 mm ; vent 6.2 km/h\",\n    \"2026-09-25 : couvert ; 27.8/13.8 °C ; 0.0 mm ; vent 9.4 km/h\",\n    \"2026-09-26 : couvert ; 22.2/15.5 °C ; 0.0 mm ; vent 10.7 km/h\",\n    \"2026-09-27 : couvert ; 28.0/13.7 °C ; 0.0 mm ; vent 13.0 km/h\",\n    \"2026-09-28 : pluie faible ; 24.1/17.6 °C ; 3.4 mm ; vent 10.1 km/h\",\n    \"2026-09-29 : couvert ; 28.2/17.0 °C ; 0.0 mm ; vent 13.0 km/h\",\n    \"2026-09-30 : pluie modérée ; 22.8/19.7 °C ; 15.1 mm ; vent 14.3 km/h\",\n    \"2026-10-01 : averses faibles ; 21.1/15.4 °C ; 1.2 mm ; vent 11.5 km/h\",\n    \"2026-10-02 : couvert ; 21.8/12.2 °C ; 0.0 mm ; vent 8.0 km/h\",\n    \"2026-10-03 : pluie faible ; 22.8/11.4 °C ; 0.5 mm ; vent 10.3 km/h\",\n    \"2026-10-04 : couvert ; 24.8/13.8 °C ; 0.0 mm ; vent 9.8 km/h\",\n    \"2026-10-05 : couvert ; 24.7/13.4 °C ; 0.0 mm ; vent 7.6 km/h\",\n    \"20\n[… sortie tronquée à 3000 caractères]",
+   "ok": true,
+   "latency_s": 0.729
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5610,
+ "completion_tokens": 65,
+ "latency_s": 75.00762706200021,
+ "stop_reason": "réponse",
+ "id": "a07",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.7285254299995358
+  }
+ ]
+}

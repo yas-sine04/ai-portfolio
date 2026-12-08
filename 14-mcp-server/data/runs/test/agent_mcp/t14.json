@@ -1,0 +1,27 @@
+{
+ "question": "Quel a été le jour le plus froid à Besançon en octobre 2026 (température minimale) ?",
+ "answer": "RÉPONSE : 2026-10-12",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-01\", \"date_fin\": \"2026-10-31\", \"lieu\": \"Besançon\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Besançon\",\n    \"region\": \"Bourgogne-Franche-Comté\",\n    \"pays\": \"France\",\n    \"latitude\": 47.24878,\n    \"longitude\": 6.01815\n  },\n  \"periode\": \"2026-10-01 → 2026-10-31\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 31,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 24.4,\n    \"date_plus_chaude\": \"2026-10-05\",\n    \"temp_min_record_c\": 4.0,\n    \"date_plus_froide\": \"2026-10-12\",\n    \"moyenne_temp_max_c\": 16.64,\n    \"moyenne_temp_min_c\": 8.38,\n    \"cumul_precip_mm\": 89.5,\n    \"jours_de_pluie_sup_1mm\": 12\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-01 : pluie modérée ; 20.2/14.2 °C ; 4.7 mm ; vent 10.6 km/h\",\n    \"2026-10-02 : brouillard ; 21.3/12.0 °C ; 0.0 mm ; vent 13.0 km/h\",\n    \"2026-10-03 : brouillard ; 23.5/10.3 °C ; 0.0 mm ; vent 4.3 km/h\",\n    \"2026-10-04 : pluie faible ; 22.3/14.7 °C ; 1.0 mm ; vent 11.0 km/h\",\n    \"2026-10-05 : brouillard ; 24.4/11.1 °C ; 0.0 mm ; vent 9.4 km/h\",\n    \"2026-10-06 : brouillard ; 23.8/8.4 °C ; 0.0 mm ; vent 6.6 km/h\",\n    \"2026-10-07 : pluie faible ; 20.1/10.2 °C ; 0.6 mm ; vent 12.9 km/h\",\n    \"2026-10-08 : averses modérées ; 17.1/8.7 °C ; 32.7 mm ; vent 16.1 km/h\",\n    \"2026-10-09 : pluie faible ; 12.5/4.7 °C ; 0.1 mm ; vent 11.1 km/h\",\n    \"2026-10-10 : averses faibles ; 14.5/10.6 °C ; 6.8 mm ; vent 15.1 km/h\",\n    \"2026-10-11 : brouillard ; 14.0/6.2 °C ; 0.0 mm ; vent 7.8 km/h\",\n    \"2026-10-12 : brouillard ; 18.5/4.0 °C ; 0.0 mm ; vent 7.4 km/h\",\n    \"2026-10-13 : brouillard ; 18.7/5.1 °C ; 0.0 mm ; vent 12.0 km/h\",\n    \"2026-10-14 : averses faibles ; 20.6/10.3 °C ; 0.1 mm ; vent 7.1 km/h\",\n    \"2026-10-15 : brouillard ; 20.3/7.5 °C ; 0.0 mm ; vent 5.7 km/h\",\n    \"2026-10-16 : brouillard ; 21.7/9.5 °C ; 0.0 mm ; vent 8.2 km/h\",\n    \"2026-10-17 : pluie faible ; 16.0/10.1 °C ; 1.9 mm ; vent 12.1 km/h\",\n    \"2026-10-18 : pluie faible ; 10.1/8.4 °C ; 4.9 mm ; vent 10.4 km/h\",\n    \"2026-10-19 : pluie faible ; 15.1/9.0 °C ; 3.1 mm ; vent 14.5 km/h\",\n    \"2026-10-20 : averses faibles ; 15.0/10.5 °C ; 7.6 mm ; vent 11.0 km/h\",\n    \"2026-10-21 : averses faibles ; 11.9/8.5 °C ; 7.6 mm ; vent 18.6 km/h\",\n    \"2026-10-22 : couvert ; 13.7/7.8 °C ; 0.0 mm ; vent 16.5 km/h\",\n    \"2026-10-23 : averses faibles ; 14.5/7.7 °C ; 4.1 mm ; vent 26.8 km/h\",\n    \"2026-10-24 : averses faibles ; 10.0/7.3 °C ; 4.5 mm ; vent 18.8 km/h\",\n    \"2026-10-25 : pluie faible ; 13.8/8.7 °C ; 9.2 mm ; vent 26.0 km/h\",\n    \"2026-10-26 : pluie faible ; 11.8/4.8 °C ; 0.1 mm ; vent 7.2 km/h\",\n    \"2026-10-27 : brouillard ; 18.6/6.1 °C ; 0.1 mm ; vent 9.7 km/h\",\n    \"2026-10-28 : averses faibles ; 13.5/7.4 °C ; 0.4 mm ; vent 8.7 km/h\",\n    \"2026-10-29 : partiellement nuageux ; 13.8/6.0 °C ; 0.0 mm ; vent 15.4 km/h\",\n    \"2026-10-30 : plutôt dégagé ; 12.2/4.9 °C ; 0.0 mm ; vent 14.2 km/h\",\n    \"2026-10-31 : plutôt dégagé ; 12.3/5.0 °C ; 0.0 mm ; vent 15.7 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 1.467
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 6176,
+ "completion_tokens": 73,
+ "latency_s": 61.208639780999874,
+ "stop_reason": "réponse",
+ "id": "t14",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 1.4671640880005725
+  }
+ ]
+}

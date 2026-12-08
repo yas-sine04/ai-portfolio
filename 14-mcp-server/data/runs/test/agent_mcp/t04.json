@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la vitesse maximale du vent à Nice le 10 octobre 2026, en km/h ?",
+ "answer": "RÉPONSE : 10.9",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-10\", \"date_fin\": \"2026-10-10\", \"lieu\": \"Nice\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Nice\",\n    \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n    \"pays\": \"France\",\n    \"latitude\": 43.70313,\n    \"longitude\": 7.26608\n  },\n  \"periode\": \"2026-10-10 → 2026-10-10\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 22.3,\n    \"date_plus_chaude\": \"2026-10-10\",\n    \"temp_min_record_c\": 14.8,\n    \"date_plus_froide\": \"2026-10-10\",\n    \"moyenne_temp_max_c\": 22.3,\n    \"moyenne_temp_min_c\": 14.8,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-10 : couvert ; 22.3/14.8 °C ; 0.0 mm ; vent 10.9 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.493
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4816,
+ "completion_tokens": 72,
+ "latency_s": 28.40801411299981,
+ "stop_reason": "réponse",
+ "id": "t04",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.49279021400070633
+  }
+ ]
+}

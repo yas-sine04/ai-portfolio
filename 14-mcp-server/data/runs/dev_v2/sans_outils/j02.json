@@ -1,0 +1,12 @@
+{
+ "question": "Quelle a été la température minimale à Strasbourg le 20 novembre 2026, en °C ?",
+ "answer": "La date demandée, le 20 novembre 2026, est dans le futur par rapport à la date actuelle (8 décembre 2026). Ainsi, aucune donnée météorologique n'est disponible pour cette date, car elle n'a pas encore eu lieu.\n\nRÉPONSE : données inaccessibles",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 172,
+ "completion_tokens": 75,
+ "latency_s": 12.497576159000346,
+ "stop_reason": "réponse",
+ "id": "j02",
+ "correct": false
+}

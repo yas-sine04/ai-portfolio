@@ -1,0 +1,12 @@
+{
+ "question": "Quelle a été la température maximale à Nantes le 25 septembre 2026, en °C ?",
+ "answer": "La date du 25 septembre 2026 est dans le futur par rapport à la date actuelle (8 décembre 2026). Ainsi, aucune donnée météorologique n'a été enregistrée pour cette date.\n\nRÉPONSE : données inaccessibles",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 172,
+ "completion_tokens": 65,
+ "latency_s": 8.343227795998246,
+ "stop_reason": "réponse",
+ "id": "t01",
+ "correct": false
+}

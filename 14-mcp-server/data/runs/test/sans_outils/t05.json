@@ -1,0 +1,12 @@
+{
+ "question": "Quelle température maximale a-t-il fait à Valence, dans la Drôme, le 12 octobre 2026 ?",
+ "answer": "Le 12 octobre 2026 est une date future par rapport à la date actuelle (8 décembre 2026). Ainsi, aucune donnée météorologique n'est disponible pour cette date.\n\nRÉPONSE : Données inexistantes",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 176,
+ "completion_tokens": 62,
+ "latency_s": 8.328239398000733,
+ "stop_reason": "réponse",
+ "id": "t05",
+ "correct": false
+}

@@ -1,0 +1,27 @@
+{
+ "question": "Quel a été le jour le plus chaud à Marseille en octobre 2026 ?",
+ "answer": "RÉPONSE : 2026-10-04",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-01\", \"date_fin\": \"2026-10-31\", \"lieu\": \"Marseille\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Marseille\",\n    \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n    \"pays\": \"France\",\n    \"latitude\": 43.29695,\n    \"longitude\": 5.38107,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Marseille (Nord, Haïti) ; Marseille (Nord, Haïti). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-10-01 → 2026-10-31\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 31,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 27.6,\n    \"date_plus_chaude\": \"2026-10-04\",\n    \"temp_min_record_c\": 11.4,\n    \"date_plus_froide\": \"2026-10-24\",\n    \"moyenne_temp_max_c\": 22.28,\n    \"moyenne_temp_min_c\": 15.5,\n    \"cumul_precip_mm\": 150.5,\n    \"jours_de_pluie_sup_1mm\": 6\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-01 : pluie modérée ; 24.1/19.9 °C ; 13.7 mm ; vent 18.8 km/h\",\n    \"2026-10-02 : bruine légère ; 26.5/18.8 °C ; 0.2 mm ; vent 11.8 km/h\",\n    \"2026-10-03 : couvert ; 26.9/20.7 °C ; 0.0 mm ; vent 12.8 km/h\",\n    \"2026-10-04 : pluie faible ; 27.6/19.7 °C ; 0.1 mm ; vent 20.2 km/h\",\n    \"2026-10-05 : bruine légère ; 26.9/20.5 °C ; 0.1 mm ; vent 14.6 km/h\",\n    \"2026-10-06 : averses modérées ; 26.3/19.6 °C ; 1.0 mm ; vent 12.5 km/h\",\n    \"2026-10-07 : averses faibles ; 23.3/19.2 °C ; 13.0 mm ; vent 26.3 km/h\",\n    \"2026-10-08 : pluie faible ; 20.7/14.3 °C ; 0.0 mm ; vent 35.1 km/h\",\n    \"2026-10-09 : couvert ; 21.1/12.6 °C ; 0.0 mm ; vent 33.0 km/h\",\n    \"2026-10-10 : couvert ; 23.9/14.0 °C ; 0.0 mm ; vent 30.4 km/h\",\n    \"2026-10-11 : couvert ; 20.6/15.2 °C ; 0.0 mm ; vent 22.6 km/h\",\n    \"2026-10-12 : couvert ; 23.7/13.8 °C ; 0.0 mm ; vent 16.9 km/h\",\n    \"2026-10-13 : couvert ; 24.3/16.6 °C ; 0.0 mm ; vent 17.5 km/h\",\n    \"2026-10-14 : couvert ; 23.0/17.4 °C ; 0.0 mm ; vent 10.5 km/h\",\n    \"2026-10-15 : couvert ; 22.8/16.7 °C ; 0.0 mm ; vent 11.2 km/h\",\n    \"2026-10-16 : couvert ; 22.8/16.1 °C ; 0.0 mm ; vent 19.1 km/h\",\n    \"2026-10-17 : couvert ; 24.0/14.8 °C ; 0.0 mm ; vent 19.0 km/h\",\n    \"2026-10-18 : couvert ; 19.4/14.6 °C ; 0.3 mm ; vent 15.2 km/h\",\n    \"2026-10-19 : pluie forte ; 22.0/16.4 °C ; 29.2 mm ; vent 28.2 km/h\",\n    \"2026-10-20 : averses modérées ; 21.6/15.7 °C ; 91.2 mm ; vent 28.5 km/h\",\n    \"2026-10-21 : couvert ; 18.4/13.1 °C ; 0.2 mm ; vent 32.6 km/h\",\n    \"2026-10-22 : couvert ; 17.8/11.8 °C ; 0.0 mm ; vent 27.4 km/h\",\n    \"2026-10-23 : bruine modérée ; 20.1/13.9 °C ; 1.5 mm ; vent 25.6 km/h\",\n    \"2026-10-24 : couvert ; 16.7/11.4 °C ; 0.0 mm ; vent 28.1 km/h\",\n    \"2026-10-25 : couvert ; 19.2/13.1 °C ; 0.0 mm ; vent 18.0 km/h\",\n    \"2026-10-26 : couvert ; 20.5/11.8 °C ; 0.0 mm ; vent 19.9 km/h\",\n    \"2026-10-27 : couvert ; 22.4/13.8 °C ; 0.0 mm ; vent 11.5 km/h\",\n    \"2026-10-28 : couvert ; 20.6/14.9 °C ; 0.0 mm ; vent 17.4 km/h\",\n    \"2026-10-29 : couvert ; 21.0/13.8 °C ; 0.0 mm ; vent 12.6 km/h\",\n    \"2026-10-30 : couve\n[… sortie tronquée à 3000 caractères]",
+   "ok": true,
+   "latency_s": 0.508
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5596,
+ "completion_tokens": 72,
+ "latency_s": 62.932044246999794,
+ "stop_reason": "réponse",
+ "id": "a03",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.5074699219994727
+  }
+ ]
+}

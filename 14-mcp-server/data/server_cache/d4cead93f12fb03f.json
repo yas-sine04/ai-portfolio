@@ -1,0 +1,1 @@
+{"url": "https://geocoding-api.open-meteo.com/v1/search", "params": {"name": "Strasbourg", "count": 5, "language": "fr", "format": "json", "countryCode": "DE"}, "response": {"generationtime_ms": 1.3115406}}

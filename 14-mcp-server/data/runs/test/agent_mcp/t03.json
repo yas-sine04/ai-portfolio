@@ -1,0 +1,27 @@
+{
+ "question": "Combien de millimètres de pluie sont tombés à Toulon le 1er octobre 2026 ?",
+ "answer": "RÉPONSE : 25.4",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-01\", \"date_fin\": \"2026-10-01\", \"lieu\": \"Toulon\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Toulon\",\n    \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n    \"pays\": \"France\",\n    \"latitude\": 43.12442,\n    \"longitude\": 5.92836,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Toulon (Nouvelle-Aquitaine, France) ; Toulon (Nouvelle-Aquitaine, France). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-10-01 → 2026-10-01\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 23.8,\n    \"date_plus_chaude\": \"2026-10-01\",\n    \"temp_min_record_c\": 20.4,\n    \"date_plus_froide\": \"2026-10-01\",\n    \"moyenne_temp_max_c\": 23.8,\n    \"moyenne_temp_min_c\": 20.4,\n    \"cumul_precip_mm\": 25.4,\n    \"jours_de_pluie_sup_1mm\": 1\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-01 : pluie forte ; 23.8/20.4 °C ; 25.4 mm ; vent 14.8 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 15.981
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4899,
+ "completion_tokens": 74,
+ "latency_s": 42.668879462000405,
+ "stop_reason": "réponse",
+ "id": "t03",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 15.981175331999111
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "question": "Quel écart de température maximale y avait-il entre Nice et Paris le 15 octobre 2026 (Nice moins Paris) ?",
+ "answer": "L'écart de température maximale entre Nice et Paris le 15 octobre 2026 est de :\n\n24.3 °C (Paris) - 22.0 °C (Nice) = 2.3 °C.\n\nRÉPONSE : 2.3",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-15\", \"date_fin\": \"2026-10-15\", \"lieu\": \"Nice\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Nice\",\n    \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n    \"pays\": \"France\",\n    \"latitude\": 43.70313,\n    \"longitude\": 7.26608\n  },\n  \"periode\": \"2026-10-15 → 2026-10-15\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 22.0,\n    \"date_plus_chaude\": \"2026-10-15\",\n    \"temp_min_record_c\": 14.1,\n    \"date_plus_froide\": \"2026-10-15\",\n    \"moyenne_temp_max_c\": 22.0,\n    \"moyenne_temp_min_c\": 14.1,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-15 : partiellement nuageux ; 22.0/14.1 °C ; 0.0 mm ; vent 9.0 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.437
+  },
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-15\", \"date_fin\": \"2026-10-15\", \"lieu\": \"Paris\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Paris\",\n    \"region\": \"Île-de-France\",\n    \"pays\": \"France\",\n    \"latitude\": 48.85341,\n    \"longitude\": 2.3488\n  },\n  \"periode\": \"2026-10-15 → 2026-10-15\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 24.3,\n    \"date_plus_chaude\": \"2026-10-15\",\n    \"temp_min_record_c\": 11.2,\n    \"date_plus_froide\": \"2026-10-15\",\n    \"moyenne_temp_max_c\": 24.3,\n    \"moyenne_temp_min_c\": 11.2,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-15 : couvert ; 24.3/11.2 °C ; 0.0 mm ; vent 9.3 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.053
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5237,
+ "completion_tokens": 187,
+ "latency_s": 61.26125781600058,
+ "stop_reason": "réponse",
+ "id": "t18",
+ "correct": false,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.43655566300003557
+  },
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.053329057000155444
+  }
+ ]
+}

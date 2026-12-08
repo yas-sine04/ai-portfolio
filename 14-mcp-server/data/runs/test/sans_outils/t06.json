@@ -1,0 +1,12 @@
+{
+ "question": "Quelle a été la température minimale à Saint-Pierre, à La Réunion, le 20 octobre 2026 ?",
+ "answer": "Le 20 octobre 2026 est une date future par rapport à la date actuelle (8 décembre 2026). Ainsi, aucune donnée météorologique pour cette date n'est disponible ou n'a été enregistrée.\n\nRÉPONSE : données inaccessibles",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 176,
+ "completion_tokens": 67,
+ "latency_s": 9.111635736000608,
+ "stop_reason": "réponse",
+ "id": "t06",
+ "correct": false
+}

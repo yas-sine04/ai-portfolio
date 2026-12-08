@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la température minimale à Saint-Pierre, à La Réunion, le 20 octobre 2026 ?",
+ "answer": "RÉPONSE : 19.8 °C",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-20\", \"date_fin\": \"2026-10-20\", \"lieu\": \"Saint-Pierre\", \"pays\": \"RE\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Saint-Pierre\",\n    \"region\": \"Réunion\",\n    \"latitude\": -21.3393,\n    \"longitude\": 55.47811\n  },\n  \"periode\": \"2026-10-20 → 2026-10-20\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Indian/Reunion\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 26.5,\n    \"date_plus_chaude\": \"2026-10-20\",\n    \"temp_min_record_c\": 19.8,\n    \"date_plus_froide\": \"2026-10-20\",\n    \"moyenne_temp_max_c\": 26.5,\n    \"moyenne_temp_min_c\": 19.8,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-20 : brouillard ; 26.5/19.8 °C ; 0.0 mm ; vent 15.3 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.653
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4809,
+ "completion_tokens": 76,
+ "latency_s": 28.270958553001037,
+ "stop_reason": "réponse",
+ "id": "t06",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.6532448830002977
+  }
+ ]
+}

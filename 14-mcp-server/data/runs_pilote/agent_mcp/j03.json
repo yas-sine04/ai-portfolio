@@ -1,0 +1,27 @@
+{
+ "question": "Combien de millimètres de pluie sont tombés à Rennes le 22 octobre 2026 ?",
+ "answer": "RÉPONSE : 9.1",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-22\", \"date_fin\": \"2026-10-22\", \"lieu\": \"Rennes\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Rennes\",\n    \"region\": \"Bretagne\",\n    \"pays\": \"France\",\n    \"latitude\": 48.11109,\n    \"longitude\": -1.67431\n  },\n  \"periode\": \"2026-10-22 → 2026-10-22\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"jours\": [\n    {\n      \"date\": \"2026-10-22\",\n      \"temps\": \"bruine dense\",\n      \"temp_max_c\": 16.7,\n      \"temp_min_c\": 10.5,\n      \"temp_moy_c\": 13.3,\n      \"precip_mm\": 9.1,\n      \"vent_max_kmh\": 37.8\n    }\n  ],\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 16.7,\n    \"date_plus_chaude\": \"2026-10-22\",\n    \"temp_min_record_c\": 10.5,\n    \"date_plus_froide\": \"2026-10-22\",\n    \"moyenne_temp_max_c\": 16.7,\n    \"moyenne_temp_min_c\": 10.5,\n    \"cumul_precip_mm\": 9.1,\n    \"jours_de_pluie_sup_1mm\": 1\n  }\n}",
+   "ok": true,
+   "latency_s": 1.626
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4182,
+ "completion_tokens": 65,
+ "latency_s": 26.827613322000616,
+ "stop_reason": "réponse",
+ "id": "j03",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 1.626352850999865
+  }
+ ]
+}

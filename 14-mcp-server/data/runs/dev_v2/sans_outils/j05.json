@@ -1,0 +1,12 @@
+{
+ "question": "Quelle température maximale a-t-il fait à Brest, en France, le 1er octobre 2026 ?",
+ "answer": "Le 1er octobre 2026 est une date future par rapport à la date actuelle (8 décembre 2026). Ainsi, aucune donnée météorologique officielle n'a été enregistrée pour cette date, car elle n'est pas encore arrivée.\n\nRÉPONSE : données inaccessibles",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 174,
+ "completion_tokens": 75,
+ "latency_s": 12.566638693000641,
+ "stop_reason": "réponse",
+ "id": "j05",
+ "correct": false
+}

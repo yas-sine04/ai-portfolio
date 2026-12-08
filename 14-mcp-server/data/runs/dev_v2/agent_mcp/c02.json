@@ -1,0 +1,39 @@
+{
+ "question": "De combien de degrés la température maximale à Marseille dépassait-elle celle de Lille le 20 septembre 2026 ?",
+ "answer": "La température maximale à Marseille le 20 septembre 2026 était de 28,1 °C, tandis que celle à Lille était de 19,4 °C. La différence est de :\n\n28,1 - 19,4 = 8,7 °C.\n\nRÉPONSE : 8.7",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-09-20\", \"date_fin\": \"2026-09-20\", \"lieu\": \"Marseille\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Marseille\",\n    \"region\": \"Région Provence-Alpes-Côte d'Azur\",\n    \"pays\": \"France\",\n    \"latitude\": 43.29695,\n    \"longitude\": 5.38107,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Marseille (Nord, Haïti) ; Marseille (Nord, Haïti). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-09-20 → 2026-09-20\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 28.1,\n    \"date_plus_chaude\": \"2026-09-20\",\n    \"temp_min_record_c\": 19.2,\n    \"date_plus_froide\": \"2026-09-20\",\n    \"moyenne_temp_max_c\": 28.1,\n    \"moyenne_temp_min_c\": 19.2,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-09-20 : couvert ; 28.1/19.2 °C ; 0.0 mm ; vent 15.2 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.008
+  },
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-09-20\", \"date_fin\": \"2026-09-20\", \"lieu\": \"Lille\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Lille\",\n    \"region\": \"Hauts-de-France\",\n    \"pays\": \"France\",\n    \"latitude\": 50.63391,\n    \"longitude\": 3.05512,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Lille (Flandre, Belgique) ; Lille (Comté de Rapla, Estonie) ; Lille (Maine, États-Unis) ; Lille (Harju, Estonie). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-09-20 → 2026-09-20\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 19.4,\n    \"date_plus_chaude\": \"2026-09-20\",\n    \"temp_min_record_c\": 12.2,\n    \"date_plus_froide\": \"2026-09-20\",\n    \"moyenne_temp_max_c\": 19.4,\n    \"moyenne_temp_min_c\": 12.2,\n    \"cumul_precip_mm\": 5.3,\n    \"jours_de_pluie_sup_1mm\": 1\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-09-20 : pluie faible ; 19.4/12.2 °C ; 5.3 mm ; vent 19.4 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.004
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5017,
+ "completion_tokens": 188,
+ "latency_s": 65.76604722299999,
+ "stop_reason": "réponse",
+ "id": "c02",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.00819845499972871
+  },
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.004213814001559513
+  }
+ ]
+}

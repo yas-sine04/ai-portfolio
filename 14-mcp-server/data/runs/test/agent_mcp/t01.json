@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la température maximale à Nantes le 25 septembre 2026, en °C ?",
+ "answer": "RÉPONSE : 30.7",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-09-25\", \"date_fin\": \"2026-09-25\", \"lieu\": \"Nantes\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Nantes\",\n    \"region\": \"Pays de la Loire\",\n    \"pays\": \"France\",\n    \"latitude\": 47.21725,\n    \"longitude\": -1.55336\n  },\n  \"periode\": \"2026-09-25 → 2026-09-25\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 30.7,\n    \"date_plus_chaude\": \"2026-09-25\",\n    \"temp_min_record_c\": 15.2,\n    \"date_plus_froide\": \"2026-09-25\",\n    \"moyenne_temp_max_c\": 30.7,\n    \"moyenne_temp_min_c\": 15.2,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-09-25 : couvert ; 30.7/15.2 °C ; 0.0 mm ; vent 19.9 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 1.762
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4809,
+ "completion_tokens": 73,
+ "latency_s": 25.90422363900143,
+ "stop_reason": "réponse",
+ "id": "t01",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 1.7622105490008835
+  }
+ ]
+}

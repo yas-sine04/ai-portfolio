@@ -1,0 +1,12 @@
+{
+ "question": "Quelle a été la température maximale à Saint-Denis, à La Réunion, le 15 novembre 2026 ?",
+ "answer": "Le 15 novembre 2026 est une date future par rapport à la date actuelle (8 décembre 2026). Ainsi, aucune donnée météorologique n'a été enregistrée pour cette date.\n\nRÉPONSE : Données inexistantes",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 175,
+ "completion_tokens": 64,
+ "latency_s": 10.453872790000787,
+ "stop_reason": "réponse",
+ "id": "j06",
+ "correct": false
+}

@@ -1,0 +1,27 @@
+{
+ "question": "Quelle température maximale a-t-il fait à Brest, en France, le 1er octobre 2026 ?",
+ "answer": "RÉPONSE : 19.1°C",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-01\", \"date_fin\": \"2026-10-01\", \"lieu\": \"Brest\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Brest\",\n    \"region\": \"Bretagne\",\n    \"pays\": \"France\",\n    \"latitude\": 48.39029,\n    \"longitude\": -4.48628\n  },\n  \"periode\": \"2026-10-01 → 2026-10-01\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 19.1,\n    \"date_plus_chaude\": \"2026-10-01\",\n    \"temp_min_record_c\": 12.9,\n    \"date_plus_froide\": \"2026-10-01\",\n    \"moyenne_temp_max_c\": 19.1,\n    \"moyenne_temp_min_c\": 12.9,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-01 : couvert ; 19.1/12.9 °C ; 0.0 mm ; vent 17.0 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 16.766
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4250,
+ "completion_tokens": 74,
+ "latency_s": 41.27787923800042,
+ "stop_reason": "réponse",
+ "id": "j05",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 16.76620796700081
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "question": "Dans quelle région administrative se trouve la commune de Mende ?",
+ "answer": "La commune de Mende se trouve dans la région administrative de **Languedoc-Roussillon** en France.\n\nRÉPONSE : Languedoc-Roussillon",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 1898,
+ "completion_tokens": 39,
+ "latency_s": 8.807770069999606,
+ "stop_reason": "réponse",
+ "id": "g02",
+ "correct": false,
+ "mcp_calls": []
+}

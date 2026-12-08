@@ -1,0 +1,39 @@
+{
+ "question": "Quel écart de température minimale y avait-il entre Perpignan et Reims le 10 novembre 2026 (Perpignan moins Reims) ?",
+ "answer": "Pour déterminer l'écart de température minimale entre Perpignan et Reims le 10 novembre 2026, on extrait la température minimale de chaque lieu :\n\n- Température minimale à Perpignan : 14.9 °C  \n- Température minimale à Reims : 7.2 °C  \n\nL'écart est calculé comme suit :  \n14.9 - 7.2 = 7.7 °C\n\nRÉPONSE : 7.7",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-10\", \"date_fin\": \"2026-11-10\", \"lieu\": \"Perpignan\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Perpignan\",\n    \"region\": \"Occitanie\",\n    \"pays\": \"France\",\n    \"latitude\": 42.69764,\n    \"longitude\": 2.89541\n  },\n  \"periode\": \"2026-11-10 → 2026-11-10\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 18.6,\n    \"date_plus_chaude\": \"2026-11-10\",\n    \"temp_min_record_c\": 14.9,\n    \"date_plus_froide\": \"2026-11-10\",\n    \"moyenne_temp_max_c\": 18.6,\n    \"moyenne_temp_min_c\": 14.9,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-10 : couvert ; 18.6/14.9 °C ; 0.0 mm ; vent 12.0 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.377
+  },
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-10\", \"date_fin\": \"2026-11-10\", \"lieu\": \"Reims\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Reims\",\n    \"region\": \"Grand Est\",\n    \"pays\": \"France\",\n    \"latitude\": 49.26526,\n    \"longitude\": 4.02853\n  },\n  \"periode\": \"2026-11-10 → 2026-11-10\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 10.8,\n    \"date_plus_chaude\": \"2026-11-10\",\n    \"temp_min_record_c\": 7.2,\n    \"date_plus_froide\": \"2026-11-10\",\n    \"moyenne_temp_max_c\": 10.8,\n    \"moyenne_temp_min_c\": 7.2,\n    \"cumul_precip_mm\": 3.9,\n    \"jours_de_pluie_sup_1mm\": 1\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-10 : averses faibles ; 10.8/7.2 °C ; 3.9 mm ; vent 10.8 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.779
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5231,
+ "completion_tokens": 234,
+ "latency_s": 70.85999055899993,
+ "stop_reason": "réponse",
+ "id": "t20",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.3765714949986432
+  },
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.7786780010010261
+  }
+ ]
+}

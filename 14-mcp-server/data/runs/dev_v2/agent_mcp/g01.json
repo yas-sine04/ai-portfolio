@@ -1,0 +1,27 @@
+{
+ "question": "Quelle est l'altitude de Chamonix-Mont-Blanc, en mètres, selon le service de géocodage ?",
+ "answer": "RÉPONSE : 1060",
+ "steps": [
+  {
+   "tool": "chercher_lieu",
+   "arguments": "{\"nom\": \"Chamonix-Mont-Blanc\"}",
+   "output": "{\n  \"requete\": \"Chamonix-Mont-Blanc\",\n  \"resultats\": [\n    {\n      \"nom\": \"Chamonix-Mont-Blanc\",\n      \"region\": \"Auvergne-Rhône-Alpes\",\n      \"departement\": \"Haute-Savoie\",\n      \"pays\": \"France\",\n      \"code_pays\": \"FR\",\n      \"latitude\": 45.92375,\n      \"longitude\": 6.86933,\n      \"altitude_m\": 1060.0,\n      \"population\": 10614,\n      \"fuseau\": \"Europe/Paris\"\n    }\n  ],\n  \"nombre\": 1\n}",
+   "ok": true,
+   "latency_s": 0.007
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4209,
+ "completion_tokens": 40,
+ "latency_s": 16.036823935999564,
+ "stop_reason": "réponse",
+ "id": "g01",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "chercher_lieu",
+   "ok": true,
+   "s": 0.007359236000411329
+  }
+ ]
+}

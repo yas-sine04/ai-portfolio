@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la température maximale à Saint-Denis, à La Réunion, le 15 novembre 2026 ?",
+ "answer": "RÉPONSE : 29.7°C",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-15\", \"date_fin\": \"2026-11-15\", \"lieu\": \"Saint-Denis\", \"pays\": \"RE\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Saint-Denis\",\n    \"region\": \"Réunion\",\n    \"latitude\": -20.88231,\n    \"longitude\": 55.4504\n  },\n  \"periode\": \"2026-11-15 → 2026-11-15\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Indian/Reunion\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 29.7,\n    \"date_plus_chaude\": \"2026-11-15\",\n    \"temp_min_record_c\": 21.2,\n    \"date_plus_froide\": \"2026-11-15\",\n    \"moyenne_temp_max_c\": 29.7,\n    \"moyenne_temp_min_c\": 21.2,\n    \"cumul_precip_mm\": 7.9,\n    \"jours_de_pluie_sup_1mm\": 1\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-15 : averses faibles ; 29.7/21.2 °C ; 7.9 mm ; vent 12.0 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.006
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4249,
+ "completion_tokens": 75,
+ "latency_s": 27.349108919999708,
+ "stop_reason": "réponse",
+ "id": "j06",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.0055863449997559655
+  }
+ ]
+}

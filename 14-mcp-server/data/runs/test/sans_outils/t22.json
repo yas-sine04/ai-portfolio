@@ -1,0 +1,12 @@
+{
+ "question": "Dans quelle région administrative se trouve la commune de Quimper ?",
+ "answer": "La commune de Quimper se trouve dans la région administrative de Brittany (en breton : *Bretagne*), en France.\n\nRÉPONSE : Bretagne",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 157,
+ "completion_tokens": 36,
+ "latency_s": 4.9455464120001125,
+ "stop_reason": "réponse",
+ "id": "t22",
+ "correct": true
+}

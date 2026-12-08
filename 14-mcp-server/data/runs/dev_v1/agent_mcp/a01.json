@@ -1,0 +1,27 @@
+{
+ "question": "Quel a été le cumul de pluie à Brest (France) en novembre 2026, en mm ?",
+ "answer": "RÉPONSE : 101.3",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-01\", \"date_fin\": \"2026-11-30\", \"lieu\": \"Brest\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Brest\",\n    \"region\": \"Bretagne\",\n    \"pays\": \"France\",\n    \"latitude\": 48.39029,\n    \"longitude\": -4.48628\n  },\n  \"periode\": \"2026-11-01 → 2026-11-30\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 30,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 16.8,\n    \"date_plus_chaude\": \"2026-11-01\",\n    \"temp_min_record_c\": 4.7,\n    \"date_plus_froide\": \"2026-11-14\",\n    \"moyenne_temp_max_c\": 13.54,\n    \"moyenne_temp_min_c\": 8.75,\n    \"cumul_precip_mm\": 101.3,\n    \"jours_de_pluie_sup_1mm\": 16\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-01 : couvert ; 16.8/8.5 °C ; 0.0 mm ; vent 20.0 km/h\",\n    \"2026-11-02 : bruine légère ; 14.1/10.4 °C ; 0.0 mm ; vent 24.0 km/h\",\n    \"2026-11-03 : bruine modérée ; 13.0/9.3 °C ; 2.1 mm ; vent 23.6 km/h\",\n    \"2026-11-04 : couvert ; 9.9/6.8 °C ; 0.0 mm ; vent 19.5 km/h\",\n    \"2026-11-05 : couvert ; 12.5/6.2 °C ; 0.0 mm ; vent 12.2 km/h\",\n    \"2026-11-06 : couvert ; 13.6/6.2 °C ; 0.0 mm ; vent 7.7 km/h\",\n    \"2026-11-07 : couvert ; 13.8/6.5 °C ; 0.0 mm ; vent 10.0 km/h\",\n    \"2026-11-08 : couvert ; 13.8/6.5 °C ; 0.0 mm ; vent 14.2 km/h\",\n    \"2026-11-09 : bruine légère ; 15.2/8.9 °C ; 0.2 mm ; vent 17.4 km/h\",\n    \"2026-11-10 : pluie modérée ; 15.4/12.3 °C ; 6.6 mm ; vent 11.5 km/h\",\n    \"2026-11-11 : pluie forte ; 14.7/12.4 °C ; 9.0 mm ; vent 15.6 km/h\",\n    \"2026-11-12 : bruine légère ; 13.5/8.5 °C ; 3.2 mm ; vent 22.4 km/h\",\n    \"2026-11-13 : couvert ; 11.5/6.0 °C ; 0.0 mm ; vent 11.9 km/h\",\n    \"2026-11-14 : couvert ; 10.6/4.7 °C ; 0.0 mm ; vent 13.1 km/h\",\n    \"2026-11-15 : pluie modérée ; 13.9/7.9 °C ; 12.1 mm ; vent 29.7 km/h\",\n    \"2026-11-16 : pluie modérée ; 15.3/11.7 °C ; 14.8 mm ; vent 27.5 km/h\",\n    \"2026-11-17 : pluie forte ; 15.3/13.2 °C ; 16.8 mm ; vent 47.4 km/h\",\n    \"2026-11-18 : pluie modérée ; 15.0/10.5 °C ; 8.8 mm ; vent 31.2 km/h\",\n    \"2026-11-19 : pluie faible ; 13.7/12.0 °C ; 5.1 mm ; vent 31.8 km/h\",\n    \"2026-11-20 : pluie modérée ; 14.5/10.1 °C ; 0.9 mm ; vent 32.8 km/h\",\n    \"2026-11-21 : pluie modérée ; 13.7/8.6 °C ; 3.7 mm ; vent 26.8 km/h\",\n    \"2026-11-22 : pluie modérée ; 13.7/10.0 °C ; 4.0 mm ; vent 36.1 km/h\",\n    \"2026-11-23 : couvert ; 13.9/7.1 °C ; 0.0 mm ; vent 20.9 km/h\",\n    \"2026-11-24 : pluie modérée ; 12.7/8.4 °C ; 4.2 mm ; vent 29.8 km/h\",\n    \"2026-11-25 : bruine dense ; 11.4/7.6 °C ; 1.9 mm ; vent 18.8 km/h\",\n    \"2026-11-26 : couvert ; 10.2/4.9 °C ; 0.0 mm ; vent 11.5 km/h\",\n    \"2026-11-27 : bruine modérée ; 12.8/8.3 °C ; 2.2 mm ; vent 19.0 km/h\",\n    \"2026-11-28 : pluie modérée ; 14.2/10.1 °C ; 3.3 mm ; vent 30.8 km/h\",\n    \"2026-11-29 : couvert ; 14.0/7.2 °C ; 0.0 mm ; vent 21.1 km/h\",\n    \"2026-11-30 : bruine légère ; 13.4/11.8 °C ; 2.4 mm ; vent 30.8 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.009
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5562,
+ "completion_tokens": 74,
+ "latency_s": 59.15569503899951,
+ "stop_reason": "réponse",
+ "id": "a01",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.009207252000123844
+  }
+ ]
+}

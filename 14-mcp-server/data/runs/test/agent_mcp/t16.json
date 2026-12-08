@@ -1,0 +1,39 @@
+{
+ "question": "Quel a été le cumul de pluie à Ajaccio du 7 septembre au 30 novembre 2026, en mm ?",
+ "answer": "Ajaccio n'est pas trouvé dans les données. Veuillez vérifier le nom du lieu ou le pays.",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-09-07\", \"date_fin\": \"2026-11-30\", \"lieu\": \"Ajaccio\", \"pays\": \"MT\"}",
+   "output": "ERREUR : lieu introuvable : « Ajaccio ». Essayez chercher_lieu avec un autre nom.",
+   "ok": false,
+   "latency_s": 0.733
+  },
+  {
+   "tool": "chercher_lieu",
+   "arguments": "{\"nom\": \"Ajaccio\", \"pays\": \"MT\"}",
+   "output": "{\n  \"requete\": \"Ajaccio\",\n  \"resultats\": [],\n  \"nombre\": 0\n}",
+   "ok": true,
+   "latency_s": 0.008
+  }
+ ],
+ "llm_calls": 3,
+ "prompt_tokens": 6864,
+ "completion_tokens": 118,
+ "latency_s": 32.022136740999485,
+ "stop_reason": "réponse",
+ "id": "t16",
+ "correct": false,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": false,
+   "s": 0.7326268249998975
+  },
+  {
+   "tool": "chercher_lieu",
+   "ok": true,
+   "s": 0.007652788999621407
+  }
+ ]
+}

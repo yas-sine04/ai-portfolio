@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la température maximale à Saint-Denis, à La Réunion, le 15 novembre 2026 ?",
+ "answer": "RÉPONSE : 13.1",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-15\", \"date_fin\": \"2026-11-15\", \"lieu\": \"Saint-Denis\", \"pays\": \"FR\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Saint-Denis\",\n    \"region\": \"Île-de-France\",\n    \"pays\": \"France\",\n    \"latitude\": 48.93564,\n    \"longitude\": 2.35387,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Saint-Denis (Occitanie, France) ; Saint-Denis (Auvergne-Rhône-Alpes, France) ; Saint-Denis (Occitanie, France). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-11-15 → 2026-11-15\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 13.1,\n    \"date_plus_chaude\": \"2026-11-15\",\n    \"temp_min_record_c\": 5.6,\n    \"date_plus_froide\": \"2026-11-15\",\n    \"moyenne_temp_max_c\": 13.1,\n    \"moyenne_temp_min_c\": 5.6,\n    \"cumul_precip_mm\": 12.4,\n    \"jours_de_pluie_sup_1mm\": 1\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-15 : averses faibles ; 13.1/5.6 °C ; 12.4 mm ; vent 22.6 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 1.191
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4528,
+ "completion_tokens": 74,
+ "latency_s": 34.1097774459995,
+ "stop_reason": "réponse",
+ "id": "j06",
+ "correct": false,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 1.190655582000545
+  }
+ ]
+}

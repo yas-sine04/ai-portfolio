@@ -1,0 +1,12 @@
+{
+ "question": "De combien de degrés la température maximale à Marseille dépassait-elle celle de Lille le 20 septembre 2026 ?",
+ "answer": "Le 20 septembre 2026 est une date dans le futur par rapport à la date actuelle (8 décembre 2026). Comme nous ne disposons pas de données météorologiques futures, il est impossible de déterminer avec certitude la température maximale à Marseille ou à Lille le 20 septembre 2026.\n\nCela signifie que la question ne peut être résolue avec les informations disponibles.\n\nRÉPONSE : données insuffisantes",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 179,
+ "completion_tokens": 111,
+ "latency_s": 17.674911957000404,
+ "stop_reason": "réponse",
+ "id": "c02",
+ "correct": false
+}

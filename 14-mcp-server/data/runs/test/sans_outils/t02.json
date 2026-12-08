@@ -1,0 +1,12 @@
+{
+ "question": "Quelle a été la température minimale à Dijon le 28 novembre 2026, en °C ?",
+ "answer": "Le 28 novembre 2026 est une date future par rapport à la date actuelle (8 décembre 2026). Ainsi, aucune donnée météorologique officielle ne peut être consultée pour cette date.\n\nDe plus, comme je ne peux pas accéder à des données futures ou à des prévisions météorologiques précises, je ne peux pas fournir une température minimale réelle pour Dijon le 28 novembre 2026.\n\nRÉPONSE : données inaccessibles",
+ "steps": [],
+ "llm_calls": 1,
+ "prompt_tokens": 173,
+ "completion_tokens": 121,
+ "latency_s": 15.455169038999884,
+ "stop_reason": "réponse",
+ "id": "t02",
+ "correct": false
+}

@@ -1,0 +1,27 @@
+{
+ "question": "Quel a été le jour le plus chaud à Lyon entre le 7 et le 30 septembre 2026 ?",
+ "answer": "RÉPONSE : 2026-09-08",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-09-07\", \"date_fin\": \"2026-09-30\", \"lieu\": \"Lyon\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Lyon\",\n    \"region\": \"Auvergne-Rhône-Alpes\",\n    \"pays\": \"France\",\n    \"latitude\": 45.74906,\n    \"longitude\": 4.84789,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Lyon (Mississippi, États-Unis). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-09-07 → 2026-09-30\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 24,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 36.7,\n    \"date_plus_chaude\": \"2026-09-08\",\n    \"temp_min_record_c\": 12.9,\n    \"date_plus_froide\": \"2026-09-26\",\n    \"moyenne_temp_max_c\": 27.33,\n    \"moyenne_temp_min_c\": 15.71,\n    \"cumul_precip_mm\": 10.0,\n    \"jours_de_pluie_sup_1mm\": 2\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-09-07 : averses faibles ; 35.2/22.6 °C ; 0.8 mm ; vent 10.6 km/h\",\n    \"2026-09-08 : averses faibles ; 36.7/20.5 °C ; 0.1 mm ; vent 22.0 km/h\",\n    \"2026-09-09 : pluie faible ; 24.7/15.5 °C ; 6.6 mm ; vent 15.3 km/h\",\n    \"2026-09-10 : partiellement nuageux ; 22.7/14.0 °C ; 0.0 mm ; vent 19.1 km/h\",\n    \"2026-09-11 : couvert ; 24.2/13.7 °C ; 0.0 mm ; vent 12.3 km/h\",\n    \"2026-09-12 : couvert ; 26.2/15.0 °C ; 0.0 mm ; vent 11.6 km/h\",\n    \"2026-09-13 : couvert ; 28.1/14.6 °C ; 0.0 mm ; vent 10.1 km/h\",\n    \"2026-09-14 : partiellement nuageux ; 29.9/17.3 °C ; 0.0 mm ; vent 14.8 km/h\",\n    \"2026-09-15 : partiellement nuageux ; 32.2/17.3 °C ; 0.0 mm ; vent 10.1 km/h\",\n    \"2026-09-16 : couvert ; 23.7/16.4 °C ; 0.0 mm ; vent 19.5 km/h\",\n    \"2026-09-17 : couvert ; 23.1/13.0 °C ; 0.0 mm ; vent 14.1 km/h\",\n    \"2026-09-18 : couvert ; 24.3/15.0 °C ; 0.0 mm ; vent 13.5 km/h\",\n    \"2026-09-19 : couvert ; 26.6/13.6 °C ; 0.0 mm ; vent 8.6 km/h\",\n    \"2026-09-20 : couvert ; 28.3/13.5 °C ; 0.0 mm ; vent 14.3 km/h\",\n    \"2026-09-21 : couvert ; 25.2/17.3 °C ; 0.0 mm ; vent 19.4 km/h\",\n    \"2026-09-22 : plutôt dégagé ; 25.9/13.6 °C ; 0.0 mm ; vent 14.2 km/h\",\n    \"2026-09-23 : couvert ; 27.0/13.2 °C ; 0.0 mm ; vent 8.5 km/h\",\n    \"2026-09-24 : couvert ; 27.0/13.6 °C ; 0.0 mm ; vent 9.5 km/h\",\n    \"2026-09-25 : couvert ; 28.2/13.3 °C ; 0.0 mm ; vent 7.6 km/h\",\n    \"2026-09-26 : couvert ; 28.5/12.9 °C ; 0.0 mm ; vent 5.0 km/h\",\n    \"2026-09-27 : couvert ; 28.7/15.4 °C ; 0.0 mm ; vent 19.8 km/h\",\n    \"2026-09-28 : couvert ; 27.9/18.1 °C ; 0.0 mm ; vent 18.0 km/h\",\n    \"2026-09-29 : couvert ; 28.1/17.0 °C ; 0.0 mm ; vent 20.4 km/h\",\n    \"2026-09-30 : averses faibles ; 23.6/20.6 °C ; 2.5 mm ; vent 21.3 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 6.012
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5900,
+ "completion_tokens": 72,
+ "latency_s": 60.48702274199968,
+ "stop_reason": "réponse",
+ "id": "t09",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 6.012122410000302
+  }
+ ]
+}

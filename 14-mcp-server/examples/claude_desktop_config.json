@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meteo": {
+      "command": "meteo-mcp",
+      "env": {"METEO_CACHE_DIR": "/tmp/meteo-mcp-cache"}
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"url": "https://geocoding-api.open-meteo.com/v1/search", "params": {"name": "Ajaccio", "count": 5, "language": "fr", "format": "json", "countryCode": "MT"}, "response": {"generationtime_ms": 0.101447105}}

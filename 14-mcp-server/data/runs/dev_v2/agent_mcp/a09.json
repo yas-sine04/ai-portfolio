@@ -1,0 +1,27 @@
+{
+ "question": "Combien de jours de pluie (au moins 1 mm) à Bordeaux en novembre 2026 ?",
+ "answer": "RÉPONSE : 11",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-11-01\", \"date_fin\": \"2026-11-30\", \"lieu\": \"Bordeaux\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Bordeaux\",\n    \"region\": \"Nouvelle-Aquitaine\",\n    \"pays\": \"France\",\n    \"latitude\": 44.84124,\n    \"longitude\": -0.58046,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Bordeaux (Haut-Ogooué, Gabon) ; Bordeaux (Moyen-Ogooué, Gabon) ; Bordeaux (Oklahoma, États-Unis). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-11-01 → 2026-11-30\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 30,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 22.5,\n    \"date_plus_chaude\": \"2026-11-10\",\n    \"temp_min_record_c\": 2.8,\n    \"date_plus_froide\": \"2026-11-02\",\n    \"moyenne_temp_max_c\": 14.61,\n    \"moyenne_temp_min_c\": 7.96,\n    \"cumul_precip_mm\": 75.3,\n    \"jours_de_pluie_sup_1mm\": 11\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-11-01 : brouillard ; 16.0/4.6 °C ; 0.0 mm ; vent 11.5 km/h\",\n    \"2026-11-02 : ciel clair ; 14.1/2.8 °C ; 0.0 mm ; vent 15.6 km/h\",\n    \"2026-11-03 : couvert ; 11.4/4.7 °C ; 0.0 mm ; vent 14.2 km/h\",\n    \"2026-11-04 : couvert ; 11.8/4.1 °C ; 0.0 mm ; vent 11.7 km/h\",\n    \"2026-11-05 : brouillard ; 14.1/3.6 °C ; 0.0 mm ; vent 8.4 km/h\",\n    \"2026-11-06 : brouillard ; 15.6/3.3 °C ; 0.0 mm ; vent 8.0 km/h\",\n    \"2026-11-07 : brouillard ; 16.0/3.4 °C ; 0.0 mm ; vent 11.6 km/h\",\n    \"2026-11-08 : couvert ; 18.2/7.8 °C ; 0.0 mm ; vent 12.8 km/h\",\n    \"2026-11-09 : averses modérées ; 19.1/12.7 °C ; 4.0 mm ; vent 17.3 km/h\",\n    \"2026-11-10 : averses faibles ; 22.5/14.0 °C ; 1.6 mm ; vent 16.6 km/h\",\n    \"2026-11-11 : pluie faible ; 19.9/14.4 °C ; 0.6 mm ; vent 7.4 km/h\",\n    \"2026-11-12 : pluie modérée ; 15.4/10.0 °C ; 29.7 mm ; vent 15.1 km/h\",\n    \"2026-11-13 : pluie faible ; 11.6/4.5 °C ; 0.5 mm ; vent 14.0 km/h\",\n    \"2026-11-14 : averses faibles ; 12.5/3.4 °C ; 1.6 mm ; vent 9.4 km/h\",\n    \"2026-11-15 : pluie faible ; 15.8/10.7 °C ; 0.9 mm ; vent 17.2 km/h\",\n    \"2026-11-16 : pluie faible ; 15.9/11.5 °C ; 0.4 mm ; vent 12.6 km/h\",\n    \"2026-11-17 : averses faibles ; 17.7/15.2 °C ; 3.8 mm ; vent 21.4 km/h\",\n    \"2026-11-18 : averses faibles ; 17.5/12.9 °C ; 3.0 mm ; vent 21.1 km/h\",\n    \"2026-11-19 : pluie faible ; 14.2/11.8 °C ; 2.4 mm ; vent 22.5 km/h\",\n    \"2026-11-20 : couvert ; 14.8/12.0 °C ; 0.0 mm ; vent 18.0 km/h\",\n    \"2026-11-21 : pluie faible ; 14.3/10.3 °C ; 3.2 mm ; vent 14.8 km/h\",\n    \"2026-11-22 : averses faibles ; 14.6/10.9 °C ; 8.7 mm ; vent 25.9 km/h\",\n    \"2026-11-23 : couvert ; 14.9/9.1 °C ; 0.0 mm ; vent 10.3 km/h\",\n    \"2026-11-24 : pluie faible ; 11.7/8.0 °C ; 5.4 mm ; vent 14.3 km/h\",\n    \"2026-11-25 : averses faibles ; 12.7/7.7 °C ; 0.0 mm ; vent 15.8 km/h\",\n    \"2026-11-26 : couvert ; 11.7/6.3 °C ; 0.0 mm ; vent 12.3 km/h\",\n    \"2026-11-27 : brouillard ; 12.5/3.9 °C ; 0.0 mm ; vent 7.3 km/h\",\n    \"2026-11-28 : couvert ; 12.7/4.9 °C ; 0.0 mm ; vent 9.2 km/h\",\n    \"2026-11-29 : averses faibles ;\n[… sortie tronquée à 3000 caractères]",
+   "ok": true,
+   "latency_s": 0.009
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5764,
+ "completion_tokens": 65,
+ "latency_s": 57.261301967999316,
+ "stop_reason": "réponse",
+ "id": "a09",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.008518512000591727
+  }
+ ]
+}

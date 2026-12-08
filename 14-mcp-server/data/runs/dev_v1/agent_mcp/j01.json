@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la température maximale à Lyon le 15 septembre 2026, en °C ?",
+ "answer": "RÉPONSE : 32.2",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-09-15\", \"date_fin\": \"2026-09-15\", \"lieu\": \"Lyon\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Lyon\",\n    \"region\": \"Auvergne-Rhône-Alpes\",\n    \"pays\": \"France\",\n    \"latitude\": 45.74906,\n    \"longitude\": 4.84789,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Lyon (Mississippi, États-Unis). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-09-15 → 2026-09-15\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 1,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 32.2,\n    \"date_plus_chaude\": \"2026-09-15\",\n    \"temp_min_record_c\": 17.3,\n    \"date_plus_froide\": \"2026-09-15\",\n    \"moyenne_temp_max_c\": 32.2,\n    \"moyenne_temp_min_c\": 17.3,\n    \"cumul_precip_mm\": 0.0,\n    \"jours_de_pluie_sup_1mm\": 0\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-09-15 : partiellement nuageux ; 32.2/17.3 °C ; 0.0 mm ; vent 10.1 km/h\"\n  ]\n}",
+   "ok": true,
+   "latency_s": 0.013
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 4306,
+ "completion_tokens": 66,
+ "latency_s": 53.74193175699929,
+ "stop_reason": "réponse",
+ "id": "j01",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 0.012537659000372514
+  }
+ ]
+}

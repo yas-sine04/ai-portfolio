@@ -1,0 +1,27 @@
+{
+ "question": "Quelle a été la moyenne des températures maximales à Toulouse en octobre 2026 ?",
+ "answer": "RÉPONSE : 20.03",
+ "steps": [
+  {
+   "tool": "historique",
+   "arguments": "{\"date_debut\": \"2026-10-01\", \"date_fin\": \"2026-10-31\", \"lieu\": \"Toulouse\"}",
+   "output": "{\n  \"lieu\": {\n    \"nom\": \"Toulouse\",\n    \"region\": \"Occitanie\",\n    \"pays\": \"France\",\n    \"latitude\": 43.60426,\n    \"longitude\": 1.44367,\n    \"attention\": \"lieu choisi = premier résultat du géocodage ; homonymes : Toulouse (Kentucky, États-Unis). Précisez le paramètre pays (ex. FR) ou les coordonnées si ce n'est pas le bon.\"\n  },\n  \"periode\": \"2026-10-01 → 2026-10-31\",\n  \"source\": \"recent\",\n  \"fuseau\": \"Europe/Paris\",\n  \"resume\": {\n    \"jours\": 31,\n    \"jours_sans_donnees\": 0,\n    \"temp_max_record_c\": 26.6,\n    \"date_plus_chaude\": \"2026-10-02\",\n    \"temp_min_record_c\": 6.7,\n    \"date_plus_froide\": \"2026-10-22\",\n    \"moyenne_temp_max_c\": 20.03,\n    \"moyenne_temp_min_c\": 12.77,\n    \"cumul_precip_mm\": 37.8,\n    \"jours_de_pluie_sup_1mm\": 7\n  },\n  \"format_jours\": \"date : temps ; max/min °C ; pluie mm (probabilité de pluie %) ; vent max km/h\",\n  \"jours\": [\n    \"2026-10-01 : couvert ; 21.5/17.2 °C ; 0.0 mm ; vent 13.7 km/h\",\n    \"2026-10-02 : couvert ; 26.6/16.3 °C ; 0.0 mm ; vent 13.2 km/h\",\n    \"2026-10-03 : averses faibles ; 26.1/18.4 °C ; 0.1 mm ; vent 15.3 km/h\",\n    \"2026-10-04 : averses faibles ; 22.7/18.7 °C ; 0.4 mm ; vent 19.0 km/h\",\n    \"2026-10-05 : couvert ; 25.6/16.3 °C ; 0.0 mm ; vent 16.1 km/h\",\n    \"2026-10-06 : couvert ; 26.4/17.9 °C ; 0.0 mm ; vent 20.4 km/h\",\n    \"2026-10-07 : averses modérées ; 19.7/16.6 °C ; 14.0 mm ; vent 12.8 km/h\",\n    \"2026-10-08 : pluie modérée ; 17.3/11.7 °C ; 10.1 mm ; vent 20.6 km/h\",\n    \"2026-10-09 : couvert ; 17.6/9.5 °C ; 0.0 mm ; vent 13.4 km/h\",\n    \"2026-10-10 : couvert ; 21.0/13.5 °C ; 0.0 mm ; vent 14.6 km/h\",\n    \"2026-10-11 : couvert ; 19.2/12.7 °C ; 0.0 mm ; vent 8.0 km/h\",\n    \"2026-10-12 : pluie faible ; 22.3/14.6 °C ; 0.1 mm ; vent 5.7 km/h\",\n    \"2026-10-13 : couvert ; 24.4/17.7 °C ; 0.0 mm ; vent 10.0 km/h\",\n    \"2026-10-14 : brouillard ; 25.6/16.0 °C ; 0.0 mm ; vent 6.7 km/h\",\n    \"2026-10-15 : couvert ; 25.9/16.0 °C ; 0.0 mm ; vent 13.0 km/h\",\n    \"2026-10-16 : brouillard ; 21.8/15.4 °C ; 0.0 mm ; vent 11.9 km/h\",\n    \"2026-10-17 : averses faibles ; 18.2/13.4 °C ; 0.3 mm ; vent 14.8 km/h\",\n    \"2026-10-18 : pluie modérée ; 14.8/9.8 °C ; 4.8 mm ; vent 11.9 km/h\",\n    \"2026-10-19 : pluie faible ; 13.2/8.6 °C ; 3.2 mm ; vent 7.1 km/h\",\n    \"2026-10-20 : pluie faible ; 12.0/9.7 °C ; 1.0 mm ; vent 8.2 km/h\",\n    \"2026-10-21 : averses faibles ; 16.4/8.9 °C ; 1.4 mm ; vent 19.9 km/h\",\n    \"2026-10-22 : couvert ; 15.9/6.7 °C ; 0.0 mm ; vent 8.9 km/h\",\n    \"2026-10-23 : averses faibles ; 16.2/11.4 °C ; 2.2 mm ; vent 22.2 km/h\",\n    \"2026-10-24 : couvert ; 16.7/10.3 °C ; 0.0 mm ; vent 11.3 km/h\",\n    \"2026-10-25 : averses faibles ; 20.4/11.7 °C ; 0.1 mm ; vent 20.9 km/h\",\n    \"2026-10-26 : pluie faible ; 18.1/12.3 °C ; 0.0 mm ; vent 7.6 km/h\",\n    \"2026-10-27 : couvert ; 22.3/12.4 °C ; 0.0 mm ; vent 12.8 km/h\",\n    \"2026-10-28 : averses faibles ; 18.1/10.8 °C ; 0.1 mm ; vent 10.7 km/h\",\n    \"2026-10-29 : couvert ; 17.6/7.0 °C ; 0.0 mm ; vent 4.0 km/h\",\n    \"2026-10-30 : brouillard ; 19.0/7.5 °C ; 0\n[… sortie tronquée à 3000 caractères]",
+   "ok": true,
+   "latency_s": 1.124
+  }
+ ],
+ "llm_calls": 2,
+ "prompt_tokens": 5606,
+ "completion_tokens": 67,
+ "latency_s": 60.37323987700074,
+ "stop_reason": "réponse",
+ "id": "a05",
+ "correct": true,
+ "mcp_calls": [
+  {
+   "tool": "historique",
+   "ok": true,
+   "s": 1.1236740180002016
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+[agent_mcp] t01 OK   25.9s historique | 30.7 (attendu 30.7)
+[agent_mcp] t02 OK   25.9s historique | -3.0 (attendu -3.0)
+[agent_mcp] t03 OK   42.7s historique | 25.4 (attendu 25.4)
+[agent_mcp] t04 quota de l'API dépassé : exécution non enregistrée
+[agent_mcp] t05 OK   31.0s historique | 20.2°C (attendu 20.2)
+[agent_mcp] t06 quota de l'API dépassé : exécution non enregistrée
+[agent_mcp] t07 quota de l'API dépassé : exécution non enregistrée
+[agent_mcp] t08 OK  125.2s historique → chercher_lieu → chercher_lieu → historique | 9 (attendu 9.0)
+[agent_mcp] t09 OK   60.5s historique | 2026-09-08 (attendu 2026-09-08)
+[agent_mcp] t10 OK  101.7s historique | -0.8 (attendu -0.8)
+[agent_mcp] t11 OK   70.9s historique | 8.5 (attendu 8.5)
+[agent_mcp] t12 OK   60.1s historique | 40.5 (attendu 40.5)
+[agent_mcp] t13 quota de l'API dépassé : exécution non enregistrée
+[agent_mcp] t14 OK   61.2s historique | 2026-10-12 (attendu 2026-10-12)
+[agent_mcp] t15 OK   53.8s historique | 12 (attendu 12.0)
+[agent_mcp] t16 NON  32.0s historique → chercher_lieu | Ajaccio n'est pas trouvé dans les données. Veuillez vérifier (attendu 345.0)
+[agent_mcp] t17 OK  140.5s historique → historique | Brest (attendu ['brest'])
+[agent_mcp] t18 quota de l'API dépassé : exécution non enregistrée
+[agent_mcp] t19 quota de l'API dépassé : exécution non enregistrée
+[agent_mcp] t20 OK   70.9s historique → historique | 7.7 (attendu 7.7)
+[agent_mcp] t21 OK   23.6s chercher_lieu | 1301 (attendu 1301.0)
+[agent_mcp] t22 OK    8.5s — | Bretagne (attendu ['bretagne'])
+[agent_mcp] t23 OK   31.0s chercher_lieu | 76810 (attendu 76810.0)
+[sans_outils] t01 NON   8.3s — | données inaccessibles (attendu 30.7)
+[sans_outils] t02 NON  15.5s — | données inaccessibles (attendu -3.0)
+[sans_outils] t03 NON  13.4s — | 0 (attendu 25.4)
+[sans_outils] t04 NON   7.8s — | 0 (attendu 10.9)
+[sans_outils] t05 NON   8.3s — | Données inexistantes (attendu 20.2)
+[sans_outils] t06 NON   9.1s — | données inaccessibles (attendu 19.8)
+[sans_outils] t07 NON  26.1s — | 0 (attendu 49.8)
+[sans_outils] t08 NON  19.6s — | 0 (attendu 9.0)
+[sans_outils] t09 NON  19.9s — | données insuffisantes (attendu 2026-09-08)
+[sans_outils] t10 NON  26.0s — | données inaccessibles (attendu -0.8)
+[sans_outils] t11 NON  24.4s — | données insuffisantes (attendu 8.5)
+[sans_outils] t12 NON  15.4s — | 0 (attendu 40.5)
+[sans_outils] t13 NON  21.5s — | données inaccessibles (attendu 31.0)
+[sans_outils] t14 NON  26.2s — | données inaccessibles (attendu 2026-10-12)
+[sans_outils] t15 NON  18.9s — | 0 (attendu 12.0)
+[sans_outils] t16 NON  15.8s — | données inaccessibles (attendu 345.0)
+[sans_outils] t17 NON  16.7s — | données insuffisantes (attendu ['brest'])
+[sans_outils] t18 NON  19.6s — | données insuffisantes (attendu -2.3)
+[sans_outils] t19 NON  20.3s — | données inaccessibles (attendu ['bordeaux'])
+[sans_outils] t20 NON  16.3s — | impossible à déterminer (attendu 7.7)
+[sans_outils] t21 NON  21.9s — | 1400 (attendu 1301.0)
+[sans_outils] t22 OK    4.9s — | Bretagne (attendu ['bretagne'])
+[sans_outils] t23 NON  19.5s — | 50000 (attendu 76810.0)
+agent_mcp    16/17 [73–99 %] latence médiane 53.8 s
+sans_outils  1/17 [1–27 %] latence médiane 16.7 s
+{"kinds": {"day": {"agent_mcp": "4/4", "sans_outils": "0/4"}, "agg": {"agent_mcp": "7/8", "sans_outils": "0/8"}, "diff": {"agent_mcp": "1/1", "sans_outils": "0/1"}, "which": {"agent_mcp": "1/1", "sans_outils": "0/1"}, "geo": {"agent_mcp": "3/3", "sans_outils": "1/3"}}, "mcnemar": {"agent_seul": ["t01", "t02", "t03", "t05", "t08", "t09", "t10", "t11", "t12", "t14", "t15", "t17", "t20", "t21", "t23"], "sans_outils_seul": [], "p": 6.103515625e-05}, "mcp": {"calls": 22, "by_tool": {"historique": 17, "chercher_lieu": 5}, "errors": 2, "latency_median_ms": 963.0, "latency_p90_ms": 15220.3, "tool_errors_returned_to_model": 2}}
+[agent_mcp] t04 OK   28.4s historique | 10.9 (attendu 10.9)
+[agent_mcp] t06 OK   28.3s historique | 19.8 °C (attendu 19.8)
+[agent_mcp] t07 OK   55.7s historique | 49.8 (attendu 49.8)
+[agent_mcp] t13 OK   59.4s historique | 31.0 (attendu 31.0)
+[agent_mcp] t18 NON  61.3s historique → historique | 2.3 (attendu -2.3)
+[agent_mcp] t19 OK  149.3s historique → historique | Bordeaux (attendu ['bordeaux'])
+agent_mcp    21/23 [73–98 %] latence médiane 55.7 s
+sans_outils  1/23 [1–21 %] latence médiane 18.9 s
+{"kinds": {"day": {"agent_mcp": "6/6", "sans_outils": "0/6"}, "agg": {"agent_mcp": "9/10", "sans_outils": "0/10"}, "diff": {"agent_mcp": "1/2", "sans_outils": "0/2"}, "which": {"agent_mcp": "2/2", "sans_outils": "0/2"}, "geo": {"agent_mcp": "3/3", "sans_outils": "1/3"}}, "mcnemar": {"agent_seul": ["t01", "t02", "t03", "t04", "t05", "t06", "t07", "t08", "t09", "t10", "t11", "t12", "t13", "t14", "t15", "t17", "t19", "t20", "t21", "t23"], "sans_outils_seul": [], "p": 1.9073486328125e-06}, "mcp": {"calls": 30, "by_tool": {"historique": 25, "chercher_lieu": 5}, "errors": 2, "latency_median_ms": 733.3, "latency_p90_ms": 15220.3, "tool_errors_returned_to_model": 2}}

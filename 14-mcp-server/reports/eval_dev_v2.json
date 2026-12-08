@@ -1,0 +1,411 @@
+{
+ "n": 23,
+ "modes": {
+  "agent_mcp": {
+   "correct": 21,
+   "accuracy": 0.9130434782608695,
+   "ci95": [
+    0.7320359570190598,
+    0.9758205045927666
+   ],
+   "latency_median_s": 55.532530173999476,
+   "llm_calls_mean": 1.9565217391304348
+  },
+  "sans_outils": {
+   "correct": 2,
+   "accuracy": 0.08695652173913043,
+   "ci95": [
+    0.02417949540723341,
+    0.2679640429809402
+   ],
+   "latency_median_s": 17.96071966100044,
+   "llm_calls_mean": 1
+  }
+ },
+ "kinds": {
+  "day": {
+   "agent_mcp": "5/6",
+   "sans_outils": "0/6"
+  },
+  "agg": {
+   "agent_mcp": "10/10",
+   "sans_outils": "1/10"
+  },
+  "diff": {
+   "agent_mcp": "2/2",
+   "sans_outils": "0/2"
+  },
+  "which": {
+   "agent_mcp": "2/2",
+   "sans_outils": "0/2"
+  },
+  "geo": {
+   "agent_mcp": "2/3",
+   "sans_outils": "1/3"
+  }
+ },
+ "mcnemar": {
+  "agent_seul": [
+   "j01",
+   "j02",
+   "j03",
+   "j04",
+   "j05",
+   "a01",
+   "a02",
+   "a03",
+   "a04",
+   "a05",
+   "a06",
+   "a07",
+   "a08",
+   "a10",
+   "c01",
+   "c02",
+   "c03",
+   "c04",
+   "g01",
+   "g03"
+  ],
+  "sans_outils_seul": [
+   "g02"
+  ],
+  "p": 2.09808349609375e-05
+ },
+ "mcp": {
+  "calls": 26,
+  "by_tool": {
+   "historique": 24,
+   "chercher_lieu": 2
+  },
+  "errors": 0,
+  "latency_median_ms": 7.6,
+  "latency_p90_ms": 769.1,
+  "tool_errors_returned_to_model": 0
+ },
+ "homonymes": {
+  "j01": {
+   "appels": [
+    {
+     "date_debut": "2026-09-15",
+     "date_fin": "2026-09-15",
+     "lieu": "Lyon"
+    }
+   ],
+   "correct": true
+  },
+  "j02": {
+   "appels": [
+    {
+     "date_debut": "2026-11-20",
+     "date_fin": "2026-11-20",
+     "lieu": "Strasbourg"
+    }
+   ],
+   "correct": true
+  },
+  "j04": {
+   "appels": [
+    {
+     "date_debut": "2026-11-03",
+     "date_fin": "2026-11-03",
+     "lieu": "Marseille"
+    }
+   ],
+   "correct": true
+  },
+  "j05": {
+   "appels": [
+    {
+     "date_debut": "2026-10-01",
+     "date_fin": "2026-10-01",
+     "lieu": "Brest",
+     "pays": "FR"
+    }
+   ],
+   "correct": true
+  },
+  "j06": {
+   "appels": [
+    {
+     "date_debut": "2026-11-15",
+     "date_fin": "2026-11-15",
+     "lieu": "Saint-Denis",
+     "pays": "FR"
+    }
+   ],
+   "correct": false
+  },
+  "a01": {
+   "appels": [
+    {
+     "date_debut": "2026-11-01",
+     "date_fin": "2026-11-30",
+     "lieu": "Brest",
+     "pays": "FR"
+    }
+   ],
+   "correct": true
+  },
+  "a02": {
+   "appels": [
+    {
+     "date_debut": "2026-10-01",
+     "date_fin": "2026-10-31",
+     "lieu": "Lille"
+    }
+   ],
+   "correct": true
+  },
+  "a03": {
+   "appels": [
+    {
+     "date_debut": "2026-10-01",
+     "date_fin": "2026-10-31",
+     "lieu": "Marseille"
+    }
+   ],
+   "correct": true
+  },
+  "a04": {
+   "appels": [
+    {
+     "date_debut": "2026-11-01",
+     "date_fin": "2026-11-30",
+     "lieu": "Grenoble"
+    }
+   ],
+   "correct": true
+  },
+  "a05": {
+   "appels": [
+    {
+     "date_debut": "2026-10-01",
+     "date_fin": "2026-10-31",
+     "lieu": "Toulouse"
+    }
+   ],
+   "correct": true
+  },
+  "a07": {
+   "appels": [
+    {
+     "date_debut": "2026-09-07",
+     "date_fin": "2026-11-30",
+     "lieu": "Paris"
+    }
+   ],
+   "correct": true
+  },
+  "a09": {
+   "appels": [
+    {
+     "date_debut": "2026-11-01",
+     "date_fin": "2026-11-30",
+     "lieu": "Bordeaux"
+    }
+   ],
+   "correct": true
+  },
+  "c01": {
+   "appels": [
+    {
+     "date_debut": "2026-10-01",
+     "date_fin": "2026-10-31",
+     "lieu": "Nice",
+     "pays": "FR"
+    },
+    {
+     "date_debut": "2026-10-01",
+     "date_fin": "2026-10-31",
+     "lieu": "Bordeaux",
+     "pays": "FR"
+    }
+   ],
+   "correct": true
+  },
+  "c02": {
+   "appels": [
+    {
+     "date_debut": "2026-09-20",
+     "date_fin": "2026-09-20",
+     "lieu": "Marseille"
+    },
+    {
+     "date_debut": "2026-09-20",
+     "date_fin": "2026-09-20",
+     "lieu": "Lille"
+    }
+   ],
+   "correct": true
+  },
+  "c04": {
+   "appels": [
+    {
+     "date_debut": "2026-11-25",
+     "date_fin": "2026-11-25",
+     "lieu": "Nice"
+    },
+    {
+     "date_debut": "2026-11-25",
+     "date_fin": "2026-11-25",
+     "lieu": "Strasbourg"
+    }
+   ],
+   "correct": true
+  }
+ },
+ "failures": {
+  "agent_mcp": [
+   {
+    "id": "j06",
+    "gold": 29.7,
+    "answer": "13.1",
+    "tools": [
+     "historique"
+    ]
+   },
+   {
+    "id": "g02",
+    "gold": [
+     "occitanie"
+    ],
+    "answer": "Languedoc-Roussillon",
+    "tools": []
+   }
+  ],
+  "sans_outils": [
+   {
+    "id": "j01",
+    "gold": 32.2,
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "j02",
+    "gold": 8.9,
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "j03",
+    "gold": 9.1,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "j04",
+    "gold": 9.0,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "j05",
+    "gold": 19.1,
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "j06",
+    "gold": 29.7,
+    "answer": "Données inexistantes",
+    "tools": []
+   },
+   {
+    "id": "a01",
+    "gold": 101.3,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "a02",
+    "gold": 13.0,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "a03",
+    "gold": "2026-10-04",
+    "answer": "Aucune donnée disponible",
+    "tools": []
+   },
+   {
+    "id": "a04",
+    "gold": 0.5,
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "a05",
+    "gold": 20.0323,
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "a06",
+    "gold": 90.8,
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "a07",
+    "gold": 33.2,
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "a08",
+    "gold": "2026-11-14",
+    "answer": "Données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "a10",
+    "gold": 214.6,
+    "answer": "0",
+    "tools": []
+   },
+   {
+    "id": "c01",
+    "gold": [
+     "nice"
+    ],
+    "answer": "Impossible de déterminer avec les données disponibles.",
+    "tools": []
+   },
+   {
+    "id": "c02",
+    "gold": 8.7,
+    "answer": "données insuffisantes",
+    "tools": []
+   },
+   {
+    "id": "c03",
+    "gold": [
+     "ajaccio"
+    ],
+    "answer": "données inaccessibles",
+    "tools": []
+   },
+   {
+    "id": "c04",
+    "gold": 12.6,
+    "answer": "impossible à déterminer",
+    "tools": []
+   },
+   {
+    "id": "g01",
+    "gold": 1060.0,
+    "answer": "1200",
+    "tools": []
+   },
+   {
+    "id": "g03",
+    "gold": 49232.0,
+    "answer": "30000",
+    "tools": []
+   }
+  ]
+ },
+ "set": "dev"
+}
