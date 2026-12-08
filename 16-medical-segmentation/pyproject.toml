@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyp-segmentation"
+version = "1.0.0"
+description = "Segmentation de polypes en coloscopie (Kvasir-SEG) avec U-Net, sur CPU"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.4", "torchvision>=0.19", "numpy", "pillow", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "nbconvert", "nbformat", "ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
