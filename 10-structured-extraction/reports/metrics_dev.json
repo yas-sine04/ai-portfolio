@@ -1,0 +1,281 @@
+{
+  "split": "dev",
+  "n": 5,
+  "methods": {
+    "rules": {
+      "company": {
+        "acc": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 5
+      },
+      "address": {
+        "acc": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 5
+      },
+      "date": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "total": {
+        "acc": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 5
+      },
+      "all_fields": {
+        "acc": 0.6,
+        "ci95": [
+          0.2,
+          1.0
+        ],
+        "n": 5
+      },
+      "company_sim": 0.8941,
+      "address_sim": 0.9567,
+      "valid_rate": 1.0,
+      "first_try_valid_rate": 1.0,
+      "mean_attempts": 1.0,
+      "latency_p50_s": 0.0,
+      "completion_tokens_mean": 0.0
+    },
+    "prompt": {
+      "company": {
+        "acc": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 5
+      },
+      "address": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "date": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "total": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "all_fields": {
+        "acc": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 5
+      },
+      "company_sim": 0.95,
+      "address_sim": 1.0,
+      "valid_rate": 1.0,
+      "first_try_valid_rate": 1.0,
+      "mean_attempts": 1.0,
+      "latency_p50_s": 13.61,
+      "completion_tokens_mean": 85.8
+    },
+    "grammar": {
+      "company": {
+        "acc": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 5
+      },
+      "address": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "date": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "total": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 5
+      },
+      "all_fields": {
+        "acc": 0.8,
+        "ci95": [
+          0.4,
+          1.0
+        ],
+        "n": 5
+      },
+      "company_sim": 0.95,
+      "address_sim": 1.0,
+      "valid_rate": 1.0,
+      "first_try_valid_rate": 1.0,
+      "mean_attempts": 1.0,
+      "latency_p50_s": 9.93,
+      "completion_tokens_mean": 86.0
+    }
+  },
+  "paired": {
+    "grammar - rules": {
+      "all_fields": {
+        "diff": 0.2,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "p_value": 0.672
+      },
+      "company": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "address": {
+        "diff": 0.2,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "p_value": 0.672
+      },
+      "date": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "total": {
+        "diff": 0.2,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "p_value": 0.633
+      }
+    },
+    "prompt - rules": {
+      "all_fields": {
+        "diff": 0.2,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "p_value": 0.672
+      },
+      "company": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "address": {
+        "diff": 0.2,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "p_value": 0.672
+      },
+      "date": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "total": {
+        "diff": 0.2,
+        "ci95": [
+          0.0,
+          0.6
+        ],
+        "p_value": 0.633
+      }
+    },
+    "grammar - prompt": {
+      "all_fields": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "company": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "address": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "date": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      },
+      "total": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_value": 1.0
+      }
+    }
+  }
+}

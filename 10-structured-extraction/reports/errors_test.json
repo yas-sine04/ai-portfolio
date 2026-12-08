@@ -1,0 +1,107 @@
+{
+  "rules": {
+    "n": 120,
+    "company_errors": 23,
+    "company_errors_reg_number_only": 0,
+    "company_acc_ignoring_reg_number": 0.8083,
+    "total_errors": 40,
+    "total_errors_rounding": 7,
+    "company_other_error_examples": [
+      {
+        "sid": "r008",
+        "gold": "PERNIAGAAN ZHENG HUI",
+        "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+      },
+      {
+        "sid": "r035",
+        "gold": "PERNIAGAAN ZHENG HUI",
+        "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+      },
+      {
+        "sid": "r041",
+        "gold": "THREE STOOGES BISTRO & CAFE",
+        "pred": "THREE STOOGES"
+      },
+      {
+        "sid": "r042",
+        "gold": "THREE STOOGES BISTRO & CAFE",
+        "pred": "THREE STOOGES"
+      },
+      {
+        "sid": "r062",
+        "gold": "NANDO'S CHICKENLAND MALAYSIA SDN BHD",
+        "pred": "SDN BHD"
+      }
+    ]
+  },
+  "prompt": {
+    "n": 120,
+    "company_errors": 27,
+    "company_errors_reg_number_only": 13,
+    "company_acc_ignoring_reg_number": 0.8833,
+    "total_errors": 10,
+    "total_errors_rounding": 3,
+    "company_other_error_examples": [
+      {
+        "sid": "r008",
+        "gold": "PERNIAGAAN ZHENG HUI",
+        "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+      },
+      {
+        "sid": "r035",
+        "gold": "PERNIAGAAN ZHENG HUI",
+        "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+      },
+      {
+        "sid": "r040",
+        "gold": "OWNER BY CASTLE BLUE S/B",
+        "pred": "BREWERY TAP"
+      },
+      {
+        "sid": "r210",
+        "gold": "#000002 BAIFU (M) SDN BHD",
+        "pred": "BAIFU (M) SDN BHD"
+      },
+      {
+        "sid": "r252",
+        "gold": "PREMIO PREMIO STATIONERY SDN BHD",
+        "pred": "PREMIO STATIONERY SDN BHD"
+      }
+    ]
+  },
+  "grammar": {
+    "n": 120,
+    "company_errors": 27,
+    "company_errors_reg_number_only": 13,
+    "company_acc_ignoring_reg_number": 0.8833,
+    "total_errors": 10,
+    "total_errors_rounding": 3,
+    "company_other_error_examples": [
+      {
+        "sid": "r008",
+        "gold": "PERNIAGAAN ZHENG HUI",
+        "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+      },
+      {
+        "sid": "r035",
+        "gold": "PERNIAGAAN ZHENG HUI",
+        "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+      },
+      {
+        "sid": "r040",
+        "gold": "OWNER BY CASTLE BLUE S/B",
+        "pred": "BREWERY TAP"
+      },
+      {
+        "sid": "r210",
+        "gold": "#000002 BAIFU (M) SDN BHD",
+        "pred": "BAIFU (M) SDN BHD"
+      },
+      {
+        "sid": "r252",
+        "gold": "PREMIO PREMIO STATIONERY SDN BHD",
+        "pred": "PREMIO STATIONERY SDN BHD"
+      }
+    ]
+  }
+}
