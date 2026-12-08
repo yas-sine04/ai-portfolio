@@ -1,0 +1,32 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_train": 314,
+  "n_dropped_too_long": 0,
+  "n_dev": 29,
+  "trainable_params": 8798208,
+  "total_params": 502830976,
+  "steps": 80,
+  "epochs": 2,
+  "lr": 0.0002,
+  "grad_accum": 8,
+  "warmup_ratio": 0.06,
+  "max_len": 1280,
+  "weight_decay": 0.0,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "train_time_s": 4119.2,
+  "dev_loss_start": 0.19402149588086623,
+  "dev_loss_end": 0.028013122986763166
+}

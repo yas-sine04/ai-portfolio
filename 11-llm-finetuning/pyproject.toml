@@ -1,0 +1,19 @@
+[project]
+name = "ft"
+version = "1.0.0"
+description = "Fine-tuning LoRA d'un petit LLM (Qwen2.5-0.5B) sur CPU pour l'extraction de reçus ; comparaison base / few-shot / fine-tuné"
+requires-python = ">=3.10"
+dependencies = ["extract", "rag", "torch", "transformers>=4.45", "peft>=0.12", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

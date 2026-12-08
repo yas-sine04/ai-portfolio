@@ -1,0 +1,589 @@
+{
+  "n_test": 120,
+  "results": {
+    "base": {
+      "company": {
+        "acc": 0.3667,
+        "ci95": [
+          0.283,
+          0.45
+        ]
+      },
+      "address": {
+        "acc": 0.0917,
+        "ci95": [
+          0.05,
+          0.15
+        ]
+      },
+      "date": {
+        "acc": 0.5042,
+        "ci95": [
+          0.412,
+          0.597
+        ]
+      },
+      "total": {
+        "acc": 0.5667,
+        "ci95": [
+          0.483,
+          0.65
+        ]
+      },
+      "all_fields": {
+        "acc": 0.0417,
+        "ci95": [
+          0.008,
+          0.083
+        ]
+      },
+      "valid_rate": 0.9417,
+      "first_try_valid_rate": 0.8417,
+      "mean_attempts": 1.225,
+      "latency_p50_s": 5.87
+    },
+    "fewshot": {
+      "company": {
+        "acc": 0.475,
+        "ci95": [
+          0.383,
+          0.567
+        ]
+      },
+      "address": {
+        "acc": 0.1833,
+        "ci95": [
+          0.117,
+          0.258
+        ]
+      },
+      "date": {
+        "acc": 0.6387,
+        "ci95": [
+          0.555,
+          0.723
+        ]
+      },
+      "total": {
+        "acc": 0.5583,
+        "ci95": [
+          0.475,
+          0.65
+        ]
+      },
+      "all_fields": {
+        "acc": 0.0583,
+        "ci95": [
+          0.017,
+          0.108
+        ]
+      },
+      "valid_rate": 0.925,
+      "first_try_valid_rate": 0.875,
+      "mean_attempts": 1.2,
+      "latency_p50_s": 7.93
+    },
+    "lora": {
+      "company": {
+        "acc": 0.8833,
+        "ci95": [
+          0.825,
+          0.933
+        ]
+      },
+      "address": {
+        "acc": 0.7917,
+        "ci95": [
+          0.717,
+          0.858
+        ]
+      },
+      "date": {
+        "acc": 0.9664,
+        "ci95": [
+          0.933,
+          0.992
+        ]
+      },
+      "total": {
+        "acc": 0.925,
+        "ci95": [
+          0.875,
+          0.967
+        ]
+      },
+      "all_fields": {
+        "acc": 0.6417,
+        "ci95": [
+          0.55,
+          0.717
+        ]
+      },
+      "valid_rate": 1.0,
+      "first_try_valid_rate": 1.0,
+      "mean_attempts": 1.0,
+      "latency_p50_s": 6.14
+    },
+    "rules": {
+      "company": {
+        "acc": 0.8083,
+        "ci95": [
+          0.733,
+          0.875
+        ]
+      },
+      "address": {
+        "acc": 0.6417,
+        "ci95": [
+          0.55,
+          0.725
+        ]
+      },
+      "date": {
+        "acc": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "total": {
+        "acc": 0.6667,
+        "ci95": [
+          0.583,
+          0.75
+        ]
+      },
+      "all_fields": {
+        "acc": 0.4417,
+        "ci95": [
+          0.35,
+          0.533
+        ]
+      },
+      "valid_rate": 1.0,
+      "first_try_valid_rate": 1.0,
+      "mean_attempts": 1.0,
+      "latency_p50_s": 0.0
+    },
+    "grammar": {
+      "company": {
+        "acc": 0.775,
+        "ci95": [
+          0.7,
+          0.85
+        ]
+      },
+      "address": {
+        "acc": 0.875,
+        "ci95": [
+          0.817,
+          0.933
+        ]
+      },
+      "date": {
+        "acc": 0.9832,
+        "ci95": [
+          0.958,
+          1.0
+        ]
+      },
+      "total": {
+        "acc": 0.9167,
+        "ci95": [
+          0.858,
+          0.958
+        ]
+      },
+      "all_fields": {
+        "acc": 0.6333,
+        "ci95": [
+          0.542,
+          0.717
+        ]
+      },
+      "valid_rate": 1.0,
+      "first_try_valid_rate": 1.0,
+      "mean_attempts": 1.0,
+      "latency_p50_s": 12.68
+    }
+  },
+  "paired": {
+    "lora - base": {
+      "all_fields": {
+        "diff": 0.6,
+        "ci95": [
+          0.5083,
+          0.6833
+        ],
+        "p_value": 0.0
+      },
+      "company": {
+        "diff": 0.5167,
+        "ci95": [
+          0.425,
+          0.6083
+        ],
+        "p_value": 0.0
+      },
+      "address": {
+        "diff": 0.7,
+        "ci95": [
+          0.6083,
+          0.775
+        ],
+        "p_value": 0.0
+      },
+      "date": {
+        "diff": 0.4583,
+        "ci95": [
+          0.3667,
+          0.55
+        ],
+        "p_value": 0.0
+      },
+      "total": {
+        "diff": 0.3583,
+        "ci95": [
+          0.2667,
+          0.4417
+        ],
+        "p_value": 0.0
+      }
+    },
+    "lora - fewshot": {
+      "all_fields": {
+        "diff": 0.5833,
+        "ci95": [
+          0.4917,
+          0.6667
+        ],
+        "p_value": 0.0
+      },
+      "company": {
+        "diff": 0.4083,
+        "ci95": [
+          0.3167,
+          0.5
+        ],
+        "p_value": 0.0
+      },
+      "address": {
+        "diff": 0.6083,
+        "ci95": [
+          0.5083,
+          0.7
+        ],
+        "p_value": 0.0
+      },
+      "date": {
+        "diff": 0.325,
+        "ci95": [
+          0.2333,
+          0.4167
+        ],
+        "p_value": 0.0
+      },
+      "total": {
+        "diff": 0.3667,
+        "ci95": [
+          0.2748,
+          0.45
+        ],
+        "p_value": 0.0
+      }
+    },
+    "lora - grammar": {
+      "all_fields": {
+        "diff": 0.0083,
+        "ci95": [
+          -0.0917,
+          0.1083
+        ],
+        "p_value": 0.939
+      },
+      "company": {
+        "diff": 0.1083,
+        "ci95": [
+          0.025,
+          0.1917
+        ],
+        "p_value": 0.012
+      },
+      "address": {
+        "diff": -0.0833,
+        "ci95": [
+          -0.15,
+          -0.025
+        ],
+        "p_value": 0.005
+      },
+      "date": {
+        "diff": -0.0167,
+        "ci95": [
+          -0.0583,
+          0.0167
+        ],
+        "p_value": 0.497
+      },
+      "total": {
+        "diff": 0.0083,
+        "ci95": [
+          -0.05,
+          0.075
+        ],
+        "p_value": 0.871
+      }
+    },
+    "lora - rules": {
+      "all_fields": {
+        "diff": 0.2,
+        "ci95": [
+          0.0917,
+          0.3083
+        ],
+        "p_value": 0.001
+      },
+      "company": {
+        "diff": 0.075,
+        "ci95": [
+          0.0083,
+          0.1417
+        ],
+        "p_value": 0.035
+      },
+      "address": {
+        "diff": 0.15,
+        "ci95": [
+          0.05,
+          0.25
+        ],
+        "p_value": 0.006
+      },
+      "date": {
+        "diff": -0.0333,
+        "ci95": [
+          -0.0667,
+          -0.0083
+        ],
+        "p_value": 0.026
+      },
+      "total": {
+        "diff": 0.2583,
+        "ci95": [
+          0.175,
+          0.35
+        ],
+        "p_value": 0.0
+      }
+    }
+  },
+  "errors": {
+    "base": {
+      "n": 120,
+      "company_errors": 76,
+      "company_errors_reg_number_only": 6,
+      "company_acc_ignoring_reg_number": 0.4167,
+      "total_errors": 52,
+      "total_errors_rounding": 5,
+      "company_other_error_examples": [
+        {
+          "sid": "r002",
+          "gold": "MR D.I.Y. (JOHOR) SDN BHD",
+          "pred": "TAN WOON YANN"
+        },
+        {
+          "sid": "r008",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r013",
+          "gold": "RESTORAN HASSANBISTRO",
+          "pred": "Hassan Bistro"
+        },
+        {
+          "sid": "r035",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r040",
+          "gold": "OWNER BY CASTLE BLUE S/B",
+          "pred": "BREWERY TAP"
+        }
+      ]
+    },
+    "fewshot": {
+      "n": 120,
+      "company_errors": 63,
+      "company_errors_reg_number_only": 5,
+      "company_acc_ignoring_reg_number": 0.5167,
+      "total_errors": 53,
+      "total_errors_rounding": 4,
+      "company_other_error_examples": [
+        {
+          "sid": "r002",
+          "gold": "MR D.I.Y. (JOHOR) SDN BHD",
+          "pred": "TAN WOON YANN"
+        },
+        {
+          "sid": "r008",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "ABC TRADING SDN BHD"
+        },
+        {
+          "sid": "r035",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": null
+        },
+        {
+          "sid": "r040",
+          "gold": "OWNER BY CASTLE BLUE S/B",
+          "pred": "BREWERY TAP"
+        },
+        {
+          "sid": "r041",
+          "gold": "THREE STOOGES BISTRO & CAFE",
+          "pred": "THREE STOOGES"
+        }
+      ]
+    },
+    "lora": {
+      "n": 120,
+      "company_errors": 14,
+      "company_errors_reg_number_only": 0,
+      "company_acc_ignoring_reg_number": 0.8833,
+      "total_errors": 9,
+      "total_errors_rounding": 3,
+      "company_other_error_examples": [
+        {
+          "sid": "r002",
+          "gold": "MR D.I.Y. (JOHOR) SDN BHD",
+          "pred": "TAN WOON YANN"
+        },
+        {
+          "sid": "r008",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r035",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r040",
+          "gold": "OWNER BY CASTLE BLUE S/B",
+          "pred": "BREWERY TAP"
+        },
+        {
+          "sid": "r062",
+          "gold": "NANDO'S CHICKENLAND MALAYSIA SDN BHD",
+          "pred": "NANDO'S CHICKENLAND MALAYSIA"
+        }
+      ]
+    },
+    "rules": {
+      "n": 120,
+      "company_errors": 23,
+      "company_errors_reg_number_only": 0,
+      "company_acc_ignoring_reg_number": 0.8083,
+      "total_errors": 40,
+      "total_errors_rounding": 7,
+      "company_other_error_examples": [
+        {
+          "sid": "r008",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r035",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r041",
+          "gold": "THREE STOOGES BISTRO & CAFE",
+          "pred": "THREE STOOGES"
+        },
+        {
+          "sid": "r042",
+          "gold": "THREE STOOGES BISTRO & CAFE",
+          "pred": "THREE STOOGES"
+        },
+        {
+          "sid": "r062",
+          "gold": "NANDO'S CHICKENLAND MALAYSIA SDN BHD",
+          "pred": "SDN BHD"
+        }
+      ]
+    },
+    "grammar": {
+      "n": 120,
+      "company_errors": 27,
+      "company_errors_reg_number_only": 13,
+      "company_acc_ignoring_reg_number": 0.8833,
+      "total_errors": 10,
+      "total_errors_rounding": 3,
+      "company_other_error_examples": [
+        {
+          "sid": "r008",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r035",
+          "gold": "PERNIAGAAN ZHENG HUI",
+          "pred": "GOGIANT ENGINEERING (M) SDN BHD"
+        },
+        {
+          "sid": "r040",
+          "gold": "OWNER BY CASTLE BLUE S/B",
+          "pred": "BREWERY TAP"
+        },
+        {
+          "sid": "r210",
+          "gold": "#000002 BAIFU (M) SDN BHD",
+          "pred": "BAIFU (M) SDN BHD"
+        },
+        {
+          "sid": "r252",
+          "gold": "PREMIO PREMIO STATIONERY SDN BHD",
+          "pred": "PREMIO STATIONERY SDN BHD"
+        }
+      ]
+    }
+  },
+  "training": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "n_train": 314,
+    "n_dropped_too_long": 0,
+    "n_dev": 29,
+    "trainable_params": 8798208,
+    "total_params": 502830976,
+    "steps": 80,
+    "epochs": 2,
+    "lr": 0.0002,
+    "grad_accum": 8,
+    "warmup_ratio": 0.06,
+    "max_len": 1280,
+    "weight_decay": 0.0,
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "train_time_s": 4119.2,
+    "dev_loss_start": 0.19402149588086623,
+    "dev_loss_end": 0.028013122986763166
+  }
+}
