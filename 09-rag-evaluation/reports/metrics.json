@@ -1,0 +1,208 @@
+{
+  "summary": {
+    "J07 dense": {
+      "n": 55,
+      "verdicts": {
+        "correct": 32,
+        "partiel": 12,
+        "incorrect": 6,
+        "refus": 5
+      },
+      "latency_p50_s": 25.773,
+      "correct": {
+        "mean": 0.5818,
+        "ci95": [
+          0.455,
+          0.71
+        ],
+        "n": 55
+      },
+      "faithfulness": {
+        "mean": 0.8783,
+        "ci95": [
+          0.819,
+          0.93
+        ],
+        "n": 50
+      },
+      "relevant": {
+        "mean": 0.5818,
+        "ci95": [
+          0.455,
+          0.71
+        ],
+        "n": 55
+      },
+      "context_precision": {
+        "mean": 0.4697,
+        "ci95": [
+          0.364,
+          0.585
+        ],
+        "n": 55
+      },
+      "context_recall": {
+        "mean": 0.6649,
+        "ci95": [
+          0.549,
+          0.782
+        ],
+        "n": 55
+      },
+      "refused": {
+        "mean": 0.0909,
+        "ci95": [
+          0.018,
+          0.164
+        ],
+        "n": 55
+      }
+    },
+    "J08 optimisé": {
+      "n": 55,
+      "verdicts": {
+        "correct": 38,
+        "partiel": 12,
+        "refus": 3,
+        "incorrect": 2
+      },
+      "latency_p50_s": 38.237,
+      "correct": {
+        "mean": 0.6909,
+        "ci95": [
+          0.564,
+          0.8
+        ],
+        "n": 55
+      },
+      "faithfulness": {
+        "mean": 0.8853,
+        "ci95": [
+          0.839,
+          0.925
+        ],
+        "n": 52
+      },
+      "relevant": {
+        "mean": 0.6909,
+        "ci95": [
+          0.564,
+          0.8
+        ],
+        "n": 55
+      },
+      "context_precision": {
+        "mean": 0.6652,
+        "ci95": [
+          0.562,
+          0.762
+        ],
+        "n": 55
+      },
+      "context_recall": {
+        "mean": 0.8197,
+        "ci95": [
+          0.733,
+          0.902
+        ],
+        "n": 55
+      },
+      "refused": {
+        "mean": 0.0545,
+        "ci95": [
+          0.0,
+          0.127
+        ],
+        "n": 55
+      }
+    }
+  },
+  "validation": {
+    "n": 40,
+    "annotators": [
+      "Claude (assistant IA)"
+    ],
+    "correctness_accuracy": 0.775,
+    "correctness_kappa": 0.2593,
+    "correct_vs_rest_accuracy": 0.85,
+    "correct_vs_rest_kappa": 0.4828,
+    "faithful_n": 40,
+    "faithful_accuracy": 0.775,
+    "faithful_kappa": 0.5055,
+    "human_faithful_rate": 0.725,
+    "judge_faithful_rate": 0.6,
+    "confusion_human_rows_judge_cols": [
+      [
+        30,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ]
+  },
+  "relevance_redundancy": {
+    "n": 102,
+    "relevance_equals_verdict": 102,
+    "rate": 1.0
+  },
+  "paired_J08 optimisé - J07 dense": {
+    "correct": {
+      "diff": 0.1091,
+      "ci95": [
+        -0.0364,
+        0.2545
+      ],
+      "p_value": 0.158
+    },
+    "relevant": {
+      "diff": 0.1091,
+      "ci95": [
+        -0.0364,
+        0.2545
+      ],
+      "p_value": 0.158
+    },
+    "context_precision": {
+      "diff": 0.1955,
+      "ci95": [
+        0.0757,
+        0.3106
+      ],
+      "p_value": 0.003
+    },
+    "context_recall": {
+      "diff": 0.1548,
+      "ci95": [
+        0.0406,
+        0.2724
+      ],
+      "p_value": 0.01
+    },
+    "refused": {
+      "diff": -0.0364,
+      "ci95": [
+        -0.1091,
+        0.0364
+      ],
+      "p_value": 0.446
+    },
+    "faithfulness": {
+      "diff": 0.0095,
+      "ci95": [
+        -0.0589,
+        0.0823
+      ],
+      "p_value": 0.832,
+      "n": 49
+    }
+  }
+}
