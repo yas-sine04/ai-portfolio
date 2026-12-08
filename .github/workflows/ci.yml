@@ -43,6 +43,26 @@ jobs:
             install: >-
               pip install torch --index-url https://download.pytorch.org/whl/cpu &&
               pip install -e 07-rag-chatbot -e "08-advanced-rag[dev]"
+          - project: 09-rag-evaluation
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e 07-rag-chatbot -e 08-advanced-rag -e "09-rag-evaluation[dev]"
+          - project: 10-structured-extraction
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e 07-rag-chatbot -e "10-structured-extraction[dev]"
+          - project: 11-llm-finetuning
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e 07-rag-chatbot -e 10-structured-extraction -e "11-llm-finetuning[dev]"
+          - project: 12-doc-assistant
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e 07-rag-chatbot -e 08-advanced-rag -e "12-doc-assistant[dev]"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
