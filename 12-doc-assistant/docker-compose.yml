@@ -1,0 +1,44 @@
+# Assistant documentaire complet : serveur LLM (llama.cpp) + API/UI.
+#   make -C .. data && bash ../scripts/start_llm.sh --download-only   (une fois : corpus + modèle GGUF)
+#   docker compose up --build        puis http://localhost:8000
+services:
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: >
+      -m /models/qwen3-4b-instruct-2507-q4_k_m.gguf --alias qwen3-4b-instruct-2507-q4_k_m
+      --host 0.0.0.0 --port 8080 -c 8192 --parallel 2
+    volumes:
+      - ../models_cache/gguf:/models:ro
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    restart: unless-stopped
+
+  api:
+    build:
+      context: ..
+      dockerfile: 12-doc-assistant/Dockerfile
+    image: doc-assistant:1.0
+    environment:
+      LLM_BASE_URL: http://llm:8080/v1
+      RETRIEVER_SPEC: ${RETRIEVER_SPEC:-fixed_size | hybrid+mmarco-minilm}
+      # 1 une fois les modèles d'embedding en cache : démarrage sans aucun appel réseau.
+      HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+      # Pour un LLM hébergé : LLM_BASE_URL, LLM_MODEL et LLM_API_KEY (via un fichier .env non versionné).
+    volumes:
+      - ../data:/srv/repo/data              # corpus + cache des embeddings
+      - ${HF_CACHE:-hf-cache}:/cache/hf     # modèles d'embedding (téléchargés au 1er démarrage)
+      - usage:/srv/state                    # journal d'usage SQLite
+    ports:
+      - "8000:8000"
+    depends_on:
+      llm:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  hf-cache:
+  usage:

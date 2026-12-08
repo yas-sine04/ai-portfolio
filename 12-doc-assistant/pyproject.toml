@@ -1,0 +1,23 @@
+[project]
+name = "docassist"
+version = "1.0.0"
+description = "Assistant documentaire RAG en production : FastAPI, streaming SSE, citations, Prometheus, journal d'usage"
+requires-python = ">=3.10"
+dependencies = ["rag", "advrag", "fastapi>=0.110", "uvicorn[standard]", "prometheus-client"]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+docassist = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
