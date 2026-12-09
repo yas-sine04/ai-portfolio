@@ -1,0 +1,4206 @@
+{
+ "meeting": "IB4003",
+ "roles": {
+  "A": "",
+  "C": "",
+  "D": "",
+  "B": ""
+ },
+ "text": "Okay And don't forget the Oh yeah Um so hi everyone Thanks for coming to this meeting Um well as you all know the topic of this morning's meeting is uh the fact that we're moving and we are going to get more space So that's a very good piece of news Uh but we also have to find out how we use this space So um if you want I'll just give a brief overview of what's happening and then we can uh talk about well arranging these new uh the new office space So um in case you haven't seen the the documents uh let me just uh show you very briefly the the configuration of the the space So um well there is nothing much to say Well you know how many of us are are present and you know that we are um a bit tight actually in our present location Uh that's why actually the university finally um allocated us this uh this part of uh the Unimail building So it's at the sixth floor And it's uh sort of contiguous rooms as you you can all see from uh from here Um so the the the one P_ two P_ three P_ means the the number of persons As you can see we have several corridor um with a number of uh of uh of rooms of one person rooms two person room and and three person rooms Um actually I think Agnes did this nice drawing so she even put the the view so we have the old town on one side and the mountains on the other two sides Uh we have some bathrooms for us Uh and a courtyard which actually means a sort of uh shaft because uh the court is uh down at uh the first floor Andre just yeah just a a clarification question are they number of people per room indicated strict or can we play around with I mean if there are two people is it really that you can't put three or uh two and a half or uh how how was it Well calculated it's a bit difficult to say because um in fact we have some constraints in terms of furniture Uh they are here 'Kay So um well your your person Your your question actually is answered maybe by the third item So each person should get um well it's a sort of desk it's made of two pieces and it looks like a corner With of course a chair Uh a filing cabinet that goes under the desk uh and well we can put hanging shelves over the the desks So I'm not really sure it's possible to get three um three desks in a two person office But um we could Mm-hmm try What's What should be said here I don't know if well you I I will maybe distribute now documents if you don't have them Maybe it's easier Do you need something Martin I have Um everything I can keep this for Okay you so Uh so it's I have it's a copy Yeah Yeah you have a copy Susan You too David I think Mm-hmm So in fact there are more places than people so we won't be that constrained Uh as you know some of us and some of you here actually Martin and David are part-time So it it's for the moment quite comfortable Normally we should even get an extra uh an extra place for you know temporary people coming to work on Are uh you sure on of that projects Uh yeah I uh yeah I counted so we have um fifteen pers physical persons Mm-hmm and about uh sixteen I think uh persons oh actually Two eighteen persons in the offices Six seven eight Yeah nine but counting ten the eleven rea twelve the thirteen the fourteen reading room fifteen Exactly sixteen it so seventeen one eighteen of the issues uh here it's probably not on the slides is that we would like to have uh unlike what had until now a lounge or reading room Mm-hmm uh in one of the the offices So in one of the rooms Do we really need that Um I think quite a lot of people e expressed the need for that So if we could do it then I think it would be much nicer Um let me also uh st say And Susan something don't forget Yep the time we spend to for discussions about that room so you should be able to valorize this if Okay possible Yeah I I But I think still so agree with you that the b the we are not so we are not so large as far as space is Yeah concerned Uh because fifteen people to put in there eighteen positions Mm-hmm so uh to the best uh if you take uh two people room for the reading room then you have Well sixteen uh sixteen places slots for Mm fifteen people So it's still should be feasible Yeah that that also means That's that the growth will be zero Yeah I think that's quite important to manage some space Maybe we can think of yeah some two Visiting or three visiti visiting yeah researchers for visiting people students coming Correct for exchange students et cetera Yeah Mm-hmm Okay so let me finish with the the constraints which are almost done So we also need to to find the a spot for the photocopier the fax machine and the printer The fax you know is very small but um the photocopier is quite huge and the printer is uh well ab this size Um okay the offices comes with white boards Not very uh very important Uh the furniture that w each each person has and uh you have a list of people So the thing uh you you ought to know is that we're not the only ones that w we're thin that that are thinking about uh for well about putting people i in these rooms Um there is another group that is also having discussions So the idea is that today we'll just try to f start seeing the main constraints and then you have time to to go and think about it uh ask the people you know your assistants for instance and at the next meeting we'll try to to come with one solution Uh the other group will also propose a solution and then there will be another negotiation So And w if we don't get this space then what happens Uh if i if we don't get these These yeah Um well We j basically we stay they are where promised we are to us so uh Do do you think there are chances that they take from us one of the rooms or uh Okay Yeah I I I think it's uh Uh No the the the chances yeah might be that there are more people to put in that space Yeah i yeah that's one of the the problems I think maybe we should take this into account and maybe think of some of the bigger rooms with four people one being temporary or or part-time Um okay so maybe we could try to to see now what would be the main options Say the general uh well arrangement options Do you think that we should put people say according to projects for instance In in the table that um that we have uh we also have the uh uh the p the main projects on which the people are working So how Andre sorry for Yeah interrupting but uh one Mm-hmm again clarification question what is the real margin of manoeuvre that we have for these discussions because uh at least we are half per cent uh fifty per cent of from E_P_F_L_ and uh sometimes you have meetings where w y the the decision is already taken so uh um you can spend quite a lot of time discussing things so what what will be the impact of what we will come out Oh actually come what up with is fixed is the n the number of rooms This we cannot really change I mean at least not us it would be much more difficult to get another another room for instance But what is absolutely n not fixed is the arrangement of the people in the rooms So So another basically way of we a are all the permutations are possible at the moment Another way of asking the question is there any other group already working on uh on the how this should be uh should be allocated Or are we the Um the one that is supposed to do the p the the p position for it Well what we are looking for is a solution that suits everyone and that makes the maximum of people happy So uh the other group is uh I don't think we have to see them as competitors but they are just trying to to find another local optimum Or But l wha why uh why don't they have any representative here I mean Yeah why didn't we have a meeting together Yeah Uh they why have Uh do another we do group it separately and then uh uh uh Andre and Agnes will discuss about it with You are the rep representative Yeah of this group actually Yeah uh uh we Yeah I I think that's Yeah there is no real competition between the two but we'll just try to find at least two solutions and see how how close they are actually It's it's I think well the m the people who who decided this thought it was the best solution to mm well you know find two two kinds of opinions Yeah Okay Well we could have been eight h sitting around here and and talking but I think it's it's more difficult No but you know that that's a standard thing It's Suppose that somebody for some strange reasons want to be in the corner and we don't know about that we'll put them put her or him somewhere else then we will do plenty of work for nothing Mm-hmm because we'll not have this constraint We'll not Well be aware of this constraint Exactly I think So so today the goal is not to to find the solution Oh today okay but to set some constraints Okay and then go and see the people and find out if they have any preferences Obviously we won't be able to accommodate all the the preferences but at least we'll find the most uh the most important ones Well certainly we have P s to I think ask uh Pierrette and uh and Maggie since they're not here because Mm-hmm they also have a Yeah lot of students that they have to see as we do and Yeah so that's another consideration too Yeah I think so that's one of the things I think we know that they have students we don't know exactly if they prefer for instance to be alone or to well to be with their assistant or even with another person working on the project So that would have been maybe yeah another solution is to ask everyone to provide uh an arrangement but uh I think that's a bit uh a bit hard then to to work out Um so since all of you have a copy of the uh well of the drawing I think for the next time m maybe you could come with a concrete proposal with uh names on it But let us try to see today whether we prefer to organise people say by projects or just professor and assistant So what would be f say first your preferences since Let's let's start with us maybe today Um what do you think about it Would you prefer to be alone would you prefer to be with your assistant You who are part-time do Hmm you think you can come here on a very w well regular schedule or is it part-time but variable during the week Yeah uh okay uh me personally I would like to to to share the other peopl n uh the room with assistants as when you have problems of normal life like uh the printer doesn't work uh I don't want to ask this to my supervisor so it's better to to be with a with an assistant to share the room Uh-huh And since you're coming on the uh half-time Mm-hmm do you think you will be able to group your presence here say Monday Tuesday and Wednesday morning or is it going to be What m much uh more random I don't think it's a good idea to share uh t to ha to share the same desk Okay Uh I still would like to have my drawers and these things Yeah I think so too Um so Martin you are also uh half-time and well the third person is Gisella I think it's quite clear that mm each person should have their own desk and I agree with Yeah that That's It's no no way we we could put two persons at the same desk Whe whe where part-time is important is that it's n an overlo load on a room so um for sure if you have a part-time person it reduces the the ranges of time where too many people in the room Yeah I think As far grouping as I am concerned I probably might be able to have a kind of a regular presence here Um the uh the thing that f in my case has to be taken into account is that I will have a lot of phone calls So Mm-hmm I'll be talking o Oh o great o over the phone all the time So that's not necessary Well it depends on I I have nothing against sharing a a an office with somebody I d already did it before so and it was perfectly fine It just has to be somebody who can work while somebody else is having phone calls in the in the room which is very d much dependent on people Some people are not disturb at all by this Mm-hmm Some people just can't work Are you disturbed by the phone calls of other people I'm not Okay But uh and uh what might happen but it uh it will not be so heavy here uh at ISSCO is visitors So that I will have more at E_P_F_L_ uh typically students Mm-hmm coming in um or asking for things As I'm not teaching here I'm teaching at E_P_F_L_ this should shouldn't be a such a big load So for me it it will be essentially I will not Mm-hmm be I will not be able to be silent in the room because I will be communicating also through vocal means so Mm-hmm Ye mm before um talking more about individual preferences is there any possibility what they have done in the uh faculty of law for example that they actually split rooms And so we would take uh uh one of the two people rooms Hmm and split it And you would see that you would have Yeah the same size office but that would give the privacy Mm-hmm Um insofar as in just about every other faculty in the building every professor has their own office Mm-hmm And it's Hmm it's really it goes a bit far that uh we have to have this uh all this sharing uh So one option and that but that we would need to ask about if we could uh split one of the rooms uh Do you go for boxes for instance In the in the bigger rooms where yeah Like You know like cubicles uh cubicles Yeah That doesn't really solve it uh Hmm I mean there's there's You mean really you a difference really want to Mm-hmm to have having walls to have your own Yeah and sometimes Four walls you have uh Yeah you need to have private uh discussions Yeah with somebody sure or sure whatever so Yeah I I I will try to find out whether we can separate I think for the moment the answer at least is no because um it's not only well making a wall but also b mm making a new door So it's quite a lot of uh of work but uh I will try to find this out for the next time Um so at least for the moment as you can see there are uh I can show them here on the screen So there are these two rooms on the left that uh accommodate one person Mm-hmm So at least Yeah some of the professors since you are four uh could could go uh well could take these uh these rooms And quite a lot of rooms with two persons Uh how do you feel Susan about the professor sharing the room with her assistants or the one which is the most involved in in the teaching Well I I think it's uh really a matter of personal preference As you know um I prefer to have Hmm uh my own office Hmm Um I also have uh a lot of phone calls and y you know have to see people and with the other work that I'm doing with the rectorate uh that is really confidential information that Mm-hmm Yeah I'm treating So Yeah I That I have to be really careful about too But it's a personal preference uh Insofar as what we've had up until now both Maggie and Pierrette have been happy to share with others So I mean I think Mm-hmm that we should still check with them I fully agree with that That's uh it's much easier to me to uh to foresee having two people of the same position sharing a room than Well not uh sharing with each other They Oh each sharing share with with an their assistant students Yeah Oh sorry Yeah because but that that's uh it's it's tricky because of confidentiality reasons as you said Yeah you you you are discussing a budget on the on the project you over the phone typically you don't necessary want to have somebody who will be dependent Paid on Mm-hmm on that that budget being part of the discussion Mm-hmm so Yeah that's um that's true Um okay Um maybe we could s look a bit at the projects Do you think it's a good idea to put together in the same room as No much as possible people from the same project since they talk No because quite a lot of to pro each other project doesn't last in time They will change Mm-hmm That's Okay what The only thing that will not or that will change only progressively in time is the status of the people Mm Well yeah and some of the P_H_D_ students will hopefully Yeah they will finish promote that their P_H_D_ at some point But still th some things Well Mm-hmm yeah Yeah and also some of our the people mentioned here are working on more than one project Yeah too So For example Mm-hmm uh Marianne de uh she's also working with me on the virtual campus project so Uh-huh she that one wasn't mentioned but I'm not saying Okay that I necessarily yeah want to be with her in the office but Mm-hmm uh it's just to say people are working on uh sometimes more than one project uh If if it if i if projects are what you have in mind I think that uh meeting room is the the tool for that If Yeah you need Yeah to have people in a projects talking together they just have a meeting room if Yep it's not too far away then then it's a very good good Yeah practice Well actually so the lounge could serve as some kind of meeting room but there are also more formal meeting rooms Yes available in in the building as we That's now why know I was quite receptive to uh Susan's remark at the beginning is I wouldn't formulate it in a such a an extreme way as do we really need the lounge But uh I would Mm-hmm p probably formulate it in the way that uh do we want to have only a lounge or s something that can be used only as a reading room Because because meeting rooms to me are very important tools to do uh collaborative work Mm-hmm But on the So other I hand think we we also need a have to relax so that's Yeah and and I think also we need a separate discussion on the furnishing of the Yes lounge Well which is yeah a we'll whole skip that other for now topic Yes No I d um the lounge okay but I think we need to also see it as a overflow place when we have Yeah um uh visitors for any length of time so Yeah they actually have a place to work 'Cause that's really my one of my worries Uh-huh with the plan that we have here is that it's it pr provides no possible possibilities of expansion And Um this will happen I mean you can't you can't prevent having visitors And you shouldn't No Yeah you want to have yeah visitors for the moment Yeah actually I think only one slot would be fully free Uh Which that for is for fifteen Yeah people it's not enough Yeah I that means mean uh one visitor at Yeah a time Or one Yeah it's intern Yeah that's We have we have four It's Mm-hmm professors here and and and It's funny Mm-hmm that uh we two move researchers to another building because we run out of uh space and we will have the same problem Mm Yes but we have more space here than Ah what we okay currently have Yeah so it's already in progress it's at least It's bad some it's And you're bad you're working Uh I think yeah w Okay so one of the things I have to do for the next time is fin find out about the separations between rooms Because this is and really related with security uh regulation as well I mean you can't just put walls in in rooms Yeah I without think it's any quite specific a heavy transformation authoris Yeah of the building Uh it's not necessary heavy in terms of work It's heavy Mm-hmm in terms of administrative authorisation Mm-hmm And At okay least at E_P_F_L_ I'll try to find out And the other question is can we squeeze maybe four people in the uh or at least four places in the three three P_ room I think so If you organise the desks in a in a intelligent way Mm-hmm Yeah hopefully visitors don't need as much say filing Yep space or um Yeah right that's the point Yeah they don't have that many papers Uh okay So that's uh I have to to ask so you don't really feel um very strongly attached to this uh grouping by projects No idea No Mm-hmm No Um because they can share their ideas across the project yeah I would say Coffee machines are that made for that Yeah But uh exactly usually whe when new assistants come they Mm-hmm would like to share the room with someone that knows uh l uh it's related with the project so he No can Mm-hmm that's that's proximity doesn't play a big role there We can discuss Yeah they with people that they the can the space change is very small I mean altogether it's Mm Mm-hmm And uh No you okay don't y you don't need to discuss about the projects you f more need about th to discuss about where is the printer how do I get furniture I'm I don't have a a pencil where is the the box with the pencils and so on This is not project related Mm-hmm Mm-hmm No and if you look now at their uh the the current division of the offices for example uh Bruno and Agnes are sharing an office and they're working on totally different projects and Mm-hmm Yeah and they're they're just fine with that Yeah I think that's that's going to be one of the the main things we'll have to ask is whether people have strong preferences either in staying with someone or in uh not staying Um are you aware f of any strong constraints right now Well there there were but they sort of disappeared as of October when the no smoking rule came in because before we were Oh grouping Yeah the smokers that's true and now that there's no smoking uh I guess that's not very important option though Okay yeah that's true So smoking is now um no longer a constraint Well except for that maybe you don't even want anybody smoking on your balcony so Yeah Is it allowed to smoke inside an office if it's a one No person No not any No more No n it's It's non-smoking in campus in principle it's a it's a no smoking building You can smoke outside Mm-hmm So you can go outside onto the balcony Not even in the to cafeteria smoke Not even Downstairs in the cafeteria No Full Yeah That's no Okay smoking the new building regulation Wow for all of the six thousand students On the roof maybe Uh on the balcony actually Yeah The balcony Yep okay Yeah Normally There is the there's that terrace But Wow Andre uh just there there's a no place in inside the building No Wow E_T_P_F_L_ is a c it's a non-smoking campus but there are some places tha Still some places where smokers can Yeah survive yeah yeah But Andre just Yeah a comment abou Mm-hmm about your your previous uh request I I don't think that anyone will provide you information such as who doesn't want to be with whom That's a typical uh output of ex uh research in expert systems These are the rules that you never get But uh you can get them through a proposal The other way So you propose Mm-hmm a set-up where people are with other peoples and they will find politically correct ways to tell you that uh they don't want to have a view on the mountains but they prefer to have view on the old town so they O on the would toilets be in or the toilets They would um p prefer to be in another Mm-hmm room No we we do have one constraint that's difficult which is uh Gisella because when Yeah she's Yeah there she's very noisy Yeah She's on the But phone that's a sec a lot s that's It's the admin just that's it's the admin by uh so Yeah it's part of It's the by work nat uh by Yeah the nature of her work that uh Mm-hmm a lot of it is communication Yes Martin said Yeah also for him and yeah especially for Yep her Yeah the in she's the interface And that So that's a problem you're right because Mm-hmm because we don't have a one person we d we don't have enough one person rooms Yep for uh accommodating the uh the admin place And uh if you put two person persons or three persons for the admin space who who who else would you put in there Mm-hmm Because we don't have any assistant manager or we don't have We have only one half part half-time uh admin and no other non-researcher positions if I'm not mistaken And this is Yep really a piece of a problem Maybe Yeah you could put some visitors but um Yeah I know It's I not think very Yeah uh realistic Mm-hmm in a in a in an admin I think room putting but Gisella uh with the other admin of the school is not an option because I think we weren't that's a offered excellent idea Yeah it would be nice Why don't but we uh ask about that Yeah Okay I'll try to because find out but You can't uh put a researcher there That's just Either you lose one position I th or you find another admin or assistant manager Yeah I mean there is certainly enough space uh down the hall wi Yeah if all of those uh uh offices that are where half of them are also half time and they're very under-used So um Okay we'll try but all these yeah are say sort of difficult questions because they involve changing also the offices Yep of the school and you know people just don't wanna change in general Um let's see maybe we can find some temporary well at least a proposal for Gisella So since the one-person rooms are quite well sort of um desired by a lot of people she No that's should not probably sure that's not sure No Uh the y there are Yeah To me there Okay are two options possible is either you we can take one of the one person rooms for the admin because Mm-hmm some of typically the professors have good reasons for sharing Mm-hmm Sharing either with a colleague or sharing uh with some of their uh one of their P_H_D_ students In that case it's it's realistic Then we could very very simply uh allocate the one pers one of the one person rooms for the admin And that would solve the problem The other thing is to take a two person room for the admin That could Mm-hmm be the one uh close to the uh close to the here in the centre so uh the Uh the the middle one here Yeah But Okay tha No no no the other one the the one op Yeah here This this one one Okay But then uh that the the question of what do we do with the second position there remains fully open Mm-hmm So I would Well be I would be more of the opinion to to see whether it's it's so evident that let's say the at least the two full full-time professors that are here on the list we have one here but uh Yeah Maggie is is not present Mm-hmm If they really And Pierrette too Yeah and Pierrette Yeah If Yeah well if if because of personal preferences they would be happy with a two person room Mm-hmm which might or might not be the case I mean it's it's Yeah certainly not uh something that we should impose Mm-hmm but we can ask Yeah because in this case yeah Gisella could take one of the the two person rooms and the other place would be for some kind of visitor Yeah but that's that not realistic either I mean you have you have I a fore or foreign researcher coming visiting you and you will put put him in the admin office Ah Okay Uh Uh you'll not do that I mean uh maybe you can do that with an exchange student that's Yeah Yeah or with with an intern younger people yeah But Mm-hmm you can't take a senior visitor and uh No him in the in So the secretary we we invite invite and then we say okay you can Uh sit you're with here Gisella Yeah Okay Okay so this sets a bit the stage for uh for Gisella then Uh yeah we'll try to to find out Um actually yeah maybe we should remind that quite a lot of professors at the at the school actually share their office with their assistant So b it looks like sort of an implicit tradition Um Maybe As not Susan to Except said be for followed p in every other faculty Okay Yeah Is that so Yes it is so Oh Every other faculty as far as I have seen their offices and the people Mm-hmm that I know and that's in um in law Yeah uh socio-economics Okay uh okay It's a They all have their own office I mean in in the No no that's in it the law faculty they're at best there half time As we said it's Mm-hmm it's really a matter of personal preference it cannot be something else It cannot Yeah be imposed for sure It's uh Um okay so I think Well this sets a bit uh the stage Uh could we try So could you try please to uh Do you want an extra uh piece of paper Maybe try to job well think on your own and then talk a little bit just to the people around you Again uh uh um Andre I think that the only realistic way we can do is to speak for our for ourselves I can tell you Mm-hmm according to what I know now where I would like or would be ready to be but I really don't see how I could decide for uh Maggie or Pierrette or Yeah whoever else on the list No the point We're that gonna was have they to should to try be to there well just Yeah b why why talk couldn't to them we do like to David couldn't or we do it like for for the the set-up of meetings You you everyone received that and uh should provide Yeah I would Mm-hmm like to be here And then you will have this multi-constraint problem and uh you work during Yeah two hours and you come So up w with w the optimal w will solution you ask people just for their place or also Yeah for I the would other people's I would place ask for their place I mean that's that's Because that's the important Uh-huh thing you want to know W Well what but that's abou what about the the the cafeteria I mean we are going to purchase a cafeteria with a projector and all this Uh it's a reading altogether room or Reading room yeah It's Reading altogether room it's not a cafeteria So in the But living that that's room an open question whether it's a it's a it's a it At the origin it was supposed to be a f pure reading room for relaxing uh reading the newspapers et cetera et cetera Mm-hmm Uh there has been a very long discussion about that I stinct uh this discussion is still vivid that some of the people I bel belong to these people would like to have a mixed room where you can have a reading room for sure but also meeting room if necessary Or as uh Susan said a room an emergency room where you can put uh some visitors in a decent environment for for Mm-hmm for for work because you don't have any other place to do it But that's that's really an open discussion and that d I think no Yeah decision no final Okay decision th has then been taken about that Okay then for the next time um try to come up either with your own preferences that's Yes quite easy probably to state now that you know the constraints Yes or if you can poll a little bit the people around you that would be I mean The even one that I don't want to have in the next room Well just discuss i Yeah for instance I mean No no I was thinking just ask people around you Okay what they think about this And I think yeah it will be nice to to come with maybe a sketch of of these If you can do slides it's even better but uh don't be that formal And uh we'll try to at least build up one coherent proposal and we'll merge it with the other one when the other one uh is available Okay Okay I'll ask Um um uh Maggie and Pierrette uh That if would they be great have Oh uh great That would be any great preferences Mm-hmm Perfect C that that of course is one of the Yeah main well not main but Yeah one of the important No features that we need to Yeah know since about they're not at the meeting I think Yes it's in And out I'll try of courtesy to we should Yes first ask Bu I ju them just before Fine finishing uh I mean we have a cafeteria or we don't eat at all We don't have cafeteria What do you mean by cafeteria He means reading exactly room A place n what mm uh What we can take a coffee also No there is no coffee in the reading room No Yeah That w we was can the wrong bring We your coffee in the reading we did not room have any but money for buying the coffee machines So so so since maybe you're a part-time here and part-ti part-time at E_P_F_L_ there are at least two um coffee machines in the building one at the third floor one at the first floor But And they we can close bring at our coffee five or No Ah uh automatic No okay Coffee uh machines coffee machines Okay okay So uh yeah No there's But the cafeteria is downstairs in Yeah yeah but they this close Uh-huh at five Five Ah that's the main problem Yeah Mm-hmm but there's the two machines and they're uh the vending machines where you just Yeah put vending the money machines and and And Mm-hmm you Okay you can can bring get your coffee Yeah in the Okay reading room Yeah Yeah maybe this is not a very bad timing Could we try T to to meet try the coffee uh next Tuesday Wait Um next Tuesday maybe at t maybe a bit later Maybe at eleven Wait wai wai o'clock wai wait Wait Next wait Tuesday Tuesday um Come on try try to be nice Uh well well well well not Gi so give easy Yes eh me a reasonable I ha I date have Ch no constraints so it's fine Um we have the Yeah don't for forget me we it's have a good the other timing meeting the M_D_M_ meeting in the morning so it would have to be in the afternoon Uh-huh Next okay Tuesday we have a meeting Yeah yeah Exactly That might be Where is the meeting It's Unimail Yeah Okay so yeah yeah then it could be At that nine thirty but we could do we could That have this meeting yeah then in the That afternoon Okay Nah that would be great because that would Mm-hmm allow us not to move or Very not well to travel Yep twice So about two o'clock Would Okay that be okay After Yeah lunch Yeah after lunch It's not Okay a very demanding Right meeting Yep so um Okay Perfect Um then let me close this And uh good luck for your arrangement games Thank you",
+ "turns": [
+  {
+   "spk": "D",
+   "start": 45.41,
+   "end": 45.71,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 48.68,
+   "end": 49.53,
+   "text": "And don't forget the"
+  },
+  {
+   "spk": "D",
+   "start": 50.32,
+   "end": 50.51,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "A",
+   "start": 54.77,
+   "end": 75.56,
+   "text": "Um, so hi everyone. Thanks for coming to this meeting. Um well as you all know the topic of this morning's meeting is uh the fact that we're moving and we are going to get more space. So that's a very good piece of news. Uh but we also have to find out how we use this space."
+  },
+  {
+   "spk": "A",
+   "start": 76.68,
+   "end": 101.55,
+   "text": "So um if you want, I'll just give a brief overview of what's happening and then we can uh talk about, well, arranging these new uh the new office space. So um in case you haven't seen the the documents uh let me just uh show you very briefly the the configuration of the the space."
+  },
+  {
+   "spk": "A",
+   "start": 103.99,
+   "end": 173.59,
+   "text": "So um well, there is nothing much to say. Well you know how many of us are are present and you know that we are um a bit tight actually in our present location. Uh that's why actually the university finally um allocated us this uh this part of uh the Unimail building. So it's at the sixth floor. And it's uh sort of contiguous rooms as you you can all see from uh from here. Um so the the the one P_, two P_, three P_ means the the number of persons. As you can see we have several corridor um with a number of uh of uh of rooms, of one person rooms, two person room and and three person rooms. Um actually I think Agnes did this nice drawing so she even put the the view, so we have the old town on one side, and the mountains on the other two sides. Uh we have some bathrooms for us. Uh and a courtyard which actually means a sort of uh shaft, because uh the court is uh down at uh the first floor."
+  },
+  {
+   "spk": "D",
+   "start": 172.96,
+   "end": 188.45,
+   "text": "Andre, just, yeah, just a a clarification question, are they number of people per room indicated strict, or can we play around with? I mean if there are two people, is it really that you can't put three or uh two and a half or uh how how was it calculated?"
+  },
+  {
+   "spk": "A",
+   "start": 187.49,
+   "end": 284.44,
+   "text": "Well, it's a bit difficult to say, because um in fact we have some constraints in terms of furniture. Uh they are here. So um well, your your person Your your question actually is answered maybe by the third item. So each person should get um, well, it's a sort of desk, it's made of two pieces and it looks like a corner. With, of course, a chair. Uh a filing cabinet that goes under the desk uh and, well, we can put hanging shelves over the the desks. So I'm not really sure it's possible to get three um three desks in a two person office. But um we could try. What's What should be said here, I don't know if, well, you I I will maybe distribute now documents if you don't have them. Maybe it's easier. Do you need something, Martin? Um, I can keep this for you. Uh so it's it's Yeah, you have a copy, Susan. You too David, I think. So in fact there are more places than people, so we won't be that constrained. Uh as you know some of us and some of you here actually, Martin and David are part-time. So it it's for the moment quite comfortable. Normally we should even get an extra uh an extra place for, you know, temporary people coming to work on uh on projects. Uh yeah, I uh yeah, I counted so we have um fifteen pers physical persons and about uh sixteen, I think, uh persons oh, actually, eighteen persons in the offices."
+  },
+  {
+   "spk": "D",
+   "start": 194.84,
+   "end": 195.09,
+   "text": "'Kay."
+  },
+  {
+   "spk": "D",
+   "start": 227.38,
+   "end": 227.58,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 239.3,
+   "end": 241.88,
+   "text": "I have everything. Okay, so"
+  },
+  {
+   "spk": "C",
+   "start": 243.01,
+   "end": 244.43,
+   "text": "I have a copy. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 246.63,
+   "end": 246.86,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 267.78,
+   "end": 268.38,
+   "text": "Are you sure of that?"
+  },
+  {
+   "spk": "D",
+   "start": 276.66,
+   "end": 276.83,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 281.97,
+   "end": 282.08,
+   "text": "Two"
+  },
+  {
+   "spk": "C",
+   "start": 283.99,
+   "end": 287.95,
+   "text": "Six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen."
+  },
+  {
+   "spk": "D",
+   "start": 284.48,
+   "end": 286.41,
+   "text": "Yeah, but counting the rea the the reading room."
+  },
+  {
+   "spk": "A",
+   "start": 286.98,
+   "end": 301.15,
+   "text": "Exactly, it so one of the issues uh here, it's probably not on the slides, is that we would like to have uh, unlike what had until now, a lounge or reading room uh in one of the the offices. So in one of the rooms."
+  },
+  {
+   "spk": "D",
+   "start": 297.33,
+   "end": 297.55,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 301.4,
+   "end": 302.21,
+   "text": "Do we really need that?"
+  },
+  {
+   "spk": "A",
+   "start": 303.29,
+   "end": 315.33,
+   "text": "Um, I think quite a lot of people e expressed the need for that. So if we could do it, then I think it would be much nicer. Um let me also uh st say something Yep."
+  },
+  {
+   "spk": "D",
+   "start": 313.89,
+   "end": 345.6,
+   "text": "And Susan, don't forget the time we spend to for discussions about that room, so you should be able to valorize this if possible. But I still agree with you that the b the we are not so we are not so large, as far as space is concerned. Uh because fifteen people to put in there eighteen positions, so uh to the best uh if you take uh two people room for the reading room, then you have uh sixteen places. Mm."
+  },
+  {
+   "spk": "C",
+   "start": 322.6,
+   "end": 322.91,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 323.43,
+   "end": 325.45,
+   "text": "Yeah, I I think so."
+  },
+  {
+   "spk": "C",
+   "start": 328.41,
+   "end": 328.77,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 334.65,
+   "end": 335.04,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 342.98,
+   "end": 348.33,
+   "text": "Well, sixteen slots for fifteen people. So it's still should be feasible."
+  },
+  {
+   "spk": "D",
+   "start": 348.63,
+   "end": 351.36,
+   "text": "Yeah, that that also means that the growth will be zero."
+  },
+  {
+   "spk": "A",
+   "start": 349.46,
+   "end": 350.01,
+   "text": "That's"
+  },
+  {
+   "spk": "A",
+   "start": 352.42,
+   "end": 361.15,
+   "text": "Yeah, I think that's quite important to manage some space. Maybe we can think of, yeah, some two or three, yeah, for visiting people. Correct."
+  },
+  {
+   "spk": "D",
+   "start": 357.66,
+   "end": 362.56,
+   "text": "Visiting visiti visiting researchers, students coming for exchange students et cetera."
+  },
+  {
+   "spk": "C",
+   "start": 362.16,
+   "end": 362.47,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 362.86,
+   "end": 393.4,
+   "text": "Mm-hmm. Okay, so let me finish with the the constraints which are almost done. So we also need to to find the a spot for the photocopier, the fax machine, and the printer. The fax, you know, is very small, but um the photocopier is quite huge, and the printer is uh well ab this size. Um okay, the offices comes with white boards. Not very uh very important. Uh the furniture that w each each person has and uh you have a list of people."
+  },
+  {
+   "spk": "A",
+   "start": 394.73,
+   "end": 433.78,
+   "text": "So the thing uh you you ought to know is that we're not the only ones that w we're thin that that are thinking about uh for well, about putting people i in these rooms. Um there is another group that is also having discussions. So the idea is that today we'll just try to f start seeing the main constraints and then you have time to to go and think about it uh ask the people you know, your assistants, for instance, and at the next meeting we'll try to to come with one solution. Uh, the other group will also propose a solution and then there will be another negotiation. So w"
+  },
+  {
+   "spk": "C",
+   "start": 433.49,
+   "end": 435.99,
+   "text": "And if we don't get this space then what happens?"
+  },
+  {
+   "spk": "A",
+   "start": 437.36,
+   "end": 449.37,
+   "text": "Uh if i if we don't get these? Um, well basically they are promised to us so uh Do do you think there are chances that they take from us one of the rooms or uh"
+  },
+  {
+   "spk": "C",
+   "start": 439.12,
+   "end": 439.89,
+   "text": "These, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 441.22,
+   "end": 442.8,
+   "text": "We j we stay where we are."
+  },
+  {
+   "spk": "C",
+   "start": 450.08,
+   "end": 450.44,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 450.97,
+   "end": 454.81,
+   "text": "Yeah, I I I think it's uh Uh, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 453.56,
+   "end": 456.84,
+   "text": "No the the the chances might be that there are more people to put in that space."
+  },
+  {
+   "spk": "A",
+   "start": 456.98,
+   "end": 498.64,
+   "text": "Yeah i yeah, that's one of the the problems. I think maybe we should take this into account and maybe think of some of the bigger rooms with four people, one being temporary or or part-time. Um okay, so maybe we could try to to see now what would be the main options. Say the general uh, well, arrangement options. Do you think that we should put people, say, according to projects for instance? In in the table that um that we have, uh we also have the uh uh the p the main projects on which the people are working. So how Yeah. Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 496.83,
+   "end": 524.01,
+   "text": "Andre, sorry for interrupting, but uh one again clarification question, what is the real margin of manoeuvre that we have for these discussions, because uh at least we are half per cent uh fifty per cent of from E_P_F_L_ and uh sometimes you have meetings where w y the the decision is already taken, so uh um you can spend quite a lot of time discussing things, so what what will be the impact of what we will come out come up with?"
+  },
+  {
+   "spk": "A",
+   "start": 522.92,
+   "end": 544.12,
+   "text": "Oh, actually what is fixed is the n the number of rooms. This we cannot really change. I mean at least not us, it would be much more difficult to get another another room for instance. But what is absolutely n not fixed is the arrangement of the people in the rooms. So basically we are all the permutations are possible at the moment."
+  },
+  {
+   "spk": "D",
+   "start": 539.91,
+   "end": 541.34,
+   "text": "So, another way of a"
+  },
+  {
+   "spk": "D",
+   "start": 543.8,
+   "end": 555.12,
+   "text": "Another way of asking the question, is there any other group already working on uh on the how this should be uh should be allocated? Or are we the the one that is supposed to do the p the the p position for it?"
+  },
+  {
+   "spk": "A",
+   "start": 551.81,
+   "end": 552.22,
+   "text": "Um"
+  },
+  {
+   "spk": "A",
+   "start": 555.41,
+   "end": 570.26,
+   "text": "Well, what we are looking for is a solution that suits everyone and that makes the maximum of people happy. So uh the other group is, uh I don't think we have to see them as competitors, but they are just trying to to find another local optimum. Or l uh"
+  },
+  {
+   "spk": "D",
+   "start": 569.44,
+   "end": 572.38,
+   "text": "But wha why why don't they have any representative here. I mean"
+  },
+  {
+   "spk": "C",
+   "start": 572.6,
+   "end": 574.1,
+   "text": "Yeah, why didn't we have a meeting together?"
+  },
+  {
+   "spk": "D",
+   "start": 574.21,
+   "end": 576.05,
+   "text": "Yeah, why do we do it separately?"
+  },
+  {
+   "spk": "B",
+   "start": 574.57,
+   "end": 583.61,
+   "text": "Uh, they have another group and then uh uh uh Andre and Agnes will discuss about it with. You are the rep representative of this group actually."
+  },
+  {
+   "spk": "A",
+   "start": 574.9,
+   "end": 575.32,
+   "text": "Uh"
+  },
+  {
+   "spk": "A",
+   "start": 582.05,
+   "end": 610.36,
+   "text": "Yeah. Yeah uh uh we Yeah. I I think that's Yeah, there is no real competition between the two, but we'll just try to find at least two solutions and see how how close they are, actually. It's it's I think well the m the people who who decided this thought it was the best solution to, mm well, you know, find two two kinds of opinions. Yeah. Well, we could have been eight h sitting around here and and talking, but I think it's it's more difficult."
+  },
+  {
+   "spk": "D",
+   "start": 604.91,
+   "end": 605.11,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 610.7,
+   "end": 627.74,
+   "text": "No, but you know that that's a standard thing. It's Suppose that somebody for some strange reasons want to be in the corner and we don't know about that, we'll put them put her or him somewhere else, then we will do plenty of work for nothing, because we'll not have this constraint. We'll not be aware of this constraint."
+  },
+  {
+   "spk": "A",
+   "start": 624.68,
+   "end": 625.01,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 626.6,
+   "end": 626.91,
+   "text": "Well"
+  },
+  {
+   "spk": "A",
+   "start": 628.36,
+   "end": 645.37,
+   "text": "Exactly, I think So so today the goal is not to to find the solution today, but to set some constraints and then go and see the people and find out if they have any preferences. Obviously we won't be able to accommodate all the the preferences, but at least we'll find the most uh the most important ones."
+  },
+  {
+   "spk": "D",
+   "start": 631.54,
+   "end": 632.3,
+   "text": "Oh, okay."
+  },
+  {
+   "spk": "D",
+   "start": 633.72,
+   "end": 633.92,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 645.59,
+   "end": 655.72,
+   "text": "Well, certainly we have to ask uh Pierrette and uh and Maggie, since they're not here, because they also have a lot of students that they have to see as we do, and so that's another consideration, too."
+  },
+  {
+   "spk": "A",
+   "start": 646.75,
+   "end": 647.5,
+   "text": "P s I think"
+  },
+  {
+   "spk": "A",
+   "start": 650.77,
+   "end": 652.11,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 651.41,
+   "end": 651.71,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 653.68,
+   "end": 653.98,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 656.52,
+   "end": 725.44,
+   "text": "Yeah, I think so that's one of the things I think we know that they have students, we don't know exactly if they prefer for instance to be alone, or to well, to be with their assistant, or even with another person working on the project. So that would have been maybe, yeah, another solution is to ask everyone to provide uh an arrangement, but uh I think that's a bit uh a bit hard then to to work out. Um so since all of you have a copy of the uh, well, of the drawing, I think for the next time, m maybe you could come with a concrete proposal with uh names on it. But let us try to see today whether we prefer to organise people, say, by projects or just professor and assistant. So what would be f, say, first your preferences, since Let's let's start with us, maybe today. Um what do you think about it? Would you prefer to be alone, would you prefer to be with your assistant. You who are part-time, do you think you can come here on a very w well regular schedule or is it part-time, but variable during the week?"
+  },
+  {
+   "spk": "B",
+   "start": 717.24,
+   "end": 717.41,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 727.03,
+   "end": 743.33,
+   "text": "Yeah uh, okay uh, me personally I would like to to to share the other peopl n uh the room with assistants as when you have problems of normal life, like uh the printer doesn't work, uh I don't want to ask this to my supervisor, so it's better to to be with a with an assistant to share the room."
+  },
+  {
+   "spk": "A",
+   "start": 744.69,
+   "end": 756.81,
+   "text": "Uh-huh. And since you're coming on the uh half-time, do you think you will be able to group your presence here, say Monday, Tuesday and Wednesday morning, or is it going to be m much more random?"
+  },
+  {
+   "spk": "B",
+   "start": 749.77,
+   "end": 750.01,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 755.46,
+   "end": 764.61,
+   "text": "What uh I don't think it's a good idea to share uh t to ha to share the same desk. Uh I still would like to have my drawers and these things."
+  },
+  {
+   "spk": "A",
+   "start": 760.8,
+   "end": 761.2,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 765.78,
+   "end": 782.88,
+   "text": "Yeah, I think so too. Um so Martin, you are also uh half-time and, well, the third person is Gisella. I think it's quite clear that mm each person should have their own desk and Yeah. It's no no way we we could put two persons at the same desk."
+  },
+  {
+   "spk": "D",
+   "start": 778.69,
+   "end": 779.78,
+   "text": "I agree with that. That's"
+  },
+  {
+   "spk": "D",
+   "start": 783.46,
+   "end": 822.16,
+   "text": "Whe whe where part-time is important is that it's n an overlo load on a room, so um for sure if you have a part-time person, it reduces the the ranges of time where too many people in the room. As far as I am concerned I probably might be able to have a kind of a regular presence here. Um, the uh the thing that f in my case has to be taken into account is that I will have a lot of phone calls. So I'll be talking o o o over the phone all the time. So that's not necessary Well, it depends on I I have nothing against sharing a a an office with somebody. I d already did it before, so and it was perfectly fine."
+  },
+  {
+   "spk": "A",
+   "start": 794.28,
+   "end": 795.55,
+   "text": "Yeah, I think grouping"
+  },
+  {
+   "spk": "A",
+   "start": 808.89,
+   "end": 809.26,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 810.0,
+   "end": 811.44,
+   "text": "Oh great."
+  },
+  {
+   "spk": "D",
+   "start": 823.4,
+   "end": 836.84,
+   "text": "It just has to be somebody who can work while somebody else is having phone calls in the in the room, which is very d much dependent on people. Some people are not disturb at all by this. Some people just can't work."
+  },
+  {
+   "spk": "A",
+   "start": 835.6,
+   "end": 836.35,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 838.04,
+   "end": 841.83,
+   "text": "Are you disturbed by the phone calls of other people? Okay."
+  },
+  {
+   "spk": "D",
+   "start": 840.64,
+   "end": 861.78,
+   "text": "I'm not. But uh and uh what might happen, but it uh it will not be so heavy here uh at ISSCO is visitors. So that I will have more at E_P_F_L_, uh typically students coming in um or asking for things. As I'm not teaching here, I'm teaching at E_P_F_L_, this should shouldn't be a such a big load."
+  },
+  {
+   "spk": "A",
+   "start": 853.21,
+   "end": 853.51,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 863.16,
+   "end": 871.78,
+   "text": "So for me it it will be essentially I will not be I will not be able to be silent in the room, because I will be communicating also through vocal means, so"
+  },
+  {
+   "spk": "A",
+   "start": 865.08,
+   "end": 865.73,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 871.86,
+   "end": 872.45,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 872.82,
+   "end": 910.06,
+   "text": "Ye mm before um talking more about individual preferences, is there any possibility, what they have done in the uh faculty of law, for example, that they actually split rooms? And so we would take uh uh one of the two people rooms and split it. And you would see that you would have the same size office, but that would give the privacy. Um insofar as in just about every other faculty in the building, every professor has their own office. And it's it's really it goes a bit far that uh we have to have this uh all this sharing uh. So one option and that but that we would need to ask about if we could uh split one of the rooms uh"
+  },
+  {
+   "spk": "D",
+   "start": 887.11,
+   "end": 887.51,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 888.64,
+   "end": 889.02,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 891.69,
+   "end": 892.22,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 899.42,
+   "end": 900.11,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 899.95,
+   "end": 900.21,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 910.53,
+   "end": 916.62,
+   "text": "Do you go for boxes for instance? In the in the bigger rooms where, yeah You know like uh cubicles? Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 914.7,
+   "end": 915.92,
+   "text": "Like cubicles."
+  },
+  {
+   "spk": "C",
+   "start": 917.48,
+   "end": 928.95,
+   "text": "That doesn't really solve it uh I mean there's there's really a difference to having to have your own Yeah, and sometimes you have uh you need to have private uh discussions with somebody or whatever, so"
+  },
+  {
+   "spk": "D",
+   "start": 919.37,
+   "end": 922.07,
+   "text": "Hmm. You mean, you really want to have walls."
+  },
+  {
+   "spk": "A",
+   "start": 921.22,
+   "end": 922.17,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 923.63,
+   "end": 925.15,
+   "text": "Four walls. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 926.75,
+   "end": 927.55,
+   "text": "Yeah, sure sure."
+  },
+  {
+   "spk": "A",
+   "start": 929.98,
+   "end": 975.97,
+   "text": "Yeah, I I I will try to find out whether we can separate. I think for the moment the answer at least is no, because um it's not only, well, making a wall, but also b mm making a new door. So it's quite a lot of uh of work, but uh I will try to find this out for the next time. Um, so at least for the moment, as you can see there are uh I can show them here on the screen. So there are these two rooms on the left that uh accommodate one person. So at least some of the professors, since you are four, uh could could go uh well, could take these uh these rooms. And quite a lot of rooms with two persons. Uh how do you feel Susan about the professor sharing the room with her assistants or the one which is the most involved in in the teaching?"
+  },
+  {
+   "spk": "D",
+   "start": 957.28,
+   "end": 958.44,
+   "text": "Mm-hmm. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 976.0,
+   "end": 1006.62,
+   "text": "Well, I I think it's uh really a matter of personal preference. As you know um, I prefer to have uh my own office. Um, I also have uh a lot of phone calls and y you know, have to see people, and with the other work that I'm doing with the rectorate uh, that is really confidential information that I'm treating. So I That I have to be really careful about too. But it's a personal preference uh. Insofar as what we've had up until now, both Maggie and Pierrette have been happy to share with others. So I mean I think that we should still check with them"
+  },
+  {
+   "spk": "A",
+   "start": 981.2,
+   "end": 981.67,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 982.32,
+   "end": 982.49,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 992.66,
+   "end": 993.57,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 992.69,
+   "end": 993.95,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1005.12,
+   "end": 1005.44,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1006.51,
+   "end": 1014.38,
+   "text": "I fully agree with that. That's uh it's much easier to me to uh to foresee having two people of the same position sharing a room, than uh"
+  },
+  {
+   "spk": "C",
+   "start": 1013.97,
+   "end": 1017.86,
+   "text": "Well, not sharing with each other. They each share with an assistant. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1015.7,
+   "end": 1034.97,
+   "text": "Oh sharing with their students. Oh sorry, because but that that's uh it's it's tricky because of confidentiality reasons, as you said. Yeah, you you you are discussing a budget on the on the project, you over the phone typically you don't necessary want to have somebody who will be dependent on that budget being part of the discussion, so"
+  },
+  {
+   "spk": "A",
+   "start": 1016.96,
+   "end": 1017.21,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1031.46,
+   "end": 1032.62,
+   "text": "Paid on that"
+  },
+  {
+   "spk": "A",
+   "start": 1031.96,
+   "end": 1032.37,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1034.43,
+   "end": 1034.89,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1037.56,
+   "end": 1052.48,
+   "text": "Yeah, that's um that's true. Um, okay. Um, maybe we could s look a bit at the projects. Do you think it's a good idea to put together in the same room as much as possible people from the same project, since they talk quite a lot of to each other?"
+  },
+  {
+   "spk": "D",
+   "start": 1048.04,
+   "end": 1048.24,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 1051.01,
+   "end": 1055.17,
+   "text": "No, because pro project doesn't last in time. They will change."
+  },
+  {
+   "spk": "A",
+   "start": 1055.41,
+   "end": 1056.91,
+   "text": "Mm-hmm. Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1056.43,
+   "end": 1062.65,
+   "text": "That's what The only thing that will not or that will change only progressively in time is the status of the people. Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1063.28,
+   "end": 1071.56,
+   "text": "Well, yeah, and some of the P_H_D_ students will hopefully finish their P_H_D_ at some point. Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1066.12,
+   "end": 1071.34,
+   "text": "Yeah, they will promote that. But still, th some things Well, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1072.07,
+   "end": 1077.57,
+   "text": "Yeah, and also some of our the people mentioned here are working on more than one project too. So"
+  },
+  {
+   "spk": "D",
+   "start": 1076.33,
+   "end": 1076.54,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1079.03,
+   "end": 1093.43,
+   "text": "For example, uh Marianne de uh, she's also working with me on the virtual campus project, so she that one wasn't mentioned, but I'm not saying that I necessarily want to be with her in the office, but uh it's just to say people are working on uh sometimes more than one project uh"
+  },
+  {
+   "spk": "A",
+   "start": 1079.3,
+   "end": 1079.72,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1084.11,
+   "end": 1084.76,
+   "text": "Uh-huh."
+  },
+  {
+   "spk": "A",
+   "start": 1086.77,
+   "end": 1087.35,
+   "text": "Okay, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1089.14,
+   "end": 1089.73,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1093.51,
+   "end": 1105.74,
+   "text": "If if it if i if projects are what you have in mind, I think that uh meeting room is the the tool for that. If you need to have people in a projects talking together, they just have a meeting room if it's not too far away then then it's a very good good practice."
+  },
+  {
+   "spk": "C",
+   "start": 1098.72,
+   "end": 1098.81,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1098.93,
+   "end": 1099.21,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1102.56,
+   "end": 1102.94,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 1105.19,
+   "end": 1114.36,
+   "text": "Yeah. Well, actually, so the lounge could serve as some kind of meeting room, but there are also more formal meeting rooms available in in the building, as we now know."
+  },
+  {
+   "spk": "D",
+   "start": 1111.12,
+   "end": 1111.36,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 1113.82,
+   "end": 1132.35,
+   "text": "That's why I was quite receptive to uh Susan's remark at the beginning is I wouldn't formulate it in a such a an extreme way as, do we really need the lounge? But uh I would p probably formulate it in the way that uh, do we want to have only a lounge or s something that can be used only as a reading room?"
+  },
+  {
+   "spk": "A",
+   "start": 1124.82,
+   "end": 1125.38,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1133.43,
+   "end": 1138.17,
+   "text": "Because because meeting rooms to me are very important tools to do uh collaborative work."
+  },
+  {
+   "spk": "A",
+   "start": 1138.33,
+   "end": 1140.48,
+   "text": "Mm-hmm. So I think we need a"
+  },
+  {
+   "spk": "D",
+   "start": 1139.35,
+   "end": 1141.6,
+   "text": "But on the other hand we also have to relax, so that's"
+  },
+  {
+   "spk": "A",
+   "start": 1141.89,
+   "end": 1149.36,
+   "text": "Yeah, and and I think also we need a separate discussion on the furnishing of the lounge, which is a whole other topic."
+  },
+  {
+   "spk": "D",
+   "start": 1145.83,
+   "end": 1146.22,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 1146.5,
+   "end": 1159.51,
+   "text": "Well, yeah, we'll skip that for now. No I d um the lounge okay, but I think we need to also see it as a overflow place when we have um uh visitors for any length of time, so they actually have a place to work."
+  },
+  {
+   "spk": "D",
+   "start": 1148.37,
+   "end": 1148.72,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 1155.41,
+   "end": 1155.64,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1158.03,
+   "end": 1158.12,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1159.67,
+   "end": 1168.22,
+   "text": "'Cause that's really my one of my worries with the plan that we have here is that it's it pr provides no possible possibilities of expansion."
+  },
+  {
+   "spk": "A",
+   "start": 1161.0,
+   "end": 1162.13,
+   "text": "Uh-huh."
+  },
+  {
+   "spk": "D",
+   "start": 1169.25,
+   "end": 1173.54,
+   "text": "And this will happen. I mean you can't you can't prevent having visitors. And you shouldn't."
+  },
+  {
+   "spk": "A",
+   "start": 1169.36,
+   "end": 1169.78,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 1173.64,
+   "end": 1175.36,
+   "text": "No, you want to have visitors. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1173.93,
+   "end": 1180.16,
+   "text": "Yeah, yeah, for the moment actually I think only one slot would be fully free. Uh that is Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1179.04,
+   "end": 1182.08,
+   "text": "Which for for fifteen people it's not enough. I mean uh"
+  },
+  {
+   "spk": "A",
+   "start": 1181.48,
+   "end": 1186.08,
+   "text": "Yeah, that means one visitor at a time. Or one intern. Yeah, that's Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1182.96,
+   "end": 1183.29,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1183.93,
+   "end": 1190.44,
+   "text": "Yeah it's We have we have four professors here and and and two researchers."
+  },
+  {
+   "spk": "B",
+   "start": 1185.77,
+   "end": 1186.63,
+   "text": "It's"
+  },
+  {
+   "spk": "B",
+   "start": 1188.33,
+   "end": 1193.28,
+   "text": "It's funny that uh we move to another building because we run out of uh space and we will have the same problem."
+  },
+  {
+   "spk": "A",
+   "start": 1188.71,
+   "end": 1189.02,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1193.9,
+   "end": 1194.04,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 1194.4,
+   "end": 1199.29,
+   "text": "Yes, but we have more space here than what we currently have, so it's at least some"
+  },
+  {
+   "spk": "B",
+   "start": 1196.4,
+   "end": 1196.81,
+   "text": "Ah okay."
+  },
+  {
+   "spk": "A",
+   "start": 1197.3,
+   "end": 1209.76,
+   "text": "Yeah, it's already in progress. And you're you're working Uh I think, yeah, w Okay, so one of the things I have to do for the next time is fin find out about the separations between rooms and"
+  },
+  {
+   "spk": "D",
+   "start": 1198.82,
+   "end": 1200.71,
+   "text": "It's bad it's bad."
+  },
+  {
+   "spk": "D",
+   "start": 1208.92,
+   "end": 1222.02,
+   "text": "Because this is really related with security uh regulation as well. I mean you can't just put walls in in rooms without any specific authoris Yeah. Uh it's not necessary heavy in terms of work. It's heavy in terms of administrative authorisation."
+  },
+  {
+   "spk": "A",
+   "start": 1214.45,
+   "end": 1217.43,
+   "text": "Yeah, I think it's quite a heavy transformation of the building."
+  },
+  {
+   "spk": "A",
+   "start": 1219.91,
+   "end": 1220.28,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1222.25,
+   "end": 1234.28,
+   "text": "Mm-hmm. And okay, I'll try to find out. And the other question is, can we squeeze maybe four people in the uh or at least four places in the three three P_ room?"
+  },
+  {
+   "spk": "D",
+   "start": 1223.48,
+   "end": 1224.17,
+   "text": "At least at E_P_F_L_."
+  },
+  {
+   "spk": "D",
+   "start": 1234.2,
+   "end": 1238.76,
+   "text": "I think so. If you organise the desks in a in a intelligent way."
+  },
+  {
+   "spk": "C",
+   "start": 1238.88,
+   "end": 1239.15,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1239.76,
+   "end": 1259.73,
+   "text": "Yeah, hopefully visitors don't need as much say filing space, or um Yeah, they don't have that many papers. Uh okay. So that's uh I have to to ask, so you don't really feel um very strongly attached to this uh grouping by projects idea? Mm-hmm. Um"
+  },
+  {
+   "spk": "D",
+   "start": 1242.53,
+   "end": 1242.94,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 1244.61,
+   "end": 1245.46,
+   "text": "Yeah, right, that's the point."
+  },
+  {
+   "spk": "D",
+   "start": 1256.24,
+   "end": 1256.4,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 1256.92,
+   "end": 1257.15,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 1258.82,
+   "end": 1262.2,
+   "text": "No, because they can share their ideas across the project, yeah, I would say."
+  },
+  {
+   "spk": "D",
+   "start": 1262.42,
+   "end": 1264.03,
+   "text": "Coffee machines are that made for that."
+  },
+  {
+   "spk": "A",
+   "start": 1265.28,
+   "end": 1266.08,
+   "text": "Yeah, exactly."
+  },
+  {
+   "spk": "B",
+   "start": 1265.29,
+   "end": 1275.58,
+   "text": "But uh usually, whe when new assistants come, they would like to share the room with someone that knows uh l uh it's related with the project, so he can"
+  },
+  {
+   "spk": "A",
+   "start": 1268.26,
+   "end": 1268.6,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1274.75,
+   "end": 1282.92,
+   "text": "No, that's that's proximity doesn't play a big role there. We can discuss with people that the the space is very small, I mean, altogether it's"
+  },
+  {
+   "spk": "A",
+   "start": 1275.01,
+   "end": 1275.56,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1279.04,
+   "end": 1281.0,
+   "text": "Yeah, they they can change."
+  },
+  {
+   "spk": "B",
+   "start": 1282.95,
+   "end": 1283.08,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1284.08,
+   "end": 1284.52,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1284.48,
+   "end": 1299.05,
+   "text": "And uh you don't y you don't need to discuss about the projects, you f more need about th to discuss about where is the printer, how do I get furniture, I'm I don't have a a pencil, where is the the box with the pencils, and so on. This is not project related."
+  },
+  {
+   "spk": "B",
+   "start": 1284.77,
+   "end": 1285.39,
+   "text": "No, okay."
+  },
+  {
+   "spk": "A",
+   "start": 1300.9,
+   "end": 1301.3,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1301.64,
+   "end": 1301.87,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1302.13,
+   "end": 1313.27,
+   "text": "No, and if you look now at their uh the the current division of the offices, for example, uh Bruno and Agnes are sharing an office and they're working on totally different projects and and they're they're just fine with that."
+  },
+  {
+   "spk": "A",
+   "start": 1311.12,
+   "end": 1311.69,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1311.52,
+   "end": 1311.82,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1314.44,
+   "end": 1330.08,
+   "text": "Yeah, I think that's that's going to be one of the the main things we'll have to ask is whether people have strong preferences either in staying with someone or in uh not staying. Um, are you aware f of any strong constraints right now?"
+  },
+  {
+   "spk": "C",
+   "start": 1330.42,
+   "end": 1342.19,
+   "text": "Well, there there were, but they sort of disappeared as of October when the no smoking rule came in, because before we were grouping the smokers and now that there's no smoking, uh I guess that's not very important option, though"
+  },
+  {
+   "spk": "A",
+   "start": 1336.85,
+   "end": 1337.08,
+   "text": "Oh."
+  },
+  {
+   "spk": "D",
+   "start": 1337.19,
+   "end": 1337.75,
+   "text": "Yeah, that's true."
+  },
+  {
+   "spk": "A",
+   "start": 1342.52,
+   "end": 1348.01,
+   "text": "Okay, yeah, that's true. So smoking is now um no longer a constraint."
+  },
+  {
+   "spk": "C",
+   "start": 1347.12,
+   "end": 1351.68,
+   "text": "Well, except for that maybe you don't even want anybody smoking on your balcony, so"
+  },
+  {
+   "spk": "A",
+   "start": 1352.62,
+   "end": 1352.97,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1352.77,
+   "end": 1356.64,
+   "text": "Is it allowed to smoke inside an office, if it's a one person No, not any more."
+  },
+  {
+   "spk": "C",
+   "start": 1355.26,
+   "end": 1355.57,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 1356.4,
+   "end": 1358.52,
+   "text": "No. It's non-smoking campus."
+  },
+  {
+   "spk": "C",
+   "start": 1356.84,
+   "end": 1370.3,
+   "text": "No, n it's in in principle it's a it's a no smoking building. You can smoke outside. So you can go outside onto the balcony to smoke. Not even in the cafeteria. No. Full no smoking building for all of the six thousand students."
+  },
+  {
+   "spk": "B",
+   "start": 1361.44,
+   "end": 1361.63,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1362.87,
+   "end": 1365.43,
+   "text": "Not even in the cafeteria? Downstairs?"
+  },
+  {
+   "spk": "A",
+   "start": 1366.44,
+   "end": 1368.5,
+   "text": "Yeah. That's the new regulation."
+  },
+  {
+   "spk": "D",
+   "start": 1366.83,
+   "end": 1368.16,
+   "text": "Okay. Wow."
+  },
+  {
+   "spk": "D",
+   "start": 1370.36,
+   "end": 1371.12,
+   "text": "On the roof maybe."
+  },
+  {
+   "spk": "A",
+   "start": 1372.45,
+   "end": 1375.25,
+   "text": "Uh on the balcony, actually. Yeah. Normally."
+  },
+  {
+   "spk": "C",
+   "start": 1373.46,
+   "end": 1374.27,
+   "text": "Yeah. Yep."
+  },
+  {
+   "spk": "D",
+   "start": 1373.62,
+   "end": 1374.41,
+   "text": "The balcony, okay."
+  },
+  {
+   "spk": "C",
+   "start": 1375.3,
+   "end": 1376.58,
+   "text": "There is the there's that terrace."
+  },
+  {
+   "spk": "D",
+   "start": 1376.82,
+   "end": 1377.79,
+   "text": "But Andre, uh just a"
+  },
+  {
+   "spk": "B",
+   "start": 1376.88,
+   "end": 1384.2,
+   "text": "Wow, there there's no place in inside the building? Wow, E_T_P_F_L_ is a c it's a non-smoking campus, but there are some places tha"
+  },
+  {
+   "spk": "C",
+   "start": 1379.39,
+   "end": 1379.53,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 1384.96,
+   "end": 1422.12,
+   "text": "Still some places where smokers can survive. But Andre, just a comment abou about your your previous uh request. I I don't think that anyone will provide you information such as who doesn't want to be with whom. That's a typical uh output of ex uh research in expert systems. These are the rules that you never get. But uh you can get them through a proposal. So you propose a set-up, where people are with other peoples and they will find politically correct ways to tell you that uh they don't want to have a view on the mountains, but they prefer to have view on the old town, so they would be in the toilets. They would um p prefer to be in another room."
+  },
+  {
+   "spk": "B",
+   "start": 1386.59,
+   "end": 1388.25,
+   "text": "Yeah yeah yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1388.21,
+   "end": 1388.96,
+   "text": "Yeah. Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1404.18,
+   "end": 1404.55,
+   "text": "The other way."
+  },
+  {
+   "spk": "A",
+   "start": 1406.55,
+   "end": 1407.31,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1417.37,
+   "end": 1422.26,
+   "text": "O on the toilets or Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1422.47,
+   "end": 1437.65,
+   "text": "No, we we do have one constraint that's difficult, which is uh Gisella, because when she's there she's very noisy. She's on the phone a lot It's just it's by Yeah. It's by nat uh by the nature of her work that uh a lot of it is communication. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1426.81,
+   "end": 1427.02,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1427.0,
+   "end": 1428.12,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1428.17,
+   "end": 1433.22,
+   "text": "Yeah. But that's a sec s that's the admin that's the admin uh so it's part of the work. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1435.37,
+   "end": 1444.58,
+   "text": "Mm-hmm. Yes, Martin said also for him and, yeah, especially for her. Yeah the in she's the interface. So Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1439.83,
+   "end": 1439.92,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 1442.71,
+   "end": 1458.51,
+   "text": "And that that's a problem, you're right, because because we don't have a one person we d we don't have enough one person rooms for uh accommodating the uh the admin place. And uh if you put two person persons or three persons for the admin space, who who who else would you put in there?"
+  },
+  {
+   "spk": "A",
+   "start": 1448.57,
+   "end": 1448.81,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 1459.1,
+   "end": 1459.69,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1459.76,
+   "end": 1473.9,
+   "text": "Because we don't have any assistant manager or we don't have We have only one half part half-time uh admin and no other non-researcher positions, if I'm not mistaken. And this is really a piece of a problem. Maybe you could put some visitors, but um"
+  },
+  {
+   "spk": "A",
+   "start": 1470.61,
+   "end": 1472.51,
+   "text": "Yep. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1475.1,
+   "end": 1488.64,
+   "text": "Yeah, I think Yeah. Mm-hmm. I think putting Gisella with the other admin of the school is not an option, because we weren't offered Yeah, it would be nice, but uh Okay, I'll try to find out, but uh"
+  },
+  {
+   "spk": "D",
+   "start": 1475.11,
+   "end": 1478.99,
+   "text": "I know. It's not very uh realistic in a in a in an admin room, but uh"
+  },
+  {
+   "spk": "C",
+   "start": 1482.18,
+   "end": 1486.43,
+   "text": "I think that's a excellent idea. Why don't we ask about that?"
+  },
+  {
+   "spk": "D",
+   "start": 1486.48,
+   "end": 1494.54,
+   "text": "Yeah, because You can't put a researcher there. That's just Either you lose one position or you find another admin or assistant manager."
+  },
+  {
+   "spk": "A",
+   "start": 1491.7,
+   "end": 1492.13,
+   "text": "I th"
+  },
+  {
+   "spk": "A",
+   "start": 1495.83,
+   "end": 1496.35,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1496.58,
+   "end": 1506.62,
+   "text": "I mean there is certainly enough space uh down the hall, wi if all of those uh uh offices that are, where half of them are also half time, and they're very under-used. So um"
+  },
+  {
+   "spk": "D",
+   "start": 1500.2,
+   "end": 1500.37,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1506.6,
+   "end": 1532.66,
+   "text": "Okay, we'll try, but all these, yeah, are say sort of difficult questions because they involve changing also the offices of the school and, you know, people just don't wanna change in general. Um, let's see, maybe we can find some temporary well, at least a proposal for Gisella. So, since the one-person rooms are quite, well, sort of um desired by a lot of people, she should probably No, y Yeah. Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1513.73,
+   "end": 1513.88,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 1529.75,
+   "end": 1580.42,
+   "text": "No that's not sure that's not sure. Uh the there are To me there are two options possible is either you we can take one of the one person rooms for the admin, because some of, typically, the professors have good reasons for sharing. Sharing either with a colleague or sharing uh with some of their uh one of their P_H_D_ students. In that case it's it's realistic. Then we could very very simply uh allocate the one pers one of the one person rooms for the admin. And that would solve the problem. The other thing is to take a two person room for the admin. That could be the one uh close to the uh close to the here in the centre so uh the Yeah. But tha No no no, the other one, the the one op Yeah, here, this one. But then uh that the the question of what do we do with the second position there remains fully open."
+  },
+  {
+   "spk": "A",
+   "start": 1539.54,
+   "end": 1539.97,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1545.15,
+   "end": 1545.61,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1563.92,
+   "end": 1564.42,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1569.33,
+   "end": 1571.27,
+   "text": "Uh, the the middle one here? Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1573.43,
+   "end": 1574.32,
+   "text": "This one. Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1580.62,
+   "end": 1582.29,
+   "text": "Mm-hmm. Well"
+  },
+  {
+   "spk": "D",
+   "start": 1581.56,
+   "end": 1595.44,
+   "text": "So I would be I would be more of the opinion to to see whether it's it's so evident that, let's say the at least the two full full-time professors that are here on the list, we have one here, but uh Maggie is is not present. If they really"
+  },
+  {
+   "spk": "A",
+   "start": 1592.64,
+   "end": 1592.9,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1594.23,
+   "end": 1594.72,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1595.69,
+   "end": 1596.43,
+   "text": "And Pierrette too."
+  },
+  {
+   "spk": "D",
+   "start": 1596.92,
+   "end": 1610.53,
+   "text": "Yeah, and Pierrette. If if if because of personal preferences they would be happy with a two person room, which might or might not be the case. I mean it's it's certainly not uh something that we should impose, but we can ask."
+  },
+  {
+   "spk": "A",
+   "start": 1597.24,
+   "end": 1598.1,
+   "text": "Yeah. Yeah, well"
+  },
+  {
+   "spk": "A",
+   "start": 1604.73,
+   "end": 1605.03,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1607.24,
+   "end": 1607.48,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1609.38,
+   "end": 1618.76,
+   "text": "Mm-hmm. Yeah, because in this case, yeah, Gisella could take one of the the two person rooms and the other place would be for some kind of visitor, that"
+  },
+  {
+   "spk": "D",
+   "start": 1618.0,
+   "end": 1625.2,
+   "text": "Yeah, but that's not realistic either. I mean, you have you have a fore foreign researcher coming visiting you and you will put put him in the admin office?"
+  },
+  {
+   "spk": "A",
+   "start": 1620.83,
+   "end": 1621.98,
+   "text": "I or"
+  },
+  {
+   "spk": "A",
+   "start": 1625.17,
+   "end": 1628.43,
+   "text": "Ah. Okay. Uh."
+  },
+  {
+   "spk": "D",
+   "start": 1627.3,
+   "end": 1631.83,
+   "text": "Uh you'll not do that. I mean uh, maybe you can do that with an exchange student, that's"
+  },
+  {
+   "spk": "C",
+   "start": 1632.13,
+   "end": 1633.9,
+   "text": "Yeah, with with younger people, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1632.21,
+   "end": 1634.83,
+   "text": "Yeah, or an intern. Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1634.28,
+   "end": 1639.06,
+   "text": "But you can't take a senior visitor and uh him in the in the secretary."
+  },
+  {
+   "spk": "C",
+   "start": 1636.73,
+   "end": 1636.94,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 1638.32,
+   "end": 1644.21,
+   "text": "So we we invite invite and then we say, okay you can sit with Gisella."
+  },
+  {
+   "spk": "D",
+   "start": 1641.51,
+   "end": 1645.76,
+   "text": "Uh you're here."
+  },
+  {
+   "spk": "A",
+   "start": 1643.82,
+   "end": 1665.78,
+   "text": "Yeah. Okay. Okay so this sets a bit the stage for uh for Gisella then. Uh yeah we'll try to to find out. Um, actually, yeah, maybe we should remind that quite a lot of professors at the at the school actually share their office with their assistant. So b it looks like sort of an implicit tradition. Maybe not to be followed."
+  },
+  {
+   "spk": "C",
+   "start": 1662.95,
+   "end": 1666.56,
+   "text": "Um Except for in every other faculty."
+  },
+  {
+   "spk": "D",
+   "start": 1663.7,
+   "end": 1664.7,
+   "text": "As Susan said, p"
+  },
+  {
+   "spk": "A",
+   "start": 1667.14,
+   "end": 1668.24,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1668.04,
+   "end": 1668.87,
+   "text": "Yeah? Is that so?"
+  },
+  {
+   "spk": "C",
+   "start": 1668.81,
+   "end": 1679.04,
+   "text": "Yes, it is so. Every other faculty as far as I have seen their offices and the people that I know and that's in um in law,"
+  },
+  {
+   "spk": "D",
+   "start": 1669.93,
+   "end": 1670.06,
+   "text": "Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1674.96,
+   "end": 1675.31,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1679.68,
+   "end": 1679.84,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1680.24,
+   "end": 1689.46,
+   "text": "uh socio-economics, uh okay? It's a They all have their own office. I mean in in the in the law faculty they're at best there half time."
+  },
+  {
+   "spk": "D",
+   "start": 1681.76,
+   "end": 1682.13,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1686.48,
+   "end": 1687.06,
+   "text": "No no, that's it."
+  },
+  {
+   "spk": "D",
+   "start": 1689.74,
+   "end": 1694.94,
+   "text": "As we said, it's it's really a matter of personal preference, it cannot be something else. It cannot be imposed for sure. It's uh"
+  },
+  {
+   "spk": "A",
+   "start": 1690.33,
+   "end": 1690.93,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1693.35,
+   "end": 1693.53,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1696.39,
+   "end": 1713.56,
+   "text": "Um, okay so I think Well, this sets a bit uh the stage. Uh could we try So could you try please to uh Do you want an extra uh piece of paper? Maybe try to, well, think on your own and then talk a little bit just to the people around you."
+  },
+  {
+   "spk": "D",
+   "start": 1708.67,
+   "end": 1708.88,
+   "text": "job."
+  },
+  {
+   "spk": "D",
+   "start": 1713.8,
+   "end": 1735.84,
+   "text": "Again uh uh um, Andre, I think that the only realistic way we can do is to speak for our for ourselves. I can tell you according to what I know now where I would like or would be ready to be, but I really don't see how I could decide for uh Maggie or Pierrette or whoever else on the list, that they should be there."
+  },
+  {
+   "spk": "A",
+   "start": 1720.95,
+   "end": 1721.39,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1733.01,
+   "end": 1739.53,
+   "text": "Yeah. No the point was to try to, well, just talk to them, to David, or"
+  },
+  {
+   "spk": "C",
+   "start": 1734.58,
+   "end": 1735.45,
+   "text": "We're gonna have to."
+  },
+  {
+   "spk": "D",
+   "start": 1737.33,
+   "end": 1755.26,
+   "text": "Yeah, b why why couldn't we do like couldn't we do it like for for the the set-up of meetings. You you everyone received that and uh should provide Yeah, I would like to be here. And then you will have this multi-constraint problem and uh you work during two hours and you come up with the optimal solution."
+  },
+  {
+   "spk": "A",
+   "start": 1745.86,
+   "end": 1746.99,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1752.37,
+   "end": 1760.64,
+   "text": "Yeah. So w w w will you ask people just for their place or also for the other people's place? Because Uh-huh."
+  },
+  {
+   "spk": "D",
+   "start": 1756.39,
+   "end": 1761.32,
+   "text": "Yeah, I would I would ask for their place. I mean that's that's that's the important thing you want to know."
+  },
+  {
+   "spk": "A",
+   "start": 1761.78,
+   "end": 1762.61,
+   "text": "Well, but that's"
+  },
+  {
+   "spk": "B",
+   "start": 1761.78,
+   "end": 1770.21,
+   "text": "W what abou what about the the the cafeteria? I mean, we are going to purchase a cafeteria with a projector and all this altogether or Reading room, yeah. It's altogether."
+  },
+  {
+   "spk": "D",
+   "start": 1767.37,
+   "end": 1768.09,
+   "text": "Uh it's a reading room."
+  },
+  {
+   "spk": "D",
+   "start": 1769.61,
+   "end": 1771.18,
+   "text": "Reading room, it's not a cafeteria."
+  },
+  {
+   "spk": "B",
+   "start": 1771.81,
+   "end": 1773.07,
+   "text": "So in the living room"
+  },
+  {
+   "spk": "D",
+   "start": 1772.31,
+   "end": 1814.38,
+   "text": "But that that's an open question whether it's a it's a it's a it At the origin it was supposed to be a f pure reading room for relaxing, uh reading the newspapers, et cetera, et cetera. Uh there has been a very long discussion about that. I stinct uh this discussion is still vivid, that some of the people, I bel belong to these people, would like to have a mixed room where you can have a reading room for sure, but also meeting room if necessary. Or, as uh Susan said, a room an emergency room where you can put uh some visitors in a decent environment for for for for work, because you don't have any other place to do it. But that's that's really an open discussion and that d I think no decision, no final decision has been taken about that."
+  },
+  {
+   "spk": "A",
+   "start": 1781.84,
+   "end": 1782.1,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1804.13,
+   "end": 1804.51,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1810.53,
+   "end": 1810.78,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1812.79,
+   "end": 1828.0,
+   "text": "Okay, th then Okay then for the next time, um try to come up either with your own preferences, that's quite easy probably to state now that you know the constraints, or if you can poll a little bit the people around you, that would be I mean, even"
+  },
+  {
+   "spk": "D",
+   "start": 1819.26,
+   "end": 1819.52,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 1822.7,
+   "end": 1823.16,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 1827.55,
+   "end": 1830.1,
+   "text": "The one that I don't want to have in the next room?"
+  },
+  {
+   "spk": "A",
+   "start": 1830.12,
+   "end": 1854.25,
+   "text": "Well, just discuss i Yeah, for instance, I mean No, no, I was thinking just ask people around you what they think about this. And I think, yeah, it will be nice to to come with maybe a sketch of of these. If you can do slides, it's even better, but uh don't be that formal. And uh we'll try to at least build up one coherent proposal, and we'll merge it with the other one when the other one uh is available."
+  },
+  {
+   "spk": "D",
+   "start": 1834.6,
+   "end": 1834.89,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1853.84,
+   "end": 1854.13,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1854.52,
+   "end": 1860.73,
+   "text": "Okay, I'll ask um uh Maggie and Pierrette uh if they have uh any preferences."
+  },
+  {
+   "spk": "A",
+   "start": 1855.3,
+   "end": 1858.9,
+   "text": "Um. Oh, great."
+  },
+  {
+   "spk": "D",
+   "start": 1857.68,
+   "end": 1859.75,
+   "text": "That would be great. That would be great."
+  },
+  {
+   "spk": "A",
+   "start": 1860.14,
+   "end": 1861.54,
+   "text": "Mm-hmm. Perfect."
+  },
+  {
+   "spk": "D",
+   "start": 1861.08,
+   "end": 1867.85,
+   "text": "C that that of course is one of the main well not main but one of the important features that we need to know about."
+  },
+  {
+   "spk": "C",
+   "start": 1862.53,
+   "end": 1862.72,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1864.56,
+   "end": 1864.81,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1865.77,
+   "end": 1865.95,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 1867.26,
+   "end": 1872.29,
+   "text": "Yeah, since they're not at the meeting I think it's in out of courtesy we should first ask them."
+  },
+  {
+   "spk": "D",
+   "start": 1868.86,
+   "end": 1869.26,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 1870.18,
+   "end": 1871.35,
+   "text": "And I'll try to"
+  },
+  {
+   "spk": "D",
+   "start": 1871.24,
+   "end": 1871.72,
+   "text": "Yes."
+  },
+  {
+   "spk": "B",
+   "start": 1871.75,
+   "end": 1876.08,
+   "text": "Bu I ju just before finishing uh, I mean, we have a cafeteria or we don't eat at all?"
+  },
+  {
+   "spk": "A",
+   "start": 1872.51,
+   "end": 1872.73,
+   "text": "Fine."
+  },
+  {
+   "spk": "D",
+   "start": 1876.59,
+   "end": 1877.99,
+   "text": "We don't have cafeteria."
+  },
+  {
+   "spk": "A",
+   "start": 1877.03,
+   "end": 1879.32,
+   "text": "What do you mean by cafeteria exactly?"
+  },
+  {
+   "spk": "C",
+   "start": 1878.16,
+   "end": 1879.06,
+   "text": "He means reading room."
+  },
+  {
+   "spk": "B",
+   "start": 1878.9,
+   "end": 1882.03,
+   "text": "A place n what mm uh we can take a coffee also."
+  },
+  {
+   "spk": "A",
+   "start": 1880.81,
+   "end": 1880.99,
+   "text": "What"
+  },
+  {
+   "spk": "D",
+   "start": 1882.69,
+   "end": 1890.05,
+   "text": "No, there is no coffee in the reading room. That was the wrong We we did not have any money for buying the coffee machines, so"
+  },
+  {
+   "spk": "B",
+   "start": 1884.58,
+   "end": 1884.71,
+   "text": "No?"
+  },
+  {
+   "spk": "A",
+   "start": 1885.03,
+   "end": 1888.25,
+   "text": "Yeah, w we can bring your coffee in the reading room, but"
+  },
+  {
+   "spk": "A",
+   "start": 1889.67,
+   "end": 1907.7,
+   "text": "So so since maybe, you're a part-time here, and part-ti part-time at E_P_F_L_, there are at least two um coffee machines in the building, one at the third floor, one at the first floor. And we can bring our coffee. No uh automatic uh coffee machines. So uh yeah. But, in"
+  },
+  {
+   "spk": "B",
+   "start": 1900.36,
+   "end": 1904.96,
+   "text": "But they close at five or? Ah okay. Okay, okay."
+  },
+  {
+   "spk": "C",
+   "start": 1903.18,
+   "end": 1904.06,
+   "text": "No. Coffee machines."
+  },
+  {
+   "spk": "C",
+   "start": 1906.02,
+   "end": 1910.15,
+   "text": "No, there's the cafeteria is downstairs, but they close at five."
+  },
+  {
+   "spk": "B",
+   "start": 1908.05,
+   "end": 1909.04,
+   "text": "Yeah, yeah, this."
+  },
+  {
+   "spk": "A",
+   "start": 1908.79,
+   "end": 1908.9,
+   "text": "Uh-huh."
+  },
+  {
+   "spk": "D",
+   "start": 1910.04,
+   "end": 1910.52,
+   "text": "Five."
+  },
+  {
+   "spk": "B",
+   "start": 1910.18,
+   "end": 1912.76,
+   "text": "Ah that's the main problem."
+  },
+  {
+   "spk": "C",
+   "start": 1911.35,
+   "end": 1919.63,
+   "text": "Yeah, but there's the two machines, and they're uh the vending machines where you just put the money and and you can get Yeah. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1911.88,
+   "end": 1912.17,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1915.76,
+   "end": 1931.75,
+   "text": "Yeah, vending machines. Mm-hmm. Okay. Yeah, maybe this is not a very bad timing. Could we try to meet uh next Tuesday? Um, next Tuesday maybe at t maybe a bit later? Maybe at eleven o'clock?"
+  },
+  {
+   "spk": "D",
+   "start": 1917.19,
+   "end": 1919.31,
+   "text": "And you can bring your coffee in the reading room."
+  },
+  {
+   "spk": "B",
+   "start": 1917.29,
+   "end": 1917.57,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1922.52,
+   "end": 1924.32,
+   "text": "T to try the coffee?"
+  },
+  {
+   "spk": "C",
+   "start": 1926.65,
+   "end": 1926.81,
+   "text": "Wait."
+  },
+  {
+   "spk": "D",
+   "start": 1930.96,
+   "end": 1932.6,
+   "text": "Wait, wai wai wai wait. Next Tuesday."
+  },
+  {
+   "spk": "C",
+   "start": 1931.7,
+   "end": 1933.52,
+   "text": "Wait, wait. Tuesday um"
+  },
+  {
+   "spk": "A",
+   "start": 1934.6,
+   "end": 1936.11,
+   "text": "Come on, try try to be nice."
+  },
+  {
+   "spk": "D",
+   "start": 1936.44,
+   "end": 1939.31,
+   "text": "Uh, well well well well, not so easy, eh?"
+  },
+  {
+   "spk": "A",
+   "start": 1938.5,
+   "end": 1940.52,
+   "text": "Gi give me a reasonable date."
+  },
+  {
+   "spk": "B",
+   "start": 1938.89,
+   "end": 1942.58,
+   "text": "Yes, I ha I have no constraints, so it's fine."
+  },
+  {
+   "spk": "C",
+   "start": 1940.42,
+   "end": 1940.52,
+   "text": "Ch"
+  },
+  {
+   "spk": "C",
+   "start": 1941.64,
+   "end": 1947.35,
+   "text": "Um we have the don't forget we have the other meeting the M_D_M_ meeting in the morning, so it would have to be in the afternoon."
+  },
+  {
+   "spk": "A",
+   "start": 1942.61,
+   "end": 1944.34,
+   "text": "Yeah, for me it's a good timing."
+  },
+  {
+   "spk": "A",
+   "start": 1947.72,
+   "end": 1948.95,
+   "text": "Uh-huh, okay."
+  },
+  {
+   "spk": "D",
+   "start": 1948.32,
+   "end": 1953.52,
+   "text": "Next Tuesday we have a meeting, yeah. That might be Where is the meeting? It's Unimail?"
+  },
+  {
+   "spk": "C",
+   "start": 1949.36,
+   "end": 1950.32,
+   "text": "Yeah. Exactly."
+  },
+  {
+   "spk": "C",
+   "start": 1953.89,
+   "end": 1953.98,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1954.99,
+   "end": 1964.61,
+   "text": "Okay, so, yeah yeah, then it could be that That yeah. That that would be great, because that would allow us not to move, or not to travel twice."
+  },
+  {
+   "spk": "C",
+   "start": 1956.76,
+   "end": 1960.29,
+   "text": "At nine thirty, but we could do we could have this meeting then in the afternoon. Nah?"
+  },
+  {
+   "spk": "A",
+   "start": 1959.65,
+   "end": 1960.26,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1961.36,
+   "end": 1961.6,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1963.23,
+   "end": 1975.4,
+   "text": "Very well. So about two o'clock? Would that be okay? After lunch. It's not a very demanding meeting, so um Perfect. Um, then let me close this."
+  },
+  {
+   "spk": "C",
+   "start": 1963.91,
+   "end": 1967.66,
+   "text": "Yep. Okay. Yeah. Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1966.38,
+   "end": 1969.41,
+   "text": "Yeah, after lunch. Right. Yep. Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1978.16,
+   "end": 1982.11,
+   "text": "And uh good luck for your arrangement games."
+  },
+  {
+   "spk": "D",
+   "start": 1981.59,
+   "end": 1981.83,
+   "text": "Thank you."
+  }
+ ],
+ "diarization": [
+  [
+   45.41,
+   45.71,
+   "D"
+  ],
+  [
+   48.68,
+   49.53,
+   "C"
+  ],
+  [
+   50.32,
+   50.51,
+   "D"
+  ],
+  [
+   54.77,
+   75.56,
+   "A"
+  ],
+  [
+   76.68,
+   101.55,
+   "A"
+  ],
+  [
+   103.99,
+   173.59,
+   "A"
+  ],
+  [
+   172.96,
+   188.45,
+   "D"
+  ],
+  [
+   187.49,
+   284.44,
+   "A"
+  ],
+  [
+   194.84,
+   195.09,
+   "D"
+  ],
+  [
+   227.38,
+   227.58,
+   "D"
+  ],
+  [
+   239.3,
+   240.21,
+   "D"
+  ],
+  [
+   241.19,
+   241.88,
+   "D"
+  ],
+  [
+   243.01,
+   244.43,
+   "C"
+  ],
+  [
+   246.63,
+   246.86,
+   "B"
+  ],
+  [
+   267.78,
+   268.38,
+   "D"
+  ],
+  [
+   276.66,
+   276.83,
+   "D"
+  ],
+  [
+   281.97,
+   282.08,
+   "C"
+  ],
+  [
+   283.99,
+   287.95,
+   "C"
+  ],
+  [
+   284.48,
+   286.41,
+   "D"
+  ],
+  [
+   286.98,
+   301.15,
+   "A"
+  ],
+  [
+   297.33,
+   297.55,
+   "D"
+  ],
+  [
+   301.4,
+   302.21,
+   "C"
+  ],
+  [
+   303.29,
+   315.33,
+   "A"
+  ],
+  [
+   313.89,
+   323.04,
+   "D"
+  ],
+  [
+   322.6,
+   322.91,
+   "C"
+  ],
+  [
+   323.43,
+   325.45,
+   "A"
+  ],
+  [
+   324.03,
+   345.6,
+   "D"
+  ],
+  [
+   328.41,
+   328.77,
+   "C"
+  ],
+  [
+   334.65,
+   335.04,
+   "A"
+  ],
+  [
+   342.98,
+   348.33,
+   "A"
+  ],
+  [
+   348.63,
+   351.36,
+   "D"
+  ],
+  [
+   349.46,
+   350.01,
+   "A"
+  ],
+  [
+   352.42,
+   361.15,
+   "A"
+  ],
+  [
+   357.66,
+   362.56,
+   "D"
+  ],
+  [
+   362.16,
+   362.47,
+   "C"
+  ],
+  [
+   362.86,
+   393.4,
+   "A"
+  ],
+  [
+   394.73,
+   433.78,
+   "A"
+  ],
+  [
+   433.49,
+   435.99,
+   "C"
+  ],
+  [
+   437.36,
+   449.37,
+   "A"
+  ],
+  [
+   439.12,
+   439.89,
+   "C"
+  ],
+  [
+   441.22,
+   442.8,
+   "D"
+  ],
+  [
+   450.08,
+   450.44,
+   "C"
+  ],
+  [
+   450.97,
+   454.81,
+   "A"
+  ],
+  [
+   453.56,
+   456.84,
+   "D"
+  ],
+  [
+   456.98,
+   498.64,
+   "A"
+  ],
+  [
+   496.83,
+   524.01,
+   "D"
+  ],
+  [
+   522.92,
+   544.12,
+   "A"
+  ],
+  [
+   539.91,
+   541.34,
+   "D"
+  ],
+  [
+   543.8,
+   555.12,
+   "D"
+  ],
+  [
+   551.81,
+   552.22,
+   "A"
+  ],
+  [
+   555.41,
+   570.26,
+   "A"
+  ],
+  [
+   569.44,
+   572.38,
+   "D"
+  ],
+  [
+   572.6,
+   574.1,
+   "C"
+  ],
+  [
+   574.21,
+   576.05,
+   "D"
+  ],
+  [
+   574.57,
+   583.61,
+   "B"
+  ],
+  [
+   574.9,
+   575.32,
+   "A"
+  ],
+  [
+   582.05,
+   610.36,
+   "A"
+  ],
+  [
+   604.91,
+   605.11,
+   "D"
+  ],
+  [
+   610.7,
+   627.74,
+   "D"
+  ],
+  [
+   624.68,
+   625.01,
+   "A"
+  ],
+  [
+   626.6,
+   626.91,
+   "A"
+  ],
+  [
+   628.36,
+   645.37,
+   "A"
+  ],
+  [
+   631.54,
+   632.3,
+   "D"
+  ],
+  [
+   633.72,
+   633.92,
+   "D"
+  ],
+  [
+   645.59,
+   655.72,
+   "C"
+  ],
+  [
+   646.75,
+   647.5,
+   "A"
+  ],
+  [
+   650.77,
+   652.11,
+   "A"
+  ],
+  [
+   651.41,
+   651.71,
+   "D"
+  ],
+  [
+   653.68,
+   653.98,
+   "D"
+  ],
+  [
+   656.52,
+   725.44,
+   "A"
+  ],
+  [
+   717.24,
+   717.41,
+   "B"
+  ],
+  [
+   727.03,
+   743.33,
+   "B"
+  ],
+  [
+   744.69,
+   756.81,
+   "A"
+  ],
+  [
+   749.77,
+   750.01,
+   "B"
+  ],
+  [
+   755.46,
+   764.61,
+   "B"
+  ],
+  [
+   760.8,
+   761.2,
+   "A"
+  ],
+  [
+   765.78,
+   782.88,
+   "A"
+  ],
+  [
+   778.69,
+   779.78,
+   "D"
+  ],
+  [
+   783.46,
+   822.16,
+   "D"
+  ],
+  [
+   794.28,
+   795.55,
+   "A"
+  ],
+  [
+   808.89,
+   809.26,
+   "A"
+  ],
+  [
+   810.0,
+   811.44,
+   "C"
+  ],
+  [
+   823.4,
+   836.84,
+   "D"
+  ],
+  [
+   835.6,
+   836.35,
+   "A"
+  ],
+  [
+   838.04,
+   841.83,
+   "A"
+  ],
+  [
+   840.64,
+   861.78,
+   "D"
+  ],
+  [
+   853.21,
+   853.51,
+   "A"
+  ],
+  [
+   863.16,
+   871.78,
+   "D"
+  ],
+  [
+   865.08,
+   865.73,
+   "A"
+  ],
+  [
+   871.86,
+   872.45,
+   "A"
+  ],
+  [
+   872.82,
+   910.06,
+   "C"
+  ],
+  [
+   887.11,
+   887.51,
+   "D"
+  ],
+  [
+   888.64,
+   889.02,
+   "D"
+  ],
+  [
+   891.69,
+   892.22,
+   "A"
+  ],
+  [
+   899.42,
+   900.11,
+   "A"
+  ],
+  [
+   899.95,
+   900.21,
+   "D"
+  ],
+  [
+   910.53,
+   916.62,
+   "D"
+  ],
+  [
+   914.7,
+   915.92,
+   "A"
+  ],
+  [
+   917.48,
+   918.99,
+   "C"
+  ],
+  [
+   919.37,
+   919.57,
+   "D"
+  ],
+  [
+   919.88,
+   928.95,
+   "C"
+  ],
+  [
+   920.4,
+   922.07,
+   "D"
+  ],
+  [
+   921.22,
+   922.17,
+   "A"
+  ],
+  [
+   923.63,
+   924.1,
+   "D"
+  ],
+  [
+   924.94,
+   925.15,
+   "D"
+  ],
+  [
+   926.75,
+   927.55,
+   "D"
+  ],
+  [
+   929.98,
+   975.97,
+   "A"
+  ],
+  [
+   957.28,
+   957.45,
+   "D"
+  ],
+  [
+   958.15,
+   958.44,
+   "D"
+  ],
+  [
+   976.0,
+   1006.62,
+   "C"
+  ],
+  [
+   981.2,
+   981.67,
+   "A"
+  ],
+  [
+   982.32,
+   982.49,
+   "D"
+  ],
+  [
+   992.66,
+   993.57,
+   "A"
+  ],
+  [
+   992.69,
+   993.95,
+   "D"
+  ],
+  [
+   1005.12,
+   1005.44,
+   "A"
+  ],
+  [
+   1006.51,
+   1014.38,
+   "D"
+  ],
+  [
+   1013.97,
+   1017.86,
+   "C"
+  ],
+  [
+   1015.7,
+   1034.97,
+   "D"
+  ],
+  [
+   1016.96,
+   1017.21,
+   "A"
+  ],
+  [
+   1031.46,
+   1032.62,
+   "C"
+  ],
+  [
+   1031.96,
+   1032.37,
+   "A"
+  ],
+  [
+   1034.43,
+   1034.89,
+   "C"
+  ],
+  [
+   1037.56,
+   1052.48,
+   "A"
+  ],
+  [
+   1048.04,
+   1048.24,
+   "D"
+  ],
+  [
+   1051.01,
+   1055.17,
+   "D"
+  ],
+  [
+   1055.41,
+   1056.91,
+   "A"
+  ],
+  [
+   1056.43,
+   1062.65,
+   "D"
+  ],
+  [
+   1063.28,
+   1070.05,
+   "A"
+  ],
+  [
+   1066.12,
+   1067.95,
+   "D"
+  ],
+  [
+   1068.85,
+   1071.34,
+   "D"
+  ],
+  [
+   1070.98,
+   1071.56,
+   "A"
+  ],
+  [
+   1072.07,
+   1077.57,
+   "C"
+  ],
+  [
+   1076.33,
+   1076.54,
+   "D"
+  ],
+  [
+   1079.03,
+   1093.43,
+   "C"
+  ],
+  [
+   1079.3,
+   1079.72,
+   "A"
+  ],
+  [
+   1084.11,
+   1084.76,
+   "A"
+  ],
+  [
+   1086.77,
+   1087.35,
+   "A"
+  ],
+  [
+   1089.14,
+   1089.73,
+   "A"
+  ],
+  [
+   1093.51,
+   1105.74,
+   "D"
+  ],
+  [
+   1098.72,
+   1098.81,
+   "C"
+  ],
+  [
+   1098.93,
+   1099.21,
+   "A"
+  ],
+  [
+   1102.56,
+   1102.94,
+   "C"
+  ],
+  [
+   1105.19,
+   1114.36,
+   "A"
+  ],
+  [
+   1111.12,
+   1111.36,
+   "D"
+  ],
+  [
+   1113.82,
+   1132.35,
+   "D"
+  ],
+  [
+   1124.82,
+   1125.38,
+   "A"
+  ],
+  [
+   1133.43,
+   1138.17,
+   "D"
+  ],
+  [
+   1138.33,
+   1140.48,
+   "A"
+  ],
+  [
+   1139.35,
+   1141.6,
+   "D"
+  ],
+  [
+   1141.89,
+   1149.36,
+   "A"
+  ],
+  [
+   1145.83,
+   1146.22,
+   "D"
+  ],
+  [
+   1146.5,
+   1159.51,
+   "C"
+  ],
+  [
+   1148.37,
+   1148.72,
+   "D"
+  ],
+  [
+   1155.41,
+   1155.64,
+   "D"
+  ],
+  [
+   1158.03,
+   1158.12,
+   "D"
+  ],
+  [
+   1159.67,
+   1168.22,
+   "D"
+  ],
+  [
+   1161.0,
+   1162.13,
+   "A"
+  ],
+  [
+   1169.25,
+   1173.54,
+   "D"
+  ],
+  [
+   1169.36,
+   1169.78,
+   "A"
+  ],
+  [
+   1173.64,
+   1175.36,
+   "C"
+  ],
+  [
+   1173.93,
+   1180.16,
+   "A"
+  ],
+  [
+   1179.04,
+   1182.08,
+   "D"
+  ],
+  [
+   1181.48,
+   1186.08,
+   "A"
+  ],
+  [
+   1182.96,
+   1183.29,
+   "C"
+  ],
+  [
+   1183.93,
+   1190.44,
+   "D"
+  ],
+  [
+   1185.77,
+   1186.63,
+   "B"
+  ],
+  [
+   1188.33,
+   1193.28,
+   "B"
+  ],
+  [
+   1188.71,
+   1189.02,
+   "A"
+  ],
+  [
+   1193.9,
+   1194.04,
+   "D"
+  ],
+  [
+   1194.4,
+   1199.29,
+   "C"
+  ],
+  [
+   1196.4,
+   1196.81,
+   "B"
+  ],
+  [
+   1197.3,
+   1209.76,
+   "A"
+  ],
+  [
+   1198.82,
+   1200.71,
+   "D"
+  ],
+  [
+   1208.92,
+   1222.02,
+   "D"
+  ],
+  [
+   1214.45,
+   1217.43,
+   "A"
+  ],
+  [
+   1219.91,
+   1220.28,
+   "A"
+  ],
+  [
+   1222.25,
+   1234.28,
+   "A"
+  ],
+  [
+   1223.48,
+   1224.17,
+   "D"
+  ],
+  [
+   1234.2,
+   1238.76,
+   "D"
+  ],
+  [
+   1238.88,
+   1239.15,
+   "C"
+  ],
+  [
+   1239.76,
+   1259.73,
+   "A"
+  ],
+  [
+   1242.53,
+   1242.94,
+   "D"
+  ],
+  [
+   1244.61,
+   1245.46,
+   "D"
+  ],
+  [
+   1256.24,
+   1256.4,
+   "D"
+  ],
+  [
+   1256.92,
+   1257.15,
+   "C"
+  ],
+  [
+   1258.82,
+   1262.2,
+   "C"
+  ],
+  [
+   1262.42,
+   1264.03,
+   "D"
+  ],
+  [
+   1265.28,
+   1266.08,
+   "A"
+  ],
+  [
+   1265.29,
+   1275.58,
+   "B"
+  ],
+  [
+   1268.26,
+   1268.6,
+   "A"
+  ],
+  [
+   1274.75,
+   1282.92,
+   "D"
+  ],
+  [
+   1275.01,
+   1275.56,
+   "A"
+  ],
+  [
+   1279.04,
+   1281.0,
+   "A"
+  ],
+  [
+   1282.95,
+   1283.08,
+   "B"
+  ],
+  [
+   1284.08,
+   1284.52,
+   "A"
+  ],
+  [
+   1284.48,
+   1299.05,
+   "D"
+  ],
+  [
+   1284.77,
+   1285.39,
+   "B"
+  ],
+  [
+   1300.9,
+   1301.3,
+   "A"
+  ],
+  [
+   1301.64,
+   1301.87,
+   "B"
+  ],
+  [
+   1302.13,
+   1313.27,
+   "C"
+  ],
+  [
+   1311.12,
+   1311.69,
+   "A"
+  ],
+  [
+   1311.52,
+   1311.82,
+   "D"
+  ],
+  [
+   1314.44,
+   1330.08,
+   "A"
+  ],
+  [
+   1330.42,
+   1342.19,
+   "C"
+  ],
+  [
+   1336.85,
+   1337.08,
+   "A"
+  ],
+  [
+   1337.19,
+   1337.75,
+   "D"
+  ],
+  [
+   1342.52,
+   1348.01,
+   "A"
+  ],
+  [
+   1347.12,
+   1351.68,
+   "C"
+  ],
+  [
+   1352.62,
+   1352.97,
+   "A"
+  ],
+  [
+   1352.77,
+   1356.64,
+   "B"
+  ],
+  [
+   1355.26,
+   1355.57,
+   "C"
+  ],
+  [
+   1356.4,
+   1356.47,
+   "D"
+  ],
+  [
+   1356.84,
+   1370.3,
+   "C"
+  ],
+  [
+   1357.27,
+   1358.52,
+   "D"
+  ],
+  [
+   1361.44,
+   1361.63,
+   "B"
+  ],
+  [
+   1362.87,
+   1365.43,
+   "D"
+  ],
+  [
+   1366.44,
+   1368.5,
+   "A"
+  ],
+  [
+   1366.83,
+   1367.15,
+   "D"
+  ],
+  [
+   1367.91,
+   1368.16,
+   "D"
+  ],
+  [
+   1370.36,
+   1371.12,
+   "D"
+  ],
+  [
+   1372.45,
+   1375.25,
+   "A"
+  ],
+  [
+   1373.46,
+   1374.27,
+   "C"
+  ],
+  [
+   1373.62,
+   1374.41,
+   "D"
+  ],
+  [
+   1375.3,
+   1376.58,
+   "C"
+  ],
+  [
+   1376.82,
+   1377.79,
+   "D"
+  ],
+  [
+   1376.88,
+   1384.2,
+   "B"
+  ],
+  [
+   1379.39,
+   1379.53,
+   "C"
+  ],
+  [
+   1384.96,
+   1422.12,
+   "D"
+  ],
+  [
+   1386.59,
+   1388.25,
+   "B"
+  ],
+  [
+   1388.21,
+   1388.96,
+   "A"
+  ],
+  [
+   1404.18,
+   1404.55,
+   "C"
+  ],
+  [
+   1406.55,
+   1407.31,
+   "A"
+  ],
+  [
+   1417.37,
+   1422.26,
+   "A"
+  ],
+  [
+   1422.47,
+   1428.14,
+   "C"
+  ],
+  [
+   1426.81,
+   1427.02,
+   "D"
+  ],
+  [
+   1427.0,
+   1428.12,
+   "A"
+  ],
+  [
+   1428.17,
+   1428.43,
+   "D"
+  ],
+  [
+   1429.09,
+   1437.65,
+   "C"
+  ],
+  [
+   1429.41,
+   1433.22,
+   "D"
+  ],
+  [
+   1435.37,
+   1444.58,
+   "A"
+  ],
+  [
+   1439.83,
+   1439.92,
+   "C"
+  ],
+  [
+   1442.71,
+   1458.51,
+   "D"
+  ],
+  [
+   1448.57,
+   1448.81,
+   "A"
+  ],
+  [
+   1459.1,
+   1459.69,
+   "A"
+  ],
+  [
+   1459.76,
+   1473.9,
+   "D"
+  ],
+  [
+   1470.61,
+   1472.51,
+   "A"
+  ],
+  [
+   1475.1,
+   1488.64,
+   "A"
+  ],
+  [
+   1475.11,
+   1478.99,
+   "D"
+  ],
+  [
+   1482.18,
+   1486.43,
+   "C"
+  ],
+  [
+   1486.48,
+   1487.52,
+   "D"
+  ],
+  [
+   1488.05,
+   1494.54,
+   "D"
+  ],
+  [
+   1491.7,
+   1492.13,
+   "A"
+  ],
+  [
+   1495.83,
+   1496.35,
+   "A"
+  ],
+  [
+   1496.58,
+   1506.62,
+   "C"
+  ],
+  [
+   1500.2,
+   1500.37,
+   "D"
+  ],
+  [
+   1506.6,
+   1532.66,
+   "A"
+  ],
+  [
+   1513.73,
+   1513.88,
+   "D"
+  ],
+  [
+   1529.75,
+   1580.42,
+   "D"
+  ],
+  [
+   1539.54,
+   1539.97,
+   "A"
+  ],
+  [
+   1545.15,
+   1545.61,
+   "A"
+  ],
+  [
+   1563.92,
+   1564.42,
+   "A"
+  ],
+  [
+   1569.33,
+   1571.27,
+   "A"
+  ],
+  [
+   1573.43,
+   1574.32,
+   "A"
+  ],
+  [
+   1580.62,
+   1582.29,
+   "A"
+  ],
+  [
+   1581.56,
+   1595.44,
+   "D"
+  ],
+  [
+   1592.64,
+   1592.9,
+   "A"
+  ],
+  [
+   1594.23,
+   1594.72,
+   "A"
+  ],
+  [
+   1595.69,
+   1596.43,
+   "C"
+  ],
+  [
+   1596.92,
+   1610.53,
+   "D"
+  ],
+  [
+   1597.24,
+   1598.1,
+   "A"
+  ],
+  [
+   1604.73,
+   1605.03,
+   "A"
+  ],
+  [
+   1607.24,
+   1607.48,
+   "A"
+  ],
+  [
+   1609.38,
+   1618.76,
+   "A"
+  ],
+  [
+   1618.0,
+   1625.2,
+   "D"
+  ],
+  [
+   1620.83,
+   1621.98,
+   "A"
+  ],
+  [
+   1625.17,
+   1628.43,
+   "A"
+  ],
+  [
+   1627.3,
+   1631.83,
+   "D"
+  ],
+  [
+   1632.13,
+   1633.9,
+   "C"
+  ],
+  [
+   1632.21,
+   1634.83,
+   "A"
+  ],
+  [
+   1634.28,
+   1639.06,
+   "D"
+  ],
+  [
+   1636.73,
+   1636.94,
+   "C"
+  ],
+  [
+   1638.32,
+   1644.21,
+   "C"
+  ],
+  [
+   1641.51,
+   1645.76,
+   "D"
+  ],
+  [
+   1643.82,
+   1665.78,
+   "A"
+  ],
+  [
+   1662.95,
+   1663.27,
+   "C"
+  ],
+  [
+   1663.7,
+   1664.7,
+   "D"
+  ],
+  [
+   1664.08,
+   1666.56,
+   "C"
+  ],
+  [
+   1667.14,
+   1668.24,
+   "A"
+  ],
+  [
+   1668.04,
+   1668.87,
+   "D"
+  ],
+  [
+   1668.81,
+   1679.04,
+   "C"
+  ],
+  [
+   1669.93,
+   1670.06,
+   "D"
+  ],
+  [
+   1674.96,
+   1675.31,
+   "A"
+  ],
+  [
+   1679.68,
+   1679.84,
+   "D"
+  ],
+  [
+   1680.24,
+   1689.46,
+   "C"
+  ],
+  [
+   1681.76,
+   1682.13,
+   "D"
+  ],
+  [
+   1686.48,
+   1687.06,
+   "D"
+  ],
+  [
+   1689.74,
+   1694.94,
+   "D"
+  ],
+  [
+   1690.33,
+   1690.93,
+   "A"
+  ],
+  [
+   1693.35,
+   1693.53,
+   "A"
+  ],
+  [
+   1696.39,
+   1713.56,
+   "A"
+  ],
+  [
+   1708.67,
+   1708.88,
+   "D"
+  ],
+  [
+   1713.8,
+   1735.84,
+   "D"
+  ],
+  [
+   1720.95,
+   1721.39,
+   "A"
+  ],
+  [
+   1733.01,
+   1739.53,
+   "A"
+  ],
+  [
+   1734.58,
+   1735.45,
+   "C"
+  ],
+  [
+   1737.33,
+   1755.26,
+   "D"
+  ],
+  [
+   1745.86,
+   1746.99,
+   "A"
+  ],
+  [
+   1752.37,
+   1760.64,
+   "A"
+  ],
+  [
+   1756.39,
+   1761.32,
+   "D"
+  ],
+  [
+   1761.78,
+   1762.61,
+   "A"
+  ],
+  [
+   1761.78,
+   1770.21,
+   "B"
+  ],
+  [
+   1767.37,
+   1768.09,
+   "D"
+  ],
+  [
+   1769.61,
+   1771.18,
+   "D"
+  ],
+  [
+   1771.81,
+   1773.07,
+   "B"
+  ],
+  [
+   1772.31,
+   1814.38,
+   "D"
+  ],
+  [
+   1781.84,
+   1782.1,
+   "A"
+  ],
+  [
+   1804.13,
+   1804.51,
+   "A"
+  ],
+  [
+   1810.53,
+   1810.78,
+   "A"
+  ],
+  [
+   1812.79,
+   1828.0,
+   "A"
+  ],
+  [
+   1819.26,
+   1819.52,
+   "D"
+  ],
+  [
+   1822.7,
+   1823.16,
+   "D"
+  ],
+  [
+   1827.55,
+   1830.1,
+   "D"
+  ],
+  [
+   1830.12,
+   1854.25,
+   "A"
+  ],
+  [
+   1834.6,
+   1834.89,
+   "D"
+  ],
+  [
+   1853.84,
+   1854.13,
+   "D"
+  ],
+  [
+   1854.52,
+   1860.73,
+   "C"
+  ],
+  [
+   1855.3,
+   1858.9,
+   "A"
+  ],
+  [
+   1857.68,
+   1859.75,
+   "D"
+  ],
+  [
+   1860.14,
+   1861.54,
+   "A"
+  ],
+  [
+   1861.08,
+   1867.85,
+   "D"
+  ],
+  [
+   1862.53,
+   1862.72,
+   "C"
+  ],
+  [
+   1864.56,
+   1864.81,
+   "A"
+  ],
+  [
+   1865.77,
+   1865.95,
+   "C"
+  ],
+  [
+   1867.26,
+   1872.29,
+   "C"
+  ],
+  [
+   1868.86,
+   1869.26,
+   "D"
+  ],
+  [
+   1870.18,
+   1871.35,
+   "A"
+  ],
+  [
+   1871.24,
+   1871.72,
+   "D"
+  ],
+  [
+   1871.75,
+   1876.08,
+   "B"
+  ],
+  [
+   1872.51,
+   1872.73,
+   "A"
+  ],
+  [
+   1876.59,
+   1877.99,
+   "D"
+  ],
+  [
+   1877.03,
+   1879.32,
+   "A"
+  ],
+  [
+   1878.16,
+   1879.06,
+   "C"
+  ],
+  [
+   1878.9,
+   1882.03,
+   "B"
+  ],
+  [
+   1880.81,
+   1880.99,
+   "A"
+  ],
+  [
+   1882.69,
+   1884.33,
+   "D"
+  ],
+  [
+   1884.58,
+   1884.71,
+   "B"
+  ],
+  [
+   1885.03,
+   1888.25,
+   "A"
+  ],
+  [
+   1885.21,
+   1890.05,
+   "D"
+  ],
+  [
+   1889.67,
+   1907.7,
+   "A"
+  ],
+  [
+   1900.36,
+   1903.45,
+   "B"
+  ],
+  [
+   1903.18,
+   1904.06,
+   "C"
+  ],
+  [
+   1904.32,
+   1904.96,
+   "B"
+  ],
+  [
+   1906.02,
+   1910.15,
+   "C"
+  ],
+  [
+   1908.05,
+   1909.04,
+   "B"
+  ],
+  [
+   1908.79,
+   1908.9,
+   "A"
+  ],
+  [
+   1910.04,
+   1910.52,
+   "D"
+  ],
+  [
+   1910.18,
+   1912.76,
+   "B"
+  ],
+  [
+   1911.35,
+   1919.63,
+   "C"
+  ],
+  [
+   1911.88,
+   1912.17,
+   "A"
+  ],
+  [
+   1915.76,
+   1931.75,
+   "A"
+  ],
+  [
+   1917.19,
+   1919.31,
+   "D"
+  ],
+  [
+   1917.29,
+   1917.57,
+   "B"
+  ],
+  [
+   1922.52,
+   1924.32,
+   "D"
+  ],
+  [
+   1926.65,
+   1926.81,
+   "C"
+  ],
+  [
+   1930.96,
+   1932.6,
+   "D"
+  ],
+  [
+   1931.7,
+   1933.52,
+   "C"
+  ],
+  [
+   1934.6,
+   1936.11,
+   "A"
+  ],
+  [
+   1936.44,
+   1939.31,
+   "D"
+  ],
+  [
+   1938.5,
+   1940.52,
+   "A"
+  ],
+  [
+   1938.89,
+   1942.58,
+   "B"
+  ],
+  [
+   1940.42,
+   1940.52,
+   "C"
+  ],
+  [
+   1941.64,
+   1947.35,
+   "C"
+  ],
+  [
+   1942.61,
+   1944.34,
+   "A"
+  ],
+  [
+   1947.72,
+   1948.95,
+   "A"
+  ],
+  [
+   1948.32,
+   1953.52,
+   "D"
+  ],
+  [
+   1949.36,
+   1950.32,
+   "C"
+  ],
+  [
+   1953.89,
+   1953.98,
+   "C"
+  ],
+  [
+   1954.99,
+   1957.36,
+   "D"
+  ],
+  [
+   1956.76,
+   1960.29,
+   "C"
+  ],
+  [
+   1958.04,
+   1964.61,
+   "D"
+  ],
+  [
+   1959.65,
+   1960.26,
+   "A"
+  ],
+  [
+   1961.36,
+   1961.6,
+   "A"
+  ],
+  [
+   1963.23,
+   1975.4,
+   "A"
+  ],
+  [
+   1963.91,
+   1967.66,
+   "C"
+  ],
+  [
+   1966.38,
+   1969.41,
+   "D"
+  ],
+  [
+   1978.16,
+   1982.11,
+   "A"
+  ],
+  [
+   1981.59,
+   1981.83,
+   "D"
+  ]
+ ],
+ "summary": {
+  "abstract": [
+   "The project manager opened the meeting and described the layout of the new location the group might be moving to.",
+   "The project manager answered questions regarding the number of people per office and whether a lounge was necessary.",
+   "The project manager discussed constraints regarding furniture and equipment and addressed the issue that the group may not get the space they are after.",
+   "The group then discussed how to arrange people within the proposed space.",
+   "The group discussed grouping professors and their students together, grouping members of the same project together, the potential disturbance of phone calls to people sharing an office, physically splitting up offices for the sake of privacy by erecting walls, creating a meeting room for people of the same project to converge, how to accommodate visitors, where people can go to smoke, where to place Gisella, and how to allocate space to admin.",
+   "The group also discussed the possibility of having a cafeteria and the locations of coffee machines."
+  ],
+  "decisions": [
+   "People will not be arranged such that people of the same project are grouped together in offices.",
+   "Gisella will get an office for two people, where the second spot in the office will be filled by a visitor.",
+   "There will not be a cafeteria."
+  ],
+  "actions": [
+   "The project manager will find out if it is possible to split up offices by putting up walls and doors.",
+   "The project manager will find out whether putting Gisella with the other admin of the school is an option.",
+   "The group members will come up with their own preferences regarding the arrangement of people in the space.",
+   "The group members will poll other people regarding preferences regarding the arrangement of people in the space.",
+   "The team will try to build a proposal on the arrangement of people based on personal preferences.",
+   "The team will merge their proposal on the arrangement of people in the space with that of a different team.",
+   "One team member will ask Maggie and Pierrette about their preferences on the arrangement of people.",
+   "The team will meet next Tuesday at two o'clock"
+  ],
+  "problems": [
+   "Whether the maximum number of people in an office can be changed.",
+   "How to accommodate personal preferences regarding the arrangement of people in the space.",
+   "Whether to arrange people such that professors and their assistants are grouped together or such that members of the same project are grouped together.",
+   "If it is possible to split rooms via putting up walls or setting up cubicles.",
+   "Whether it is necessary to have a lounge.",
+   "How to accommodate visitors.",
+   "Where to place Gisella in the space, as she tends to be noisy.",
+   "How to allocate space to admin.",
+   "If there will be a cafeteria.",
+   "Locations of coffee machines."
+  ]
+ }
+}

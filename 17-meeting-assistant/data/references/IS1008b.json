@@ -1,0 +1,2578 @@
+{
+ "meeting": "IS1008b",
+ "roles": {
+  "D": "ME",
+  "B": "ID",
+  "A": "PM",
+  "C": "UI"
+ },
+ "text": "Okay uh Agnes you Yep can help me for the Sure slide when okay Okay welcome back I hope uh you have a fresh head and a fresh time How t now the meeting actually we gathering here to discuss about the functional design meeting Okay and uh we'll issue some information from uh all of you And it's in the I think uh in the sharing folder And uh I will invite uh the Christine and the Ed and uh Agnes to discuss about on the various subjects So can you go to the next slide Yeah uh the agenda of the meeting is opening Then uh I'm going to talk about uh the project management what I'm going to do and uh of course I'm doing the project management and secretary both okay to take the minutes of the meeting And there are three presentations One is uh new project requirements And the second one about uh decision on remote control functions And uh finally we are closing Uh and the meeting time will be uh forty minutes so you have to be very quick And I have come up with the management come with the new proposal okay and I have to discuss a few points on this Uh both says new insights in the aim of your project Uh the one is uh the teletext becomes uh outmoded okay because if uh because of the computer systems and the new technology So we don't need to consider really about the teletext all in our new project design And the second one is about uh the remote control Should be used only for the T_V_ That's what our uh management says And the third point it's very very important to establish our uh marketing or uh corporate image okay with this new project or new product Okay So I will invite uh Agnes can you go to the third slide No this is the third slide Okay So I'll invite uh Christine to discuss about uh the functional design 'Kay do you wanna Sure open the Um You're participant s I'm number two Two That's it Do you want the mouse or do you want me to I'll do the notes Yeah thanks So um well I I figured uh we should um identify some user requirements and from my experience I wanna uh and from research I did uh the the device has to turn the television on and off the first time you press on the big button you can't uh can't have like uh waffling on this point you know Really have It needs to be able y y have to be able to find it Because one of the biggest problems with remote controls is finding them So uh I also since we have to establish our corporate image on the basis of this new product thought we better look at things that are popular and um ex go beyond those and as I said in the first meeting um and then uh we might wanna talk eventually about the materials that are appropriate to use in uh in the construction especially in the the uh the outside of the product so that it gives the appearance and it is reliable and so forth I did a little history on uh the the uh remote controls and when they were invented and so forth so I guess this guy Zenith uh created the Flashmatic which I kinda like the idea 'cause it made me think of um um maybe the remote control made a big flash when uh you turn the T_V_ on and off that might be interesting And um so it was highly directional flash light that uh you could turn the picture on and off and the sound on and off and change channels c so I think um those are still requirements we have today uh Mm-hmm fifty years later And uh it was really a pioneering innovation but it was uh sensitive to the sun so that uh it would get would start off by the you'd get it would easily cause um problems So uh I in addition to uh looking at the um uh the functional requir so all these devices are examples of where uh mm they represent examples that are available today which I think the one in the middle is r Fantastic um really uh something to keep in mind It'd be easy to find And um it would uh y you'd you could throw it at things if if the T_V_ didn't turn on and off you could use it for something else And since I'm not really um Industrial Designer I didn't really know what to do with this slide But um I just took some different uh schematics and I put them into this and I guess this is what a slide might look like if you were drawing a circuit board I don't know why um we were asked to do this So uh personal preferences um I think we could uh I I'm really thinking outside the box here and I think that we should consider perhaps having an an an a a size uh a remote control that changes in size depending on the user preference So something that's very very flexible and inflatable and then you could shrink it I think um it could either be you could go either one extreme be very colourful or you could make it clear and um kind of blend in with things so you didn't have to um uh have a problem with the th the decoration of the of the user's home Um I think uh it needs to be waterproof because uh sometimes they fall into cups and you know it might be out by the swimming pool or something like that Um if you uh mi one of one of my requirements was about needs t to tell you when it's done its job or not because half the time I keep pushing on the remote control and I don't know if it's actually understood my message so I think it should give you some sort of an oral cue And uh course I never wanna replace the battery So that's those are my f preferences and that's my presentation Yeah let me uh interrupt you uh if you can add other facility other feature like uh unbreakable Yes Okay because uh especially today you know you have the family and the kids okay and the kids throw it and they they play with their remotes Run over and it with a car Yes Okay so if you can add the feature okay for your uh fabric whatever in your outline design okay with unbreakable okay I think that will give a lot of advantage for our product Good if I'm idea not wrong Good idea I'll I'll uh um Maybe you can uh add it in that Yes very good Okay uh thank you Christine and uh uh any questions or uh clarifications or any discussion on the functional design Do you have any preconceived ideas in terms of materials 'Cause for example in the unbreakable thing doing something plastic would be harder whereas Hmm having something like I dunno steel or titanium Titanium isn't really Titanium Titanium would be economically viable be heavy too wouldn't Yeah it No I haven't really um I wanted feedback I think we need to rate rank these Yeah but we'll see what your uh personal Sure preferences yeah are and your No I thoughts just wondering whether that you had any sort of I like titanium It's light Yeah Expensive Uh yeah The marketing but comes uh who out who said who said Yes we were you know nobody told me how mu what our financial objective is so um Yeah It'd so be hard to inflate something ou made out Yeah of titanium the the though I'm sorry because uh the last meeting we supposed to discuss about the financial thing Uh let me go quickly maybe if I can go back I know the project plan and the budget So I can close this not sure Was in uh S This So let me see where is this file That's Christine's This is Christine And that's mine That's I think yours okay Saving In modified I don't know I think verbally Okay we uh can I will I we will can send pretty you much a mail sell okay The project may be the the project aim okay At the end of the day the company uh wants to make at least uh the fifty million Euro Okay and uh of course the price will be very reasonable on the the sales side Okay that maybe Eddie will talk to you about uh how much uh the price and uh what's uh how much its cost for the manufacturing and how much it's going to be we sell in the market Okay Then uh you can come back with your feedback And I I have one maybe the suggestion or opinion This remote control okay it can be for like universal to use for any T_V_ Okay and it will be slim okay and uh Not fat Not fat Not fat huh Okay Might be hard to find though Yep Hmm But let's try it okay Oh with okay the different uh the designs okay the functional designs Okay So any other questions Uh from her side I don't think uh there's too many more questions Okay If you can Thank come you to Christine the for uh time being so then uh Ed so Okay can you from tell the about marketing yeah from the marketing side just to to give an idea what the management is looking for I was looking for a a remote control to S have a 'scuse s me for one sec I have a sales price of twenty-five Euro with a production price of uh twelve and a half Euro For what uh I think from what we're trying to find we're tr we're looking for I don't think that price is exactly in the market Okay Mm-hmm I'll explain myself here now in the sense that uh in a in the recent surveys uh from the ages fr from fifteen to thirty-five eighty percent are willing to spend more money for something as fancy as trendy Twenty-five Euros uh that's that's a preson reasonable price That's a market price right now Now if we're gonna take a risk Yep and push this up a bit make it more expensive but give them added things that they don't have now Yep then it w it could possibly sell Obviously the risk is there Too expensive they're not gonna buy But I think uh there's one other thing interesting two things that are interesting is that uh from the fifteen to thirty-five year-old group which always spends more money on trendy new things speech recognition is requested And we're talking between Speech recognition? seventy-five to ninety percent of this group is willing to pay for speech recognition on a remote Mm-hmm Obviously we can't make a remote into a computer but maybe simple commands I dunno louder softer on off That might be a possibility even though it costs more to be the first on the market to produce this Thirty-five percent say they're too difficult to use So we have to figure out a way of making it um more user friendly Uh fifty percent say they can't find the remote half the time So maybe one word speech recognition commands say remote and there's a beep beep beep and they can find it through you know ten tons of newspapers magazines whatever you have at home But in the cost that uh the management is looking for that's not gonna be possible But if it's trendy if it's fancy it's got some colour to it if it's very easy easy to use if it's got simple remote speech remote uh control like I said louder softer change channel on off remote it goes beep beep I can find my my remote without spending half a day looking for it and getting all upset 'cause I can't turn the T_V_ on So we're gonna have to look at it in a in this global idea with the ideas of the industrial uh design But price obviously we have to talk about Yep So what do you think about uh the design Do you think you can make it or uh D uh I'm sorry What do you think about uh the design uh what he was talking about Speech recognition of the speech recognition Well uh training is always an issue with uh commands Mm-hmm So um might uh we can perhaps um do it if the user is willing to spend some time in the training process uh it could reduce th th uh the overall um cost Not sure how But um anyway um I I think also that uh this might impact the battery life And um so maybe what we'll have to do is um add something where you can um recharge it wirelessly so that uh y you know sen send power to it So uh or maybe uh set it out in the sun and it uh you know gets Hmm uh from the light um a a solar cell inside there so that uh you have enough uh juice to do all these fancy things It seems also like with the speech recognition yeah it's a great feature but if you're watching T_V_ there's a lot of ambient sound and it's words It's not just you know noises like something hitting It's actual speech so then you have to make sure that the speech recognizer is good enough to filter out the T_V_ speech and the the user's speech Otherwise you can say remote Off But if someone on the screen is saying the same thing all of a sudden you have someone in a movie saying off and your screen dies because they've triggered the remote control and it's turned off your T_V_ So I think if we can find a speech recognizer that can handle those types of problems then yeah it'd be a really good Mm marketing gimmick But I think we seriously need to consider how that would impact the situation Very good point Because tha w with speech recognition uh th I'm not that good at that idea but th Mm-hmm if it's a one-word recognition 'cause I know with telephones and cars and things I've Yeah seen in the States a friend of mine says call Mom and it calls up Mom Yeah 'Kay the radio can be on and everything Yep Because I think s with speech recognition if uh the the remote or like the telephone it has a exact word that Mm-hmm it has to hear I don't think it would come through a sentence in a television If somebody's speaking on the se the television they're not gonna stop and say remote okay Mm-hmm So I think that uh something could be designed to recognise single word Oh yeah Yeah Like No I think the t it's like a great the telephone idea if we can No because design I it this to is this to is suit years those ago requirements in the United States where we're driving down and he said call home and the telephone called immediately Yeah so well that's kinda cute Well what I can uh suggest to you Christine okay uh if you need some uh the technical feedback or some training okay about uh this facility especially for the speech recognition I can recommend you some companies like uh Intel or I_B_M_ okay because they're already in this uh speech recognition part okay And uh you can maybe have some uh technical backup from them some kind of a technical tie-up Okay and uh if you want I can coordinate okay to get some information okay and uh you can uh let me know okay so what kind of uh the details you require okay to add this feature in this project I don't think it's uh the difficult And uh we need to know how much is the timeframe you need to develop apart from uh what today Okay we'll find that out Yep From from your side uh you're gonna have to go back the management and s Yes be more s precise What do they Yes want Uh a risk take a risk on the market Something that's gonna cost more but could very easily s Yes make a boom in the market Yep Because it has to be something totally different has to be total totally new Something that nobody has right now Yeah And it's gonna but cost but end of the day you're the sales guy so I will come back and sit on your head because uh you are going to give your sales projection okay It's Mm-hmm uh of course it's uh good to uh tell the management how much it's cost us and how much you are going to Sure benefit Sure okay And uh so I don't mind to convince okay the management to spend some more money on the project okay if you can make out of Obviously the money from this If the project bottom line is positive Yes okay I don't mind to convince the the management Mm okay The management says okay so they they don't want certain facilities which it's already worked okay they want something uh new okay I think uh like uh speech recognit definitely they will agree I don't think they'll say no for that okay And uh I hope I can convince the management on that okay So if you have any uh new ideas okay for uh your you can always come up and uh you can tell me if you need any uh s special okay coordination okay between any uh technical companies which you can uh hide their technology backup okay for your uh functional design or technical design okay then I am ready to do that And uh what's your comments about uh Um well I mean maybe if I go through my presentation you can sort of see Mm what the user perspective is and how it ties into the other two comments Yeah so you are finish Ed uh Yes so I can Mm uh Okay I'll uh hand over to Agnes Just gonna close this T Uh where are you here Mm participant three Participant three Nope here Okay so I'll yep Okay Good Thanks Is it okay Alri Yeah and that's fine Okay So basically the method that we usually use in the user interface design is that we need to look at what people like and what people don't like about existing products So in our case existing remote controls And then what the good ideas are and what the bad ideas are and why they're bad and good which isn't always as obvious We seem to have intuitions about why things are good or things are bad but when you look technically at how it works sometimes that's not the case Then we need to decide what functionalities we really want to keep 'cause that'll feed into both Ed's work and Christine's work Um and then what the remote control should look like obviously once we've got a good idea of what the functionalities are So in terms of the functionalities that we need you obviously need to be able to turn the T_V_ on and off You need to change channels both by directly going to a specific channel or by channel surfing You need to be able to control the volume and then control any menus on the T_V_ to regulate contrast or whatever So the problems that people have expressed is that there's too many buttons on remote controls in general The buttons it's not clear what they're supposed to do Um often you need to know specific button sequences to get certain functionalities done um which you don't necessarily always remember especially if it's a functionality that you don't use very often And that the buttons are too small So here we've got two examples where here on the left-hand side you can see a remote control that has lots and lots of buttons The buttons in a lot of cases are tiny Um they're hard to see and okay they're labelled but the labels don't necessarily tell you too much Whereas on the other side you have a much simpler remote control that I think basically has the minimum functionalities that are needed And it sort of looks simpler and just less imposing when you first look at it So I would be inclined to go sort of towards this in terms of design rather than this And if there's specific functionalities that require more buttons then we can figure out how to do it with existing um buttons So my personal preferences are to keep the number of buttons to a limit or to a minimum sorry make frequently used buttons bigger and more strategically placed so like the on button being really obvious one the channel changing and the volume and to keep the design basically sleek Click and simple mm Which I think ties into what Christine and Ed have both said fairly reasonably Um so that's pretty much it an I don't know if you guys have any questions or Oh it's um seems very understandable Clearly your research and uh and ours uh heading in the same direction Yep and um uh the only thing that I saw missing from uh your your research that we found was this uh ability to find the doggone thing when you need it Yes that's true So uh Yeah you know but that's okay That's why we're all here at the table so that if we think of it and our research indicates certain things and um Yeah w we it's complementary I also think that um uh th f the the feel of it is uh when you hold it is something that um uh was expressed more in in in in my uh design Mm-hmm and Yeah that's logical and normal 'cause those are the parameters that an Industrial Designer's more thinking about th Yeah th the look and the feel and uh Oh that's you're definitely a very important factor especially to users First who Yep are gonna be buying the thing and then using it almost on an daily basis in a lot of cases I Mm-hmm think Okay so I don't have any questions Sounds good So for anybody need uh any help for time being on this Oh uh subjects okay so please come back to me and uh Christine maybe I can uh try to help you to get some uh the technical uh the companies to help you for uh make a design uh slim okay and to add some features like we are talking about the speech recognition and all Should we maybe make a decision about what features we actually want to Yeah include 'cause we've thrown a lot of features onto the table but do we actually want to incorporate all of them or have we missed Hmm anything Do you wanna go back and look at the closing slide maybe that would provide some guidance Sure Doesn't really tell us So not really this Individual one actions we are talk Well it ab says individual actions it says Yep user interf so I'm supposed to do the components concept supposed to work on the Mm-hmm user interface concept and you're supposed to keep watching the trends Um and specific instructions will be sent by our our coach I I thought think we should do as many features as uh start with all of them right now and eliminate them later in the process that's my suggestion Okay that will be great And uh I'll send you the the minutes You can of object meet if you want to No I I'm just thinking in terms of time like She's if objecting Yeah Yes now I'm objecting No I mean I was just thinking is it really practical to start designing something with features that we're just gonna end up throwing away I mean it takes a lot of time and effort for everyone to consider different features um and s if we spend that time and effort on features that we're not gonna use maybe it's better to spend it on the f thinking more about features that we actually do want but Oh th I I think we guess should take we s that as we an still action have item for after the meeting 'cause w Yeah our meeting time has run Right out Somebody Sure else has go to use this room and Yeah you know we can't hang out here and Yeah talk Sure about this so Okay what we'll do is now we'll take for lunch break okay then uh we can discuss furthermore okay with our areas and uh then we will come back again in the in the next meeting So thanks for coming and uh I'll send you minutes of meeting and uh please put your all information in the sharing folder so everybody can share the information Okay Okay So let's go for lunch then Thank Agreed you very Thank much you",
+ "turns": [
+  {
+   "spk": "A",
+   "start": 34.48,
+   "end": 46.69,
+   "text": "Okay uh Agnes, you can help me for the slide when okay. Okay, welcome back. I hope uh you have a fresh head and a fresh time."
+  },
+  {
+   "spk": "C",
+   "start": 36.75,
+   "end": 37.92,
+   "text": "Yep. Sure."
+  },
+  {
+   "spk": "A",
+   "start": 48.87,
+   "end": 58.05,
+   "text": "How t now the meeting actually we gathering here to discuss about the functional design meeting."
+  },
+  {
+   "spk": "A",
+   "start": 59.56,
+   "end": 75.25,
+   "text": "Okay, and uh we'll issue some information from uh all of you. And it's in the, I think uh, in the sharing folder. And uh I will invite uh the Christine and the Ed and uh Agnes to discuss about on the various subjects."
+  },
+  {
+   "spk": "A",
+   "start": 77.29,
+   "end": 79.31,
+   "text": "So can you go to the next slide?"
+  },
+  {
+   "spk": "A",
+   "start": 80.53,
+   "end": 111.73,
+   "text": "Yeah uh the agenda of the meeting is opening. Then uh I'm going to talk about uh the project management, what I'm going to do, and uh, of course, I'm doing the project management and secretary both, okay, to take the minutes of the meeting. And there are three presentations. One is uh new project requirements. And the second one about uh decision on remote control functions. And uh finally we are closing. Uh and the meeting time will be uh forty minutes, so you have to be very quick."
+  },
+  {
+   "spk": "A",
+   "start": 112.88,
+   "end": 124.38,
+   "text": "And I have come up with the management come with the new proposal, okay, and I have to discuss a few points on this. Uh both says new insights in the aim of your project."
+  },
+  {
+   "spk": "A",
+   "start": 126.36,
+   "end": 151.95,
+   "text": "Uh the one is uh the teletext becomes uh outmoded, okay because if uh because of the computer systems and the new technology. So we don't need to consider really about the teletext all in our new project design. And the second one is about uh the remote control. Should be used only for the T_V_. That's what our uh management says."
+  },
+  {
+   "spk": "A",
+   "start": 153.78,
+   "end": 164.6,
+   "text": "And the third point, it's very very important to establish our uh marketing or uh corporate image, okay, with this new project or new product."
+  },
+  {
+   "spk": "A",
+   "start": 166.28,
+   "end": 166.56,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 168.89,
+   "end": 173.77,
+   "text": "So I will invite uh Agnes, can you go to the third slide?"
+  },
+  {
+   "spk": "C",
+   "start": 174.77,
+   "end": 175.86,
+   "text": "No, this is the third slide."
+  },
+  {
+   "spk": "A",
+   "start": 176.12,
+   "end": 183.03,
+   "text": "Okay,. So, I'll invite uh Christine to discuss about uh the functional design."
+  },
+  {
+   "spk": "B",
+   "start": 185.28,
+   "end": 187.28,
+   "text": "'Kay, do you wanna open the"
+  },
+  {
+   "spk": "C",
+   "start": 186.46,
+   "end": 186.84,
+   "text": "Sure."
+  },
+  {
+   "spk": "C",
+   "start": 189.01,
+   "end": 189.57,
+   "text": "Um."
+  },
+  {
+   "spk": "C",
+   "start": 194.37,
+   "end": 197.14,
+   "text": "You're participant s"
+  },
+  {
+   "spk": "B",
+   "start": 196.95,
+   "end": 198.27,
+   "text": "I'm number two."
+  },
+  {
+   "spk": "C",
+   "start": 199.37,
+   "end": 199.48,
+   "text": "Two?"
+  },
+  {
+   "spk": "B",
+   "start": 200.4,
+   "end": 200.75,
+   "text": "That's it."
+  },
+  {
+   "spk": "C",
+   "start": 204.48,
+   "end": 205.87,
+   "text": "Do you want the mouse, or do you want me to"
+  },
+  {
+   "spk": "B",
+   "start": 206.23,
+   "end": 208.11,
+   "text": "I'll do the notes. Yeah, thanks."
+  },
+  {
+   "spk": "B",
+   "start": 211.57,
+   "end": 272.64,
+   "text": "So um well I I figured uh we should um identify some user requirements, and from my experience, I wanna uh, and from research I did, uh the the device has to turn the television on and off the first time you press on the big button, you can't uh can't have like uh waffling on this point, you know. Really have It needs to be able y y have to be able to find it. Because one of the biggest problems with remote controls is finding them. So uh, I also, since we have to establish our corporate image on the basis of this new product, thought we better look at things that are popular and um ex go beyond those, and, as I said in the first meeting, um and then uh we might wanna talk eventually about the materials that are appropriate to use in uh in the construction, especially in the the uh the outside of the product so that it gives the appearance, and it is reliable, and so forth."
+  },
+  {
+   "spk": "B",
+   "start": 273.67,
+   "end": 454.2,
+   "text": "I did a little history on uh the the uh remote controls and when they were invented and so forth, so, I guess this guy Zenith uh created the Flashmatic, which I kinda like the idea, 'cause it made me think of um um maybe the remote control made a big flash when uh you turn the T_V_ on and off, that might be interesting. And um so it was highly directional flash light that uh you could turn the picture on and off, and the sound on and off, and change channels c so I think um those are still requirements we have today, uh fifty years later. And uh it was really a pioneering innovation, but it was uh sensitive to the sun, so that uh it would get would start off by the you'd get it would easily cause um problems. So, uh I in addition to uh looking at the um uh the functional requir so all these devices are examples of where uh mm they represent examples that are available today which I think the one in the middle is r um really uh something to keep in mind. It'd be easy to find. And um it would uh y you'd you could throw it at things if if the T_V_ didn't turn on and off, you could use it for something else. And since I'm not really um Industrial Designer, I didn't really know what to do with this slide. But um I just took some different uh schematics and I put them into this, and I guess this is what a slide might look like if you were drawing a circuit board. I don't know why um we were asked to do this. So, uh personal preferences, um I think we could uh I I'm really thinking outside the box here, and I think that we should consider perhaps having an an an a a size uh a remote control that changes in size depending on the user preference. So something that's very very flexible and inflatable and then you could shrink it. I think um it could either be you could go either one extreme, be very colourful, or you could make it clear, and um kind of blend in with things, so you didn't have to um uh have a problem with the th the decoration of the of the user's home. Um I think uh it needs to be waterproof, because uh sometimes they fall into cups and, you know, it might be out by the swimming pool or something like that. Um if you uh mi one of one of my requirements was about needs t to tell you when it's done its job or not, because half the time, I keep pushing on the remote control, and I don't know if it's actually understood my message, so I think it should give you some sort of an oral cue. And uh, course I never wanna replace the battery. So, that's those are my f preferences, and that's my presentation."
+  },
+  {
+   "spk": "C",
+   "start": 311.06,
+   "end": 311.25,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 344.93,
+   "end": 347.18,
+   "text": "Fantastic."
+  },
+  {
+   "spk": "A",
+   "start": 454.54,
+   "end": 461.13,
+   "text": "Yeah, let me uh interrupt you uh if you can add other facility, other feature, like uh unbreakable."
+  },
+  {
+   "spk": "B",
+   "start": 461.46,
+   "end": 462.13,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 462.14,
+   "end": 485.49,
+   "text": "Okay, because uh especially today, you know, you have the family and the kids, okay, and the kids throw it and they they play with their remotes and. Yes. Okay, so if you can add the feature, okay, for your uh fabric whatever in your outline design okay, with unbreakable, okay, I think that will give a lot of advantage for our product, if I'm not wrong."
+  },
+  {
+   "spk": "B",
+   "start": 470.09,
+   "end": 471.42,
+   "text": "Run over it with a car."
+  },
+  {
+   "spk": "B",
+   "start": 484.83,
+   "end": 487.31,
+   "text": "Good idea. Good idea, I'll I'll uh um"
+  },
+  {
+   "spk": "A",
+   "start": 486.95,
+   "end": 488.32,
+   "text": "Maybe you can uh add it in that."
+  },
+  {
+   "spk": "B",
+   "start": 488.45,
+   "end": 489.27,
+   "text": "Yes, very good."
+  },
+  {
+   "spk": "A",
+   "start": 500.13,
+   "end": 510.27,
+   "text": "Okay, uh thank you Christine, and uh uh any questions or uh clarifications, or any discussion on the functional design?"
+  },
+  {
+   "spk": "C",
+   "start": 513.3,
+   "end": 531.14,
+   "text": "Do you have any preconceived ideas in terms of materials? 'Cause, for example, in the unbreakable thing, doing something plastic would be harder, whereas having something like, I dunno, steel or titanium isn't really economically viable. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 521.38,
+   "end": 521.74,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 524.39,
+   "end": 530.76,
+   "text": "Titanium. Titanium would be be heavy, too, wouldn't it?"
+  },
+  {
+   "spk": "D",
+   "start": 525.93,
+   "end": 527.62,
+   "text": "Titanium."
+  },
+  {
+   "spk": "B",
+   "start": 533.14,
+   "end": 541.7,
+   "text": "No, I haven't really um I wanted feedback, I think we need to rate rank these, but we'll see what your uh personal preferences are and your thoughts."
+  },
+  {
+   "spk": "C",
+   "start": 537.91,
+   "end": 538.24,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 539.52,
+   "end": 544.24,
+   "text": "Sure, yeah. No, I just wondering whether that you had any sort of"
+  },
+  {
+   "spk": "B",
+   "start": 544.18,
+   "end": 545.7,
+   "text": "I like titanium. It's light."
+  },
+  {
+   "spk": "C",
+   "start": 546.09,
+   "end": 546.34,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 546.73,
+   "end": 547.4,
+   "text": "Expensive."
+  },
+  {
+   "spk": "B",
+   "start": 546.83,
+   "end": 556.01,
+   "text": "Uh yeah but uh who who said who said we were, you know, nobody told me how mu what our financial objective is, so um"
+  },
+  {
+   "spk": "C",
+   "start": 549.25,
+   "end": 551.09,
+   "text": "The marketing comes out."
+  },
+  {
+   "spk": "A",
+   "start": 551.45,
+   "end": 551.84,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 556.71,
+   "end": 557.64,
+   "text": "Yeah so"
+  },
+  {
+   "spk": "B",
+   "start": 557.2,
+   "end": 560.69,
+   "text": "It'd be hard to inflate something ou made out of titanium though."
+  },
+  {
+   "spk": "A",
+   "start": 558.98,
+   "end": 567.47,
+   "text": "Yeah the the I'm sorry because uh the last meeting we supposed to discuss about the financial thing. Uh let me go quickly, maybe if I can go back."
+  },
+  {
+   "spk": "A",
+   "start": 568.53,
+   "end": 570.85,
+   "text": "I know the project plan and the budget."
+  },
+  {
+   "spk": "A",
+   "start": 575.87,
+   "end": 578.66,
+   "text": "So I can close this, not sure."
+  },
+  {
+   "spk": "A",
+   "start": 580.34,
+   "end": 581.41,
+   "text": "Was in uh"
+  },
+  {
+   "spk": "A",
+   "start": 597.31,
+   "end": 597.77,
+   "text": "S"
+  },
+  {
+   "spk": "A",
+   "start": 600.08,
+   "end": 600.29,
+   "text": "This."
+  },
+  {
+   "spk": "A",
+   "start": 618.44,
+   "end": 620.93,
+   "text": "So let me see where is this file."
+  },
+  {
+   "spk": "C",
+   "start": 632.08,
+   "end": 633.33,
+   "text": "That's Christine's."
+  },
+  {
+   "spk": "A",
+   "start": 633.6,
+   "end": 634.81,
+   "text": "This is Christine."
+  },
+  {
+   "spk": "C",
+   "start": 651.3,
+   "end": 652.84,
+   "text": "And that's mine, I think."
+  },
+  {
+   "spk": "A",
+   "start": 652.17,
+   "end": 653.15,
+   "text": "That's yours, okay."
+  },
+  {
+   "spk": "A",
+   "start": 654.54,
+   "end": 655.45,
+   "text": "Saving."
+  },
+  {
+   "spk": "C",
+   "start": 658.31,
+   "end": 658.86,
+   "text": "In modified."
+  },
+  {
+   "spk": "D",
+   "start": 659.54,
+   "end": 662.65,
+   "text": "I don't know, I think verbally we can we can pretty much sell."
+  },
+  {
+   "spk": "A",
+   "start": 660.25,
+   "end": 700.97,
+   "text": "Okay, uh I will I will send you a mail, okay? The project may be the the project aim, okay. At the end of the day, the company uh wants to make at least uh the fifty million Euro. Okay, and uh of course the price will be very reasonable on the the sales side. Okay, that maybe Eddie will talk to you about uh how much uh the price and uh what's uh how much its cost for the manufacturing and how much it's going to be we sell in the market. Okay. Then uh you can come back with your feedback. And I I have one maybe the suggestion or opinion. This remote control, okay, it can be for like universal, to use for any T_V_."
+  },
+  {
+   "spk": "A",
+   "start": 702.6,
+   "end": 706.4,
+   "text": "Okay, and it will be slim, okay, and uh"
+  },
+  {
+   "spk": "B",
+   "start": 706.75,
+   "end": 707.33,
+   "text": "Not fat?"
+  },
+  {
+   "spk": "A",
+   "start": 708.01,
+   "end": 708.62,
+   "text": "Not fat."
+  },
+  {
+   "spk": "B",
+   "start": 708.84,
+   "end": 710.33,
+   "text": "Not fat, huh."
+  },
+  {
+   "spk": "A",
+   "start": 710.0,
+   "end": 710.21,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 711.96,
+   "end": 713.21,
+   "text": "Might be hard to find, though."
+  },
+  {
+   "spk": "A",
+   "start": 713.82,
+   "end": 714.16,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 715.15,
+   "end": 715.26,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 715.44,
+   "end": 723.48,
+   "text": "But let's try it, okay, with the different uh the designs, okay, the functional designs. Okay? So any other questions?"
+  },
+  {
+   "spk": "B",
+   "start": 716.72,
+   "end": 717.2,
+   "text": "Oh, okay."
+  },
+  {
+   "spk": "D",
+   "start": 724.72,
+   "end": 730.85,
+   "text": "Uh from her side, I don't think uh there's too many more questions. If you can come to the"
+  },
+  {
+   "spk": "A",
+   "start": 729.32,
+   "end": 733.37,
+   "text": "Okay. Thank you Christine for uh time being, so then uh"
+  },
+  {
+   "spk": "A",
+   "start": 734.48,
+   "end": 736.24,
+   "text": "Ed, so can you tell about"
+  },
+  {
+   "spk": "D",
+   "start": 735.43,
+   "end": 745.12,
+   "text": "Okay, from the marketing yeah, from the marketing side, just to to give an idea what the management is looking for, I was looking for a a remote control to have a s"
+  },
+  {
+   "spk": "C",
+   "start": 744.66,
+   "end": 746.73,
+   "text": "S 'scuse me for one sec."
+  },
+  {
+   "spk": "D",
+   "start": 747.59,
+   "end": 754.42,
+   "text": "I have a sales price of twenty-five Euro, with a production price of uh twelve and a half Euro."
+  },
+  {
+   "spk": "D",
+   "start": 756.77,
+   "end": 768.95,
+   "text": "For what uh I think from what we're trying to find, we're tr we're looking for, I don't think that price is exactly in the market. Okay? I'll explain myself here now in the sense that uh"
+  },
+  {
+   "spk": "A",
+   "start": 765.59,
+   "end": 765.87,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 770.24,
+   "end": 779.57,
+   "text": "in a in the recent surveys, uh from the ages fr from fifteen to thirty-five, eighty percent are willing to spend more money for something as fancy as trendy."
+  },
+  {
+   "spk": "D",
+   "start": 780.59,
+   "end": 815.2,
+   "text": "Twenty-five Euros, uh that's that's a preson reasonable price. That's a market price right now. Now if we're gonna take a risk, and push this up a bit, make it more expensive, but give them added things that they don't have now, then it w it could possibly sell. Obviously the risk is there. Too expensive, they're not gonna buy. But, I think uh there's one other thing interesting two things that are interesting is that uh from the fifteen to thirty-five year-old group, which always spends more money on trendy new things, speech recognition is requested."
+  },
+  {
+   "spk": "A",
+   "start": 787.15,
+   "end": 787.69,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 794.22,
+   "end": 794.37,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 816.49,
+   "end": 829.76,
+   "text": "And we're talking between seventy-five to ninety percent of this group is willing to pay for speech recognition on a remote. Obviously, we can't make a remote into a computer, but maybe simple commands."
+  },
+  {
+   "spk": "B",
+   "start": 817.11,
+   "end": 818.46,
+   "text": "Speech recognition?."
+  },
+  {
+   "spk": "A",
+   "start": 824.59,
+   "end": 824.72,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 830.87,
+   "end": 834.79,
+   "text": "I dunno, louder, softer, on, off."
+  },
+  {
+   "spk": "D",
+   "start": 836.27,
+   "end": 841.42,
+   "text": "That might be a possibility, even though it costs more, to be the first on the market to produce this."
+  },
+  {
+   "spk": "D",
+   "start": 842.75,
+   "end": 848.04,
+   "text": "Thirty-five percent say they're too difficult to use. So we have to figure out a way of making it um more user friendly."
+  },
+  {
+   "spk": "D",
+   "start": 850.23,
+   "end": 869.72,
+   "text": "Uh fifty percent say they can't find the remote half the time. So maybe one word speech recognition commands, say remote, and there's a beep beep beep, and they can find it through, you know, ten tons of newspapers, magazines, whatever you have at home. But, in the cost that uh the management is looking for, that's not gonna be possible."
+  },
+  {
+   "spk": "D",
+   "start": 871.35,
+   "end": 891.3,
+   "text": "But if it's trendy, if it's fancy, it's got some colour to it, if it's very easy easy to use, if it's got simple remote speech remote uh control, like I said, louder, softer, change channel, on, off, remote, it goes beep beep, I can find my my remote without spending half a day looking for it and getting all upset 'cause I can't turn the T_V_ on."
+  },
+  {
+   "spk": "D",
+   "start": 892.43,
+   "end": 903.1,
+   "text": "So we're gonna have to look at it in a in this global idea, with the ideas of the industrial uh design. But, price obviously we have to talk about."
+  },
+  {
+   "spk": "A",
+   "start": 903.56,
+   "end": 903.69,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 905.16,
+   "end": 910.65,
+   "text": "So what do you think about uh the design? Do you think you can make it or uh"
+  },
+  {
+   "spk": "B",
+   "start": 914.62,
+   "end": 915.79,
+   "text": "D uh I'm sorry?"
+  },
+  {
+   "spk": "A",
+   "start": 916.95,
+   "end": 922.74,
+   "text": "What do you think about uh the design, uh what he was talking about of the speech recognition?"
+  },
+  {
+   "spk": "D",
+   "start": 920.79,
+   "end": 921.88,
+   "text": "Speech recognition."
+  },
+  {
+   "spk": "B",
+   "start": 925.57,
+   "end": 951.2,
+   "text": "Well, uh training is always an issue with uh commands. So um might uh we can perhaps um do it if the user is willing to spend some time in the training process, uh it could reduce th th uh the overall um cost. Not sure how."
+  },
+  {
+   "spk": "A",
+   "start": 930.84,
+   "end": 931.12,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 952.55,
+   "end": 972.4,
+   "text": "But um anyway, um I I think also that uh this might impact the battery life. And um so, maybe what we'll have to do is um add something where you can um recharge it wirelessly"
+  },
+  {
+   "spk": "B",
+   "start": 973.6,
+   "end": 976.66,
+   "text": "so that uh y you know sen send power to it."
+  },
+  {
+   "spk": "B",
+   "start": 977.8,
+   "end": 991.57,
+   "text": "So uh or maybe uh set it out in the sun and it uh, you know, gets uh, from the light, um a a solar cell inside there so that uh you have enough uh juice to do all these fancy things."
+  },
+  {
+   "spk": "C",
+   "start": 981.0,
+   "end": 981.13,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 991.27,
+   "end": 1036.73,
+   "text": "It seems also like with the speech recognition, yeah, it's a great feature, but if you're watching T_V_, there's a lot of ambient sound, and it's words. It's not just, you know, noises like something hitting. It's actual speech, so then you have to make sure that the speech recognizer is good enough to filter out the T_V_ speech, and the the user's speech. Otherwise, you can say remote. But if someone on the screen is saying the same thing, all of a sudden, you have someone in a movie saying off and your screen dies, because they've triggered the remote control and it's turned off your T_V_. So, I think if we can find a speech recognizer that can handle those types of problems, then yeah, it'd be a really good marketing gimmick. But, I think we seriously need to consider how that would impact"
+  },
+  {
+   "spk": "B",
+   "start": 1012.93,
+   "end": 1014.54,
+   "text": "Off."
+  },
+  {
+   "spk": "D",
+   "start": 1031.43,
+   "end": 1031.81,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 1038.63,
+   "end": 1039.62,
+   "text": "the situation."
+  },
+  {
+   "spk": "B",
+   "start": 1039.6,
+   "end": 1040.25,
+   "text": "Very good point."
+  },
+  {
+   "spk": "D",
+   "start": 1041.17,
+   "end": 1095.38,
+   "text": "Because tha w with speech recognition uh th I'm not that good at that idea but th if it's a one-word recognition, 'cause I know with telephones and cars and things I've seen in the States, a friend of mine says call Mom, and it calls up Mom. 'Kay the radio can be on and everything. Because I think s with speech recognition, if uh the the remote or like the telephone it has a exact word that it has to hear. I don't think it would come through a sentence in a television. If somebody's speaking on the se the television, they're not gonna stop and say remote, okay. So I think that uh something could be designed to recognise single word Like the t like the telephone. No because I this is this is years ago in the United States where we're driving down and he said call home, and the telephone called immediately so well, that's kinda cute."
+  },
+  {
+   "spk": "C",
+   "start": 1047.62,
+   "end": 1047.89,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1054.16,
+   "end": 1054.32,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1058.69,
+   "end": 1058.96,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1061.05,
+   "end": 1061.2,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 1069.55,
+   "end": 1069.97,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1078.29,
+   "end": 1078.83,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1083.34,
+   "end": 1089.43,
+   "text": "Oh yeah. Yeah. No, I think it's a great idea if we can design it to to suit those requirements."
+  },
+  {
+   "spk": "C",
+   "start": 1092.75,
+   "end": 1093.05,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1099.43,
+   "end": 1142.53,
+   "text": "Well, what I can uh suggest to you, Christine, okay, uh if you need some uh the technical feedback, or some training, okay, about uh this facility, especially for the speech recognition, I can recommend you some companies like uh Intel or I_B_M_, okay, because they're already in this uh speech recognition part, okay. And uh you can maybe have some uh technical backup from them, some kind of a technical tie-up. Okay, and uh if you want, I can coordinate, okay, to get some information, okay, and uh you can uh let me know, okay, so what kind of uh the details you require okay, to add this feature"
+  },
+  {
+   "spk": "A",
+   "start": 1144.23,
+   "end": 1145.0,
+   "text": "in this project."
+  },
+  {
+   "spk": "A",
+   "start": 1146.18,
+   "end": 1148.28,
+   "text": "I don't think it's uh the difficult."
+  },
+  {
+   "spk": "A",
+   "start": 1152.64,
+   "end": 1156.26,
+   "text": "And uh we need to know how much is the timeframe you need to develop,"
+  },
+  {
+   "spk": "A",
+   "start": 1157.86,
+   "end": 1159.69,
+   "text": "apart from uh what today."
+  },
+  {
+   "spk": "B",
+   "start": 1161.52,
+   "end": 1162.67,
+   "text": "Okay, we'll find that out."
+  },
+  {
+   "spk": "A",
+   "start": 1162.88,
+   "end": 1163.04,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 1164.33,
+   "end": 1185.79,
+   "text": "From from your side uh, you're gonna have to go back the management and s be more s precise. What do they want? Uh, a risk, take a risk on the market? Something that's gonna cost more, but could very easily s make a boom in the market? Because it has to be something totally different, has to be total totally new. Something that nobody has right now. And it's gonna cost."
+  },
+  {
+   "spk": "A",
+   "start": 1168.02,
+   "end": 1168.44,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 1169.98,
+   "end": 1170.39,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 1176.99,
+   "end": 1177.26,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 1178.53,
+   "end": 1178.69,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 1184.92,
+   "end": 1209.75,
+   "text": "Yeah but but end of the day, you're the sales guy, so I will come back and sit on your head because uh you are going to give your sales projection, okay. It's uh of course it's uh good to uh tell the management how much it's cost us and how much you are going to benefit, okay. And uh, so I don't mind to convince, okay, the management to spend some more money on the project, okay, if you can make out of"
+  },
+  {
+   "spk": "D",
+   "start": 1194.39,
+   "end": 1194.84,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1199.54,
+   "end": 1200.49,
+   "text": "Sure. Sure."
+  },
+  {
+   "spk": "D",
+   "start": 1211.24,
+   "end": 1215.06,
+   "text": "Obviously. If the bottom line is positive."
+  },
+  {
+   "spk": "A",
+   "start": 1212.26,
+   "end": 1256.24,
+   "text": "the money from this project. Yes, okay I don't mind to convince the the management, okay. The management says, okay, so they they don't want certain facilities, which it's already worked, okay, they want something uh new, okay. I think uh like uh speech recognit definitely they will agree, I don't think they'll say no for that, okay. And uh I hope I can convince the management on that, okay. So if you have any uh new ideas, okay, for uh your you can always come up and uh you can tell me if you need any uh s special, okay, coordination, okay, between any uh technical companies, which you can uh hide their technology backup, okay, for your uh functional design or technical design, okay, then I am ready to do that."
+  },
+  {
+   "spk": "D",
+   "start": 1217.4,
+   "end": 1217.58,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1261.53,
+   "end": 1264.03,
+   "text": "And uh what's your comments about uh"
+  },
+  {
+   "spk": "C",
+   "start": 1266.12,
+   "end": 1274.93,
+   "text": "Um well, I mean, maybe if I go through my presentation, you can sort of see what the user perspective is, and how it ties into the other two comments."
+  },
+  {
+   "spk": "D",
+   "start": 1270.42,
+   "end": 1270.72,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1274.9,
+   "end": 1284.63,
+   "text": "Yeah, so you are finish, Ed, uh so I can uh Okay, I'll uh hand over to Agnes. Just gonna close this. T"
+  },
+  {
+   "spk": "D",
+   "start": 1276.63,
+   "end": 1277.53,
+   "text": "Yes. Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1287.11,
+   "end": 1288.78,
+   "text": "Uh where are you, here?"
+  },
+  {
+   "spk": "C",
+   "start": 1289.1,
+   "end": 1290.27,
+   "text": "Mm participant three."
+  },
+  {
+   "spk": "A",
+   "start": 1291.17,
+   "end": 1292.05,
+   "text": "Participant three."
+  },
+  {
+   "spk": "C",
+   "start": 1298.01,
+   "end": 1299.46,
+   "text": "Nope, here"
+  },
+  {
+   "spk": "A",
+   "start": 1299.64,
+   "end": 1300.68,
+   "text": "Okay, so I'll yep."
+  },
+  {
+   "spk": "A",
+   "start": 1317.39,
+   "end": 1317.59,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1318.85,
+   "end": 1319.07,
+   "text": "Good."
+  },
+  {
+   "spk": "C",
+   "start": 1323.79,
+   "end": 1325.82,
+   "text": "Thanks. Yeah, and that's fine."
+  },
+  {
+   "spk": "A",
+   "start": 1324.26,
+   "end": 1325.13,
+   "text": "Is it okay? Alri"
+  },
+  {
+   "spk": "C",
+   "start": 1328.39,
+   "end": 1387.68,
+   "text": "Okay. So, basically, the method that we usually use in the user interface design is that we need to look at what people like and what people don't like about existing products. So, in our case, existing remote controls. And then, what the good ideas are, and what the bad ideas are, and why they're bad and good, which isn't always as obvious. We seem to have intuitions about why things are good or things are bad, but when you look, technically, at how it works, sometimes that's not the case. Then we need to decide what functionalities we really want to keep, 'cause that'll feed into both Ed's work and Christine's work. Um and then what the remote control should look like, obviously, once we've got a good idea of what the functionalities are. So, in terms of the functionalities that we need, you obviously need to be able to turn the T_V_ on and off. You need to change channels, both by directly going to a specific channel or by channel surfing. You need to be able to control the volume and then control any menus on the T_V_ to regulate contrast or whatever."
+  },
+  {
+   "spk": "C",
+   "start": 1392.05,
+   "end": 1414.89,
+   "text": "So, the problems that people have expressed is that there's too many buttons on remote controls, in general. The buttons it's not clear what they're supposed to do. Um often, you need to know specific button sequences to get certain functionalities done, um which you don't necessarily always remember, especially if it's a functionality that you don't use very often. And that the buttons are too small."
+  },
+  {
+   "spk": "C",
+   "start": 1416.14,
+   "end": 1477.89,
+   "text": "So, here we've got two examples where here on the left-hand side, you can see a remote control that has lots and lots of buttons. The buttons, in a lot of cases, are tiny. Um they're hard to see, and okay, they're labelled, but the labels don't necessarily tell you too much. Whereas, on the other side, you have a much simpler remote control that I think basically has the minimum functionalities that are needed. And it sort of looks simpler and just less imposing when you first look at it. So, I would be inclined to go sort of towards this, in terms of design, rather than this. And if there's specific functionalities that require more buttons, then we can figure out how to do it with existing um buttons. So my personal preferences are to keep the number of buttons to a limit, or to a minimum, sorry, make frequently used buttons bigger and more strategically placed, so like the on button being really obvious one, the channel changing and the volume, and to keep the design basically sleek and simple."
+  },
+  {
+   "spk": "A",
+   "start": 1477.08,
+   "end": 1477.94,
+   "text": "Click mm."
+  },
+  {
+   "spk": "C",
+   "start": 1479.43,
+   "end": 1488.22,
+   "text": "Which, I think ties into what Christine and Ed have both said fairly reasonably. Um so, that's pretty much it, an"
+  },
+  {
+   "spk": "C",
+   "start": 1489.89,
+   "end": 1493.36,
+   "text": "I don't know if you guys have any questions or"
+  },
+  {
+   "spk": "B",
+   "start": 1497.75,
+   "end": 1520.36,
+   "text": "Oh, it's um, seems very understandable. Clearly your research and uh and ours uh heading in the same direction, and um uh the only thing that I saw missing from uh your your research that we found was this uh ability to find the doggone thing when you need it."
+  },
+  {
+   "spk": "C",
+   "start": 1506.65,
+   "end": 1507.02,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 1520.53,
+   "end": 1522.22,
+   "text": "Yes, that's true. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1521.46,
+   "end": 1560.46,
+   "text": "So uh, you know, but that's okay. That's why we're all here at the table, so that if we think of it and our research indicates certain things and um w we it's complementary. I also think that um uh th f the the feel of it is uh, when you hold it, is something that um uh was expressed more in in in in my uh design and that's logical and normal 'cause those are the parameters that an Industrial Designer's more thinking about, th th the look and the feel, and uh, you're"
+  },
+  {
+   "spk": "C",
+   "start": 1529.35,
+   "end": 1529.55,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1550.46,
+   "end": 1551.49,
+   "text": "Mm-hmm. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1557.58,
+   "end": 1557.77,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1559.93,
+   "end": 1568.13,
+   "text": "Oh, that's definitely a very important factor, especially to users who are gonna be buying the thing and then using it almost on an daily basis in a lot of cases, I think."
+  },
+  {
+   "spk": "B",
+   "start": 1562.32,
+   "end": 1563.29,
+   "text": "First. Yep."
+  },
+  {
+   "spk": "B",
+   "start": 1567.67,
+   "end": 1568.14,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1570.91,
+   "end": 1573.73,
+   "text": "Okay, so I don't have any questions. Sounds good."
+  },
+  {
+   "spk": "A",
+   "start": 1575.09,
+   "end": 1598.39,
+   "text": "So for anybody need uh any help, for time being, on this uh subjects, okay, so please come back to me, and uh Christine, maybe I can uh try to help you to get some uh the technical uh the companies to help you for uh make a design uh slim, okay, and to add some features, like we are talking about, the speech recognition and all."
+  },
+  {
+   "spk": "C",
+   "start": 1581.19,
+   "end": 1581.38,
+   "text": "Oh"
+  },
+  {
+   "spk": "C",
+   "start": 1600.15,
+   "end": 1606.41,
+   "text": "Should we maybe make a decision about what features we actually want to include, 'cause we've thrown a lot of features onto the table, but"
+  },
+  {
+   "spk": "A",
+   "start": 1603.76,
+   "end": 1604.2,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1607.72,
+   "end": 1613.44,
+   "text": "do we actually want to incorporate all of them, or have we missed anything?"
+  },
+  {
+   "spk": "D",
+   "start": 1612.63,
+   "end": 1613.06,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1613.78,
+   "end": 1617.65,
+   "text": "Do you wanna go back and look at the closing slide, maybe that would provide some guidance?"
+  },
+  {
+   "spk": "C",
+   "start": 1618.62,
+   "end": 1618.91,
+   "text": "Sure."
+  },
+  {
+   "spk": "B",
+   "start": 1633.91,
+   "end": 1634.88,
+   "text": "Doesn't really tell us."
+  },
+  {
+   "spk": "A",
+   "start": 1634.97,
+   "end": 1638.2,
+   "text": "So not really this one we are talk ab"
+  },
+  {
+   "spk": "D",
+   "start": 1636.96,
+   "end": 1638.09,
+   "text": "Individual actions."
+  },
+  {
+   "spk": "B",
+   "start": 1637.75,
+   "end": 1663.5,
+   "text": "Well it says individual actions, it says user interf so I'm supposed to do the components concept, supposed to work on the user interface concept, and you're supposed to keep watching the trends. Um and specific instructions will be sent by our our coach. I think we should do as many features as uh start with all of them right now and eliminate them later in the process, that's my suggestion."
+  },
+  {
+   "spk": "A",
+   "start": 1640.04,
+   "end": 1640.13,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 1645.34,
+   "end": 1645.65,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1654.78,
+   "end": 1655.23,
+   "text": "I thought"
+  },
+  {
+   "spk": "A",
+   "start": 1665.11,
+   "end": 1671.19,
+   "text": "Okay, that will be great. And uh I'll send you the the minutes of meet"
+  },
+  {
+   "spk": "B",
+   "start": 1670.09,
+   "end": 1672.78,
+   "text": "You can object if you want to"
+  },
+  {
+   "spk": "C",
+   "start": 1672.0,
+   "end": 1674.52,
+   "text": "No, I I'm just thinking in terms of time, like if"
+  },
+  {
+   "spk": "D",
+   "start": 1674.08,
+   "end": 1677.65,
+   "text": "She's objecting."
+  },
+  {
+   "spk": "A",
+   "start": 1675.62,
+   "end": 1675.82,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1675.89,
+   "end": 1703.84,
+   "text": "Yes, now I'm objecting. No, I mean, I was just thinking is it really practical to start designing something with features that we're just gonna end up throwing away? I mean, it takes a lot of time and effort for everyone to consider different features, um and s if we spend that time and effort on features that we're not gonna use, maybe it's better to spend it on the f thinking more about features that we actually do want, but I guess"
+  },
+  {
+   "spk": "D",
+   "start": 1702.53,
+   "end": 1704.52,
+   "text": "Oh th we s we still have"
+  },
+  {
+   "spk": "B",
+   "start": 1703.01,
+   "end": 1711.74,
+   "text": "I think we should take that as an action item for after the meeting, 'cause w our meeting time has run out. Somebody else has go to use this room, and, you know, we can't hang out here and talk about this, so"
+  },
+  {
+   "spk": "D",
+   "start": 1705.82,
+   "end": 1707.4,
+   "text": "Yeah. Right."
+  },
+  {
+   "spk": "C",
+   "start": 1707.22,
+   "end": 1707.68,
+   "text": "Sure."
+  },
+  {
+   "spk": "C",
+   "start": 1708.8,
+   "end": 1709.05,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1710.48,
+   "end": 1711.2,
+   "text": "Yeah. Sure."
+  },
+  {
+   "spk": "A",
+   "start": 1712.03,
+   "end": 1730.07,
+   "text": "Okay, what we'll do is now we'll take for lunch break, okay, then uh we can discuss furthermore, okay, with our areas, and uh then we will come back again in the in the next meeting. So thanks for coming and uh I'll send you minutes of meeting, and uh please put your all information in the sharing folder so everybody can share the information."
+  },
+  {
+   "spk": "A",
+   "start": 1731.26,
+   "end": 1733.69,
+   "text": "Okay? So let's go for lunch then."
+  },
+  {
+   "spk": "C",
+   "start": 1731.53,
+   "end": 1731.9,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1734.98,
+   "end": 1735.94,
+   "text": "Thank you very much."
+  },
+  {
+   "spk": "D",
+   "start": 1735.07,
+   "end": 1736.11,
+   "text": "Agreed."
+  },
+  {
+   "spk": "A",
+   "start": 1735.45,
+   "end": 1735.98,
+   "text": "Thank you."
+  }
+ ],
+ "diarization": [
+  [
+   34.48,
+   42.79,
+   "A"
+  ],
+  [
+   36.75,
+   37.92,
+   "C"
+  ],
+  [
+   43.31,
+   46.69,
+   "A"
+  ],
+  [
+   48.87,
+   58.05,
+   "A"
+  ],
+  [
+   59.56,
+   75.25,
+   "A"
+  ],
+  [
+   77.29,
+   79.31,
+   "A"
+  ],
+  [
+   80.53,
+   83.38,
+   "A"
+  ],
+  [
+   83.88,
+   95.09,
+   "A"
+  ],
+  [
+   95.71,
+   111.73,
+   "A"
+  ],
+  [
+   112.88,
+   118.79,
+   "A"
+  ],
+  [
+   119.56,
+   124.38,
+   "A"
+  ],
+  [
+   126.36,
+   140.59,
+   "A"
+  ],
+  [
+   141.35,
+   145.44,
+   "A"
+  ],
+  [
+   146.37,
+   149.19,
+   "A"
+  ],
+  [
+   149.95,
+   151.95,
+   "A"
+  ],
+  [
+   153.78,
+   164.6,
+   "A"
+  ],
+  [
+   166.28,
+   166.56,
+   "A"
+  ],
+  [
+   168.89,
+   170.7,
+   "A"
+  ],
+  [
+   171.64,
+   173.77,
+   "A"
+  ],
+  [
+   174.77,
+   175.86,
+   "C"
+  ],
+  [
+   176.12,
+   176.41,
+   "A"
+  ],
+  [
+   177.19,
+   183.03,
+   "A"
+  ],
+  [
+   185.28,
+   187.28,
+   "B"
+  ],
+  [
+   186.46,
+   186.84,
+   "C"
+  ],
+  [
+   189.01,
+   189.57,
+   "C"
+  ],
+  [
+   194.37,
+   197.14,
+   "C"
+  ],
+  [
+   196.95,
+   198.27,
+   "B"
+  ],
+  [
+   199.37,
+   199.48,
+   "C"
+  ],
+  [
+   200.4,
+   200.75,
+   "B"
+  ],
+  [
+   204.48,
+   205.87,
+   "C"
+  ],
+  [
+   206.23,
+   208.11,
+   "B"
+  ],
+  [
+   211.57,
+   243.54,
+   "B"
+  ],
+  [
+   244.49,
+   255.75,
+   "B"
+  ],
+  [
+   256.58,
+   272.64,
+   "B"
+  ],
+  [
+   273.67,
+   293.29,
+   "B"
+  ],
+  [
+   293.93,
+   312.94,
+   "B"
+  ],
+  [
+   311.06,
+   311.25,
+   "C"
+  ],
+  [
+   313.6,
+   326.24,
+   "B"
+  ],
+  [
+   327.09,
+   328.06,
+   "B"
+  ],
+  [
+   328.86,
+   344.13,
+   "B"
+  ],
+  [
+   344.64,
+   349.38,
+   "B"
+  ],
+  [
+   344.93,
+   347.18,
+   "D"
+  ],
+  [
+   350.22,
+   366.5,
+   "B"
+  ],
+  [
+   367.14,
+   368.36,
+   "B"
+  ],
+  [
+   368.99,
+   383.69,
+   "B"
+  ],
+  [
+   384.36,
+   420.95,
+   "B"
+  ],
+  [
+   421.52,
+   449.88,
+   "B"
+  ],
+  [
+   450.61,
+   454.2,
+   "B"
+  ],
+  [
+   454.54,
+   461.13,
+   "A"
+  ],
+  [
+   461.46,
+   462.13,
+   "B"
+  ],
+  [
+   462.14,
+   484.21,
+   "A"
+  ],
+  [
+   470.09,
+   471.42,
+   "B"
+  ],
+  [
+   484.83,
+   487.31,
+   "B"
+  ],
+  [
+   484.88,
+   485.49,
+   "A"
+  ],
+  [
+   486.95,
+   488.32,
+   "A"
+  ],
+  [
+   488.45,
+   489.27,
+   "B"
+  ],
+  [
+   500.13,
+   510.27,
+   "A"
+  ],
+  [
+   513.3,
+   516.26,
+   "C"
+  ],
+  [
+   516.79,
+   531.14,
+   "C"
+  ],
+  [
+   521.38,
+   521.74,
+   "B"
+  ],
+  [
+   524.39,
+   530.76,
+   "B"
+  ],
+  [
+   525.93,
+   527.62,
+   "D"
+  ],
+  [
+   533.14,
+   541.7,
+   "B"
+  ],
+  [
+   537.91,
+   538.24,
+   "C"
+  ],
+  [
+   539.52,
+   544.24,
+   "C"
+  ],
+  [
+   544.18,
+   545.7,
+   "B"
+  ],
+  [
+   546.09,
+   546.34,
+   "C"
+  ],
+  [
+   546.73,
+   547.4,
+   "D"
+  ],
+  [
+   546.83,
+   556.01,
+   "B"
+  ],
+  [
+   549.25,
+   551.09,
+   "C"
+  ],
+  [
+   551.45,
+   551.84,
+   "A"
+  ],
+  [
+   556.71,
+   557.64,
+   "A"
+  ],
+  [
+   557.2,
+   560.69,
+   "B"
+  ],
+  [
+   558.98,
+   567.47,
+   "A"
+  ],
+  [
+   568.53,
+   570.85,
+   "A"
+  ],
+  [
+   575.87,
+   578.66,
+   "A"
+  ],
+  [
+   580.34,
+   581.41,
+   "A"
+  ],
+  [
+   597.31,
+   597.77,
+   "A"
+  ],
+  [
+   600.08,
+   600.29,
+   "A"
+  ],
+  [
+   618.44,
+   620.93,
+   "A"
+  ],
+  [
+   632.08,
+   633.33,
+   "C"
+  ],
+  [
+   633.6,
+   634.81,
+   "A"
+  ],
+  [
+   651.3,
+   652.84,
+   "C"
+  ],
+  [
+   652.17,
+   653.15,
+   "A"
+  ],
+  [
+   654.54,
+   655.45,
+   "A"
+  ],
+  [
+   658.31,
+   658.86,
+   "C"
+  ],
+  [
+   659.54,
+   662.65,
+   "D"
+  ],
+  [
+   660.25,
+   665.44,
+   "A"
+  ],
+  [
+   666.1,
+   687.42,
+   "A"
+  ],
+  [
+   688.2,
+   700.97,
+   "A"
+  ],
+  [
+   702.6,
+   706.4,
+   "A"
+  ],
+  [
+   706.75,
+   707.33,
+   "B"
+  ],
+  [
+   708.01,
+   708.62,
+   "A"
+  ],
+  [
+   708.84,
+   710.33,
+   "B"
+  ],
+  [
+   710.0,
+   710.21,
+   "A"
+  ],
+  [
+   711.96,
+   713.21,
+   "B"
+  ],
+  [
+   713.82,
+   714.16,
+   "A"
+  ],
+  [
+   715.15,
+   715.26,
+   "D"
+  ],
+  [
+   715.44,
+   720.56,
+   "A"
+  ],
+  [
+   716.72,
+   717.2,
+   "B"
+  ],
+  [
+   721.09,
+   721.32,
+   "A"
+  ],
+  [
+   722.06,
+   723.48,
+   "A"
+  ],
+  [
+   724.72,
+   730.85,
+   "D"
+  ],
+  [
+   729.32,
+   733.37,
+   "A"
+  ],
+  [
+   734.48,
+   736.24,
+   "A"
+  ],
+  [
+   735.43,
+   745.12,
+   "D"
+  ],
+  [
+   744.66,
+   746.73,
+   "C"
+  ],
+  [
+   747.59,
+   754.42,
+   "D"
+  ],
+  [
+   756.77,
+   764.13,
+   "D"
+  ],
+  [
+   764.95,
+   768.95,
+   "D"
+  ],
+  [
+   765.59,
+   765.87,
+   "A"
+  ],
+  [
+   770.24,
+   779.57,
+   "D"
+  ],
+  [
+   780.59,
+   784.99,
+   "D"
+  ],
+  [
+   785.69,
+   815.2,
+   "D"
+  ],
+  [
+   787.15,
+   787.69,
+   "A"
+  ],
+  [
+   794.22,
+   794.37,
+   "A"
+  ],
+  [
+   816.49,
+   824.53,
+   "D"
+  ],
+  [
+   817.11,
+   818.46,
+   "B"
+  ],
+  [
+   824.59,
+   824.72,
+   "A"
+  ],
+  [
+   825.47,
+   829.76,
+   "D"
+  ],
+  [
+   830.87,
+   834.79,
+   "D"
+  ],
+  [
+   836.27,
+   841.42,
+   "D"
+  ],
+  [
+   842.75,
+   848.04,
+   "D"
+  ],
+  [
+   850.23,
+   854.62,
+   "D"
+  ],
+  [
+   855.45,
+   869.72,
+   "D"
+  ],
+  [
+   871.35,
+   891.3,
+   "D"
+  ],
+  [
+   892.43,
+   900.32,
+   "D"
+  ],
+  [
+   901.11,
+   903.1,
+   "D"
+  ],
+  [
+   903.56,
+   903.69,
+   "A"
+  ],
+  [
+   905.16,
+   910.65,
+   "A"
+  ],
+  [
+   914.62,
+   915.79,
+   "B"
+  ],
+  [
+   916.95,
+   922.74,
+   "A"
+  ],
+  [
+   920.79,
+   921.88,
+   "D"
+  ],
+  [
+   925.57,
+   950.17,
+   "B"
+  ],
+  [
+   930.84,
+   931.12,
+   "A"
+  ],
+  [
+   950.69,
+   951.2,
+   "B"
+  ],
+  [
+   952.55,
+   960.65,
+   "B"
+  ],
+  [
+   961.49,
+   972.4,
+   "B"
+  ],
+  [
+   973.6,
+   976.66,
+   "B"
+  ],
+  [
+   977.8,
+   991.57,
+   "B"
+  ],
+  [
+   981.0,
+   981.13,
+   "C"
+  ],
+  [
+   991.27,
+   1001.66,
+   "C"
+  ],
+  [
+   1002.24,
+   1019.79,
+   "C"
+  ],
+  [
+   1012.93,
+   1014.54,
+   "B"
+  ],
+  [
+   1020.31,
+   1024.48,
+   "C"
+  ],
+  [
+   1025.38,
+   1036.73,
+   "C"
+  ],
+  [
+   1031.43,
+   1031.81,
+   "D"
+  ],
+  [
+   1038.63,
+   1039.62,
+   "C"
+  ],
+  [
+   1039.6,
+   1040.25,
+   "B"
+  ],
+  [
+   1041.17,
+   1048.07,
+   "D"
+  ],
+  [
+   1047.62,
+   1047.89,
+   "C"
+  ],
+  [
+   1048.77,
+   1058.36,
+   "D"
+  ],
+  [
+   1054.16,
+   1054.32,
+   "C"
+  ],
+  [
+   1058.69,
+   1058.96,
+   "C"
+  ],
+  [
+   1059.17,
+   1060.85,
+   "D"
+  ],
+  [
+   1061.05,
+   1061.2,
+   "A"
+  ],
+  [
+   1061.68,
+   1070.42,
+   "D"
+  ],
+  [
+   1069.55,
+   1069.97,
+   "C"
+  ],
+  [
+   1071.08,
+   1083.79,
+   "D"
+  ],
+  [
+   1078.29,
+   1078.83,
+   "C"
+  ],
+  [
+   1083.34,
+   1089.43,
+   "C"
+  ],
+  [
+   1084.57,
+   1095.38,
+   "D"
+  ],
+  [
+   1092.75,
+   1093.05,
+   "C"
+  ],
+  [
+   1099.43,
+   1126.63,
+   "A"
+  ],
+  [
+   1127.44,
+   1139.92,
+   "A"
+  ],
+  [
+   1140.75,
+   1142.53,
+   "A"
+  ],
+  [
+   1144.23,
+   1145.0,
+   "A"
+  ],
+  [
+   1146.18,
+   1148.28,
+   "A"
+  ],
+  [
+   1152.64,
+   1156.26,
+   "A"
+  ],
+  [
+   1157.86,
+   1159.69,
+   "A"
+  ],
+  [
+   1161.52,
+   1162.67,
+   "B"
+  ],
+  [
+   1162.88,
+   1163.04,
+   "A"
+  ],
+  [
+   1164.33,
+   1178.42,
+   "D"
+  ],
+  [
+   1168.02,
+   1168.44,
+   "A"
+  ],
+  [
+   1169.98,
+   1170.39,
+   "A"
+  ],
+  [
+   1176.99,
+   1177.26,
+   "A"
+  ],
+  [
+   1178.53,
+   1178.69,
+   "A"
+  ],
+  [
+   1179.08,
+   1184.05,
+   "D"
+  ],
+  [
+   1184.92,
+   1193.51,
+   "A"
+  ],
+  [
+   1184.96,
+   1185.79,
+   "D"
+  ],
+  [
+   1194.13,
+   1209.75,
+   "A"
+  ],
+  [
+   1194.39,
+   1194.84,
+   "D"
+  ],
+  [
+   1199.54,
+   1200.49,
+   "D"
+  ],
+  [
+   1211.24,
+   1215.06,
+   "D"
+  ],
+  [
+   1212.26,
+   1250.35,
+   "A"
+  ],
+  [
+   1217.4,
+   1217.58,
+   "D"
+  ],
+  [
+   1251.12,
+   1256.24,
+   "A"
+  ],
+  [
+   1261.53,
+   1264.03,
+   "A"
+  ],
+  [
+   1266.12,
+   1274.93,
+   "C"
+  ],
+  [
+   1270.42,
+   1270.72,
+   "D"
+  ],
+  [
+   1274.9,
+   1278.0,
+   "A"
+  ],
+  [
+   1276.63,
+   1277.53,
+   "D"
+  ],
+  [
+   1278.92,
+   1281.19,
+   "A"
+  ],
+  [
+   1282.11,
+   1284.63,
+   "A"
+  ],
+  [
+   1287.11,
+   1288.78,
+   "A"
+  ],
+  [
+   1289.1,
+   1290.27,
+   "C"
+  ],
+  [
+   1291.17,
+   1292.05,
+   "A"
+  ],
+  [
+   1298.01,
+   1299.46,
+   "C"
+  ],
+  [
+   1299.64,
+   1300.68,
+   "A"
+  ],
+  [
+   1317.39,
+   1317.59,
+   "A"
+  ],
+  [
+   1318.85,
+   1319.07,
+   "C"
+  ],
+  [
+   1323.79,
+   1325.82,
+   "C"
+  ],
+  [
+   1324.26,
+   1325.13,
+   "A"
+  ],
+  [
+   1328.39,
+   1341.13,
+   "C"
+  ],
+  [
+   1341.64,
+   1356.31,
+   "C"
+  ],
+  [
+   1356.89,
+   1363.8,
+   "C"
+  ],
+  [
+   1364.52,
+   1370.65,
+   "C"
+  ],
+  [
+   1371.41,
+   1387.68,
+   "C"
+  ],
+  [
+   1392.05,
+   1400.79,
+   "C"
+  ],
+  [
+   1401.33,
+   1414.89,
+   "C"
+  ],
+  [
+   1416.14,
+   1426.7,
+   "C"
+  ],
+  [
+   1427.58,
+   1461.29,
+   "C"
+  ],
+  [
+   1462.02,
+   1477.89,
+   "C"
+  ],
+  [
+   1477.08,
+   1477.94,
+   "A"
+  ],
+  [
+   1479.43,
+   1488.22,
+   "C"
+  ],
+  [
+   1489.89,
+   1493.36,
+   "C"
+  ],
+  [
+   1497.75,
+   1520.36,
+   "B"
+  ],
+  [
+   1506.65,
+   1507.02,
+   "C"
+  ],
+  [
+   1520.53,
+   1522.22,
+   "C"
+  ],
+  [
+   1521.46,
+   1531.09,
+   "B"
+  ],
+  [
+   1529.35,
+   1529.55,
+   "C"
+  ],
+  [
+   1531.99,
+   1560.46,
+   "B"
+  ],
+  [
+   1550.46,
+   1551.49,
+   "C"
+  ],
+  [
+   1557.58,
+   1557.77,
+   "C"
+  ],
+  [
+   1559.93,
+   1568.13,
+   "C"
+  ],
+  [
+   1562.32,
+   1563.29,
+   "B"
+  ],
+  [
+   1567.67,
+   1568.14,
+   "B"
+  ],
+  [
+   1570.91,
+   1573.73,
+   "B"
+  ],
+  [
+   1575.09,
+   1598.39,
+   "A"
+  ],
+  [
+   1581.19,
+   1581.38,
+   "C"
+  ],
+  [
+   1600.15,
+   1606.41,
+   "C"
+  ],
+  [
+   1603.76,
+   1604.2,
+   "A"
+  ],
+  [
+   1607.72,
+   1613.44,
+   "C"
+  ],
+  [
+   1612.63,
+   1613.06,
+   "D"
+  ],
+  [
+   1613.78,
+   1617.65,
+   "B"
+  ],
+  [
+   1618.62,
+   1618.91,
+   "C"
+  ],
+  [
+   1633.91,
+   1634.88,
+   "B"
+  ],
+  [
+   1634.97,
+   1638.2,
+   "A"
+  ],
+  [
+   1636.96,
+   1638.09,
+   "D"
+  ],
+  [
+   1637.75,
+   1648.95,
+   "B"
+  ],
+  [
+   1640.04,
+   1640.13,
+   "A"
+  ],
+  [
+   1645.34,
+   1645.65,
+   "C"
+  ],
+  [
+   1649.78,
+   1663.5,
+   "B"
+  ],
+  [
+   1654.78,
+   1655.23,
+   "C"
+  ],
+  [
+   1665.11,
+   1671.19,
+   "A"
+  ],
+  [
+   1670.09,
+   1672.78,
+   "B"
+  ],
+  [
+   1672.0,
+   1674.52,
+   "C"
+  ],
+  [
+   1674.08,
+   1677.65,
+   "D"
+  ],
+  [
+   1675.62,
+   1675.82,
+   "A"
+  ],
+  [
+   1675.89,
+   1692.54,
+   "C"
+  ],
+  [
+   1693.42,
+   1703.84,
+   "C"
+  ],
+  [
+   1702.53,
+   1704.52,
+   "D"
+  ],
+  [
+   1703.01,
+   1711.74,
+   "B"
+  ],
+  [
+   1705.82,
+   1707.4,
+   "D"
+  ],
+  [
+   1707.22,
+   1707.68,
+   "C"
+  ],
+  [
+   1708.8,
+   1709.05,
+   "C"
+  ],
+  [
+   1710.48,
+   1711.2,
+   "C"
+  ],
+  [
+   1712.03,
+   1721.07,
+   "A"
+  ],
+  [
+   1721.81,
+   1730.07,
+   "A"
+  ],
+  [
+   1731.26,
+   1731.74,
+   "A"
+  ],
+  [
+   1731.53,
+   1731.9,
+   "C"
+  ],
+  [
+   1732.44,
+   1733.69,
+   "A"
+  ],
+  [
+   1734.98,
+   1735.94,
+   "B"
+  ],
+  [
+   1735.07,
+   1736.11,
+   "D"
+  ],
+  [
+   1735.45,
+   1735.98,
+   "A"
+  ]
+ ],
+ "summary": {
+  "abstract": [
+   "The Project Manager gave new requirements for the product: the remote will not include a teletext function, will only be used for television, and must show the corporate image.",
+   "The Industrial Designer presented possible components to consider.",
+   "The group then discussed hard materials to include in the design.",
+   "The Marketing Expert presented an initial sales plan and showed that there is a demand for remotes featuring voice recognition and other capabilities; the group discussed how it could be integrated into the functional design.",
+   "The Project Manager offered to help the Industrial Designer find companies to provide help in integrating this component.",
+   "The designers expressed that they needed more information from the board on their expectations for the product.",
+   "The User Interface Designer gave a presentation on product design from the user's perspective and emphasized simplicity in design.",
+   "She also suggested that the group make a decision on which features to include in the final product design, but the group decided to postpone it.",
+   "The designers were given their assignments: the Marketing Expert will present the marketing concept; the User Interface Designer, the user interface concept; the Industrial Designer, the components concept."
+  ],
+  "decisions": [
+   "The group will discuss which features to include in and eliminate from the final design of the product at the next meeting.",
+   "The remote will have a slim shape and a simple interface, include a locator function and voice recognition, and be made of a hard material."
+  ],
+  "actions": [
+   "The Industrial Designer will make a presentation on the components concept for the product.",
+   "The User Interface Designer will make a presentation on the user interface concept.",
+   "The Marketing Expert will present the marketing concept.",
+   "The Project Manager will research companies that can provide the Industrial Designer with help on integrating voice recognition into her design."
+  ],
+  "problems": [
+   "The group was not sure whether to proceed in the design process with all of the desired functions and eliminate them later, or to eliminate some features before creating the design concept.",
+   "There was a lack of sufficient information from the board on their expectations for the design of the remote, whether they expected a simple device or a more costly one with many features."
+  ]
+ }
+}

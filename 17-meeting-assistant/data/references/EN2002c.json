@@ -1,0 +1,6993 @@
+{
+ "meeting": "EN2002c",
+ "roles": {
+  "B": "",
+  "A": "",
+  "C": ""
+ },
+ "text": "Oops 'Kay Does it squeeze in aye like that Yeah Okay Right Hmm Did you wanna take a look at comments There's more uh Did we get seven out of ten for the other one Yep Yeah It's going uh Oh Okay Okay Excellent Sure Okay Okay right see ya Okay just said the same things you just said Yeah Mm Yep 'Kay So how we're getting along Not bad Um one thing that I was wondering is there a standard control that you use to connect the different things Like if you're in a topic and it goes and highlights the topic in the text or whatever is there a particular type of control that like is there one of these N_X_T_ or sorry um Um NITE controls I N_O_M_ think or there is Just because um the the topic box and all this is um is based on um oh what's it called nom no NITE text area or something Okay In text area is that what it is Um it has some sort of highlighting stuff there So you should probably look at the Um I'm not sure if it's in-built though to be honest Mm You haven't had to build any new windows to do that sort of thing Like other topics or well we're gonna do one for speaker I guess and all the rest right What Or no what No what wh wh Well okay um when we talk about speaker characterization how are we accessing the list of speakers T uh I wanted to talk about that actually Um this speaker um the data processing is fine but uh we don't particularly want to do the b the the b the GUI for it You don't No not Okay really Okay If I'll someo do it if you wanna do that Yeah then I w I was thinking about then Right uh I was going tell that me direction how you want anyway the data presented how Yeah the that 'cause Do you want me to tell you Okay like 'cause at the moment the the the there is I've created two classes one that represents speakers one that represents the meetings and the meet and the information about both is contained within each object So and then they wr it writes objects and the objects contain all the information about the meetings and the speakers So that the who the speakers that are at the meetings and the amount they speak and then the averages are contained with the speakers So there's two separate class aren't Okay there yeah And they all So they're two different objects and you can recall they can write the it writes the objects and then you call the objects back and they ha those returned objects have all the information that they need and then you can call methods to return whatever you want Okay yeah I see what you mean Or everything I think but that's why I think I wanted to know how ho what's the easiest way to have the data So um Hmm I uh have you already calculated all this data or are you supposed Yeah to do that supposedly all calculated Oh right yeah Okay Um and all stored as objects so dot object files Alright Okay Um which means that you just ret call constructor and call the load thing and call it there and you can create a list of them or a vector of them or whatever you wanna Okay do yeah And then or just call them one at a time to populate window But that's what I wanted to how y how what format do you want the data to come back in 'Cause it can come back as a almost anything Uh Yeah what should it come back as What's Actually easiest to display I know that on might the Numbers screen also help Like when he was talking about like have an architecture that things are gonna plug into Yeah I mean so that things are all modular I mean it would be a good idea if we used that same idea for anything else we do Or what else are we doing Um Yeah actually even the searches or whatever you know just Yeah ca you any could sort of thing I mean search results if they're all in a predictable thing with a name certain properties Yeah or a list of properties a vector Yeah Whatever Yeah Um Yeah So um so I can have it so that it returns you a 'cause at the moment the main data structures are hash tables for the meetings that say it's got one that says percent it's called percent talk One's percent noise and one is percent participation Do you see what I mean So and then it's got inside it's got a link for it's got a it's got the n speaker's name and then it's got their percentage for that thing Oh yeah So it can either come back as a you can have the hash table or you can have it returned as a vector and it will say noise Uh just a string is noise w X_ percent It will say vector this cou I don't know whatever W you can either have it th you could either have it you could i have it like an embedded in vector or array of strings and each one represents one person or whatever Mm What right the Um what the easiest thing dec how how H whatever um you wanna you display give me I can it do it yeah I Okay think I mean Yeah um Just a matter of deciding what we Um what would be easiest Yeah exactly all the way around I mean Exactly Um so what will whenever we open a window for one speaker Yeah um See that's the ca How did we Can I have a look at that again Okay S If it's in that format Yeah it's speaker yeah Sh pretty much I would have thought It's speaker speaker is the uh controlling Yep thing not Yep yeah Definitely yeah okay yeah yeah Yeah So all of this uh all that's calculated as well stored as speaker objects Oh is it Yeah that's that's easy Some are quite amusing actually The uh the influences of I lived in Germany for six months don't know if that had any effect Oh Just spend too much time talking to Brits That Right was bizarre Okay thing where did these people come Strange from So then the all that's calculated as well All I have to do is get the dialogue acts I don't think that'll be difficult Right Um So then does this how does is how is this box populated Is it populated by the one present or the one highlighted Um the one present The one present okay Although we could do th mm Hmm we could do the one highlighted I suppose 'Cause Hmm at the moment I'm using there is there are methods that say um for the using for other talks So that's and it says like get get talk time and you and y it takes a name so that w Mm could call that would call that and call the meetings method that said return that and Mm-hmm that would populate that which should be an easy thing to Mm-hmm do Um and the same for that I mean that comes would out um there that would be um implementing what you said that you wanna see per topic you wanna see which one spoken most something like that So you could you could zap through these topics Meetings uh meetings sorry Yeah yeah And um and it would come up with how much they spoke and you can pick the one that Yep s looks the most Yeah interesting yeah that would be easy as well yeah So do Mm-hmm you wanna do that then Yeah okay So I'll w I'll just leave in lots of methods that st that'll just return one number at a Yeah time That'll be the easiest way Yeah to do yeah Yeah definitely Okay yeah that's fine So yeah random things like just like return talking time Yeah Or Get talk time I think it's called at the moment something Yeah like that yeah Good Yeah I mean So each time are you going straight to the X_M_L_ files for for the information or No it's stored right as an object file It Oh processes well Oh a whole I see lot off-line and Okay stores it as an I object see Okay right and then they're much much smaller They're only like a one um Right okay one thou one K_ So it's all just pre-processed Yeah and it's just all pre-processed okay Thanks And then it's just each method object's Right got a return bunch Okay of return methods You have to g re-create Right the object It's got a load method Okay So That's cool what you do is you call a null constructor 'cause if you call the th proper constructor for each meeting it goes off and does all the processing and stores own Yeah object right And then um if you call a null constructor then you pr call load and you can call load and whatever one or all Right of them or anything like that Go Is through this a list is it for the entire corpus Or is Yeah it just like individual ones like t one fi one object for One object okay for each meeting That's nice Oh each meeting okay Yeah Although Alright yeah yeah Although you Wonder c if that would be useful for some of the other stuff we're doing Well yeah Yeah No No It's no just Just tell it tells you who participated At the moment it tells you who participated and the amount they participated Right okay in percentages Okay and in time as well Can you put in there what topic was spoken about as well Yeah yeah that'll be Then pro that'd Yeah be easy yeah I could use that for the for the topic pop up window Alright Yeah if that won't be too difficult But That'd that would be r be that would cause a problem with anything that wasn't annotated for topics That wasn't what? Or just return a null or a Oh blank yeah or No a blank topic string specified or something yeah yeah have a default yeah Yeah There Yeah are some there are some default actually The um a lot Hmm of people don't get their own ch Alright and other Yeah stuff But Because at the moment if you right-click on a topic window on one of the topics you have the option of pop popping open a window which gives you a list of all the meetings containing that topic Yeah So Okay Right Y oh yeah that wouldn't be a problem And then you could do a search over the meetings over the objects 'Cause that's the thing these these are so small they can load each o all of the whole lot up and do a search of the whole lot to find who by Yeah who and Yeah what problem or Right what Yep topics were in what Okay It's So a good it doesn't idea crash the thing So how how would you d how would you calculate that Would you do the summarisation as you populate it What You know just the global statistics come yeah straight for off the of global that don't they 'Cause they're just for the meter met th the Oh right so oh so that that is all sta stored together The speaker class knows about all of that stuff Oh right okay and the meeting class knows about Okay that stuff Um Sounds good So have you done these yet the No no but I don't no think that'll be too difficult Mm just gotta decide on what we wanna What we want yeah Um I thought the other stuff was more important anyway Yeah so definitely I did that first Yeah Mm-hmm So it's all all usable now can I do it tonight Mm no design the GUI first and uh 'cause it Yeah it w the problem is if you change the classes it the object's serial numbers change and you can't re-load the object so all the processing has to be done over again And I haven't quite finished it So Hmm It would become out of synch and get a bit funny If I gave you one if I gave you it one and you worked on it and then I changed it and run the thing again you wouldn't ever Yeah be able to load the objects back up Oh I see Yeah And you'd have to and then you'd have a v multiple copies of objects all over the place and it'd get Yeah silly I think Well let me know when when it's sort of usable But Or if you at can least if you wanna make the picture c you can do that without anything I'm What do you mean a picture presuming Do Ju you mean just just the the That yeah 'Kay The text yeah but box it's not gonna take very 'Cause that long doesn't I mean it's m yeah Okay Alright Well it won't take very long to get it all finished But I think I'll need to have done all of this stuff too first Mm 'Cause otherwise the objects won't be the same Hmm Mm-hmm Sounds good So where is that Is that stored in the uh No it's on my home directory On your home directory not Yeah in the No okay I haven't global Yeah yet When it's finished up global Yeah otherwise it would get confusing Yeah Sounds Actually good I can up-load my stuff as well I just have to make one change to your file Just to load this one instead of the the default Alright So it's two lines of code Yeah Well So are you wanting to write that in directly or what what do you wanna do Um with that what do you mean If you wanna change my code Well yeah just the one thing that's like the action for You're loading yeah up but the search are you thing do you wanna change that m the original M_ browser file then Or Yeah yeah Well your version yeah yeah Have you done Yes that now Or No I did in my directory just Oh uh just do okay that so not yeah the actual one but a copy of it Um I have a copy yes Okay I'm yeah yeah But I No I will just yeah I was going to update that one just 'cause yeah it just makes sense that Well then just you then just you can tell test me when out yeah because I usually Right I usually work on my own copy Right yeah for and then update for the day and then update Yep it without checking if th if the one in the one Yeah in the shared Yeah one I haven't has changed I haven't So made any changes to it yet So Okay yeah Um yeah I'll just make that one and I'll let you know Yeah let me know 'Cause yeah like I say two lines of code Yeah if that So anyways um Cool and then you can play There's not much to do yet But Have to get better results like better presented So is that what you're working on now then to in to rip to Yeah present the results nice Yeah overall and just um to wire in the the topics and uh summaries So um You yeah mean the hi that's highlighting pr stuff Or Well also yeah like that that as well So yeah Yeah just wanna find out what kind of objects those were that um for the other ones So It goes in and highlights 'cause that's Yeah I know Actually for um um for an N_ text area whatever it is Hmm um they they defined some ha handy highlights on that So you've got Oh different yeah different highlights You've got just look at the the what they wrote about it They've got like user highlights um selection highlights time highlights and something else So you can quite easily if your text area is called area you just do area dot set highlights or something you know Okay Something like that Right That's the way I did it to to Okay highlight to cross-highlight between topic and then transcripts Okay sounds Sorta thing good Um so yeah just a few more things to do with that and then uh once Pernilla gets the uh the index um then that's gonna be kind of fun Like I'm just wondering have you had to well the way you're doi I was gonna ask if the way you were doing it you were loading like a new corpus each time for each meeting but you're doing the objects So you don't need to just uh 'cause if we're if we do have t like if the inverted search says that there's you know ten documents are we gonna have to load each of these ten corp corpora just to um do the individual next uh N_X_T_ search That way it doesn't crash if you try and load all ten in one it crashes doesn't Yeah it I think It probably yeah it's a bit dumb if you can fool it if you c if you c load up ten different si engines simultaneously it can do that fine Really Are you serious But it can't do That's them a it Really can't do them if it thinks one 'cause then it's about the amount that each if you you have to kinda call a new class and then it will Yeah do it fine okay but if you don't Oh then it yeah won't allocates more dat That's insane more l Yeah room 'Kay it or says whatever okay More memory oh yeah I've got all this space you can use some Right okay Otherwise it goes oh no It Okay Does it talk to you now does talks to me yeah it Say nice machine it goes Yeah Spent too much time in front of it I think Mm Right well I've been uh I've been doing some random pop-up windows for the speaker characterisation which is good So I Oh can yeah feel that in now Okay The windows are all there now after lots of fiddling Oh they're done are they Okay cool Well you know just the pop uh pop-up window They pop up was Uh difficult yeah enough Because um it it m basically has to set up um like whatever ten pop-up windows in memory as in already initialize them because there's there might be ten speakers Okay that all have to have different mee Oh windows and Um and I'm working on when you click on a topic to see a list of the of the topics of of of the meetings that that topic was mentioned in Okay And I have uh a question about the we said we wanted a start screen Hmm What kind of start screen do we want I mean do we want some general blurb about welcome to the browser or something Welcome Or just to or is it more the L_S_ like N_L_S_D_ browser right Some some some speech and some music some Oh drum right rolls yeah exactly Some animation It doesn't take dancing too long on no Yeah Yeah Yeah Just we have to yeah while we're debugging we'll probably be getting sick of it Um but no or something that just sort of guides them to the most obvious things Yeah Yeah So do we want yeah maybe we could write an on like the whatever it's called the the top of the window saying welcome to the meeting Hmm browser Yeah Right Or a switch-board that comes up that's just a blank form like that with some buttons on Yeah Load me a meeting load me a search load me something else Yeah Whistle a tune Yeah but how M I mean at the moment the way it is it's uh it's a drop down menu as you've Yeah seen Yeah right um with all the Mm and should that because mm it's it's the dialogue class that you use there Yeah I was just gonna ask if we should assume that they all wanna load a meeting first but not necessarily I guess if they're doing a search on the entire yeah Yeah corpus I mean I think they should have two options either load up a meeting that they choose or do a search Yeah Hmm that And kinda through makes that sense once you've got the results I you click on something that's and that cheaper loads than up X_T_ the first search It would need you to have a meeting loaded before it will start doing any searching at Right all doesn't Oh it Well we can Does it put Oh the logic in a yeah You can't the Oh the only ju thing just you can bec search mm is a NITE object model and the only time you get one of those if you've loaded an observation I could probably even that s Oh shouldn't be too hard to put a check in there And if it hasn't loaded then force him to load one Yeah which we but doesn't that way c you cou you could use the inverted file search to return a list of of meetings and then use one of those to load a search Mm-hmm But you won't Can you not get this nom object um It has to be an observation and even if you go and se you can go and search the whole corpus from that but you have to have it has to start with something for some bizarre reason The engine there's only one Mm-hmm there's only one search method to the search Yeah engine Mm-hmm Uh the engine class only has I one suppose search we method wouldn't wanna use yeah we yeah we wouldn't wanna use N_X_T_ at the beginning anyway because we don't wanna search um locally we wanna Yeah search yeah globally globally yeah So d so let's Unless say they know what meeting it is Well Yeah yeah it's Well hard no to then they would open the meeting first right Yeah Yeah So let's say they have two options either pick one meeting or search globally to find a meeting that they like Yep Yeah Or well the things they may n just be looking for a word or whate you know like and if it shows up ten different meetings then at that point they'll probably wanna like Yeah we do we want to like if it dumped by default goes with the first one and they want number five of the ones that are returned I mean then they have to go through the No but why do we want default I mean just Well you no know t like to load up Like the thing is that I think Uh like when it loads up it'll load up the transcript window and the whatever other window Right now I think just the topic ones Um Although the time is probably more um caused by loading the actual data So I'm just thinking if it's kinda like you were saying you have to have a nom object right I mean before you do a search at all Yeah but local on this search Yeah We can't Okay do right global yeah search That's without true yeah anything It doesn't Pretty take much long to load up anyway You can load a dumb one up that doesn't have any Yeah but the okay the global one feeds into the local Um Yeah I so mean if we're getting any the local usable data it's it's gonna be doing a search on each of those files So it's gonna be loading up each of those Yeah one at a time to get the data But yeah that we wanna the the global um inverted file search gives the nom objects basically to the local search right Exactly yeah Right But it's it could be time consuming like if there are ten documents that Well yeah hit th that's with this always thing gonna then be the case with search Yeah Oh But only gives one at a time anyway doesn't it 'Cause otherwise you'll crash the thing Um yeah well I'm j just thinking of some way we could you know st cash the results and in a nice little format that'll make things a bit easier But the thing is I mean if we've got that then it's gonna be needing really really to load the entire corpus for that meeting if uh if it's trying to show us where those were if it's trying to highlight those in the text transcript or whatever And we're gonna have to have all that other data in there So each time when we have a she search window and we have like you know ten different meetings you know with the word wireless comes up go to meeting one then it has to reload the nom object Next one Yeah It's not I too mean slow that's though that thing gonna It shouldn't that it's not it's not could too be yeah bad on Okay that right I don't think that will be a much of a problem It always seems to be slow loading up the first time at least like that's all I Yeah I've been doing yeah lately is Mm just sort of loading it up test it try something else and then shut down load it up But So Yeah um so just sorta based on that as a yeah But uh if it doesn't take that long each time then that should be f alright I mean you can uh you know the option is to do a search in the way that you d if you do a global search Hmm first as a first step and you return the meetings as in they're not even the Yeah meetings but the name of the meetings Yeah right so you know say you wanna search for the word language then it gives you as a result all the meetings that contain the word Yeah language And then you can decide well I wanna search on this and this and this Yeah meeting That's or true only on this meeting or Yeah Yeah yeah Ma make That it strings for as long as possible and then only return Yeah the things when they actually needs to has to search When Yeah it needs to that be makes loaded sense And that way if they know specifically which meaning it is then Yeah that'll save the time Yeah Because I'm sure they don't wanna have the extra loading time Yeah either if they could avoid it Definitely So yeah yeah Yeah or they could check mark against the ones they wanna check So Did we think about um better names for the meetings Well I think they were in the text We can probably do that ourselves and just sort of B_D_B_ you know just do a There is um a yeah string in the in in one of the papers they have m um names Yeah the such long names as um Oh do they do they re-translate Yeah better understanding them yeah or whatever Like the the working Even group that w it's part of one Do of they them is Yeah Okay well that's yeah alright then That probably one We'll of even just them is use even might that have then even a better understanding or something Yeah Well that's what's I I the love that's that the working group is Yeah it Okay Yeah I I right love that wanna see the meetings about even better understanding Yeah Yep See if it's accurate So I've yeah I've put that in already to Okay that's cool that's Sort good of So yeah again concretely to the start-up start-up um libraries window Um So who would the the um I_D_F_s I mean the D_F_s The document frequencies for each word Well in the corpus Um do we can actually I need the uh the frequencies Yeah to do um what Steve's talking about you Yeah do To do the topic labelling Oh right that Right Yeah okay Yeah Yeah how is that I mean do you think you would have have time for that as well Well thing is if it's being done If somebody's there were done the keywords or there was the the g I_D_F_s or the D_F_s already would Yeah There's a @'s trying to get uh to work on Friday Um they did have all that and it was sorta built in and just uh had some trouble getting it running properly Um but it had sort of all that standard sort of stuff but it w it last I heard it wasn't working So She was gonna look at you know more straight-forward sorta thing that really just fulfils what we need it to do But if we need the if we do need the frequencies then Can't you do any better for our search without the T_F_I_D_F_ Um I don't know I think you need to Um well Wha it was what does would've T_F_I_D_F_ been like a list of stand for It's the amount that they occur over documents Basically the amount they What's it stand for D_F_ is the document frequency is the amount that Hmm each word occurs um no what is it Term frequency is the amount that that it occurs in ea one of them is the amount it occurs in each document and the other one is the amount it g occurs generally So Oh if you so Okay the more it occurs in specific documents Mm compared Yeah compared to its general score Ah the bet more informative it is about a certain So the general score would that be a um for the whole of the language or the for all The the whole corpus Well of the the corpus corpus the corpus yeah Okay still So Okay yeah the probably data probably Yeah Well No term you know frequency you can you might Yeah have some Yeah Yeah general so frequencies the general But one plus is pr a stop list so you remove stuff yeah that doesn't Oh yeah ta it like I yeah see and then the which is gonna a a prob basically Right equal score So what would the if we had the these Or a fake massive topics what what would the what would they look like Bunch of key-words A bunch That'd probably be easiest Just thing a list of like three Key-words words or something Yeah key-words three f three Actually five words what's the I_ in T_F_I_D_F_ In both documents Really Yeah Okay term frequency inverse document frequency I did do it once I do have a Java class that does it for something Oh yeah I don't know whether it'll work Alright with this But Alright Because that would be really handy then we can actually test it on the user as opposed to just doing Yeah it and not using it 'Cause if you just have the segmentation that's great but we can't Yeah we can't compare it to the to the uh hand annotated you know the hand Yeah segmented tool Yeah Uh-huh also key-words gives you a a whole new type of search You do keyword search But you could do key-word search could be topic search can they can be the same thing Instead uh it would just search for key-words when it when they you tell him that with topics but actually get searching with key-words For each Hmm do you see what I mean Mm Hmm Yeah that would work That'd be really nice But I suppose even calculating the the w the the what's-its-faces themselves would be too much too long The easy bit is it's probably the easiest to calculate them based upon in their whole occurrences in i in the corpus than it is to calculate them per topic 'cause you don't have to integrate as Mm much yeah yeah Right definitely information No you can do you can do search without T_F_I_D_F_ you just can't rank the search Oh yeah Yeah Well that's what I'm thinking too do we yeah need to I Yeah mean we're Well just looking do we oh want for to for Do your we s for want your to stuff I guess No no yeah no For topic but with that's what isn't that what the idea was in the first place to rank these rank the results so that Sort of but then Um the main idea was more like to to speed it up speed the search up because N_X_T_ over the over the Yeah whole of the corpus was just not feasible Yeah Yeah but that But won't it slow would it be down Ranking it won't slow it down No but the general inverted file Yeah Oh It still yeah uses an inverted Yeah file but it ranks the results yeah by yeah the amount by That the would just higher be a nice extra yeah I thought that was part of it but yeah okay it doesn't matter if it's not Yeah I I wasn't sure Hmm I Um if don't it was think we or had not that in the the document True No we did It's true So what it's only interim Yeah Yeah exactly Yeah I know But Hmm yeah I guess uh if you do if if that's not part of it don't worry about it it doesn't Right Yeah I mean if you have time Yeah b nice to 'Cause Do have that I'm only as well gonna do that'd this Mm-hmm be if really I've got nice time yeah anyway So Right 'Cause I mean then then it would give you like if you searched for a word it would give you the the meetings but also how often the w that word occurred in that meeting That would be Yeah so useful Well it'd just give you a rank It Mm would that Yeah was the whole point Yeah exactly Well was I to don't know if Actually you 'cause say the thing is I mean typically this is your top one this is yeah your bottom Yeah yeah But th um the thing is we're just looking for when it happens in a meeting if they're looking for particular term or something they just wanna know if that term exists there and where does it exist and I wanna see it Yeah Yeah but it you But know would say be useful but it's if How you how informative That T_F_I_D_F_ yeah is an informative score isn't You know Yeah it you So c if you have a if if you search for language and you return like you know basically all of the meetings 'Kay you wanna see where they actually spoke about it and where they just mentioned But it once if it's like a two word term does the T_F_I_D_F_ Depends how you handle treat that your compound nouns Ah It's not a compound noun it's just two words together like what Um in f I don't know I don't know Just something like uh Language and Edinburgh University Yeah As a compound noun Uh Well essentially I don't No know just like Edinburgh Or and sunny language day Sunny You know day yeah And like an adjective alright yeah Um in its most simple form it would do a separate rank for each one each term Hmm You could make it more complicated and make it do Let's for not th make it more complicated for the And yeah then and then ad add Yeah those up or something Or Because what Yeah the How thing would is you combine the them thing that's is that the question You can the way we just were add doing 'em it up we were or just looking you can for the words period each word in the um in the index Yeah Well yeah that's way we were thinking Yeah about you it don't wanna And start then looking for then bo it's just saying were these two words in in any of these documents and then if it was then we go closer and do the the N_X_T_ search Yeah Um uh to look for the exact term or the regular expression or whatever I guess you just do a sum of the um of the the individual T_F_I_D_F_ for each term returned and Yeah that generally will be a bit crude but it will give you a d score and the higher the more uh more informative each term is for each thing would give you a Right a thing It's pretty crude anyway but it's just looking for um if it's all it's gonna do is look for six separate c oh 'cause then it's gonna go into the N_X_T_ search and return that Yeah isn't it So Or mm we choose the list of meetings that Yeah we wanted to search to do that Yeah So yeah that's yeah true So yeah that's less crude isn't it But Um um Like I'm just wondering if if it's gonna give us something cool then yeah absolutely but if it's sort like if the N_X_T_ search has still gotta be run to find these terms or these you know these Groups patterns of terms Yeah then without uh doing any like um word pairs Or which also is just like omission do um wild cards work for something like that So if you're looking for wireless wired wire blah blah blah you do wire with a star and um no Yeah I Not don't y know how that works actually that's a problem for me too So Or Pernilla And uh That's how I remem Yeah Yeah But then 'cause the idea is that gives you an informative score How you combine that is is up to you I guess it there's lots in the literature Actually I it if should s work yeah Okay then I'm just yeah if you were Sure that's not too bad is there's a lo whole load about it in Manning and Schutz So Oh yeah They've got a whole chunk about it's so just I_R_ isn't this Basic information Oh yeah retrieval Okay They've got a big a good chapter on it If you haven't got it it's on Cognate Yeah yeah I've Yeah got uh somewhere P_D_F_ Yeah Me too Hundreds of P_D_F_s Yeah what if it's yeah Do the P_D_F_s switch it to Postscript switch it back to P_D_F_ and then Yeah Don't know Okay so that's okay that might be good Alright Okay So to come back to the start-up screen Oh Okay I thought we sort of dis you know what I'm I mean I'm I'm I'm very unsure about what that should look like I mean we wanna for the part where you can choose choose the the meeting what kind of information do you wanna have about the meeting I mean the u the the longer name obviously if there Mm-hmm is one 'cause Yeah they don't all have a longer name What the users that spoke The users that took part Yeah But then that's Or probably attended yeah pretty much the same for the same group P probably for the most part I mean there'll be Yeah I'm not a set sure of people that Do do you want and that then on a the sub-set start-up for screen each meeting yeah probably Yeah just 'Cause to give them an idea general idea what there is and so they can pick a a to um a meeting Search for stuff or start working or Yeah No I guess so Yeah Or yeah I guess that's useful or browse okay like search browse um Like if you're looking for something speci like is that what you're thinking Like if they if they know exactly where they wanna go they wanna go to you know that meeting on December third and they just Yeah wanna go there and see stuff then they can immediately Yeah go or and browse w you that kn yeah I wanna look Um at the meeting where so-and-so spoke Yeah um of that you know sort of some sort of research group I Right want that first meeting Look at that Yeah Yeah Browse by meeting browse by blah browse by speaker Like did no I'm just thinking of different ways we can Oh do that like different Oh buttons on the top Like if they're looking for particular person particular working group particular whatever I mean we just uh we could break things down like that to that level of detail if we want Or we could Mm I keep don't a think more we general need that yeah Yeah Because we we just wanna have a way of of yeah Because as soon as they've got loaded their first meeting y they can they can browse through that quite nicely Um yeah but I'm just thinking like initially when they load up What are the range of things that they'd wanna do Yeah Like if they're part of X_ working group they'll wanna get in there Um do we wanna save preferences What do you mean Well if they're part of B_D_B_ working group they're gonna wanna look at the B_D_B_ ones and so we'd default to that Or don't know W how how are we gonna know that Based on what they did the last time Have Uh you can a have user a save model preferences Yeah You could have a save preferenc preferences I guess Mm-hmm But that would defy the whole point of browsing right If Mm you only wanted to look Well at like alright five call it meetings favourites then Well Yeah you okay just right Yeah You you can have a favourites just Yeah uh you okay just scroll yeah down the that's list and find your favourite one I mean Yeah it's not enough yeah information is It's it not to like Right they come back every day and do the same browsing Let's see what's What was changed that today Yeah exactly I forget Right Mm Um okay Well no I'm just getting back to sorta what could be on the the start-up screen Yeah Yeah yeah yep Like there is just a range of things we could do we could have like search options browse options I mean just I don't know just playing around with ideas Um and then we can tie this into our evaluation uh tasks and say well if you want to search for a meeting or search for a user in a particular meeting then do this blah blah blah So we can yeah Oh right sort oh of um okay you know guide them And just like hey my Well task is to do this and there's a button for it Oh p Yeah perfect You know No You know Yeah that's I don't know Um Yeah it would be quite good if it has yeah I w I wasn't gonna put any you know any any help in there any sort of a explanation of how the browser works to be honest No no Just that's a b not I what wasn't I'm suggesting oh right search No I'm just buttons saying like so just these are just like a lot of programmes well kind of lame programmes do have that sort of thing first just 'cause they don't want people to have to go through all the menus and search themselves and just like do commonly Mm-hmm used tasks I see or just exit Mm and just let me use the programme you know as Yeah well yeah Doofus So But I mean mode the main thing what you wanna do is to view a meeting right Probably or search something Or search Yeah yeah or search Yeah yeah yeah So S if and even both if it of those just had we have two and things just said one sai one said take me straight to this meeting and have a m text-box you can enter it or a drop down menu And then another that said search that loaded instantly It loaded Yeah up the search like screen find specific meeting Yeah You know that's an easy sort of thing and Yeah yeah or Mm one that yeah or one Yeah that that uh all happens for the search basically Yeah Basically either the user wa knows which meeting he wants to look at and he just clicks on it or he doesn't and then he searches for one that sort Mm-hmm of Yeah looks Fits like his criteria Or the other thing to do is just have search as the default Just it opens and the search window opens And that's the interface and you just go from there Yeah And then that brings up the browser after you f searched for something Or or the search but the search window could have on it something that said just has a drop down menu that says just and a go button that said take me to this Oh I see what you mean And so the f so the Inside in the search menu yeah yeah so the f only thing that comes up when you're finished is a um when you start it's just one window like that and it's got all the search stuff like down there And so this is your search Mm-hmm It's just all here and here is just go to wherever and a go button And then from there it takes you to wherever else Yeah you that's wanna go that's what yeah Yeah And the other topic says welcome to welcome Mm-hmm to our browser Yeah that looks about right Um but I'm I'm unsure about how to how to put all the information in there Because A drop we need drop-down drop-down menu menu but we want all the information about the name the longer Oh name and the you sp wanna and the have users oh yeah So Well how the we d users don't how d actually have user names do we Aren't there all these codes They're always like No AMI nonsense but the codes eleven yeah I mean or at whatever least Yeah maybe if they know the codes and in or the to Yeah in or the corpus Yeah that's corpi true In a case like that we do want drop-down We don't want them to type them do we Yeah Yeah it Drop-down does is definitely Okay not Um and allow multiple No Okay you're just looking for one specific This is good speaker but if you right wanna search a search Yeah if you wanna look for one meeting and just look at it then Yep that's yep fine Okay Yeah Um Alright But then yeah as I said how that's do you do that's it true that's or Um unless you have two One one is one one there where you got two one Oh for for meeting speakers one to speak M Or and you can choose you can go go for go or go for the other Go on go for both If you go No for no both no you're searching I'm not I'm not saying you can you can pick a user but you should come up with some list but an extended list of the of the meetings so you know you Yeah have B_D_R_ whatever it was called O_ one And then it gives you the longer name blah and then it gives you the you know the participants We could do Microsoft stylie and hold it over and it pops up a thing Oh I was thinking that Yeah Tool tip Mm-hmm But then Is that yeah complicated Uh no it's not at all I think A tool tip A tool Mm-hmm tip yeah I've not tried that yet but I was I was gonna do that Mouse over isn't I'm it very or something yeah very Actually keen on that in yeah this n Oh let's do that then Yeah I'm not sure what th it is that very is that not annoying if you have to You hold get your out of m the bloody way you I'm know trying you ha to you have t do a search yeah y Yeah the damn yes thing They do that a lot don't they No but 'Cause you know to to search for a u pecif pec specific user you have to hold your mouse over that one wait for it to pop Yeah up Yeah hold your that's mouse that's true on that true one that's wait annoying for the pop Yeah But Um that's why you could just have a list of your users then And just you just say I wanna look for this user Go Find me Find me then then then it pulls up a list of all the ones who got that user in it And then you search then but then you didn't search Maybe just leave it just have them there and don't worry about the speakers If they're doing speakers Hmm they're doing search It's not the same Yeah as doing a a quick access Mm Yeah It'd just be nice to have some basic information on on Yeah each Or of the you meetings can have a f text box there that's Yeah got I'm thinking that that updates yeah as you Yeah go over them depending just on so Then yeah what that doesn't you've got get in highlighted your That's like in the nice way and Yeah easy maybe that's the best idea then Yeah So you've got a drop-down menu a search a search button not search go button And then Some sort of field which updates dynamically depending on what you've got highlighted Yeah The full name and then speakers Yeah Yeah that sounds good Yeah We can do all of that without even ever going anywhere near loading up a I think I think Oh cool And uh a thing Nom A meeting a nom Yeah Mm-hmm Yeah Right What does nom actually stand for I think it's in the right Just object model yeah NITE but I'm oh not yes Just but it's sure I think in that case it's the wr write corpus Is that what it No is uh yeah Writable is corpus you're right or it's something the right corpus yeah Yeah Oh It's the not right corpus and then you got not right elements in it Yeah Got Oh not right yeah attributes Yeah in You've got lots of nom something and then NITE Yeah something and then N_ something And Yeah N_X_T_ I think something the N_ and ones are interfaces and the NITE one one of the ways round one's Oh an really interface and one's actually Oh an Oh implemented Oh class Uh Right 'Cause you go back enough and the um the what's its name is not very good The A_P_I_ is alright but there's not a lot of description in it It's Yeah very crude No It tells you what In most of the descriptions are hints to each other saying Yeah you've gotta update this Jonathan This Yeah Yeah Yeah is this is uni unintelligible Great Right I Yeah So know you end it is up just it saying returns an N_ text box Okay what's that Doh It's a implementation Yeah of an N_ text Yeah Area interface yeah Yeah What's that Oh it's a extended version of a Yeah Stop it Yeah Yeah drove you crazy Yeah yep definitely Oh God Not very fun Right so Hmm anyone else got anything to say Um not really just gonna keep on going Do we yeah do we want another meeting at the end of the week um with Pernilla Might be useful mightn't it Yeah Like Friday afternoon or something Yeah something like that I mean uh I think I'm gonna do quite a bit of work this week so I'll have probably more to talk about Yeah I should have more to talk about Okay I think yeah Then we won't have to have the meeting with Steve on Tuesday Or at all Yeah So Do we Well wanna arrange this get this one earlier maybe Three or If I you don't like know Well Oh for we can next disc week uh discuss that on Friday if we have Yeah one that's true True Mm Friday 'kay yeah sure What what time Um Um No just after S_P_ two Hmm Possibly I don't know Usually by then it's need a break Yeah yeah Um I don't mean although straight well after I don't know 'cause it's the lab and try and get some work done Yeah for the the for lab that stuff Yeah that could be quite good Yeah I've got a doctor's appointment at ten to two Oh okay Right Um Ten to two What Friday Li morning Or th three o'clock Or Three no o'clock or you wanna get out I don't know Get away Maybe I do I'm not sure what Okay I'm doing this weekend right Um 'Cause I think she's got a class at eleven We've all got cla well three of us have class at twelve Um W could Two how go about qui Should we say three o'clock and then if there's a v serious problem I'll Or tell if we you could try one We could try shortly after Well yea yeah I can't well yeah Well it wouldn't be a long meeting then Or no Would you wanna no probably not Um If one's what bad I for oh you then no it won't no okay that that would only give us like thirty five minutes or something Right okay Well what It's might not be too how we about th I don't quite think we need late a Like probably you know five or six Three's better than five Yeah or six yeah Well three o'clock let's say three three o'clock for so now say three o'clock and then um if there's a problem with that then if three o'clock's a problem five or six will be a problem 'cause I won't be here Okay But I don't think that won't be I'm not sure Right I'll write um I'll write this meeting up and I'll send it to Pernilla as well Okay Is she collecting them No Oh you're just sending it to Because she's not here No Yeah I mean is she collecting oh right oh yeah sorry Yeah School I for the gifted collect meeting summaries Yeah Well I thought somebody was collecting them But right well that's what I thought when you said Yeah that no we should probably do that at end depending on Yeah Then we'd know who's missed them or So who's if we've Right done can any we just can we just r repeat briefly what we've spoken about So we've din done uh progress on the speaker characterisation Yeah who does the speaker characterisation We've mentioned topic labelling with uh key-words Yeah Um we discussed if the search should be ranked And Michael did you have anything else Um there's just sorta the basic implementation stuff that I was wondering about But um no it should be fine Um it's just progressing Um And we a d start-up did window we decide whether it should be ranked No For now No Oh well basically 'Cause not not unless you've got time for at the end Yeah Well It would I be d nice at the I end kinda think it would complicate things quite a bit and not bring us a lot Just because if it is like independently doing the words for a particular document it's not it's not really getting them together Like if someone's looking for a particular term Um I don't know it just I just don't know if it would bring us that much I think it would How so Yeah I think I think it w it would it would give If you the most relevant if result if they're looking for like I say sunny day and you know sunny shows up in this document day shows up but they're not together Um or if if they are toge I don't know it just doesn't you're looking for that term and relevance is kind of irrelevant because if the term shows up it shows up No but for things like if you search for language then you might have you have some topics which have as a you know n some some meetings which have as a topic language they specifically speak about language and they use that word like in every sentence And then Hmm you've got those that just mention you know mention it briefly like once or twice saying you know my language is German or something stupid Right that you don't really want So you wanna distinguish those somehow Or would be nice anyway Yeah that would In help in a that lot sense for for that single s for for single single word terms it would be yeah Yeah very useful yeah yeah For multiple terms unless you wanna do something there will be a way of doing it for multiple terms Yeah Uh for multiple terms we can just do Well something create really a new simple yeah I mean Yeah Yeah Or you could do it and override it by the you ca you could just ignore the d ranking if it doesn't show up together Yeah Or you could perhap you could Well penalize it you could just put a but b you weight still have to against do the search it You still have to do the N_X_T_ search then right Yeah If you if do it the doesn't N_X_T_ show up so so it doesn't show Yeah up together yeah Either I know disregard Yeah it or put a weighting Oh yeah against Yeah yeah it it'll So yeah if yeah you g how many pairs you get Well it wouldn't you can show up on the search results if Yeah it if just it didn't exist just Yeah together so then just So next just disregard it Yeah yeah Yeah I mean Yeah you'd you'd just do it really simply you know Yeah Okay You'll have the We'll results have we'll have as to talk before to Pernilla but about this then Yeah just might have 'cause to yeah talk uh to Pernilla yeah about see that how she's uh doing this 'Cause Can if discuss we are using it that on Friday I mean it does make sense for that but uh yeah and just actually yeah Yeah It doesn't have to be all intelligent Yeah 'Cause some Well that's things sorta you're gonna what get is a lot of results for yeah Yeah that's true And exactly if the one that you got just happened to be at the bottom when it was actually the most relevant one something Well the thing like that would is just also push it up I mean if it's well yeah Yeah okay I see what you mean Um and then we could actually put that like on the list of um meetings that r get returned If there were fifteen meetings with language is in then it's gonna show you those and Yeah rank them as to which is the highest Which is the highest So exactly okay I see that And um also with their something like sunny day the um if sunny and day aren't mentioned together a lot but sunny just happens to mentions once then its Hmm term will be low and it will push down the other one if you combine them If you just Yeah dup add them together Well the thing is I mean that'll be exactly how we're doing it now like we're just looking for the two words separately see if they exist in the same document If they do then there's a possibility that they c occur together And then we do the N_X_T_ search Mm on that document Yeah yeah But you have no ranking system at the moment Yeah so no if something's an amazing w highly ranked thing from T_F_I_D_F_ it could just be ignored because it falls off the bottom of the Hmm do you have a assuming you only have you have a return all results for all so you type language and it returns seventy five meetings Um well right now it's not doing anything So I don I don't know I don't know what Well it's what not it's that doing many meetings So But yeah Yeah that there Well are sh already that seventy I thou shouldn't f but there are yeah seventy five meeting is there really Yeah Yeah I think yeah so Wow Yeah Ooh Yeah So if it m so yeah if you return seventy five wh where do you stop How do you rank them or something Or returns Yeah twenty even if it returns twenty do you cut Yeah off at ten do you rank them do you Yeah that's true Okay what's the threshold Something like that Hmm would be yeah that's Hmm true look through them all Look through them all yeah One at a time It would and be useful as well for Well a word like language that might occur in all of them But you wanna find the one that actually contains it usefully somehow Mm-hmm Yeah Mm-hmm You know you still wanna be able to search for for the word language In a sensible way Well we'll discuss it again on Friday Yeah So is that it I think Yep so Yep We're done Tick Tick Okay I've signed off already Yeah Mm",
+ "turns": [
+  {
+   "spk": "B",
+   "start": 20.66,
+   "end": 27.56,
+   "text": "Oops. Does it squeeze in, aye, like that? Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 21.49,
+   "end": 21.7,
+   "text": "'Kay."
+  },
+  {
+   "spk": "B",
+   "start": 37.78,
+   "end": 38.46,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 46.45,
+   "end": 46.71,
+   "text": "Right."
+  },
+  {
+   "spk": "C",
+   "start": 47.03,
+   "end": 51.51,
+   "text": "Hmm. Did you wanna take a look at comments. There's more uh"
+  },
+  {
+   "spk": "A",
+   "start": 53.27,
+   "end": 56.56,
+   "text": "Did we get seven out of ten for the other one?"
+  },
+  {
+   "spk": "B",
+   "start": 54.96,
+   "end": 59.37,
+   "text": "Yep. It's going uh."
+  },
+  {
+   "spk": "C",
+   "start": 55.6,
+   "end": 55.77,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 61.32,
+   "end": 62.05,
+   "text": "Oh? Okay."
+  },
+  {
+   "spk": "B",
+   "start": 64.31,
+   "end": 65.31,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 64.56,
+   "end": 65.24,
+   "text": "Excellent."
+  },
+  {
+   "spk": "B",
+   "start": 67.07,
+   "end": 67.31,
+   "text": "Sure."
+  },
+  {
+   "spk": "C",
+   "start": 67.11,
+   "end": 68.21,
+   "text": "Okay, right, see ya."
+  },
+  {
+   "spk": "A",
+   "start": 67.59,
+   "end": 67.93,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 76.13,
+   "end": 76.38,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 91.88,
+   "end": 93.53,
+   "text": "just said the same things you just said.."
+  },
+  {
+   "spk": "C",
+   "start": 93.86,
+   "end": 94.19,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 97.62,
+   "end": 98.22,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 98.39,
+   "end": 99.28,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 103.84,
+   "end": 103.98,
+   "text": "'Kay."
+  },
+  {
+   "spk": "B",
+   "start": 103.98,
+   "end": 105.16,
+   "text": "So how we're getting along?"
+  },
+  {
+   "spk": "A",
+   "start": 107.14,
+   "end": 107.59,
+   "text": "Not bad."
+  },
+  {
+   "spk": "C",
+   "start": 107.69,
+   "end": 127.11,
+   "text": "Um one thing that I was wondering, is there a standard control that you use to connect the different things? Like if you're in a topic and it goes and highlights the topic in the text or whatever, is there a particular type of control that like is there one of these N_X_T_ or sorry, um NITE controls? N_O_M_ or"
+  },
+  {
+   "spk": "A",
+   "start": 125.07,
+   "end": 148.4,
+   "text": "Um I think there is. Just because um the the topic box and all this is um is based on um, oh what's it called, nom no, NITE text area or something. In text area, is that what it is? Um it has some sort of highlighting stuff there. So you should probably look at the"
+  },
+  {
+   "spk": "C",
+   "start": 140.86,
+   "end": 141.4,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 151.04,
+   "end": 151.95,
+   "text": "Um"
+  },
+  {
+   "spk": "A",
+   "start": 155.36,
+   "end": 157.31,
+   "text": "I'm not sure if it's in-built though, to be honest."
+  },
+  {
+   "spk": "C",
+   "start": 157.93,
+   "end": 173.38,
+   "text": "Mm. You haven't had to build any new windows to do that sort of thing. Like other topics or well we're gonna do one for speaker I guess and all the rest, right? Or no? No. Well okay, um when we talk about speaker characterization, how are we accessing the list of speakers?"
+  },
+  {
+   "spk": "A",
+   "start": 166.68,
+   "end": 167.86,
+   "text": "What what what wh wh"
+  },
+  {
+   "spk": "B",
+   "start": 173.38,
+   "end": 235.32,
+   "text": "T uh I wanted to talk about that actually. Um this speaker, um the data processing is fine, but uh we don't particularly want to do the b the the b the GUI for it. No, not really. If someo if you wanna do that, then then tell me how you want the data presented, how the 'cause Do you want me to tell you? Okay, like, 'cause at the moment, the the the there is I've created two classes, one that represents speakers, one that represents the meetings, and the meet and the information about both is contained within each object. So and then they wr it writes objects and the objects contain all the information about the meetings and the speakers. So that the who the speakers that are at the meetings and the amount they speak, and then the averages are contained with the speakers. So there's two separate class, aren't there. And they all they're two different objects, and you can recall they can write the it writes the objects and then you call the objects back and they ha those returned objects have all the information that they need, and then you can call methods to return whatever you want. Or everything, but that's why I wanted to know how ho what's the easiest way to have the data."
+  },
+  {
+   "spk": "A",
+   "start": 182.5,
+   "end": 188.69,
+   "text": "You don't. Okay, I'll do it. Yeah, I w I was thinking about uh I was going that direction anyway."
+  },
+  {
+   "spk": "C",
+   "start": 183.87,
+   "end": 184.08,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 186.7,
+   "end": 186.88,
+   "text": "Right."
+  },
+  {
+   "spk": "A",
+   "start": 190.53,
+   "end": 190.93,
+   "text": "Yeah, that"
+  },
+  {
+   "spk": "A",
+   "start": 216.98,
+   "end": 218.65,
+   "text": "Okay, yeah. So"
+  },
+  {
+   "spk": "A",
+   "start": 229.97,
+   "end": 232.67,
+   "text": "Okay, yeah, I see what you mean. I think. I think."
+  },
+  {
+   "spk": "A",
+   "start": 235.2,
+   "end": 240.42,
+   "text": "So um I uh have you already calculated all this data or are you supposed to do that? Oh right."
+  },
+  {
+   "spk": "C",
+   "start": 235.84,
+   "end": 236.08,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 238.91,
+   "end": 269.61,
+   "text": "Yeah, supposedly all calculated, yeah. Um and all stored as objects, so dot object files. Um which means that you just ret call constructor and call the load thing and call it there and you can create a list of them or a vector of them or whatever you wanna do, yeah. And then or just call them one at a time to populate window. But that's what I wanted to how y how what format do you want the data to come back in. 'Cause it can come back as a almost anything. What's easiest to display on the screen."
+  },
+  {
+   "spk": "C",
+   "start": 241.42,
+   "end": 241.62,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 244.88,
+   "end": 245.35,
+   "text": "Alright."
+  },
+  {
+   "spk": "C",
+   "start": 245.2,
+   "end": 245.53,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 253.63,
+   "end": 253.88,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 264.56,
+   "end": 267.37,
+   "text": "Uh what should it come back as?"
+  },
+  {
+   "spk": "C",
+   "start": 264.61,
+   "end": 264.9,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 268.08,
+   "end": 289.72,
+   "text": "Actually, I know, that might also help. Like when he was talking about like have an architecture that things are gonna plug into, I mean so that things are all modular, I mean it would be a good idea if we used that same idea for anything else we do. Or what else are we doing? Um actually even the searches or whatever, you know, just any sort of thing. I mean search results, if they're all in a predictable thing with a name, certain properties or a list of properties, a vector. Whatever. Um"
+  },
+  {
+   "spk": "A",
+   "start": 269.13,
+   "end": 269.72,
+   "text": "Numbers."
+  },
+  {
+   "spk": "B",
+   "start": 273.14,
+   "end": 273.48,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 280.21,
+   "end": 280.81,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 282.4,
+   "end": 283.2,
+   "text": "Yeah, ca you could"
+  },
+  {
+   "spk": "B",
+   "start": 286.72,
+   "end": 343.12,
+   "text": "Yeah. Yeah. Yeah. Yeah. So um so I can have it so that it returns you a 'cause at the moment the main data structures are hash tables for the meetings that say it's got one that says percent it's called percent talk. One's percent noise and one is percent participation. Do you see what I mean? So and then it's got inside it's got a link for it's got a it's got the n speaker's name, and then it's got their percentage for that thing. So it can either come back as a you can have the hash table or you can have it returned as a vector, and it will say noise. Uh just a string is noise w X_ percent. It will say vector this cou I don't know, whatever. W you can either have it th you could either have it you could i have it like an embedded in vector or array of strings and each one represents one person or whatever. What the what the easiest thing dec how how you wanna display it. Okay."
+  },
+  {
+   "spk": "A",
+   "start": 316.24,
+   "end": 316.95,
+   "text": "Oh, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 337.45,
+   "end": 338.49,
+   "text": "Mm right."
+  },
+  {
+   "spk": "A",
+   "start": 338.62,
+   "end": 343.96,
+   "text": "Um whatever you give me I can do it, I think. I mean um"
+  },
+  {
+   "spk": "C",
+   "start": 340.53,
+   "end": 347.88,
+   "text": "H um yeah. Yeah. Just a matter of deciding what we what would be easiest, all the way around I mean."
+  },
+  {
+   "spk": "A",
+   "start": 345.43,
+   "end": 345.99,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 346.4,
+   "end": 348.37,
+   "text": "Yeah, exactly. Exactly."
+  },
+  {
+   "spk": "A",
+   "start": 348.63,
+   "end": 357.06,
+   "text": "Um so what will whenever we open a window for one speaker um"
+  },
+  {
+   "spk": "B",
+   "start": 355.18,
+   "end": 355.48,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 359.62,
+   "end": 363.17,
+   "text": "See that's the ca How did we Can I have a look at that again?"
+  },
+  {
+   "spk": "B",
+   "start": 365.17,
+   "end": 404.28,
+   "text": "Okay. S If it's in that format, it's speaker. It's speaker speaker is the uh controlling thing, not yeah, yeah, okay, yeah, yeah. Yeah. So all of this uh all that's calculated as well, stored as speaker objects. Yeah, that's that's easy. Some are quite amusing actually. The uh the influences of I lived in Germany for six months, don't know if that had any effect. Just spend too much time talking to Brits. That was bizarre thing., where did these people come from. So then the all that's calculated as well. All I have to do is get the dialogue acts. I don't think that'll be difficult."
+  },
+  {
+   "spk": "A",
+   "start": 368.52,
+   "end": 370.78,
+   "text": "Yeah, yeah. Sh pretty much, I would have thought."
+  },
+  {
+   "spk": "A",
+   "start": 373.36,
+   "end": 375.6,
+   "text": "Yep. Yep. Definitely."
+  },
+  {
+   "spk": "A",
+   "start": 381.46,
+   "end": 381.9,
+   "text": "Oh is it?"
+  },
+  {
+   "spk": "C",
+   "start": 388.99,
+   "end": 394.99,
+   "text": "Oh. Right. Okay. Strange."
+  },
+  {
+   "spk": "C",
+   "start": 404.9,
+   "end": 405.1,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 406.41,
+   "end": 406.82,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 414.34,
+   "end": 419.73,
+   "text": "So then does this how does is how is this box populated? Is it populated by the one present or the one highlighted?"
+  },
+  {
+   "spk": "A",
+   "start": 421.22,
+   "end": 427.47,
+   "text": "Um the one present. Although we could do th mm we could do the one highlighted I suppose."
+  },
+  {
+   "spk": "B",
+   "start": 422.37,
+   "end": 423.39,
+   "text": "The one present, okay."
+  },
+  {
+   "spk": "C",
+   "start": 424.53,
+   "end": 424.89,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 429.5,
+   "end": 450.43,
+   "text": "'Cause at the moment I'm using there is there are methods that say um for the using, for other talks. So that's and it says like get get talk time, and you and y it takes a name, so that w could call that would call that and call the meetings method that said return that, and that would populate that, which should be an easy thing to do. Um and the same for that, comes out there."
+  },
+  {
+   "spk": "C",
+   "start": 429.63,
+   "end": 429.72,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 441.29,
+   "end": 441.6,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 444.82,
+   "end": 445.16,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 447.06,
+   "end": 447.39,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 449.63,
+   "end": 471.63,
+   "text": "I mean that would um that would be um implementing what you said, that you wanna see, per topic you wanna see which one spoken most, something like that. So you could you could zap through these topics uh meetings, sorry. And um and it would come up with how much they spoke and you can pick the one that s looks the most interesting. So do you wanna do that then?"
+  },
+  {
+   "spk": "B",
+   "start": 461.99,
+   "end": 463.9,
+   "text": "Meetings. Yeah, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 468.34,
+   "end": 470.44,
+   "text": "Yep. Yeah yeah, that would be easy as well, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 470.85,
+   "end": 471.1,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 471.99,
+   "end": 482.0,
+   "text": "Yeah, okay. So I'll w I'll just leave in lots of methods that st that'll just return one number at a time. That'll be the easiest way to do, yeah. Okay, yeah, that's fine."
+  },
+  {
+   "spk": "A",
+   "start": 477.15,
+   "end": 480.04,
+   "text": "Yeah. Yeah. Yeah, definitely."
+  },
+  {
+   "spk": "A",
+   "start": 481.66,
+   "end": 486.7,
+   "text": "So yeah, random things like just like return talking time. Or"
+  },
+  {
+   "spk": "B",
+   "start": 485.65,
+   "end": 489.48,
+   "text": "Yeah. Get talk time I think it's called at the moment, something like that, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 488.68,
+   "end": 490.05,
+   "text": "Yeah. Good."
+  },
+  {
+   "spk": "A",
+   "start": 491.78,
+   "end": 492.31,
+   "text": "Yeah, I mean"
+  },
+  {
+   "spk": "C",
+   "start": 492.24,
+   "end": 500.04,
+   "text": "So each time are you going straight to the X_M_L_ files for for the information or right. Oh well. Oh, I see. Okay, I see. Okay, right."
+  },
+  {
+   "spk": "B",
+   "start": 495.71,
+   "end": 528.79,
+   "text": "No, it's stored as an object file. It processes a whole lot off-line and stores it as an object, and then they're much much smaller. They're only like a one um one thou one K_. Yeah, it's all pre-processed. And then it's just each method object's got a return bunch of return methods. You have to g re-create the object. It's got a load method. So what you do is you call a null constructor, 'cause if you call the th proper constructor for each meeting, it goes off and does all the processing and stores own object. And then um if you call a null constructor, then you pr call load and you can call load and whatever one or all of them or anything like that. Go through a list."
+  },
+  {
+   "spk": "C",
+   "start": 502.58,
+   "end": 513.45,
+   "text": "Right, okay. So it's all just pre-processed and just okay. Thanks. Right. Okay. Right. Okay. That's cool."
+  },
+  {
+   "spk": "C",
+   "start": 519.59,
+   "end": 520.44,
+   "text": "Yeah, right."
+  },
+  {
+   "spk": "C",
+   "start": 526.49,
+   "end": 537.05,
+   "text": "Right. Is this is it for the entire corpus? Or is it just like individual ones, like t one fi one object for okay. That's nice. Oh, each meeting, okay. Alright."
+  },
+  {
+   "spk": "B",
+   "start": 531.32,
+   "end": 531.46,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 533.97,
+   "end": 539.41,
+   "text": "One object for each meeting. Yeah. Although yeah, yeah. Although you c"
+  },
+  {
+   "spk": "C",
+   "start": 539.19,
+   "end": 544.11,
+   "text": "Wonder if that would be useful for some of the other stuff we're doing. Well, yeah. No. No no. Just"
+  },
+  {
+   "spk": "B",
+   "start": 543.24,
+   "end": 551.44,
+   "text": "Yeah. It's just tell it tells you who participated. At the moment it tells you who participated and the amount they participated in percentages, and in time as well."
+  },
+  {
+   "spk": "C",
+   "start": 548.71,
+   "end": 549.11,
+   "text": "Right, okay."
+  },
+  {
+   "spk": "C",
+   "start": 550.49,
+   "end": 550.84,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 551.28,
+   "end": 558.29,
+   "text": "Can you put in there what topic was spoken about as well? Then I could use that for the for the topic pop up window."
+  },
+  {
+   "spk": "B",
+   "start": 553.92,
+   "end": 555.74,
+   "text": "Yeah yeah, that'll be pro that'd be easy, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 555.02,
+   "end": 555.25,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 558.45,
+   "end": 558.72,
+   "text": "Alright."
+  },
+  {
+   "spk": "B",
+   "start": 559.03,
+   "end": 564.35,
+   "text": "Yeah, if that won't be too difficult. But that would be that would cause a problem with anything that wasn't annotated for topics."
+  },
+  {
+   "spk": "A",
+   "start": 560.75,
+   "end": 561.13,
+   "text": "That'd be r"
+  },
+  {
+   "spk": "A",
+   "start": 565.41,
+   "end": 566.07,
+   "text": "That wasn't what?."
+  },
+  {
+   "spk": "C",
+   "start": 566.09,
+   "end": 571.09,
+   "text": "Or just return a null or a blank or a blank string or something, yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 567.52,
+   "end": 577.26,
+   "text": "Oh yeah. No, topic specified, yeah have a default, yeah. There are some there are some default actually. The um a lot of people don't get their own ch and other stuff. But"
+  },
+  {
+   "spk": "A",
+   "start": 571.47,
+   "end": 571.71,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 574.34,
+   "end": 574.58,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 575.93,
+   "end": 576.14,
+   "text": "Alright."
+  },
+  {
+   "spk": "A",
+   "start": 576.65,
+   "end": 587.9,
+   "text": "Yeah. Because at the moment if you right-click on a topic window on one of the topics, you have the option of pop popping open a window which gives you a list of all the meetings containing that topic. So"
+  },
+  {
+   "spk": "B",
+   "start": 586.84,
+   "end": 587.19,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 588.62,
+   "end": 603.21,
+   "text": "Okay. Right. Y oh yeah, that wouldn't be a problem. And then you could do a search over the meetings over the objects. 'Cause that's the thing, these these are so small, they can load each o all of the whole lot up and do a search of the whole lot to find who by who and what problem or what topics were in what. So it doesn't crash the thing."
+  },
+  {
+   "spk": "A",
+   "start": 598.81,
+   "end": 599.04,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 599.48,
+   "end": 602.58,
+   "text": "Yeah. Right. Okay. It's a good idea."
+  },
+  {
+   "spk": "A",
+   "start": 600.57,
+   "end": 600.83,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 603.66,
+   "end": 612.54,
+   "text": "So how how would you d how would you calculate that? Would you do the summarisation as you populate it? You know, just yeah, for the global"
+  },
+  {
+   "spk": "B",
+   "start": 610.27,
+   "end": 615.49,
+   "text": "What the global statistics come straight off of that, don't they. 'Cause they're just for the meter met th the"
+  },
+  {
+   "spk": "A",
+   "start": 615.53,
+   "end": 622.1,
+   "text": "Oh right, so oh, so that that is all sta stored together. Oh right, okay. Okay."
+  },
+  {
+   "spk": "B",
+   "start": 618.22,
+   "end": 622.25,
+   "text": "The speaker class knows about all of that stuff, and the meeting class knows about that stuff."
+  },
+  {
+   "spk": "B",
+   "start": 625.65,
+   "end": 625.97,
+   "text": "Um"
+  },
+  {
+   "spk": "A",
+   "start": 625.68,
+   "end": 632.6,
+   "text": "Sounds good. So have you done these yet, the no. Mm just gotta decide on what we wanna"
+  },
+  {
+   "spk": "B",
+   "start": 628.58,
+   "end": 630.17,
+   "text": "No no, but I don't think that'll be too difficult."
+  },
+  {
+   "spk": "B",
+   "start": 632.89,
+   "end": 638.06,
+   "text": "What we want, yeah. I thought the other stuff was more important anyway, so I did that first."
+  },
+  {
+   "spk": "A",
+   "start": 635.27,
+   "end": 645.94,
+   "text": "Um Yeah, definitely. Yeah. So it's all all usable now, can I do it tonight?"
+  },
+  {
+   "spk": "C",
+   "start": 638.33,
+   "end": 638.61,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 642.79,
+   "end": 654.12,
+   "text": "Mm no, design the GUI first, and uh 'cause it it w the problem is if you change the classes, it the object's serial numbers change and you can't re-load the object, so all the processing has to be done over again. And I haven't quite finished it. So"
+  },
+  {
+   "spk": "C",
+   "start": 645.9,
+   "end": 646.94,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 655.42,
+   "end": 655.69,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 656.05,
+   "end": 672.93,
+   "text": "It would become out of synch and get a bit funny. If I gave you one if I gave you it one and you worked on it, and then I changed it and run the thing again, you wouldn't ever be able to load the objects back up. And you'd have to and then you'd have a v multiple copies of objects all over the place and it'd get silly, I think."
+  },
+  {
+   "spk": "C",
+   "start": 665.01,
+   "end": 665.14,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 666.67,
+   "end": 667.22,
+   "text": "Oh, I see."
+  },
+  {
+   "spk": "C",
+   "start": 667.22,
+   "end": 667.36,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 672.25,
+   "end": 677.04,
+   "text": "Yeah. Well, let me know when when it's sort of usable. Or at least"
+  },
+  {
+   "spk": "B",
+   "start": 676.37,
+   "end": 688.6,
+   "text": "But if you can if you wanna make the picture c you can do that without anything, I'm presuming. Ju just the That, yeah. The text box. 'Cause that doesn't Okay."
+  },
+  {
+   "spk": "A",
+   "start": 681.38,
+   "end": 687.83,
+   "text": "What do you mean, a picture? Do you mean just the yeah, but it's not gonna take very long. I mean it's m yeah."
+  },
+  {
+   "spk": "C",
+   "start": 684.52,
+   "end": 684.74,
+   "text": "'Kay."
+  },
+  {
+   "spk": "B",
+   "start": 690.74,
+   "end": 699.24,
+   "text": "Alright. Well it won't take very long to get it all finished. But I think I'll need to have done all of this stuff too first. 'Cause otherwise the objects won't be the same."
+  },
+  {
+   "spk": "A",
+   "start": 697.18,
+   "end": 697.47,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 699.88,
+   "end": 700.11,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 700.09,
+   "end": 700.39,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 702.72,
+   "end": 706.82,
+   "text": "Sounds good. So where is that? Is that stored in the uh"
+  },
+  {
+   "spk": "B",
+   "start": 706.56,
+   "end": 707.93,
+   "text": "No, it's on my home directory."
+  },
+  {
+   "spk": "A",
+   "start": 708.98,
+   "end": 711.35,
+   "text": "On your home directory, not in the okay."
+  },
+  {
+   "spk": "B",
+   "start": 710.15,
+   "end": 714.34,
+   "text": "Yeah. No, I haven't global yet. When it's finished up global, otherwise it would get confusing."
+  },
+  {
+   "spk": "C",
+   "start": 711.52,
+   "end": 711.69,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 713.06,
+   "end": 713.22,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 714.3,
+   "end": 725.93,
+   "text": "Yeah. Actually I can up-load my stuff as well, I just have to make one change to your file. Just to load this one instead of the the default. So it's two lines of code. So"
+  },
+  {
+   "spk": "A",
+   "start": 714.68,
+   "end": 715.2,
+   "text": "Sounds good."
+  },
+  {
+   "spk": "A",
+   "start": 721.91,
+   "end": 722.25,
+   "text": "Alright."
+  },
+  {
+   "spk": "A",
+   "start": 725.14,
+   "end": 733.2,
+   "text": "Yeah. Well, are you wanting to write that in directly or what what do you wanna do with that? If you wanna change my code."
+  },
+  {
+   "spk": "C",
+   "start": 730.7,
+   "end": 731.63,
+   "text": "Um what do you mean?"
+  },
+  {
+   "spk": "C",
+   "start": 733.36,
+   "end": 736.98,
+   "text": "Well yeah, just the one thing that's like the action for loading up the search thing."
+  },
+  {
+   "spk": "A",
+   "start": 735.52,
+   "end": 741.21,
+   "text": "You're yeah, but are you do you wanna change that m the original M_ browser file then? Or yeah."
+  },
+  {
+   "spk": "C",
+   "start": 740.58,
+   "end": 746.93,
+   "text": "Yeah. Well your version, yeah, yeah. Yes. No. I did in my directory, just uh just do that, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 742.88,
+   "end": 743.91,
+   "text": "Have you done that now? Or"
+  },
+  {
+   "spk": "A",
+   "start": 745.68,
+   "end": 748.31,
+   "text": "Oh, okay, so not the actual one but a copy of it."
+  },
+  {
+   "spk": "C",
+   "start": 748.76,
+   "end": 759.31,
+   "text": "Um I have a copy, yes. I'm yeah. But I will yeah, I was going to update that one just 'cause yeah, it just makes sense that then you then you can test out yeah. Right."
+  },
+  {
+   "spk": "A",
+   "start": 751.46,
+   "end": 753.04,
+   "text": "Okay, yeah. No, I just"
+  },
+  {
+   "spk": "A",
+   "start": 756.9,
+   "end": 767.83,
+   "text": "Well just just tell me when, because I usually I usually work on my own copy for for the day and then update it without checking if th if the one in the one in the shared one has changed. So Okay."
+  },
+  {
+   "spk": "C",
+   "start": 761.14,
+   "end": 763.1,
+   "text": "Right, yeah, and then update. Yep."
+  },
+  {
+   "spk": "C",
+   "start": 764.98,
+   "end": 771.02,
+   "text": "Yeah. Yeah, I haven't I haven't made any changes to it yet. So yeah. Um yeah, I'll just make that one and I'll let you know."
+  },
+  {
+   "spk": "A",
+   "start": 772.08,
+   "end": 772.83,
+   "text": "Yeah, let me know."
+  },
+  {
+   "spk": "C",
+   "start": 773.11,
+   "end": 786.25,
+   "text": "'Cause yeah, like I say, two lines of code, if that. So, anyways um and then you can play. There's not much to do yet. But Have to get better results, like better presented."
+  },
+  {
+   "spk": "A",
+   "start": 775.24,
+   "end": 775.5,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 778.13,
+   "end": 778.4,
+   "text": "Cool."
+  },
+  {
+   "spk": "A",
+   "start": 785.79,
+   "end": 789.92,
+   "text": "So is that what you're working on now then, to in to rip to present the results nice overall?"
+  },
+  {
+   "spk": "C",
+   "start": 788.18,
+   "end": 813.04,
+   "text": "Yeah. Yeah, and just um to wire in the the topics and uh summaries. So um yeah, that's pr Well, also yeah, like that, that as well. So yeah. Yeah. just wanna find out what kind of objects those were that um for the other ones. So It goes in and highlights, 'cause that's I know."
+  },
+  {
+   "spk": "A",
+   "start": 797.26,
+   "end": 799.17,
+   "text": "You mean the hi highlighting stuff? Or"
+  },
+  {
+   "spk": "A",
+   "start": 811.59,
+   "end": 834.07,
+   "text": "Yeah. Actually for um um for an N_ text area, whatever it is, um they they defined some ha handy highlights on that. So you've got different different highlights. You've got just look at the the what they wrote about it. They've got like user highlights, um selection highlights, time highlights and"
+  },
+  {
+   "spk": "C",
+   "start": 817.73,
+   "end": 817.93,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 823.26,
+   "end": 823.59,
+   "text": "Oh yeah?"
+  },
+  {
+   "spk": "A",
+   "start": 835.64,
+   "end": 836.48,
+   "text": "something else."
+  },
+  {
+   "spk": "A",
+   "start": 838.66,
+   "end": 846.15,
+   "text": "So you can quite easily if your text area is called area, you just do area dot set highlights or something, you know. Something like that."
+  },
+  {
+   "spk": "C",
+   "start": 845.21,
+   "end": 845.69,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 847.8,
+   "end": 848.17,
+   "text": "Right."
+  },
+  {
+   "spk": "A",
+   "start": 849.03,
+   "end": 854.17,
+   "text": "That's the way I did it to to highlight, to cross-highlight between topic and then transcripts."
+  },
+  {
+   "spk": "C",
+   "start": 850.62,
+   "end": 850.95,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 855.93,
+   "end": 856.81,
+   "text": "Okay, sounds good."
+  },
+  {
+   "spk": "A",
+   "start": 856.47,
+   "end": 856.85,
+   "text": "Sorta thing."
+  },
+  {
+   "spk": "C",
+   "start": 858.92,
+   "end": 890.01,
+   "text": "Um so yeah, just a few more things to do with that and then uh once Pernilla gets the uh the index, um then that's gonna be kind of fun. Like I'm just wondering, have you had to well the way you're doi I was gonna ask if the way you were doing it, you were loading like a new corpus each time for each meeting, but you're doing the objects. So you don't need to just uh 'cause if we're if we do have t like if the inverted search says that there's, you know, ten documents, are we gonna have to load each of these ten corp corpora just to um do the individual next uh N_X_T_ search?"
+  },
+  {
+   "spk": "B",
+   "start": 890.41,
+   "end": 932.79,
+   "text": "That way it doesn't crash if you try and load all ten in one it crashes, doesn't it. It it's a bit dumb, if you can fool it, if you c if you c load up ten different si engines simultaneously, it can do that fine. But it can't do them it can't do them if it thinks one, 'cause then it's about the amount that each if you you have to kinda call a new class and then it will do it fine, but if you don't then it won't l Yeah, it says okay, oh yeah, I've got all this space, you can use some. Otherwise it goes oh no. It talks to me, yeah. Say nice machine, it goes"
+  },
+  {
+   "spk": "C",
+   "start": 893.8,
+   "end": 895.33,
+   "text": "Yeah, I think probably, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 902.39,
+   "end": 904.76,
+   "text": "Really? Really?"
+  },
+  {
+   "spk": "C",
+   "start": 902.56,
+   "end": 903.95,
+   "text": "Are you serious? That's a"
+  },
+  {
+   "spk": "C",
+   "start": 910.83,
+   "end": 914.85,
+   "text": "Yeah, okay. That's insane. 'Kay."
+  },
+  {
+   "spk": "A",
+   "start": 911.78,
+   "end": 942.39,
+   "text": "Oh yeah, allocates more dat more room or whatever. More memory. Does it talk to you now, does it? Yeah. Spent too much time in front of it, I think. Mm. Right, well I've been uh I've been doing some random pop-up windows for the speaker characterisation, which is good. So I can feel that in now. The windows are all there now after lots of fiddling."
+  },
+  {
+   "spk": "C",
+   "start": 917.38,
+   "end": 920.94,
+   "text": "Right, okay. Okay."
+  },
+  {
+   "spk": "C",
+   "start": 937.95,
+   "end": 939.25,
+   "text": "Oh yeah. Okay."
+  },
+  {
+   "spk": "B",
+   "start": 942.76,
+   "end": 944.24,
+   "text": "Oh, they're done, are they? Okay, cool."
+  },
+  {
+   "spk": "A",
+   "start": 944.47,
+   "end": 1001.94,
+   "text": "Well, you know, just the pop uh pop-up window was difficult enough. Because um it it m basically has to set up um like whatever ten pop-up windows in memory, as in already initialize them, because there's there might be ten speakers that all have to have different mee windows and Um and I'm working on when you click on a topic to see a list of the of the topics of of of the meetings that that topic was mentioned in. And I have uh a question about the we said we wanted a start screen. What kind of start screen do we want? I mean do we want some general blurb about welcome to the browser or something? Some animation dancing on."
+  },
+  {
+   "spk": "B",
+   "start": 946.45,
+   "end": 947.53,
+   "text": "They pop up. Uh yeah."
+  },
+  {
+   "spk": "C",
+   "start": 960.59,
+   "end": 962.33,
+   "text": "Okay. Oh."
+  },
+  {
+   "spk": "C",
+   "start": 975.0,
+   "end": 975.35,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 982.53,
+   "end": 982.84,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 990.83,
+   "end": 1007.33,
+   "text": "Welcome to the L_S_ N_L_S_D_ browser. Some some some speech and some music, some drum rolls. Yeah. Yeah. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 991.12,
+   "end": 1010.11,
+   "text": "Or just or is it more like right. Oh right, yeah, exactly. It doesn't take too long, no. Just we have to yeah, while we're debugging we'll probably be getting sick of it. Um but no, or something that just sort of guides them to the most obvious things. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1009.3,
+   "end": 1018.19,
+   "text": "Yeah. So do we want yeah, maybe we could write an on like the whatever it's called, the the top of the window saying welcome to the meeting browser.."
+  },
+  {
+   "spk": "C",
+   "start": 1017.6,
+   "end": 1018.9,
+   "text": "Hmm. Right."
+  },
+  {
+   "spk": "B",
+   "start": 1018.48,
+   "end": 1027.97,
+   "text": "Yeah. Or a switch-board that comes up that's just a blank form like that with some buttons on. Load me a meeting, load me a search, load me something else. Whistle a tune."
+  },
+  {
+   "spk": "C",
+   "start": 1023.06,
+   "end": 1023.31,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1026.29,
+   "end": 1026.59,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1029.22,
+   "end": 1043.8,
+   "text": "Yeah, but how? M I mean at the moment the way it is it's uh it's a drop down menu, as you've seen, um with all the and that because it's it's the dialogue class that you use there."
+  },
+  {
+   "spk": "C",
+   "start": 1034.4,
+   "end": 1035.44,
+   "text": "Yeah, right."
+  },
+  {
+   "spk": "B",
+   "start": 1035.08,
+   "end": 1035.53,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1037.84,
+   "end": 1039.49,
+   "text": "Mm should mm."
+  },
+  {
+   "spk": "C",
+   "start": 1044.6,
+   "end": 1052.39,
+   "text": "Yeah. I was just gonna ask if we should assume that they all wanna load a meeting first, but not necessarily. I guess if they're doing a search on the entire, yeah, corpus."
+  },
+  {
+   "spk": "A",
+   "start": 1051.45,
+   "end": 1061.43,
+   "text": "Yeah. I mean I think they should have two options, either load up a meeting that they choose or do a search. And through that, once you've got the results, you click on something and that loads up the first"
+  },
+  {
+   "spk": "C",
+   "start": 1057.65,
+   "end": 1058.92,
+   "text": "Yeah, that kinda makes sense."
+  },
+  {
+   "spk": "B",
+   "start": 1057.94,
+   "end": 1065.37,
+   "text": "Hmm. I that's cheaper than X_T_ search. It would need you to have a meeting loaded before it will start doing any searching at all, doesn't it?"
+  },
+  {
+   "spk": "C",
+   "start": 1064.87,
+   "end": 1067.92,
+   "text": "Right. Well we can put the logic in a, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1065.24,
+   "end": 1067.26,
+   "text": "Oh. Does it? Oh."
+  },
+  {
+   "spk": "B",
+   "start": 1067.74,
+   "end": 1072.96,
+   "text": "You can't the the only thing you can search is a NITE object model, and the only time you get one of those if you've loaded an observation."
+  },
+  {
+   "spk": "A",
+   "start": 1068.46,
+   "end": 1069.87,
+   "text": "Oh ju just bec mm."
+  },
+  {
+   "spk": "C",
+   "start": 1072.7,
+   "end": 1078.85,
+   "text": "I could probably even that s shouldn't be too hard to put a check in there. And if it hasn't loaded then force him to load one."
+  },
+  {
+   "spk": "A",
+   "start": 1074.02,
+   "end": 1074.48,
+   "text": "Oh."
+  },
+  {
+   "spk": "B",
+   "start": 1079.16,
+   "end": 1090.59,
+   "text": "Yeah, which we but doesn't that way c you cou you could use the inverted file search to return a list of of meetings and then use one of those to load a search. But you won't"
+  },
+  {
+   "spk": "C",
+   "start": 1088.0,
+   "end": 1088.29,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1090.93,
+   "end": 1093.51,
+   "text": "Can you not get this nom object um"
+  },
+  {
+   "spk": "B",
+   "start": 1093.68,
+   "end": 1108.87,
+   "text": "It has to be an observation, and even if you go and se you can go and search the whole corpus from that, but you have to have it has to start with something for some bizarre reason. The engine there's only one there's only one search method to the search engine. Uh the engine class only has one search method."
+  },
+  {
+   "spk": "C",
+   "start": 1102.48,
+   "end": 1102.73,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1104.86,
+   "end": 1105.83,
+   "text": "Yeah. Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1108.08,
+   "end": 1117.99,
+   "text": "I suppose we wouldn't wanna use yeah, we yeah, we wouldn't wanna use N_X_T_ at the beginning anyway, because we don't wanna search um locally, we wanna search globally. So d so let's say"
+  },
+  {
+   "spk": "B",
+   "start": 1114.84,
+   "end": 1115.96,
+   "text": "Yeah, yeah, globally, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1117.55,
+   "end": 1120.72,
+   "text": "Unless they know what meeting it is. Well yeah, it's hard to"
+  },
+  {
+   "spk": "B",
+   "start": 1119.48,
+   "end": 1119.74,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1120.37,
+   "end": 1130.79,
+   "text": "Well no, then they would open the meeting first, right? So let's say they have two options, either pick one meeting or search globally to find a meeting that they like."
+  },
+  {
+   "spk": "C",
+   "start": 1122.75,
+   "end": 1123.02,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1122.76,
+   "end": 1123.01,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1131.17,
+   "end": 1131.47,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 1135.09,
+   "end": 1149.64,
+   "text": "Yeah. Or well the things they may n just be looking for a word or whate you know, like and if it shows up ten different meetings, then at that point they'll probably wanna like we do we want to like if it dumped by default goes with the first one and they want number five of the ones that are returned, I mean then they have to go through the"
+  },
+  {
+   "spk": "A",
+   "start": 1143.35,
+   "end": 1143.64,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1149.8,
+   "end": 1152.22,
+   "text": "No, but why do we want default? I mean just you know."
+  },
+  {
+   "spk": "C",
+   "start": 1151.85,
+   "end": 1154.24,
+   "text": "Well no, t like to load up Like the thing is that I think"
+  },
+  {
+   "spk": "C",
+   "start": 1155.8,
+   "end": 1180.07,
+   "text": "Uh like when it loads up it'll load up the transcript window and the, whatever, other window. Right now I think just the topic ones. Um Although the time is probably more um caused by loading the actual data. So I'm just thinking if it's kinda like you were saying, you have to have a nom object, right? I mean before you do a search at all on this. Yeah. Okay, right, yeah. That's true, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1177.11,
+   "end": 1182.01,
+   "text": "Yeah, but local search. We can't do global search without anything. Pretty much."
+  },
+  {
+   "spk": "B",
+   "start": 1181.31,
+   "end": 1184.77,
+   "text": "It doesn't take long to load up anyway. You can load a dumb one up that doesn't have any"
+  },
+  {
+   "spk": "C",
+   "start": 1184.53,
+   "end": 1196.54,
+   "text": "Yeah, but the okay, the global one feeds into the local. Um so if we're getting any usable data it's it's gonna be doing a search on each of those files. So it's gonna be loading up each of those one at a time to get the data that we wanna"
+  },
+  {
+   "spk": "A",
+   "start": 1189.03,
+   "end": 1190.69,
+   "text": "Yeah, I mean the local"
+  },
+  {
+   "spk": "A",
+   "start": 1194.39,
+   "end": 1203.92,
+   "text": "Yeah. But yeah, the the global um inverted file search gives the nom objects basically to the local search, right?"
+  },
+  {
+   "spk": "B",
+   "start": 1203.72,
+   "end": 1204.34,
+   "text": "Exactly, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1204.28,
+   "end": 1208.85,
+   "text": "Right. But it's it could be time consuming, like if there are ten documents that hit with this thing, then"
+  },
+  {
+   "spk": "A",
+   "start": 1207.72,
+   "end": 1209.79,
+   "text": "Well yeah, th that's always gonna be the case with search."
+  },
+  {
+   "spk": "B",
+   "start": 1210.3,
+   "end": 1213.88,
+   "text": "Yeah. But only gives one at a time anyway, doesn't it? 'Cause otherwise you'll crash the thing."
+  },
+  {
+   "spk": "C",
+   "start": 1210.6,
+   "end": 1210.75,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 1214.24,
+   "end": 1248.37,
+   "text": "Um yeah, well I'm j just thinking of some way we could, you know, st cash the results and in a nice little format that'll make things a bit easier. But the thing is I mean if we've got that, then it's gonna be needing really really to load the entire corpus for that meeting, if uh if it's trying to show us where those were, if it's trying to highlight those in the text, transcript or whatever. And we're gonna have to have all that other data in there. So each time when we have a she search window and we have like, you know, ten different meetings, you know, with the word wireless comes up, go to meeting one, then it has to reload the nom object. Next one."
+  },
+  {
+   "spk": "B",
+   "start": 1249.53,
+   "end": 1255.23,
+   "text": "Yeah. It's not too slow though, that thing. It shouldn't it's not it's not too bad on that. I don't think that will be a much of a problem."
+  },
+  {
+   "spk": "C",
+   "start": 1250.26,
+   "end": 1253.38,
+   "text": "I mean that's gonna that could be yeah? Okay, right."
+  },
+  {
+   "spk": "C",
+   "start": 1255.39,
+   "end": 1274.64,
+   "text": "It always seems to be slow loading up the first time at least, like that's all I I've been doing lately is just sort of loading it up, test it, try something else and then shut down, load it up. But So um so just sorta based on that as a yeah. But uh if it doesn't take that long each time, then that should be f alright."
+  },
+  {
+   "spk": "B",
+   "start": 1258.66,
+   "end": 1259.37,
+   "text": "Yeah yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1259.55,
+   "end": 1259.93,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 1265.13,
+   "end": 1265.63,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1275.54,
+   "end": 1301.3,
+   "text": "I mean you can uh you know, the option is to do a search in the way that you d if you do a global search, first as a first step, and you return the meetings, as in they're not even the meetings but the name of the meetings, so you know, say you wanna search for the word language, then it gives you as a result all the meetings that contain the word language. And then you can decide well I wanna search on this and this and this meeting, or only on this meeting, or"
+  },
+  {
+   "spk": "C",
+   "start": 1281.37,
+   "end": 1281.61,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1286.26,
+   "end": 1287.74,
+   "text": "Yeah. Yeah, right."
+  },
+  {
+   "spk": "C",
+   "start": 1296.03,
+   "end": 1296.22,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1299.17,
+   "end": 1300.06,
+   "text": "Yeah. That's true."
+  },
+  {
+   "spk": "B",
+   "start": 1302.14,
+   "end": 1309.21,
+   "text": "Yeah, yeah. Ma make it strings for as long as possible, and then only return the things when they actually needs to has to search. When it needs to be loaded."
+  },
+  {
+   "spk": "C",
+   "start": 1302.15,
+   "end": 1302.96,
+   "text": "Yeah. That"
+  },
+  {
+   "spk": "C",
+   "start": 1305.35,
+   "end": 1305.68,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1308.24,
+   "end": 1321.99,
+   "text": "Yeah, that makes sense. And that way if they know specifically which meaning it is then that'll save the time. Because I'm sure they don't wanna have the extra loading time either if they could avoid it. So yeah, or they could check mark against the ones they wanna check. So"
+  },
+  {
+   "spk": "A",
+   "start": 1312.68,
+   "end": 1313.05,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1313.99,
+   "end": 1314.28,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1317.16,
+   "end": 1317.54,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1318.46,
+   "end": 1319.17,
+   "text": "Definitely, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1319.11,
+   "end": 1319.31,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1322.45,
+   "end": 1324.71,
+   "text": "Did we think about um"
+  },
+  {
+   "spk": "B",
+   "start": 1326.81,
+   "end": 1328.24,
+   "text": "better names for the meetings?"
+  },
+  {
+   "spk": "C",
+   "start": 1329.88,
+   "end": 1338.38,
+   "text": "Well I think they were in the text. We can probably do that ourselves and just sort of B_D_B_, you know, just do a a string."
+  },
+  {
+   "spk": "A",
+   "start": 1334.84,
+   "end": 1355.4,
+   "text": "There is um yeah, in the in in one of the papers they have m um names, such as um better understanding or whatever. Even w one of them is yeah, one of them is even even better understanding or something. I I love that. Yeah. I love that."
+  },
+  {
+   "spk": "C",
+   "start": 1340.88,
+   "end": 1349.02,
+   "text": "Yeah, the long names. Yeah, yeah. Like the the working group that it's part of. Yeah. That probably even might have a."
+  },
+  {
+   "spk": "B",
+   "start": 1341.97,
+   "end": 1343.54,
+   "text": "Oh do they do they re-translate them?"
+  },
+  {
+   "spk": "B",
+   "start": 1346.07,
+   "end": 1348.75,
+   "text": "Do they? Okay, well that's alright then. We'll just use that then."
+  },
+  {
+   "spk": "C",
+   "start": 1350.52,
+   "end": 1351.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1351.18,
+   "end": 1358.52,
+   "text": "Well that's what's the that's the working group, is it? Okay. I wanna see the meetings about even better understanding."
+  },
+  {
+   "spk": "C",
+   "start": 1353.09,
+   "end": 1353.94,
+   "text": "Yeah, right."
+  },
+  {
+   "spk": "A",
+   "start": 1358.17,
+   "end": 1359.48,
+   "text": "Yeah. Yep."
+  },
+  {
+   "spk": "C",
+   "start": 1359.99,
+   "end": 1361.07,
+   "text": "See if it's accurate."
+  },
+  {
+   "spk": "A",
+   "start": 1361.3,
+   "end": 1363.65,
+   "text": "So I've yeah, I've put that in already to"
+  },
+  {
+   "spk": "B",
+   "start": 1364.33,
+   "end": 1365.56,
+   "text": "Okay, that's cool, that's good."
+  },
+  {
+   "spk": "A",
+   "start": 1365.13,
+   "end": 1365.62,
+   "text": "Sort of."
+  },
+  {
+   "spk": "A",
+   "start": 1367.97,
+   "end": 1373.61,
+   "text": "So yeah, again concretely to the start-up start-up um libraries window."
+  },
+  {
+   "spk": "A",
+   "start": 1376.16,
+   "end": 1376.56,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 1380.33,
+   "end": 1387.64,
+   "text": "So who would the the um I_D_F_s? I mean the D_F_s. The document frequencies for each word in the corpus."
+  },
+  {
+   "spk": "A",
+   "start": 1386.87,
+   "end": 1387.96,
+   "text": "Well, can I"
+  },
+  {
+   "spk": "C",
+   "start": 1387.12,
+   "end": 1390.19,
+   "text": "Um do we actually need the uh the frequencies?"
+  },
+  {
+   "spk": "B",
+   "start": 1390.58,
+   "end": 1395.09,
+   "text": "Yeah, to do um what Steve's talking about you do. To do the topic labelling."
+  },
+  {
+   "spk": "C",
+   "start": 1392.95,
+   "end": 1393.15,
+   "text": "Yeah?"
+  },
+  {
+   "spk": "C",
+   "start": 1394.8,
+   "end": 1396.58,
+   "text": "Oh right, that. Right. Yeah, okay. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1396.54,
+   "end": 1400.9,
+   "text": "Yeah, how is that? I mean do you think you would have have time for that as well?"
+  },
+  {
+   "spk": "C",
+   "start": 1401.6,
+   "end": 1404.26,
+   "text": "Well thing is if it's being done, there were there was"
+  },
+  {
+   "spk": "B",
+   "start": 1402.43,
+   "end": 1407.9,
+   "text": "If somebody's done the keywords or the the g I_D_F_s or the D_F_s already would."
+  },
+  {
+   "spk": "C",
+   "start": 1406.51,
+   "end": 1431.07,
+   "text": "Yeah. There's a @'s trying to get uh to work on Friday. Um they did have all that and it was sorta built in and just uh had some trouble getting it running properly. Um but it had sort of all that standard sort of stuff, but it w it last I heard it wasn't working. So She was gonna look at, you know, more straight-forward sorta thing that really just fulfils what we need it to do. But if we need the if we do need the frequencies, then"
+  },
+  {
+   "spk": "B",
+   "start": 1430.73,
+   "end": 1433.04,
+   "text": "Can't you do any better for our search without the T_F_I_D_F_?"
+  },
+  {
+   "spk": "C",
+   "start": 1433.68,
+   "end": 1434.67,
+   "text": "Um I don't know."
+  },
+  {
+   "spk": "B",
+   "start": 1435.68,
+   "end": 1469.21,
+   "text": "I think you need to. It's the amount that they occur over documents. Basically, the amount they D_F_ is the document frequency is the amount that each word occurs um no, what is it? Term frequency is the amount that that it occurs in ea one of them is the amount it occurs in each document and the other one is the amount it g occurs generally. So if you so the more it occurs in specific documents, compared compared to its general score, the bet more informative it is about a certain"
+  },
+  {
+   "spk": "C",
+   "start": 1437.84,
+   "end": 1440.39,
+   "text": "Um well it was would've been like a list of"
+  },
+  {
+   "spk": "A",
+   "start": 1438.3,
+   "end": 1440.3,
+   "text": "Wha what does T_F_I_D_F_ stand for?"
+  },
+  {
+   "spk": "C",
+   "start": 1443.89,
+   "end": 1444.52,
+   "text": "What's it stand for?"
+  },
+  {
+   "spk": "C",
+   "start": 1446.36,
+   "end": 1446.47,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1462.39,
+   "end": 1463.5,
+   "text": "Oh. Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1465.28,
+   "end": 1465.68,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1465.33,
+   "end": 1467.11,
+   "text": "Yeah. Ah."
+  },
+  {
+   "spk": "A",
+   "start": 1468.83,
+   "end": 1479.31,
+   "text": "So the general score, would that be a um for the whole of the language or the for all the whole of the corpus? Okay. Okay. Well, you know, you can you might have some general frequencies."
+  },
+  {
+   "spk": "B",
+   "start": 1473.03,
+   "end": 1485.48,
+   "text": "The corpus, the corpus, still data. Yeah. No. Yeah. Yeah. But plus a stop list, so you remove stuff that doesn't ta it like yeah, and then the, which is gonna a a prob basically equal score."
+  },
+  {
+   "spk": "C",
+   "start": 1473.53,
+   "end": 1481.87,
+   "text": "Well the corpus yeah. So yeah, the probably probably term frequency. Yeah, so the general one is pr yeah, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1481.52,
+   "end": 1482.72,
+   "text": "Oh, I see."
+  },
+  {
+   "spk": "C",
+   "start": 1484.69,
+   "end": 1484.85,
+   "text": "Right."
+  },
+  {
+   "spk": "A",
+   "start": 1485.71,
+   "end": 1495.07,
+   "text": "So what would the if we had the these fake topics, what what would the what would they look like? A bunch. Just a list of like three words or something.."
+  },
+  {
+   "spk": "B",
+   "start": 1487.43,
+   "end": 1487.97,
+   "text": "Or a massive"
+  },
+  {
+   "spk": "B",
+   "start": 1489.64,
+   "end": 1501.87,
+   "text": "Bunch of key-words. That'd probably be easiest thing. Key-words. Yeah, key-words, three f three, five words. In both documents. Yeah, term frequency inverse document frequency."
+  },
+  {
+   "spk": "C",
+   "start": 1496.32,
+   "end": 1500.08,
+   "text": "Actually what's the I_ in T_F_I_D_F_? Really? Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1504.29,
+   "end": 1508.45,
+   "text": "I did do it once, I do have a Java class that does it for something, I don't know whether it'll work with this. But"
+  },
+  {
+   "spk": "C",
+   "start": 1506.68,
+   "end": 1506.9,
+   "text": "Oh yeah?"
+  },
+  {
+   "spk": "A",
+   "start": 1507.79,
+   "end": 1526.12,
+   "text": "Alright. Because that would be really handy then, we can actually test it on the user, as opposed to just doing it and not using it. 'Cause if you just have the segmentation, that's great, but we can't we can't compare it to the to the uh hand annotated, you know, the hand segmented tool."
+  },
+  {
+   "spk": "C",
+   "start": 1508.55,
+   "end": 1508.83,
+   "text": "Alright."
+  },
+  {
+   "spk": "C",
+   "start": 1515.62,
+   "end": 1516.01,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1520.32,
+   "end": 1520.67,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1524.82,
+   "end": 1525.13,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1526.6,
+   "end": 1540.48,
+   "text": "Yeah. also key-words gives you a a whole new type of search. You do keyword search. But you could do key-word search could be topic search, can they can be the same thing. Instead uh it would just search for key-words when it when they you tell him that with topics, but actually get searching with key-words."
+  },
+  {
+   "spk": "C",
+   "start": 1527.18,
+   "end": 1527.37,
+   "text": "Uh-huh"
+  },
+  {
+   "spk": "B",
+   "start": 1542.03,
+   "end": 1543.15,
+   "text": "For each do you see what I mean?"
+  },
+  {
+   "spk": "A",
+   "start": 1542.24,
+   "end": 1543.95,
+   "text": "Hmm. Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1546.4,
+   "end": 1546.82,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1548.48,
+   "end": 1550.0,
+   "text": "Yeah, that would work. That'd be really nice."
+  },
+  {
+   "spk": "B",
+   "start": 1553.41,
+   "end": 1576.24,
+   "text": "But I suppose even calculating the the w the the what's-its-faces themselves would be too much too long. The easy bit is it's probably the easiest to calculate them based upon in their whole occurrences in i in the corpus than it is to calculate them per topic, 'cause you don't have to integrate as much information."
+  },
+  {
+   "spk": "A",
+   "start": 1573.47,
+   "end": 1574.97,
+   "text": "Mm, yeah, yeah, definitely."
+  },
+  {
+   "spk": "C",
+   "start": 1574.37,
+   "end": 1574.64,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 1579.73,
+   "end": 1583.59,
+   "text": "No, you can do you can do search without T_F_I_D_F_, you just can't rank the search."
+  },
+  {
+   "spk": "C",
+   "start": 1584.68,
+   "end": 1590.82,
+   "text": "Oh yeah. Well do we need to? I mean we're just looking oh, for for your s for your stuff I guess, yeah. For topic with"
+  },
+  {
+   "spk": "A",
+   "start": 1585.04,
+   "end": 1589.46,
+   "text": "Yeah, that's what I'm thinking too, yeah. Well, do we want to? Do we want to?"
+  },
+  {
+   "spk": "B",
+   "start": 1587.16,
+   "end": 1594.88,
+   "text": "Yeah. No no no, but that's what isn't that what the idea was in the first place to rank these rank the results so that"
+  },
+  {
+   "spk": "A",
+   "start": 1595.18,
+   "end": 1604.25,
+   "text": "Sort of, but then the main idea was more like to to speed it up, speed the search up, because N_X_T_ over the over the whole of the corpus was just not feasible. But it would be"
+  },
+  {
+   "spk": "C",
+   "start": 1595.83,
+   "end": 1596.12,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 1600.62,
+   "end": 1600.92,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1602.64,
+   "end": 1606.0,
+   "text": "Yeah, but that won't slow it down. Ranking it won't slow it down."
+  },
+  {
+   "spk": "C",
+   "start": 1602.82,
+   "end": 1603.04,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1607.37,
+   "end": 1615.33,
+   "text": "No, but the general inverted file. Oh, yeah. Yeah yeah yeah. That would just be a nice extra."
+  },
+  {
+   "spk": "B",
+   "start": 1610.68,
+   "end": 1618.18,
+   "text": "Yeah. It still uses an inverted file, but it ranks the results by the amount by the higher yeah. I thought that was part of it, but yeah, okay, it doesn't matter if it's not."
+  },
+  {
+   "spk": "A",
+   "start": 1618.26,
+   "end": 1626.31,
+   "text": "Yeah, I I wasn't sure if it was or not. True. It's true. So what, it's only interim."
+  },
+  {
+   "spk": "C",
+   "start": 1619.36,
+   "end": 1627.46,
+   "text": "Hmm. I don't think we had that in the the document. Yeah. Yeah, exactly. I know."
+  },
+  {
+   "spk": "B",
+   "start": 1620.14,
+   "end": 1620.52,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 1622.42,
+   "end": 1627.1,
+   "text": "No, we did Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1629.77,
+   "end": 1633.74,
+   "text": "But yeah, I guess uh if you do if if that's not part of it, don't worry about it, it doesn't"
+  },
+  {
+   "spk": "C",
+   "start": 1630.0,
+   "end": 1630.19,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1633.65,
+   "end": 1637.84,
+   "text": "Right. Yeah, b nice to have. Mm-hmm. Right."
+  },
+  {
+   "spk": "A",
+   "start": 1633.67,
+   "end": 1649.98,
+   "text": "Yeah, I mean if you have time. Do that as well, that'd be really nice, yeah. 'Cause I mean then then it would give you like if you searched for a word, it would give you the the meetings, but also how often the w that word occurred in that meeting. That would be so useful. Yeah. Yeah, exactly."
+  },
+  {
+   "spk": "B",
+   "start": 1635.61,
+   "end": 1637.83,
+   "text": "'Cause I'm only gonna do this if I've got time anyway. So"
+  },
+  {
+   "spk": "B",
+   "start": 1646.84,
+   "end": 1652.82,
+   "text": "Yeah. Well it'd just give you a rank. It would that was the whole point was to if you say, this is your top one, this is your bottom."
+  },
+  {
+   "spk": "C",
+   "start": 1648.18,
+   "end": 1663.17,
+   "text": "Mm. Well I don't know. Actually 'cause the thing is I mean typically yeah. But th um the thing is we're just looking for when it happens in a meeting, if they're looking for particular term or something, they just wanna know if that term exists there and where does it exist and I wanna see it, you know."
+  },
+  {
+   "spk": "A",
+   "start": 1652.87,
+   "end": 1653.37,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1662.34,
+   "end": 1667.46,
+   "text": "Yeah. But say but it's How how informative? That T_F_I_D_F_ is an informative score, isn't it. So"
+  },
+  {
+   "spk": "A",
+   "start": 1662.54,
+   "end": 1676.54,
+   "text": "Yeah, but it would be useful if you yeah. You know, you c if you have a if if you search for language and you return like, you know, basically all of the meetings, you wanna see where they actually spoke about it and where they just mentioned it once."
+  },
+  {
+   "spk": "C",
+   "start": 1667.09,
+   "end": 1667.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1672.35,
+   "end": 1672.62,
+   "text": "'Kay."
+  },
+  {
+   "spk": "C",
+   "start": 1675.71,
+   "end": 1698.43,
+   "text": "But if it's like a two word term, does the T_F_I_D_F_ handle that? It's not a compound noun, it's just two words together. Um in f I don't know. I don't know. Just something like uh Edinburgh University. Yeah. Well, essentially, I don't know. Or sunny day. You know."
+  },
+  {
+   "spk": "B",
+   "start": 1679.59,
+   "end": 1682.3,
+   "text": "Depends how you treat your compound nouns."
+  },
+  {
+   "spk": "A",
+   "start": 1680.99,
+   "end": 1681.46,
+   "text": "Ah."
+  },
+  {
+   "spk": "B",
+   "start": 1684.31,
+   "end": 1685.25,
+   "text": "like what?"
+  },
+  {
+   "spk": "A",
+   "start": 1690.68,
+   "end": 1691.42,
+   "text": "Language and"
+  },
+  {
+   "spk": "B",
+   "start": 1693.08,
+   "end": 1701.07,
+   "text": "As a compound noun. Uh Sunny day, yeah. And like an adjective, yeah. Um"
+  },
+  {
+   "spk": "A",
+   "start": 1696.07,
+   "end": 1700.03,
+   "text": "No, just like Edinburgh and language. alright."
+  },
+  {
+   "spk": "B",
+   "start": 1703.03,
+   "end": 1711.63,
+   "text": "in its most simple form it would do a separate rank for each one, each term. You could make it more complicated and make it do for th for the yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1707.51,
+   "end": 1707.73,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1709.45,
+   "end": 1732.38,
+   "text": "Let's not make it more complicated. Yeah. Because the thing is the thing is that the way we were doing it we were just looking for the words, period, each word in the um in the index. Well that's way we were thinking about it. And then then it's just saying were these two words in in any of these documents, and then if it was then we go closer and do the the N_X_T_ search uh to look for the exact term or the regular expression or whatever."
+  },
+  {
+   "spk": "A",
+   "start": 1711.03,
+   "end": 1715.47,
+   "text": "And then and then ad add those up or something. Or what? How would you combine them, that's the question."
+  },
+  {
+   "spk": "B",
+   "start": 1714.08,
+   "end": 1716.98,
+   "text": "Yeah. You can just add 'em up, or you can"
+  },
+  {
+   "spk": "B",
+   "start": 1720.42,
+   "end": 1722.83,
+   "text": "Yeah, yeah. Yeah, you don't wanna start looking for bo"
+  },
+  {
+   "spk": "B",
+   "start": 1728.47,
+   "end": 1729.76,
+   "text": "Yeah. Um"
+  },
+  {
+   "spk": "B",
+   "start": 1732.24,
+   "end": 1747.74,
+   "text": "I guess you just do a sum of the um of the the individual T_F_I_D_F_ for each term returned, and that generally will be a bit crude, but it will give you a d score, and the higher the more uh more informative each term is for each thing would give you a"
+  },
+  {
+   "spk": "C",
+   "start": 1740.26,
+   "end": 1740.53,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1748.27,
+   "end": 1748.48,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 1749.57,
+   "end": 1752.28,
+   "text": "a thing. It's pretty crude anyway, but it's just looking for um"
+  },
+  {
+   "spk": "B",
+   "start": 1754.14,
+   "end": 1765.86,
+   "text": "if it's all it's gonna do is look for six separate c oh, 'cause then it's gonna go into the N_X_T_ search and return that, isn't it. So mm Yeah. Yeah, yeah, that's true. So yeah, that's less crude isn't it. But um"
+  },
+  {
+   "spk": "C",
+   "start": 1758.56,
+   "end": 1762.42,
+   "text": "Yeah. Or we choose the list of meetings that we wanted to search to do that. So yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1764.13,
+   "end": 1764.48,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 1766.17,
+   "end": 1776.36,
+   "text": "Like I'm just wondering if if it's gonna give us something cool, then yeah, absolutely, but if it's sort like if the N_X_T_ search has still gotta be run to find these terms or these, you know, these patterns, then uh"
+  },
+  {
+   "spk": "B",
+   "start": 1774.87,
+   "end": 1780.53,
+   "text": "Groups of terms. Yeah, without doing any like um word pairs, which is just omission."
+  },
+  {
+   "spk": "C",
+   "start": 1779.57,
+   "end": 1793.57,
+   "text": "Or also like do um wild cards work for something like that? So if you're looking for wireless, wired, wire, blah, blah, blah, you do wire with a star and um no? Not y actually, that's a problem for me too. So Or Pernilla. And uh"
+  },
+  {
+   "spk": "B",
+   "start": 1788.51,
+   "end": 1820.58,
+   "text": "Yeah, I don't know how that works. That's how I remem Yeah. But then the idea is, that gives you an informative score. How you combine that is is up to you. I guess it there's lots in the literature. I if s if you were is there's a lo whole load about it in Manning and Schutz. So They've got a whole chunk about it's so just I_R_, isn't this. Basic information retrieval. They've got a big a good chapter on it. If you haven't got it, it's on Cognate., yeah. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1796.83,
+   "end": 1798.46,
+   "text": "Yeah, 'cause"
+  },
+  {
+   "spk": "C",
+   "start": 1803.29,
+   "end": 1806.53,
+   "text": "Actually it should work, yeah. Okay, then I'm just yeah. Sure that's not too bad."
+  },
+  {
+   "spk": "C",
+   "start": 1810.36,
+   "end": 1810.57,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1814.54,
+   "end": 1816.46,
+   "text": "Oh yeah? Okay.."
+  },
+  {
+   "spk": "C",
+   "start": 1818.8,
+   "end": 1823.42,
+   "text": "Yeah, I've got uh somewhere P_D_F_."
+  },
+  {
+   "spk": "B",
+   "start": 1824.21,
+   "end": 1828.78,
+   "text": "Yeah. Me too. Hundreds of P_D_F_s."
+  },
+  {
+   "spk": "C",
+   "start": 1827.28,
+   "end": 1831.3,
+   "text": "Yeah, what if it's yeah. Do the P_D_F_s, switch it to Postscript, switch it back to P_D_F_, and then"
+  },
+  {
+   "spk": "B",
+   "start": 1831.54,
+   "end": 1832.43,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1835.8,
+   "end": 1838.94,
+   "text": "Don't know. Okay, so that's okay, that might be good."
+  },
+  {
+   "spk": "C",
+   "start": 1840.85,
+   "end": 1842.2,
+   "text": "Alright. Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1842.87,
+   "end": 1871.46,
+   "text": "So to come back to the start-up screen I'm I'm I'm I'm very unsure about what that should look like. I mean we wanna for the part where you can choose choose the the meeting, what kind of information do you wanna have about the meeting? I mean the u the the longer name obviously, if there is one, 'cause they don't all have a longer name. What the users that spoke. The users that took part. But then that's probably pretty much the same for the same group."
+  },
+  {
+   "spk": "C",
+   "start": 1845.22,
+   "end": 1848.19,
+   "text": "Oh, I thought we sort of dis you know what I mean."
+  },
+  {
+   "spk": "B",
+   "start": 1845.6,
+   "end": 1847.52,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1860.24,
+   "end": 1861.36,
+   "text": "Mm-hmm. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1867.65,
+   "end": 1869.23,
+   "text": "Yeah. Or attended, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1872.58,
+   "end": 1877.97,
+   "text": "P probably for the most part, I mean there'll be a set of people that do, and then a sub-set for each meeting probably."
+  },
+  {
+   "spk": "A",
+   "start": 1874.63,
+   "end": 1875.23,
+   "text": "Yeah, I'm not sure."
+  },
+  {
+   "spk": "B",
+   "start": 1876.27,
+   "end": 1879.35,
+   "text": "Do you want that on the start-up screen, yeah? 'Cause"
+  },
+  {
+   "spk": "A",
+   "start": 1878.75,
+   "end": 1884.43,
+   "text": "Yeah, just to give them an idea, general idea what there is and so they can pick a a to um a meeting."
+  },
+  {
+   "spk": "C",
+   "start": 1884.05,
+   "end": 1891.48,
+   "text": "Search for stuff or start working or No. Or or browse okay, like search, browse um"
+  },
+  {
+   "spk": "B",
+   "start": 1886.87,
+   "end": 1888.75,
+   "text": "Yeah, I guess so. Yeah, yeah, I guess that's useful."
+  },
+  {
+   "spk": "C",
+   "start": 1893.49,
+   "end": 1904.22,
+   "text": "Like if you're looking for something speci like, is that what you're thinking? Like if they if they know exactly where they wanna go, they wanna go to, you know, that meeting on December third, and they just wanna go there and see stuff, then they can immediately go and browse that. Um"
+  },
+  {
+   "spk": "A",
+   "start": 1900.45,
+   "end": 1900.68,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1902.17,
+   "end": 1913.58,
+   "text": "Yeah, or w you kn yeah. I wanna look at the meeting where so-and-so spoke um of that, you know, sort of some sort of research group. I want that first meeting. Look at that."
+  },
+  {
+   "spk": "C",
+   "start": 1906.84,
+   "end": 1907.08,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1911.7,
+   "end": 1911.9,
+   "text": "Right."
+  },
+  {
+   "spk": "C",
+   "start": 1913.84,
+   "end": 1914.08,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1918.06,
+   "end": 1939.25,
+   "text": "Yeah. Browse by meeting, browse by blah, browse by speaker. Like did no, I'm just thinking of different ways we can do that, like different buttons on the top. Like if they're looking for particular person, particular working group, particular whatever, I mean we just uh we could break things down like that to that level of detail if we want. Or we could keep a more general. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1925.04,
+   "end": 1926.24,
+   "text": "Oh. Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1937.61,
+   "end": 1950.69,
+   "text": "Mm I don't think we need that, yeah. Because we we just wanna have a way of of yeah. Because as soon as they've got loaded their first meeting, y they can they can browse through that quite nicely."
+  },
+  {
+   "spk": "C",
+   "start": 1951.77,
+   "end": 1964.81,
+   "text": "Um yeah, but I'm just thinking like initially, when they load up. What are the range of things that they'd wanna do? Like if they're part of X_ working group, they'll wanna get in there. Um do we wanna save preferences?"
+  },
+  {
+   "spk": "A",
+   "start": 1958.34,
+   "end": 1958.65,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1967.08,
+   "end": 1967.61,
+   "text": "What do you mean?"
+  },
+  {
+   "spk": "C",
+   "start": 1967.86,
+   "end": 1973.84,
+   "text": "Well, if they're part of B_D_B_ working group, they're gonna wanna look at the B_D_B_ ones and so we'd default to that. Or don't know."
+  },
+  {
+   "spk": "A",
+   "start": 1973.78,
+   "end": 1975.09,
+   "text": "W how how are we gonna know that?"
+  },
+  {
+   "spk": "C",
+   "start": 1976.1,
+   "end": 1980.85,
+   "text": "Based on what they did the last time. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1977.61,
+   "end": 1979.83,
+   "text": "Have a user model."
+  },
+  {
+   "spk": "B",
+   "start": 1978.8,
+   "end": 1982.84,
+   "text": "Uh you can have a save preferences. You could have a save preferenc preferences, I guess."
+  },
+  {
+   "spk": "C",
+   "start": 1983.15,
+   "end": 1983.41,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1984.18,
+   "end": 2009.39,
+   "text": "But that would defy the whole point of browsing, right? If you only wanted to look at like five meetings. Well you just you just uh you just scroll down the list and find your favourite one. I mean It's not like they come back every day and do the same browsing. Let's see what's changed today. Mm."
+  },
+  {
+   "spk": "C",
+   "start": 1986.89,
+   "end": 1999.36,
+   "text": "Mm. Yeah, okay, right. Yeah. Yeah, okay yeah, that's yeah. Right."
+  },
+  {
+   "spk": "B",
+   "start": 1987.95,
+   "end": 1994.48,
+   "text": "Well alright, call it favourites then. You can have a favourites."
+  },
+  {
+   "spk": "B",
+   "start": 1997.22,
+   "end": 2001.05,
+   "text": "Yeah, it's not enough information, is it, to."
+  },
+  {
+   "spk": "C",
+   "start": 2003.39,
+   "end": 2047.37,
+   "text": "What was that? Yeah, exactly. I forget. Right. Um okay. Well no I'm just getting back to sorta what could be on the the start-up screen. Like there is just a range of things we could do, we could have like search options, browse options. I mean just I don't know, just playing around with ideas. Um and then we can tie this into our evaluation uh tasks and say well if you want to search for a meeting or search for a user in a particular meeting, then do this, blah blah blah. So we can, yeah, sort of um, you know, guide them. And just like hey, my task is to do this and there's a button for it. Oh, p perfect. You know. You know. I don't know."
+  },
+  {
+   "spk": "B",
+   "start": 2015.02,
+   "end": 2015.61,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2015.11,
+   "end": 2015.65,
+   "text": "Yeah, yep."
+  },
+  {
+   "spk": "A",
+   "start": 2037.22,
+   "end": 2038.67,
+   "text": "Oh right, oh okay."
+  },
+  {
+   "spk": "A",
+   "start": 2040.49,
+   "end": 2040.8,
+   "text": "Well"
+  },
+  {
+   "spk": "A",
+   "start": 2042.88,
+   "end": 2047.82,
+   "text": "Yeah. No, that's Um"
+  },
+  {
+   "spk": "B",
+   "start": 2045.06,
+   "end": 2046.25,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2048.03,
+   "end": 2049.56,
+   "text": "Yeah, it would be quite good if it has yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2050.24,
+   "end": 2058.64,
+   "text": "I w I wasn't gonna put any, you know, any any help in there any sort of a explanation of how the browser works, to be honest. I wasn't oh right."
+  },
+  {
+   "spk": "C",
+   "start": 2056.82,
+   "end": 2076.25,
+   "text": "No no, that's not what I'm suggesting. No, I'm just saying like these are just like a lot of programmes well kind of lame programmes do have that sort of thing first, just 'cause they don't want people to have to go through all the menus and search themselves and just like do commonly used tasks or just exit and just let me use the programme, you know, as well. So"
+  },
+  {
+   "spk": "B",
+   "start": 2057.19,
+   "end": 2060.01,
+   "text": "Just a b search buttons, so just"
+  },
+  {
+   "spk": "A",
+   "start": 2070.2,
+   "end": 2071.39,
+   "text": "Mm-hmm. I see."
+  },
+  {
+   "spk": "B",
+   "start": 2072.0,
+   "end": 2072.33,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 2074.56,
+   "end": 2076.57,
+   "text": "Yeah yeah. Doofus mode."
+  },
+  {
+   "spk": "A",
+   "start": 2076.16,
+   "end": 2079.37,
+   "text": "But I mean the main thing what you wanna do is to view a meeting, right?"
+  },
+  {
+   "spk": "C",
+   "start": 2079.92,
+   "end": 2082.37,
+   "text": "Probably or search something. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2080.96,
+   "end": 2098.44,
+   "text": "Or search, yeah, yeah. So if even if it just had two things, just said one sai one said take me straight to this meeting and have a m text-box you can enter it, or a drop down menu. And then another that said search that loaded instantly. It loaded up the search screen. Yeah. Yeah yeah, or one that yeah, or one that"
+  },
+  {
+   "spk": "A",
+   "start": 2081.52,
+   "end": 2084.19,
+   "text": "Yeah, or search, yeah. S and both of those we have and"
+  },
+  {
+   "spk": "C",
+   "start": 2092.25,
+   "end": 2097.05,
+   "text": "Yeah, like find specific meeting. You know, that's an easy sort of thing and. Mm."
+  },
+  {
+   "spk": "A",
+   "start": 2098.22,
+   "end": 2110.16,
+   "text": "Yeah, that uh all happens for the search basically. Basically, either the user wa knows which meeting he wants to look at and he just clicks on it, or he doesn't and then he searches for one that sort of looks like"
+  },
+  {
+   "spk": "B",
+   "start": 2100.94,
+   "end": 2101.19,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2108.72,
+   "end": 2110.77,
+   "text": "Mm-hmm. Fits his criteria."
+  },
+  {
+   "spk": "B",
+   "start": 2109.61,
+   "end": 2117.99,
+   "text": "Yeah. Or the other thing to do is just have search as the default. Just it opens and the search window opens. And that's the interface, and you just go from there."
+  },
+  {
+   "spk": "A",
+   "start": 2118.7,
+   "end": 2119.28,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2121.22,
+   "end": 2155.41,
+   "text": "And then that brings up the browser after you f searched for something. Or or the search but the search window could have on it something that said just has a drop down menu that says just and a go button that said take me to this. And so the f so the in yeah, so the f only thing that comes up when you're finished is a um when you start it's just one window like that and it's got all the search stuff like down there. And so this is your search. It's just all here, and here is just go to wherever and a go button. And then from there it takes you to wherever else you wanna go. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2132.65,
+   "end": 2135.51,
+   "text": "Oh, I see what you mean. Inside the search menu, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2145.27,
+   "end": 2145.65,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 2153.27,
+   "end": 2154.68,
+   "text": "Yeah, that's that's what yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2157.04,
+   "end": 2160.49,
+   "text": "And the other topic says welcome to welcome to our browser."
+  },
+  {
+   "spk": "A",
+   "start": 2159.17,
+   "end": 2176.46,
+   "text": "Mm-hmm. Yeah, that looks about right. Um but I'm I'm unsure about how to how to put all the information in there. Because we need drop-down menu, but we want all the information about the name, the longer name, and the sp and the users. So how d how d"
+  },
+  {
+   "spk": "B",
+   "start": 2168.13,
+   "end": 2169.63,
+   "text": "A drop drop-down menu."
+  },
+  {
+   "spk": "B",
+   "start": 2173.44,
+   "end": 2176.56,
+   "text": "Oh, you wanna have oh yeah, the users."
+  },
+  {
+   "spk": "C",
+   "start": 2175.77,
+   "end": 2180.71,
+   "text": "Well we don't actually have user names, do we? Aren't there all these codes like AMI eleven or whatever. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2178.31,
+   "end": 2179.43,
+   "text": "They're always nonsense, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2178.63,
+   "end": 2185.69,
+   "text": "No, but the codes I mean at least maybe if they know the codes and in or the to in or the corpus corpi?"
+  },
+  {
+   "spk": "C",
+   "start": 2182.63,
+   "end": 2182.99,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2184.38,
+   "end": 2185.15,
+   "text": "Yeah, that's true."
+  },
+  {
+   "spk": "C",
+   "start": 2185.2,
+   "end": 2187.89,
+   "text": "In a case like that we do want drop-down. We don't want them to type them, do we?"
+  },
+  {
+   "spk": "A",
+   "start": 2189.68,
+   "end": 2192.27,
+   "text": "Yeah. Drop-down is definitely not"
+  },
+  {
+   "spk": "B",
+   "start": 2190.79,
+   "end": 2191.29,
+   "text": "Yeah, it does."
+  },
+  {
+   "spk": "C",
+   "start": 2191.8,
+   "end": 2198.8,
+   "text": "Okay. Um and allow multiple? No. Okay, you're just looking for one specific speaker, right? Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2197.33,
+   "end": 2216.21,
+   "text": "This is good, but if you wanna search a search, if you wanna look for one meeting and just look at it, then that's fine. Um that's that's true, that's or unless you have two. One one is one one there where you got two, one for meeting, one to speak. Or and you can choose, you can go go for go or go for the other. Go on go for both. If you go for both, you're searching"
+  },
+  {
+   "spk": "A",
+   "start": 2200.84,
+   "end": 2204.56,
+   "text": "Yep, yep. Yeah. But then yeah, as I said, how do you do it?"
+  },
+  {
+   "spk": "C",
+   "start": 2201.39,
+   "end": 2202.78,
+   "text": "Okay. Alright."
+  },
+  {
+   "spk": "A",
+   "start": 2206.2,
+   "end": 2206.68,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 2210.52,
+   "end": 2211.46,
+   "text": "Oh for speakers. M"
+  },
+  {
+   "spk": "A",
+   "start": 2215.3,
+   "end": 2233.44,
+   "text": "No no no, I'm not I'm not saying you can you can pick a user, but you should come up with some list, but an extended list of the of the meetings, so you know, you have B_D_R_, whatever it was called, O_ one. And then it gives you the longer name, blah, and then it gives you the, you know, the participants."
+  },
+  {
+   "spk": "B",
+   "start": 2224.24,
+   "end": 2224.62,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2233.7,
+   "end": 2240.53,
+   "text": "We could do Microsoft stylie and hold it over and it pops up a thing."
+  },
+  {
+   "spk": "C",
+   "start": 2236.87,
+   "end": 2240.99,
+   "text": "Oh. Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 2238.02,
+   "end": 2274.02,
+   "text": "I was thinking that. Yeah. Tool tip. But then yeah. Uh no, it's not at all, I think. A tool tip, yeah. I've not tried that yet, but I was I was gonna do that. I'm very yeah, very keen on that, yeah. Yeah, I'm not sure what th it is that very is that not annoying if you have to hold your m you know, you ha you have t yeah, y yes. They do that a lot, don't they? No, but you know, to to search for a u pecif pec specific user, you have to hold your mouse over that one, wait for it to pop up, hold your mouse on that one, wait for the pop Um"
+  },
+  {
+   "spk": "B",
+   "start": 2242.02,
+   "end": 2243.02,
+   "text": "Is that complicated?"
+  },
+  {
+   "spk": "C",
+   "start": 2244.93,
+   "end": 2246.15,
+   "text": "A tool tip. Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 2248.83,
+   "end": 2252.59,
+   "text": "Mouse over, isn't it, or something. Actually in this n Oh let's do that then."
+  },
+  {
+   "spk": "B",
+   "start": 2258.32,
+   "end": 2264.09,
+   "text": "You get out of the bloody way, I'm trying to do a search the damn thing."
+  },
+  {
+   "spk": "C",
+   "start": 2260.95,
+   "end": 2261.16,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2264.19,
+   "end": 2264.37,
+   "text": "'Cause"
+  },
+  {
+   "spk": "C",
+   "start": 2270.69,
+   "end": 2272.78,
+   "text": "Yeah, that's true. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2270.76,
+   "end": 2295.95,
+   "text": "Yeah, that's true, that's annoying. But that's why you could just have a list of your users then. And just you just say I wanna look for this user. Go. Find me. Find me, then then then it pulls up a list of all the ones who got that user in it. And then you search then but then you didn't search. Maybe just leave it, just have them there, and don't worry about the speakers. If they're doing speakers, they're doing search. It's not the same as doing a a quick access."
+  },
+  {
+   "spk": "A",
+   "start": 2292.46,
+   "end": 2292.85,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 2294.4,
+   "end": 2294.67,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2296.14,
+   "end": 2296.47,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 2298.16,
+   "end": 2314.87,
+   "text": "Yeah. It'd just be nice to have some basic information on on each of the meetings. Yeah, I'm thinking that that updates depending on what you've got highlighted. Yeah, maybe that's the best idea then. So you've got a drop-down menu, a search a search button not search, go button."
+  },
+  {
+   "spk": "B",
+   "start": 2301.16,
+   "end": 2308.21,
+   "text": "Yeah. Or you can have a f text box there that's got yeah, as you go over them. Then that doesn't get in your in the way."
+  },
+  {
+   "spk": "C",
+   "start": 2305.49,
+   "end": 2309.54,
+   "text": "Yeah, just so yeah. That's like nice and easy. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2317.13,
+   "end": 2317.76,
+   "text": "And then"
+  },
+  {
+   "spk": "A",
+   "start": 2320.0,
+   "end": 2323.66,
+   "text": "Some sort of field which updates dynamically depending on what you've got highlighted."
+  },
+  {
+   "spk": "B",
+   "start": 2323.89,
+   "end": 2326.18,
+   "text": "Yeah. The full name and then speakers."
+  },
+  {
+   "spk": "A",
+   "start": 2326.36,
+   "end": 2327.99,
+   "text": "Yeah. Yeah, that sounds good."
+  },
+  {
+   "spk": "B",
+   "start": 2328.44,
+   "end": 2332.84,
+   "text": "Yeah. We can do all of that without even ever going anywhere near loading up a"
+  },
+  {
+   "spk": "B",
+   "start": 2334.65,
+   "end": 2335.05,
+   "text": "I think."
+  },
+  {
+   "spk": "A",
+   "start": 2336.35,
+   "end": 2336.68,
+   "text": "I think."
+  },
+  {
+   "spk": "B",
+   "start": 2337.23,
+   "end": 2342.64,
+   "text": "Oh cool. And uh a thing. A meeting, a nom. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2338.78,
+   "end": 2344.96,
+   "text": "Nom. Yeah. What does nom actually stand for?"
+  },
+  {
+   "spk": "C",
+   "start": 2340.25,
+   "end": 2341.65,
+   "text": "Mm-hmm. Right."
+  },
+  {
+   "spk": "B",
+   "start": 2345.38,
+   "end": 2349.56,
+   "text": "I think it's in the right object model, but I'm not sure."
+  },
+  {
+   "spk": "C",
+   "start": 2346.09,
+   "end": 2354.42,
+   "text": "Just yeah. Just but it's I think in that case it's the wr write corpus? Is that what it is? Writable corpus or something. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2346.97,
+   "end": 2349.3,
+   "text": "NITE, oh yes."
+  },
+  {
+   "spk": "B",
+   "start": 2351.75,
+   "end": 2360.68,
+   "text": "No uh yeah, is you're right, it's the right corpus, yeah. It's the not right corpus and then you got not right elements in it. Got not right attributes in"
+  },
+  {
+   "spk": "A",
+   "start": 2354.35,
+   "end": 2355.23,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 2357.94,
+   "end": 2359.23,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2358.11,
+   "end": 2363.58,
+   "text": "Oh, yeah. You've got lots of nom something and then NITE something and then N_ something."
+  },
+  {
+   "spk": "C",
+   "start": 2361.91,
+   "end": 2364.88,
+   "text": "Yeah. And N_X_T_ something and"
+  },
+  {
+   "spk": "B",
+   "start": 2363.6,
+   "end": 2380.97,
+   "text": "Yeah. I think the N_ ones are interfaces and the NITE one one of the ways round one's an interface and one's actually an implemented class. Uh 'Cause you go back enough and the um the what's its name is not very good. The A_P_I_ is alright, but there's not a lot of description in it. It's very crude. It tells you what"
+  },
+  {
+   "spk": "A",
+   "start": 2367.58,
+   "end": 2369.82,
+   "text": "Oh really? Oh. Oh."
+  },
+  {
+   "spk": "C",
+   "start": 2369.3,
+   "end": 2371.0,
+   "text": "Oh. Right."
+  },
+  {
+   "spk": "C",
+   "start": 2377.84,
+   "end": 2378.24,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2378.92,
+   "end": 2391.58,
+   "text": "No. In most of the descriptions are hints to each other saying you've gotta update this, Jonathan. This is this is uni unintelligible. Great. I know it is."
+  },
+  {
+   "spk": "B",
+   "start": 2383.74,
+   "end": 2411.99,
+   "text": "Yeah. Yeah. Yeah. So you end up just it saying returns an N_ text box. Okay, what's that? Doh. It's a implementation of an N_ text interface. What's that? Oh, it's a extended version of a Stop it."
+  },
+  {
+   "spk": "C",
+   "start": 2385.42,
+   "end": 2391.11,
+   "text": "Yeah. Right. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2396.65,
+   "end": 2396.93,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2399.16,
+   "end": 2401.23,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2399.53,
+   "end": 2400.51,
+   "text": "Area, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2403.97,
+   "end": 2416.2,
+   "text": "Yeah. Yeah. Yeah, yep definitely. Not very fun. Right, so anyone else got anything to say?"
+  },
+  {
+   "spk": "C",
+   "start": 2406.38,
+   "end": 2409.8,
+   "text": "Yeah, drove you crazy. Oh God."
+  },
+  {
+   "spk": "C",
+   "start": 2413.38,
+   "end": 2413.89,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 2416.62,
+   "end": 2419.21,
+   "text": "Um not really, just gonna keep on going."
+  },
+  {
+   "spk": "A",
+   "start": 2421.19,
+   "end": 2425.79,
+   "text": "Do we yeah, do we want another meeting at the end of the week um with Pernilla?"
+  },
+  {
+   "spk": "B",
+   "start": 2427.6,
+   "end": 2428.7,
+   "text": "Might be useful, mightn't it?"
+  },
+  {
+   "spk": "A",
+   "start": 2428.6,
+   "end": 2436.12,
+   "text": "Yeah. Yeah, something like that. I mean uh I think I'm gonna do quite a bit of work this week, so I'll have probably more to talk about."
+  },
+  {
+   "spk": "C",
+   "start": 2429.09,
+   "end": 2430.25,
+   "text": "Like Friday afternoon or something?"
+  },
+  {
+   "spk": "B",
+   "start": 2436.95,
+   "end": 2438.09,
+   "text": "Yeah, I should have more to talk about."
+  },
+  {
+   "spk": "C",
+   "start": 2438.08,
+   "end": 2448.88,
+   "text": "Okay. Then we won't have to have the meeting with Steve on Tuesday. Or at all. Yeah. So Do we wanna arrange this get this one earlier maybe? Three or I don't know."
+  },
+  {
+   "spk": "A",
+   "start": 2438.17,
+   "end": 2438.98,
+   "text": "I think yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2443.4,
+   "end": 2443.64,
+   "text": "Well"
+  },
+  {
+   "spk": "A",
+   "start": 2448.43,
+   "end": 2451.24,
+   "text": "If you like. Well, we can disc uh discuss that on Friday if we have one."
+  },
+  {
+   "spk": "B",
+   "start": 2449.08,
+   "end": 2450.11,
+   "text": "Oh, for next week."
+  },
+  {
+   "spk": "C",
+   "start": 2450.98,
+   "end": 2451.68,
+   "text": "Yeah, that's true."
+  },
+  {
+   "spk": "C",
+   "start": 2453.86,
+   "end": 2454.07,
+   "text": "True."
+  },
+  {
+   "spk": "C",
+   "start": 2455.87,
+   "end": 2456.78,
+   "text": "Mm 'kay, yeah, sure."
+  },
+  {
+   "spk": "A",
+   "start": 2455.91,
+   "end": 2457.56,
+   "text": "Friday? What what time?"
+  },
+  {
+   "spk": "C",
+   "start": 2459.14,
+   "end": 2459.83,
+   "text": "Um"
+  },
+  {
+   "spk": "A",
+   "start": 2461.41,
+   "end": 2461.74,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 2461.77,
+   "end": 2463.62,
+   "text": "No, just after S_P_ two."
+  },
+  {
+   "spk": "C",
+   "start": 2463.98,
+   "end": 2475.96,
+   "text": "Hmm. Possibly, I don't know. Usually by then it's need a break. Um although well, I don't know, 'cause it's the lab and try and get some work done for the the lab stuff."
+  },
+  {
+   "spk": "B",
+   "start": 2469.74,
+   "end": 2471.44,
+   "text": "Yeah, yeah. I don't mean straight after."
+  },
+  {
+   "spk": "B",
+   "start": 2474.6,
+   "end": 2477.43,
+   "text": "Yeah, for that. Yeah, that could be quite good."
+  },
+  {
+   "spk": "C",
+   "start": 2477.51,
+   "end": 2477.82,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2477.76,
+   "end": 2480.19,
+   "text": "I've got a doctor's appointment at ten to two."
+  },
+  {
+   "spk": "C",
+   "start": 2480.6,
+   "end": 2482.98,
+   "text": "Oh, okay. Ten to two."
+  },
+  {
+   "spk": "B",
+   "start": 2481.36,
+   "end": 2482.58,
+   "text": "Right. Um"
+  },
+  {
+   "spk": "A",
+   "start": 2484.6,
+   "end": 2486.27,
+   "text": "What? Li"
+  },
+  {
+   "spk": "B",
+   "start": 2484.92,
+   "end": 2487.85,
+   "text": "Friday morning?"
+  },
+  {
+   "spk": "C",
+   "start": 2487.48,
+   "end": 2494.36,
+   "text": "Or th three o'clock? Or no or you wanna get out. Get away. Okay, right."
+  },
+  {
+   "spk": "B",
+   "start": 2489.4,
+   "end": 2489.95,
+   "text": "Three o'clock."
+  },
+  {
+   "spk": "B",
+   "start": 2491.48,
+   "end": 2495.45,
+   "text": "I don't know. Maybe I do, I'm not sure what I'm doing this weekend. Um"
+  },
+  {
+   "spk": "C",
+   "start": 2497.68,
+   "end": 2505.43,
+   "text": "'Cause I think she's got a class at eleven. We've all got cla well three of us have class at twelve. Um could go"
+  },
+  {
+   "spk": "A",
+   "start": 2504.2,
+   "end": 2505.44,
+   "text": "W how about qui"
+  },
+  {
+   "spk": "B",
+   "start": 2504.53,
+   "end": 2508.15,
+   "text": "Two. Should we say three o'clock and then if there's a v serious problem, I'll tell you."
+  },
+  {
+   "spk": "C",
+   "start": 2507.76,
+   "end": 2519.21,
+   "text": "Or if we could try one. We could try shortly after. Well yea yeah well yeah. Well it wouldn't be a long meeting then. Or no. Would you wanna no, probably not. If one's bad for you, then it won't okay."
+  },
+  {
+   "spk": "A",
+   "start": 2510.67,
+   "end": 2511.06,
+   "text": "I can't."
+  },
+  {
+   "spk": "A",
+   "start": 2515.72,
+   "end": 2527.53,
+   "text": "Um what I oh, no no, that that would only give us like thirty five minutes or something. Well what how about quite late? Like you know, five or six."
+  },
+  {
+   "spk": "C",
+   "start": 2522.35,
+   "end": 2522.78,
+   "text": "Right, okay."
+  },
+  {
+   "spk": "B",
+   "start": 2524.39,
+   "end": 2526.22,
+   "text": "It's might not be too we th I don't think we need a probably"
+  },
+  {
+   "spk": "B",
+   "start": 2527.92,
+   "end": 2529.04,
+   "text": "Three's better than five or six."
+  },
+  {
+   "spk": "C",
+   "start": 2528.55,
+   "end": 2529.33,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2531.17,
+   "end": 2532.82,
+   "text": "Well three o'clock, let's say three o'clock for now."
+  },
+  {
+   "spk": "B",
+   "start": 2532.27,
+   "end": 2543.43,
+   "text": "three so say three o'clock and then um if there's a problem with that, then if three o'clock's a problem, five or six will be a problem, 'cause I won't be here. But I don't think that won't be I'm not sure."
+  },
+  {
+   "spk": "A",
+   "start": 2541.57,
+   "end": 2541.95,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 2544.14,
+   "end": 2548.74,
+   "text": "Right. I'll write um I'll write this meeting up and I'll send it to Pernilla as well."
+  },
+  {
+   "spk": "C",
+   "start": 2548.87,
+   "end": 2549.96,
+   "text": "Okay.."
+  },
+  {
+   "spk": "B",
+   "start": 2549.82,
+   "end": 2566.49,
+   "text": "Is she collecting them? Oh, you're just sending it to No. I mean, is she collecting oh right, oh yeah, sorry. Yeah. School for the gifted. Yeah. Well I thought somebody was collecting them. But right, well that's what I thought when you said that."
+  },
+  {
+   "spk": "A",
+   "start": 2551.44,
+   "end": 2568.27,
+   "text": "No. Because she's not here. I collect meeting summaries. Yeah, no, we should probably do that at end, depending on"
+  },
+  {
+   "spk": "C",
+   "start": 2554.98,
+   "end": 2555.14,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2568.47,
+   "end": 2568.74,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2568.98,
+   "end": 2572.62,
+   "text": "Then we'd know who's missed them or who's if we've done any."
+  },
+  {
+   "spk": "A",
+   "start": 2570.21,
+   "end": 2594.89,
+   "text": "So can we just can we just r repeat briefly what we've spoken about. So we've din done uh progress on the speaker characterisation, who does the speaker characterisation. We've mentioned topic labelling with uh key-words. Um we discussed if the search should be ranked. And Michael, did you have anything else?"
+  },
+  {
+   "spk": "C",
+   "start": 2570.87,
+   "end": 2571.21,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 2578.94,
+   "end": 2579.03,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2586.11,
+   "end": 2586.37,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2594.7,
+   "end": 2609.95,
+   "text": "Um there's just sorta the basic implementation stuff that I was wondering about. But um no, it should be fine. Um it's just progressing. Um we d did we decide whether it should be ranked? No? For now. 'Cause"
+  },
+  {
+   "spk": "A",
+   "start": 2604.73,
+   "end": 2605.41,
+   "text": "And a start-up window."
+  },
+  {
+   "spk": "B",
+   "start": 2608.15,
+   "end": 2608.47,
+   "text": "No."
+  },
+  {
+   "spk": "A",
+   "start": 2608.49,
+   "end": 2615.48,
+   "text": "Oh well, basically not not unless you've got time for at the end. It would be nice at the end."
+  },
+  {
+   "spk": "C",
+   "start": 2613.98,
+   "end": 2635.26,
+   "text": "Yeah. Well I d I kinda think it would complicate things quite a bit and not bring us a lot. Just because if it is like independently doing the words for a particular document, it's not it's not really getting them together. Like if someone's looking for a particular term. Um I don't know, it just I just don't know if it would bring us that much."
+  },
+  {
+   "spk": "A",
+   "start": 2635.46,
+   "end": 2642.36,
+   "text": "I think it would. Yeah. I think I think it w it would it would give you the most relevant result."
+  },
+  {
+   "spk": "C",
+   "start": 2636.68,
+   "end": 2637.08,
+   "text": "How so?"
+  },
+  {
+   "spk": "C",
+   "start": 2640.93,
+   "end": 2658.11,
+   "text": "If if if they're looking for, like I say, sunny day and, you know, sunny shows up in this document, day shows up, but they're not together. Um or if if they are toge I don't know, it just doesn't you're looking for that term and relevance is kind of irrelevant because if the term shows up, it shows up."
+  },
+  {
+   "spk": "A",
+   "start": 2658.28,
+   "end": 2683.79,
+   "text": "No, but for things like if you search for language, then you might have you have some topics which have as a, you know n some some meetings which have as a topic language, they specifically speak about language, and they use that word like in every sentence. And then you've got those that just mention, you know, mention it briefly, like once or twice saying, you know, my language is German or something stupid that you don't really want. So you wanna distinguish those somehow. Or would be nice anyway."
+  },
+  {
+   "spk": "C",
+   "start": 2672.39,
+   "end": 2672.58,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 2679.33,
+   "end": 2679.52,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 2684.26,
+   "end": 2694.19,
+   "text": "Yeah, that would help a lot for that s for single terms it would be very useful. For multiple terms, unless you wanna do something there will be a way of doing it for multiple terms."
+  },
+  {
+   "spk": "C",
+   "start": 2684.62,
+   "end": 2688.12,
+   "text": "In in that sense for single for single word yeah, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2686.95,
+   "end": 2687.92,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2693.21,
+   "end": 2697.88,
+   "text": "Yeah. Well, create a new yeah. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2693.26,
+   "end": 2696.71,
+   "text": "Uh for multiple terms we can just do something really simple. I mean"
+  },
+  {
+   "spk": "B",
+   "start": 2697.24,
+   "end": 2709.75,
+   "text": "Yeah. Or you could do it and override it by the you ca you could just ignore the d ranking if it doesn't show up together. Or you could perhap you could penalize it, you could just put a b weight against it."
+  },
+  {
+   "spk": "C",
+   "start": 2705.6,
+   "end": 2705.87,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2707.57,
+   "end": 2722.32,
+   "text": "Well, but you still have to do the search. You still have to do the N_X_T_ search then, right? If if it doesn't show up. Yeah, yeah, I know. Yeah. Oh yeah, yeah, it'll yeah,, yeah. Well it wouldn't show up on the search results if it if it didn't exist together. So"
+  },
+  {
+   "spk": "B",
+   "start": 2712.07,
+   "end": 2719.03,
+   "text": "Yeah, you do the N_X_T_ so so it doesn't show up together. Either disregard it or put a weighting against it. So if you g how many pairs you get, you can"
+  },
+  {
+   "spk": "A",
+   "start": 2716.44,
+   "end": 2716.84,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2720.28,
+   "end": 2733.33,
+   "text": "Yeah, just just just disregard it, yeah. Yeah, I mean you'd you'd just do it really simply, you know. You'll have the results as before, but yeah, yeah. Can discuss it on Friday."
+  },
+  {
+   "spk": "B",
+   "start": 2721.31,
+   "end": 2723.73,
+   "text": "Yeah, so then just next. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2724.28,
+   "end": 2724.59,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2726.7,
+   "end": 2739.11,
+   "text": "Yeah. Okay. We'll have we'll have to talk to Pernilla about this then, just 'cause uh see how she's uh doing this. 'Cause if we are using that, I mean it does make sense for that, but uh yeah, and just actually yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2729.81,
+   "end": 2730.98,
+   "text": "Yeah, might have to talk to Pernilla about that."
+  },
+  {
+   "spk": "A",
+   "start": 2740.23,
+   "end": 2742.17,
+   "text": "It doesn't have to be all intelligent."
+  },
+  {
+   "spk": "C",
+   "start": 2742.49,
+   "end": 2745.57,
+   "text": "Yeah. Well that's sorta what is yeah, that's true."
+  },
+  {
+   "spk": "B",
+   "start": 2742.86,
+   "end": 2750.08,
+   "text": "'Cause some things you're gonna get a lot of results for. And if the one that you got just happened to be at the bottom when it was actually the most relevant one, something like that would just push it up."
+  },
+  {
+   "spk": "A",
+   "start": 2745.03,
+   "end": 2745.84,
+   "text": "Yeah, exactly."
+  },
+  {
+   "spk": "C",
+   "start": 2748.79,
+   "end": 2766.25,
+   "text": "Well the thing is also I mean if it's well yeah. Yeah okay, I see what you mean. Um and then we could actually put that like on the list of um meetings that r get returned. If there were fifteen meetings with language is in, then it's gonna show you those and rank them as to which is the highest. So okay, I see that."
+  },
+  {
+   "spk": "B",
+   "start": 2762.82,
+   "end": 2780.75,
+   "text": "Yeah. Which is the highest, exactly. And um also with their something like sunny day, the um if sunny and day aren't mentioned together a lot but sunny just happens to mentions once, then its term will be low and it will push down the other one if you combine them. If you just dup add them together."
+  },
+  {
+   "spk": "C",
+   "start": 2776.86,
+   "end": 2777.02,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 2779.57,
+   "end": 2791.11,
+   "text": "Yeah. Well the thing is I mean that'll be exactly how we're doing it now, like we're just looking for the two words separately, see if they exist in the same document. If they do, then there's a possibility that they c occur together. And then we do the N_X_T_ search on that document."
+  },
+  {
+   "spk": "A",
+   "start": 2790.29,
+   "end": 2790.56,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 2791.24,
+   "end": 2807.98,
+   "text": "Yeah, yeah. But you have no ranking system at the moment, so if something's an amazing w highly ranked thing from T_F_I_D_F_, it could just be ignored because it falls off the bottom of the do you have a assuming you only have you have a return all results for all so you type language and it returns seventy five meetings."
+  },
+  {
+   "spk": "C",
+   "start": 2793.18,
+   "end": 2793.73,
+   "text": "Yeah, no."
+  },
+  {
+   "spk": "C",
+   "start": 2800.26,
+   "end": 2800.58,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 2808.21,
+   "end": 2817.73,
+   "text": "Um well right now it's not doing anything. So I don I don't know I don't know what what it's doing. But yeah. Well I thou yeah. Yeah, I think so. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2811.42,
+   "end": 2818.21,
+   "text": "Well it's not that many meetings. So that sh that shouldn't is there really? Wow. Ooh."
+  },
+  {
+   "spk": "B",
+   "start": 2813.23,
+   "end": 2816.77,
+   "text": "Yeah, there are already seventy f but there are seventy five meeting. Yeah, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2819.2,
+   "end": 2819.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2819.96,
+   "end": 2831.9,
+   "text": "So if it m so yeah, if you return seventy five, wh where do you stop? How do you rank them or something. Or returns twenty, even if it returns twenty, do you cut off at ten, do you rank them, do you what's the threshold? Something like that would be"
+  },
+  {
+   "spk": "C",
+   "start": 2825.76,
+   "end": 2829.86,
+   "text": "Yeah. Yeah. Yeah, that's true. Okay."
+  },
+  {
+   "spk": "A",
+   "start": 2831.54,
+   "end": 2832.56,
+   "text": "Hmm yeah, that's true."
+  },
+  {
+   "spk": "C",
+   "start": 2832.24,
+   "end": 2837.52,
+   "text": "Hmm look through them all. Well"
+  },
+  {
+   "spk": "B",
+   "start": 2834.41,
+   "end": 2836.62,
+   "text": "Look through them all, yeah. One at a time and"
+  },
+  {
+   "spk": "A",
+   "start": 2836.12,
+   "end": 2845.42,
+   "text": "It would be useful as well for a word like language that might occur in all of them. But you wanna find the one that actually contains it usefully somehow."
+  },
+  {
+   "spk": "B",
+   "start": 2845.79,
+   "end": 2846.2,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 2846.79,
+   "end": 2847.02,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2847.83,
+   "end": 2848.13,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 2849.34,
+   "end": 2852.07,
+   "text": "You know, you still wanna be able to search for for the word language."
+  },
+  {
+   "spk": "A",
+   "start": 2854.1,
+   "end": 2854.98,
+   "text": "In a sensible way."
+  },
+  {
+   "spk": "A",
+   "start": 2858.5,
+   "end": 2860.22,
+   "text": "Well we'll discuss it again on Friday."
+  },
+  {
+   "spk": "B",
+   "start": 2866.77,
+   "end": 2867.19,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2874.89,
+   "end": 2875.36,
+   "text": "So is that it?"
+  },
+  {
+   "spk": "C",
+   "start": 2876.28,
+   "end": 2877.07,
+   "text": "I think so."
+  },
+  {
+   "spk": "A",
+   "start": 2876.35,
+   "end": 2878.81,
+   "text": "Yep. Yep. Tick."
+  },
+  {
+   "spk": "B",
+   "start": 2877.33,
+   "end": 2882.03,
+   "text": "We're done. Tick. I've signed off already."
+  },
+  {
+   "spk": "C",
+   "start": 2880.18,
+   "end": 2880.57,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 2882.21,
+   "end": 2882.9,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2889.09,
+   "end": 2889.64,
+   "text": "Mm."
+  }
+ ],
+ "diarization": [
+  [
+   20.66,
+   27.56,
+   "B"
+  ],
+  [
+   21.49,
+   21.7,
+   "C"
+  ],
+  [
+   37.78,
+   38.46,
+   "B"
+  ],
+  [
+   46.45,
+   46.71,
+   "B"
+  ],
+  [
+   47.03,
+   51.51,
+   "C"
+  ],
+  [
+   53.27,
+   56.56,
+   "A"
+  ],
+  [
+   54.96,
+   59.37,
+   "B"
+  ],
+  [
+   55.6,
+   55.77,
+   "C"
+  ],
+  [
+   61.32,
+   62.05,
+   "C"
+  ],
+  [
+   64.31,
+   65.31,
+   "B"
+  ],
+  [
+   64.56,
+   65.24,
+   "C"
+  ],
+  [
+   67.07,
+   67.31,
+   "B"
+  ],
+  [
+   67.11,
+   68.21,
+   "C"
+  ],
+  [
+   67.59,
+   67.93,
+   "A"
+  ],
+  [
+   76.13,
+   76.38,
+   "C"
+  ],
+  [
+   91.88,
+   93.53,
+   "B"
+  ],
+  [
+   93.86,
+   94.19,
+   "C"
+  ],
+  [
+   97.62,
+   98.22,
+   "C"
+  ],
+  [
+   98.39,
+   99.28,
+   "A"
+  ],
+  [
+   103.84,
+   103.98,
+   "C"
+  ],
+  [
+   103.98,
+   105.16,
+   "B"
+  ],
+  [
+   107.14,
+   107.59,
+   "A"
+  ],
+  [
+   107.69,
+   127.11,
+   "C"
+  ],
+  [
+   125.07,
+   148.4,
+   "A"
+  ],
+  [
+   140.86,
+   141.4,
+   "C"
+  ],
+  [
+   151.04,
+   151.95,
+   "A"
+  ],
+  [
+   155.36,
+   157.31,
+   "A"
+  ],
+  [
+   157.93,
+   173.38,
+   "C"
+  ],
+  [
+   166.68,
+   167.86,
+   "A"
+  ],
+  [
+   173.38,
+   235.32,
+   "B"
+  ],
+  [
+   182.5,
+   188.69,
+   "A"
+  ],
+  [
+   183.87,
+   184.08,
+   "C"
+  ],
+  [
+   186.7,
+   186.88,
+   "C"
+  ],
+  [
+   190.53,
+   190.93,
+   "A"
+  ],
+  [
+   216.98,
+   218.65,
+   "A"
+  ],
+  [
+   229.97,
+   232.67,
+   "A"
+  ],
+  [
+   235.2,
+   240.42,
+   "A"
+  ],
+  [
+   235.84,
+   236.08,
+   "C"
+  ],
+  [
+   238.91,
+   269.61,
+   "B"
+  ],
+  [
+   241.42,
+   241.62,
+   "C"
+  ],
+  [
+   244.88,
+   245.35,
+   "A"
+  ],
+  [
+   245.2,
+   245.53,
+   "C"
+  ],
+  [
+   253.63,
+   253.88,
+   "C"
+  ],
+  [
+   264.56,
+   267.37,
+   "A"
+  ],
+  [
+   264.61,
+   264.9,
+   "C"
+  ],
+  [
+   268.08,
+   289.72,
+   "C"
+  ],
+  [
+   269.13,
+   269.72,
+   "A"
+  ],
+  [
+   273.14,
+   273.48,
+   "B"
+  ],
+  [
+   280.21,
+   280.81,
+   "B"
+  ],
+  [
+   282.4,
+   283.2,
+   "B"
+  ],
+  [
+   286.72,
+   343.12,
+   "B"
+  ],
+  [
+   316.24,
+   316.95,
+   "A"
+  ],
+  [
+   337.45,
+   338.49,
+   "C"
+  ],
+  [
+   338.62,
+   343.96,
+   "A"
+  ],
+  [
+   340.53,
+   347.88,
+   "C"
+  ],
+  [
+   345.43,
+   345.99,
+   "A"
+  ],
+  [
+   346.4,
+   348.37,
+   "B"
+  ],
+  [
+   348.63,
+   357.06,
+   "A"
+  ],
+  [
+   355.18,
+   355.48,
+   "B"
+  ],
+  [
+   359.62,
+   363.17,
+   "B"
+  ],
+  [
+   365.17,
+   404.28,
+   "B"
+  ],
+  [
+   368.52,
+   370.78,
+   "A"
+  ],
+  [
+   373.36,
+   375.6,
+   "A"
+  ],
+  [
+   381.46,
+   381.9,
+   "A"
+  ],
+  [
+   388.99,
+   394.99,
+   "C"
+  ],
+  [
+   404.9,
+   405.1,
+   "C"
+  ],
+  [
+   406.41,
+   406.82,
+   "B"
+  ],
+  [
+   414.34,
+   419.73,
+   "B"
+  ],
+  [
+   421.22,
+   427.47,
+   "A"
+  ],
+  [
+   422.37,
+   423.39,
+   "B"
+  ],
+  [
+   424.53,
+   424.89,
+   "C"
+  ],
+  [
+   429.5,
+   450.43,
+   "B"
+  ],
+  [
+   429.63,
+   429.72,
+   "C"
+  ],
+  [
+   441.29,
+   441.6,
+   "A"
+  ],
+  [
+   444.82,
+   445.16,
+   "C"
+  ],
+  [
+   447.06,
+   447.39,
+   "A"
+  ],
+  [
+   449.63,
+   471.63,
+   "A"
+  ],
+  [
+   461.99,
+   463.9,
+   "B"
+  ],
+  [
+   468.34,
+   470.44,
+   "B"
+  ],
+  [
+   470.85,
+   471.1,
+   "C"
+  ],
+  [
+   471.99,
+   482.0,
+   "B"
+  ],
+  [
+   477.15,
+   480.04,
+   "A"
+  ],
+  [
+   481.66,
+   486.7,
+   "A"
+  ],
+  [
+   485.65,
+   489.48,
+   "B"
+  ],
+  [
+   488.68,
+   490.05,
+   "A"
+  ],
+  [
+   491.78,
+   492.31,
+   "A"
+  ],
+  [
+   492.24,
+   500.04,
+   "C"
+  ],
+  [
+   495.71,
+   528.79,
+   "B"
+  ],
+  [
+   502.58,
+   513.45,
+   "C"
+  ],
+  [
+   519.59,
+   520.44,
+   "C"
+  ],
+  [
+   526.49,
+   537.05,
+   "C"
+  ],
+  [
+   531.32,
+   531.46,
+   "B"
+  ],
+  [
+   533.97,
+   539.41,
+   "B"
+  ],
+  [
+   539.19,
+   544.11,
+   "C"
+  ],
+  [
+   543.24,
+   551.44,
+   "B"
+  ],
+  [
+   548.71,
+   549.11,
+   "C"
+  ],
+  [
+   550.49,
+   550.84,
+   "C"
+  ],
+  [
+   551.28,
+   558.29,
+   "A"
+  ],
+  [
+   553.92,
+   555.74,
+   "B"
+  ],
+  [
+   555.02,
+   555.25,
+   "C"
+  ],
+  [
+   558.45,
+   558.72,
+   "C"
+  ],
+  [
+   559.03,
+   564.35,
+   "B"
+  ],
+  [
+   560.75,
+   561.13,
+   "A"
+  ],
+  [
+   565.41,
+   566.07,
+   "A"
+  ],
+  [
+   566.09,
+   571.09,
+   "C"
+  ],
+  [
+   567.52,
+   577.26,
+   "B"
+  ],
+  [
+   571.47,
+   571.71,
+   "A"
+  ],
+  [
+   574.34,
+   574.58,
+   "C"
+  ],
+  [
+   575.93,
+   576.14,
+   "C"
+  ],
+  [
+   576.65,
+   587.9,
+   "A"
+  ],
+  [
+   586.84,
+   587.19,
+   "B"
+  ],
+  [
+   588.62,
+   603.21,
+   "B"
+  ],
+  [
+   598.81,
+   599.04,
+   "A"
+  ],
+  [
+   599.48,
+   602.58,
+   "C"
+  ],
+  [
+   600.57,
+   600.83,
+   "A"
+  ],
+  [
+   603.66,
+   612.54,
+   "A"
+  ],
+  [
+   610.27,
+   615.49,
+   "B"
+  ],
+  [
+   615.53,
+   622.1,
+   "A"
+  ],
+  [
+   618.22,
+   622.25,
+   "B"
+  ],
+  [
+   625.65,
+   625.97,
+   "B"
+  ],
+  [
+   625.68,
+   632.6,
+   "A"
+  ],
+  [
+   628.58,
+   630.17,
+   "B"
+  ],
+  [
+   632.89,
+   638.06,
+   "B"
+  ],
+  [
+   635.27,
+   645.94,
+   "A"
+  ],
+  [
+   638.33,
+   638.61,
+   "C"
+  ],
+  [
+   642.79,
+   654.12,
+   "B"
+  ],
+  [
+   645.9,
+   646.94,
+   "C"
+  ],
+  [
+   655.42,
+   655.69,
+   "A"
+  ],
+  [
+   656.05,
+   672.93,
+   "B"
+  ],
+  [
+   665.01,
+   665.14,
+   "C"
+  ],
+  [
+   666.67,
+   667.22,
+   "A"
+  ],
+  [
+   667.22,
+   667.36,
+   "C"
+  ],
+  [
+   672.25,
+   677.04,
+   "A"
+  ],
+  [
+   676.37,
+   688.6,
+   "B"
+  ],
+  [
+   681.38,
+   687.83,
+   "A"
+  ],
+  [
+   684.52,
+   684.74,
+   "C"
+  ],
+  [
+   690.74,
+   699.24,
+   "B"
+  ],
+  [
+   697.18,
+   697.47,
+   "A"
+  ],
+  [
+   699.88,
+   700.11,
+   "A"
+  ],
+  [
+   700.09,
+   700.39,
+   "C"
+  ],
+  [
+   702.72,
+   706.82,
+   "A"
+  ],
+  [
+   706.56,
+   707.93,
+   "B"
+  ],
+  [
+   708.98,
+   711.35,
+   "A"
+  ],
+  [
+   710.15,
+   714.34,
+   "B"
+  ],
+  [
+   711.52,
+   711.69,
+   "C"
+  ],
+  [
+   713.06,
+   713.22,
+   "A"
+  ],
+  [
+   714.3,
+   725.93,
+   "C"
+  ],
+  [
+   714.68,
+   715.2,
+   "A"
+  ],
+  [
+   721.91,
+   722.25,
+   "A"
+  ],
+  [
+   725.14,
+   733.2,
+   "A"
+  ],
+  [
+   730.7,
+   731.63,
+   "C"
+  ],
+  [
+   733.36,
+   736.98,
+   "C"
+  ],
+  [
+   735.52,
+   741.21,
+   "A"
+  ],
+  [
+   740.58,
+   746.93,
+   "C"
+  ],
+  [
+   742.88,
+   743.91,
+   "A"
+  ],
+  [
+   745.68,
+   748.31,
+   "A"
+  ],
+  [
+   748.76,
+   759.31,
+   "C"
+  ],
+  [
+   751.46,
+   753.04,
+   "A"
+  ],
+  [
+   756.9,
+   767.83,
+   "A"
+  ],
+  [
+   761.14,
+   763.1,
+   "C"
+  ],
+  [
+   764.98,
+   771.02,
+   "C"
+  ],
+  [
+   772.08,
+   772.83,
+   "A"
+  ],
+  [
+   773.11,
+   786.25,
+   "C"
+  ],
+  [
+   775.24,
+   775.5,
+   "A"
+  ],
+  [
+   778.13,
+   778.4,
+   "A"
+  ],
+  [
+   785.79,
+   789.92,
+   "A"
+  ],
+  [
+   788.18,
+   813.04,
+   "C"
+  ],
+  [
+   797.26,
+   799.17,
+   "A"
+  ],
+  [
+   811.59,
+   834.07,
+   "A"
+  ],
+  [
+   817.73,
+   817.93,
+   "C"
+  ],
+  [
+   823.26,
+   823.59,
+   "C"
+  ],
+  [
+   835.64,
+   836.48,
+   "A"
+  ],
+  [
+   838.66,
+   846.15,
+   "A"
+  ],
+  [
+   845.21,
+   845.69,
+   "C"
+  ],
+  [
+   847.8,
+   848.17,
+   "C"
+  ],
+  [
+   849.03,
+   854.17,
+   "A"
+  ],
+  [
+   850.62,
+   850.95,
+   "C"
+  ],
+  [
+   855.93,
+   856.81,
+   "C"
+  ],
+  [
+   856.47,
+   856.85,
+   "A"
+  ],
+  [
+   858.92,
+   890.01,
+   "C"
+  ],
+  [
+   890.41,
+   932.79,
+   "B"
+  ],
+  [
+   893.8,
+   895.33,
+   "C"
+  ],
+  [
+   902.39,
+   904.76,
+   "A"
+  ],
+  [
+   902.56,
+   903.95,
+   "C"
+  ],
+  [
+   910.83,
+   914.85,
+   "C"
+  ],
+  [
+   911.78,
+   942.39,
+   "A"
+  ],
+  [
+   917.38,
+   920.94,
+   "C"
+  ],
+  [
+   937.95,
+   939.25,
+   "C"
+  ],
+  [
+   942.76,
+   944.24,
+   "B"
+  ],
+  [
+   944.47,
+   1001.94,
+   "A"
+  ],
+  [
+   946.45,
+   947.53,
+   "B"
+  ],
+  [
+   960.59,
+   962.33,
+   "C"
+  ],
+  [
+   975.0,
+   975.35,
+   "C"
+  ],
+  [
+   982.53,
+   982.84,
+   "C"
+  ],
+  [
+   990.83,
+   1007.33,
+   "B"
+  ],
+  [
+   991.12,
+   1010.11,
+   "C"
+  ],
+  [
+   1009.3,
+   1018.19,
+   "A"
+  ],
+  [
+   1017.6,
+   1018.9,
+   "C"
+  ],
+  [
+   1018.48,
+   1027.97,
+   "B"
+  ],
+  [
+   1023.06,
+   1023.31,
+   "C"
+  ],
+  [
+   1026.29,
+   1026.59,
+   "C"
+  ],
+  [
+   1029.22,
+   1043.8,
+   "A"
+  ],
+  [
+   1034.4,
+   1035.44,
+   "C"
+  ],
+  [
+   1035.08,
+   1035.53,
+   "B"
+  ],
+  [
+   1037.84,
+   1039.49,
+   "C"
+  ],
+  [
+   1044.6,
+   1052.39,
+   "C"
+  ],
+  [
+   1051.45,
+   1061.43,
+   "A"
+  ],
+  [
+   1057.65,
+   1058.92,
+   "C"
+  ],
+  [
+   1057.94,
+   1065.37,
+   "B"
+  ],
+  [
+   1064.87,
+   1067.92,
+   "C"
+  ],
+  [
+   1065.24,
+   1067.26,
+   "A"
+  ],
+  [
+   1067.74,
+   1072.96,
+   "B"
+  ],
+  [
+   1068.46,
+   1069.87,
+   "A"
+  ],
+  [
+   1072.7,
+   1078.85,
+   "C"
+  ],
+  [
+   1074.02,
+   1074.48,
+   "A"
+  ],
+  [
+   1079.16,
+   1090.59,
+   "B"
+  ],
+  [
+   1088.0,
+   1088.29,
+   "C"
+  ],
+  [
+   1090.93,
+   1093.51,
+   "A"
+  ],
+  [
+   1093.68,
+   1108.87,
+   "B"
+  ],
+  [
+   1102.48,
+   1102.73,
+   "C"
+  ],
+  [
+   1104.86,
+   1105.83,
+   "C"
+  ],
+  [
+   1108.08,
+   1117.99,
+   "A"
+  ],
+  [
+   1114.84,
+   1115.96,
+   "B"
+  ],
+  [
+   1117.55,
+   1120.72,
+   "C"
+  ],
+  [
+   1119.48,
+   1119.74,
+   "B"
+  ],
+  [
+   1120.37,
+   1130.79,
+   "A"
+  ],
+  [
+   1122.75,
+   1123.02,
+   "C"
+  ],
+  [
+   1122.76,
+   1123.01,
+   "B"
+  ],
+  [
+   1131.17,
+   1131.47,
+   "B"
+  ],
+  [
+   1135.09,
+   1149.64,
+   "C"
+  ],
+  [
+   1143.35,
+   1143.64,
+   "A"
+  ],
+  [
+   1149.8,
+   1152.22,
+   "A"
+  ],
+  [
+   1151.85,
+   1154.24,
+   "C"
+  ],
+  [
+   1155.8,
+   1180.07,
+   "C"
+  ],
+  [
+   1177.11,
+   1182.01,
+   "A"
+  ],
+  [
+   1181.31,
+   1184.77,
+   "B"
+  ],
+  [
+   1184.53,
+   1196.54,
+   "C"
+  ],
+  [
+   1189.03,
+   1190.69,
+   "A"
+  ],
+  [
+   1194.39,
+   1203.92,
+   "A"
+  ],
+  [
+   1203.72,
+   1204.34,
+   "B"
+  ],
+  [
+   1204.28,
+   1208.85,
+   "C"
+  ],
+  [
+   1207.72,
+   1209.79,
+   "A"
+  ],
+  [
+   1210.3,
+   1213.88,
+   "B"
+  ],
+  [
+   1210.6,
+   1210.75,
+   "C"
+  ],
+  [
+   1214.24,
+   1248.37,
+   "C"
+  ],
+  [
+   1249.53,
+   1255.23,
+   "B"
+  ],
+  [
+   1250.26,
+   1253.38,
+   "C"
+  ],
+  [
+   1255.39,
+   1274.64,
+   "C"
+  ],
+  [
+   1258.66,
+   1259.37,
+   "B"
+  ],
+  [
+   1259.55,
+   1259.93,
+   "A"
+  ],
+  [
+   1265.13,
+   1265.63,
+   "B"
+  ],
+  [
+   1275.54,
+   1301.3,
+   "A"
+  ],
+  [
+   1281.37,
+   1281.61,
+   "C"
+  ],
+  [
+   1286.26,
+   1287.74,
+   "C"
+  ],
+  [
+   1296.03,
+   1296.22,
+   "C"
+  ],
+  [
+   1299.17,
+   1300.06,
+   "C"
+  ],
+  [
+   1302.14,
+   1309.21,
+   "B"
+  ],
+  [
+   1302.15,
+   1302.96,
+   "C"
+  ],
+  [
+   1305.35,
+   1305.68,
+   "C"
+  ],
+  [
+   1308.24,
+   1321.99,
+   "C"
+  ],
+  [
+   1312.68,
+   1313.05,
+   "A"
+  ],
+  [
+   1313.99,
+   1314.28,
+   "B"
+  ],
+  [
+   1317.16,
+   1317.54,
+   "B"
+  ],
+  [
+   1318.46,
+   1319.17,
+   "A"
+  ],
+  [
+   1319.11,
+   1319.31,
+   "B"
+  ],
+  [
+   1322.45,
+   1324.71,
+   "B"
+  ],
+  [
+   1326.81,
+   1328.24,
+   "B"
+  ],
+  [
+   1329.88,
+   1338.38,
+   "C"
+  ],
+  [
+   1334.84,
+   1355.4,
+   "A"
+  ],
+  [
+   1340.88,
+   1349.02,
+   "C"
+  ],
+  [
+   1341.97,
+   1343.54,
+   "B"
+  ],
+  [
+   1346.07,
+   1348.75,
+   "B"
+  ],
+  [
+   1350.52,
+   1351.27,
+   "C"
+  ],
+  [
+   1351.18,
+   1358.52,
+   "B"
+  ],
+  [
+   1353.09,
+   1353.94,
+   "C"
+  ],
+  [
+   1358.17,
+   1359.48,
+   "A"
+  ],
+  [
+   1359.99,
+   1361.07,
+   "C"
+  ],
+  [
+   1361.3,
+   1363.65,
+   "A"
+  ],
+  [
+   1364.33,
+   1365.56,
+   "B"
+  ],
+  [
+   1365.13,
+   1365.62,
+   "A"
+  ],
+  [
+   1367.97,
+   1373.61,
+   "A"
+  ],
+  [
+   1376.16,
+   1376.56,
+   "A"
+  ],
+  [
+   1380.33,
+   1387.64,
+   "B"
+  ],
+  [
+   1386.87,
+   1387.96,
+   "A"
+  ],
+  [
+   1387.12,
+   1390.19,
+   "C"
+  ],
+  [
+   1390.58,
+   1395.09,
+   "B"
+  ],
+  [
+   1392.95,
+   1393.15,
+   "C"
+  ],
+  [
+   1394.8,
+   1396.58,
+   "C"
+  ],
+  [
+   1396.54,
+   1400.9,
+   "A"
+  ],
+  [
+   1401.6,
+   1404.26,
+   "C"
+  ],
+  [
+   1402.43,
+   1407.9,
+   "B"
+  ],
+  [
+   1406.51,
+   1431.07,
+   "C"
+  ],
+  [
+   1430.73,
+   1433.04,
+   "B"
+  ],
+  [
+   1433.68,
+   1434.67,
+   "C"
+  ],
+  [
+   1435.68,
+   1469.21,
+   "B"
+  ],
+  [
+   1437.84,
+   1440.39,
+   "C"
+  ],
+  [
+   1438.3,
+   1440.3,
+   "A"
+  ],
+  [
+   1443.89,
+   1444.52,
+   "C"
+  ],
+  [
+   1446.36,
+   1446.47,
+   "C"
+  ],
+  [
+   1462.39,
+   1463.5,
+   "A"
+  ],
+  [
+   1465.28,
+   1465.68,
+   "C"
+  ],
+  [
+   1465.33,
+   1467.11,
+   "A"
+  ],
+  [
+   1468.83,
+   1479.31,
+   "A"
+  ],
+  [
+   1473.03,
+   1485.48,
+   "B"
+  ],
+  [
+   1473.53,
+   1481.87,
+   "C"
+  ],
+  [
+   1481.52,
+   1482.72,
+   "A"
+  ],
+  [
+   1484.69,
+   1484.85,
+   "C"
+  ],
+  [
+   1485.71,
+   1495.07,
+   "A"
+  ],
+  [
+   1487.43,
+   1487.97,
+   "B"
+  ],
+  [
+   1489.64,
+   1501.87,
+   "B"
+  ],
+  [
+   1496.32,
+   1500.08,
+   "C"
+  ],
+  [
+   1504.29,
+   1508.45,
+   "B"
+  ],
+  [
+   1506.68,
+   1506.9,
+   "C"
+  ],
+  [
+   1507.79,
+   1526.12,
+   "A"
+  ],
+  [
+   1508.55,
+   1508.83,
+   "C"
+  ],
+  [
+   1515.62,
+   1516.01,
+   "C"
+  ],
+  [
+   1520.32,
+   1520.67,
+   "B"
+  ],
+  [
+   1524.82,
+   1525.13,
+   "B"
+  ],
+  [
+   1526.6,
+   1540.48,
+   "B"
+  ],
+  [
+   1527.18,
+   1527.37,
+   "C"
+  ],
+  [
+   1542.03,
+   1543.15,
+   "B"
+  ],
+  [
+   1542.24,
+   1543.95,
+   "A"
+  ],
+  [
+   1546.4,
+   1546.82,
+   "A"
+  ],
+  [
+   1548.48,
+   1550.0,
+   "A"
+  ],
+  [
+   1553.41,
+   1576.24,
+   "B"
+  ],
+  [
+   1573.47,
+   1574.97,
+   "A"
+  ],
+  [
+   1574.37,
+   1574.64,
+   "C"
+  ],
+  [
+   1579.73,
+   1583.59,
+   "B"
+  ],
+  [
+   1584.68,
+   1590.82,
+   "C"
+  ],
+  [
+   1585.04,
+   1589.46,
+   "A"
+  ],
+  [
+   1587.16,
+   1594.88,
+   "B"
+  ],
+  [
+   1595.18,
+   1604.25,
+   "A"
+  ],
+  [
+   1595.83,
+   1596.12,
+   "C"
+  ],
+  [
+   1600.62,
+   1600.92,
+   "C"
+  ],
+  [
+   1602.64,
+   1606.0,
+   "B"
+  ],
+  [
+   1602.82,
+   1603.04,
+   "C"
+  ],
+  [
+   1607.37,
+   1615.33,
+   "A"
+  ],
+  [
+   1610.68,
+   1618.18,
+   "B"
+  ],
+  [
+   1618.26,
+   1626.31,
+   "A"
+  ],
+  [
+   1619.36,
+   1627.46,
+   "C"
+  ],
+  [
+   1620.14,
+   1620.52,
+   "B"
+  ],
+  [
+   1622.42,
+   1627.1,
+   "B"
+  ],
+  [
+   1629.77,
+   1633.74,
+   "B"
+  ],
+  [
+   1630.0,
+   1630.19,
+   "C"
+  ],
+  [
+   1633.65,
+   1637.84,
+   "C"
+  ],
+  [
+   1633.67,
+   1649.98,
+   "A"
+  ],
+  [
+   1635.61,
+   1637.83,
+   "B"
+  ],
+  [
+   1646.84,
+   1652.82,
+   "B"
+  ],
+  [
+   1648.18,
+   1663.17,
+   "C"
+  ],
+  [
+   1652.87,
+   1653.37,
+   "A"
+  ],
+  [
+   1662.34,
+   1667.46,
+   "B"
+  ],
+  [
+   1662.54,
+   1676.54,
+   "A"
+  ],
+  [
+   1667.09,
+   1667.27,
+   "C"
+  ],
+  [
+   1672.35,
+   1672.62,
+   "C"
+  ],
+  [
+   1675.71,
+   1698.43,
+   "C"
+  ],
+  [
+   1679.59,
+   1682.3,
+   "B"
+  ],
+  [
+   1680.99,
+   1681.46,
+   "A"
+  ],
+  [
+   1684.31,
+   1685.25,
+   "B"
+  ],
+  [
+   1690.68,
+   1691.42,
+   "A"
+  ],
+  [
+   1693.08,
+   1701.07,
+   "B"
+  ],
+  [
+   1696.07,
+   1700.03,
+   "A"
+  ],
+  [
+   1703.03,
+   1711.63,
+   "B"
+  ],
+  [
+   1707.51,
+   1707.73,
+   "C"
+  ],
+  [
+   1709.45,
+   1732.38,
+   "C"
+  ],
+  [
+   1711.03,
+   1715.47,
+   "A"
+  ],
+  [
+   1714.08,
+   1716.98,
+   "B"
+  ],
+  [
+   1720.42,
+   1722.83,
+   "B"
+  ],
+  [
+   1728.47,
+   1729.76,
+   "B"
+  ],
+  [
+   1732.24,
+   1747.74,
+   "B"
+  ],
+  [
+   1740.26,
+   1740.53,
+   "C"
+  ],
+  [
+   1748.27,
+   1748.48,
+   "C"
+  ],
+  [
+   1749.57,
+   1752.28,
+   "B"
+  ],
+  [
+   1754.14,
+   1765.86,
+   "B"
+  ],
+  [
+   1758.56,
+   1762.42,
+   "C"
+  ],
+  [
+   1764.13,
+   1764.48,
+   "C"
+  ],
+  [
+   1766.17,
+   1776.36,
+   "C"
+  ],
+  [
+   1774.87,
+   1780.53,
+   "B"
+  ],
+  [
+   1779.57,
+   1793.57,
+   "C"
+  ],
+  [
+   1788.51,
+   1820.58,
+   "B"
+  ],
+  [
+   1796.83,
+   1798.46,
+   "C"
+  ],
+  [
+   1803.29,
+   1806.53,
+   "C"
+  ],
+  [
+   1810.36,
+   1810.57,
+   "C"
+  ],
+  [
+   1814.54,
+   1816.46,
+   "C"
+  ],
+  [
+   1818.8,
+   1823.42,
+   "C"
+  ],
+  [
+   1824.21,
+   1828.78,
+   "B"
+  ],
+  [
+   1827.28,
+   1831.3,
+   "C"
+  ],
+  [
+   1831.54,
+   1832.43,
+   "B"
+  ],
+  [
+   1835.8,
+   1838.94,
+   "C"
+  ],
+  [
+   1840.85,
+   1842.2,
+   "C"
+  ],
+  [
+   1842.87,
+   1871.46,
+   "A"
+  ],
+  [
+   1845.22,
+   1848.19,
+   "C"
+  ],
+  [
+   1845.6,
+   1847.52,
+   "B"
+  ],
+  [
+   1860.24,
+   1861.36,
+   "C"
+  ],
+  [
+   1867.65,
+   1869.23,
+   "C"
+  ],
+  [
+   1872.58,
+   1877.97,
+   "C"
+  ],
+  [
+   1874.63,
+   1875.23,
+   "A"
+  ],
+  [
+   1876.27,
+   1879.35,
+   "B"
+  ],
+  [
+   1878.75,
+   1884.43,
+   "A"
+  ],
+  [
+   1884.05,
+   1891.48,
+   "C"
+  ],
+  [
+   1886.87,
+   1888.75,
+   "B"
+  ],
+  [
+   1893.49,
+   1904.22,
+   "C"
+  ],
+  [
+   1900.45,
+   1900.68,
+   "A"
+  ],
+  [
+   1902.17,
+   1913.58,
+   "A"
+  ],
+  [
+   1906.84,
+   1907.08,
+   "C"
+  ],
+  [
+   1911.7,
+   1911.9,
+   "C"
+  ],
+  [
+   1913.84,
+   1914.08,
+   "C"
+  ],
+  [
+   1918.06,
+   1939.25,
+   "C"
+  ],
+  [
+   1925.04,
+   1926.24,
+   "A"
+  ],
+  [
+   1937.61,
+   1950.69,
+   "A"
+  ],
+  [
+   1951.77,
+   1964.81,
+   "C"
+  ],
+  [
+   1958.34,
+   1958.65,
+   "A"
+  ],
+  [
+   1967.08,
+   1967.61,
+   "A"
+  ],
+  [
+   1967.86,
+   1973.84,
+   "C"
+  ],
+  [
+   1973.78,
+   1975.09,
+   "A"
+  ],
+  [
+   1976.1,
+   1980.85,
+   "C"
+  ],
+  [
+   1977.61,
+   1979.83,
+   "A"
+  ],
+  [
+   1978.8,
+   1982.84,
+   "B"
+  ],
+  [
+   1983.15,
+   1983.41,
+   "C"
+  ],
+  [
+   1984.18,
+   2009.39,
+   "A"
+  ],
+  [
+   1986.89,
+   1999.36,
+   "C"
+  ],
+  [
+   1987.95,
+   1994.48,
+   "B"
+  ],
+  [
+   1997.22,
+   2001.05,
+   "B"
+  ],
+  [
+   2003.39,
+   2047.37,
+   "C"
+  ],
+  [
+   2015.02,
+   2015.61,
+   "B"
+  ],
+  [
+   2015.11,
+   2015.65,
+   "A"
+  ],
+  [
+   2037.22,
+   2038.67,
+   "A"
+  ],
+  [
+   2040.49,
+   2040.8,
+   "A"
+  ],
+  [
+   2042.88,
+   2047.82,
+   "A"
+  ],
+  [
+   2045.06,
+   2046.25,
+   "B"
+  ],
+  [
+   2048.03,
+   2049.56,
+   "B"
+  ],
+  [
+   2050.24,
+   2058.64,
+   "A"
+  ],
+  [
+   2056.82,
+   2076.25,
+   "C"
+  ],
+  [
+   2057.19,
+   2060.01,
+   "B"
+  ],
+  [
+   2070.2,
+   2071.39,
+   "A"
+  ],
+  [
+   2072.0,
+   2072.33,
+   "B"
+  ],
+  [
+   2074.56,
+   2076.57,
+   "B"
+  ],
+  [
+   2076.16,
+   2079.37,
+   "A"
+  ],
+  [
+   2079.92,
+   2082.37,
+   "C"
+  ],
+  [
+   2080.96,
+   2098.44,
+   "B"
+  ],
+  [
+   2081.52,
+   2084.19,
+   "A"
+  ],
+  [
+   2092.25,
+   2097.05,
+   "C"
+  ],
+  [
+   2098.22,
+   2110.16,
+   "A"
+  ],
+  [
+   2100.94,
+   2101.19,
+   "B"
+  ],
+  [
+   2108.72,
+   2110.77,
+   "C"
+  ],
+  [
+   2109.61,
+   2117.99,
+   "B"
+  ],
+  [
+   2118.7,
+   2119.28,
+   "A"
+  ],
+  [
+   2121.22,
+   2155.41,
+   "B"
+  ],
+  [
+   2132.65,
+   2135.51,
+   "A"
+  ],
+  [
+   2145.27,
+   2145.65,
+   "A"
+  ],
+  [
+   2153.27,
+   2154.68,
+   "A"
+  ],
+  [
+   2157.04,
+   2160.49,
+   "B"
+  ],
+  [
+   2159.17,
+   2176.46,
+   "A"
+  ],
+  [
+   2168.13,
+   2169.63,
+   "B"
+  ],
+  [
+   2173.44,
+   2176.56,
+   "B"
+  ],
+  [
+   2175.77,
+   2180.71,
+   "C"
+  ],
+  [
+   2178.31,
+   2179.43,
+   "B"
+  ],
+  [
+   2178.63,
+   2185.69,
+   "A"
+  ],
+  [
+   2182.63,
+   2182.99,
+   "C"
+  ],
+  [
+   2184.38,
+   2185.15,
+   "B"
+  ],
+  [
+   2185.2,
+   2187.89,
+   "C"
+  ],
+  [
+   2189.68,
+   2192.27,
+   "A"
+  ],
+  [
+   2190.79,
+   2191.29,
+   "B"
+  ],
+  [
+   2191.8,
+   2198.8,
+   "C"
+  ],
+  [
+   2197.33,
+   2216.21,
+   "B"
+  ],
+  [
+   2200.84,
+   2204.56,
+   "A"
+  ],
+  [
+   2201.39,
+   2201.77,
+   "C"
+  ],
+  [
+   2202.51,
+   2202.78,
+   "C"
+  ],
+  [
+   2206.2,
+   2206.68,
+   "A"
+  ],
+  [
+   2210.52,
+   2211.46,
+   "C"
+  ],
+  [
+   2215.3,
+   2233.44,
+   "A"
+  ],
+  [
+   2224.24,
+   2224.62,
+   "B"
+  ],
+  [
+   2233.7,
+   2240.53,
+   "B"
+  ],
+  [
+   2236.87,
+   2240.99,
+   "C"
+  ],
+  [
+   2238.02,
+   2274.02,
+   "A"
+  ],
+  [
+   2242.02,
+   2243.02,
+   "B"
+  ],
+  [
+   2244.93,
+   2246.15,
+   "C"
+  ],
+  [
+   2248.83,
+   2252.59,
+   "B"
+  ],
+  [
+   2258.32,
+   2264.09,
+   "B"
+  ],
+  [
+   2260.95,
+   2261.16,
+   "C"
+  ],
+  [
+   2264.19,
+   2264.37,
+   "C"
+  ],
+  [
+   2270.69,
+   2272.78,
+   "C"
+  ],
+  [
+   2270.76,
+   2295.95,
+   "B"
+  ],
+  [
+   2292.46,
+   2292.85,
+   "A"
+  ],
+  [
+   2294.4,
+   2294.67,
+   "C"
+  ],
+  [
+   2296.14,
+   2296.47,
+   "A"
+  ],
+  [
+   2298.16,
+   2314.87,
+   "A"
+  ],
+  [
+   2301.16,
+   2308.21,
+   "B"
+  ],
+  [
+   2305.49,
+   2309.54,
+   "C"
+  ],
+  [
+   2317.13,
+   2317.76,
+   "A"
+  ],
+  [
+   2320.0,
+   2323.66,
+   "A"
+  ],
+  [
+   2323.89,
+   2326.18,
+   "B"
+  ],
+  [
+   2326.36,
+   2327.99,
+   "A"
+  ],
+  [
+   2328.44,
+   2332.84,
+   "B"
+  ],
+  [
+   2334.65,
+   2335.05,
+   "B"
+  ],
+  [
+   2336.35,
+   2336.68,
+   "A"
+  ],
+  [
+   2337.23,
+   2342.64,
+   "B"
+  ],
+  [
+   2338.78,
+   2344.96,
+   "A"
+  ],
+  [
+   2340.25,
+   2341.65,
+   "C"
+  ],
+  [
+   2345.38,
+   2349.56,
+   "B"
+  ],
+  [
+   2346.09,
+   2354.42,
+   "C"
+  ],
+  [
+   2346.97,
+   2349.3,
+   "A"
+  ],
+  [
+   2351.75,
+   2360.68,
+   "B"
+  ],
+  [
+   2354.35,
+   2355.23,
+   "A"
+  ],
+  [
+   2357.94,
+   2359.23,
+   "C"
+  ],
+  [
+   2358.11,
+   2363.58,
+   "A"
+  ],
+  [
+   2361.91,
+   2364.88,
+   "C"
+  ],
+  [
+   2363.6,
+   2380.97,
+   "B"
+  ],
+  [
+   2367.58,
+   2369.82,
+   "A"
+  ],
+  [
+   2369.3,
+   2371.0,
+   "C"
+  ],
+  [
+   2377.84,
+   2378.24,
+   "C"
+  ],
+  [
+   2378.92,
+   2391.58,
+   "A"
+  ],
+  [
+   2383.74,
+   2411.99,
+   "B"
+  ],
+  [
+   2385.42,
+   2391.11,
+   "C"
+  ],
+  [
+   2396.65,
+   2396.93,
+   "C"
+  ],
+  [
+   2399.16,
+   2401.23,
+   "A"
+  ],
+  [
+   2399.53,
+   2400.51,
+   "C"
+  ],
+  [
+   2403.97,
+   2416.2,
+   "A"
+  ],
+  [
+   2406.38,
+   2409.8,
+   "C"
+  ],
+  [
+   2413.38,
+   2413.89,
+   "C"
+  ],
+  [
+   2416.62,
+   2419.21,
+   "C"
+  ],
+  [
+   2421.19,
+   2425.79,
+   "A"
+  ],
+  [
+   2427.6,
+   2428.7,
+   "B"
+  ],
+  [
+   2428.6,
+   2436.12,
+   "A"
+  ],
+  [
+   2429.09,
+   2430.25,
+   "C"
+  ],
+  [
+   2436.95,
+   2438.09,
+   "B"
+  ],
+  [
+   2438.08,
+   2448.88,
+   "C"
+  ],
+  [
+   2438.17,
+   2438.98,
+   "A"
+  ],
+  [
+   2443.4,
+   2443.64,
+   "A"
+  ],
+  [
+   2448.43,
+   2451.24,
+   "A"
+  ],
+  [
+   2449.08,
+   2450.11,
+   "B"
+  ],
+  [
+   2450.98,
+   2451.68,
+   "C"
+  ],
+  [
+   2453.86,
+   2454.07,
+   "C"
+  ],
+  [
+   2455.87,
+   2456.78,
+   "C"
+  ],
+  [
+   2455.91,
+   2457.56,
+   "A"
+  ],
+  [
+   2459.14,
+   2459.83,
+   "C"
+  ],
+  [
+   2461.41,
+   2461.74,
+   "A"
+  ],
+  [
+   2461.77,
+   2463.62,
+   "B"
+  ],
+  [
+   2463.98,
+   2475.96,
+   "C"
+  ],
+  [
+   2469.74,
+   2471.44,
+   "B"
+  ],
+  [
+   2474.6,
+   2477.43,
+   "B"
+  ],
+  [
+   2477.51,
+   2477.82,
+   "C"
+  ],
+  [
+   2477.76,
+   2480.19,
+   "A"
+  ],
+  [
+   2480.6,
+   2482.98,
+   "C"
+  ],
+  [
+   2481.36,
+   2482.58,
+   "B"
+  ],
+  [
+   2484.6,
+   2486.27,
+   "A"
+  ],
+  [
+   2484.92,
+   2487.85,
+   "B"
+  ],
+  [
+   2487.48,
+   2494.36,
+   "C"
+  ],
+  [
+   2489.4,
+   2489.95,
+   "B"
+  ],
+  [
+   2491.48,
+   2495.45,
+   "B"
+  ],
+  [
+   2497.68,
+   2505.43,
+   "C"
+  ],
+  [
+   2504.2,
+   2505.44,
+   "A"
+  ],
+  [
+   2504.53,
+   2508.15,
+   "B"
+  ],
+  [
+   2507.76,
+   2519.21,
+   "C"
+  ],
+  [
+   2510.67,
+   2511.06,
+   "A"
+  ],
+  [
+   2515.72,
+   2527.53,
+   "A"
+  ],
+  [
+   2522.35,
+   2522.78,
+   "C"
+  ],
+  [
+   2524.39,
+   2526.22,
+   "B"
+  ],
+  [
+   2527.92,
+   2529.04,
+   "B"
+  ],
+  [
+   2528.55,
+   2529.33,
+   "C"
+  ],
+  [
+   2531.17,
+   2532.82,
+   "A"
+  ],
+  [
+   2532.27,
+   2543.43,
+   "B"
+  ],
+  [
+   2541.57,
+   2541.95,
+   "A"
+  ],
+  [
+   2544.14,
+   2548.74,
+   "A"
+  ],
+  [
+   2548.87,
+   2549.96,
+   "C"
+  ],
+  [
+   2549.82,
+   2566.49,
+   "B"
+  ],
+  [
+   2551.44,
+   2568.27,
+   "A"
+  ],
+  [
+   2554.98,
+   2555.14,
+   "C"
+  ],
+  [
+   2568.47,
+   2568.74,
+   "C"
+  ],
+  [
+   2568.98,
+   2572.62,
+   "B"
+  ],
+  [
+   2570.21,
+   2594.89,
+   "A"
+  ],
+  [
+   2570.87,
+   2571.21,
+   "C"
+  ],
+  [
+   2578.94,
+   2579.03,
+   "B"
+  ],
+  [
+   2586.11,
+   2586.37,
+   "B"
+  ],
+  [
+   2594.7,
+   2609.95,
+   "C"
+  ],
+  [
+   2604.73,
+   2605.41,
+   "A"
+  ],
+  [
+   2608.15,
+   2608.47,
+   "B"
+  ],
+  [
+   2608.49,
+   2615.48,
+   "A"
+  ],
+  [
+   2613.98,
+   2635.26,
+   "C"
+  ],
+  [
+   2635.46,
+   2642.36,
+   "A"
+  ],
+  [
+   2636.68,
+   2637.08,
+   "C"
+  ],
+  [
+   2640.93,
+   2658.11,
+   "C"
+  ],
+  [
+   2658.28,
+   2683.79,
+   "A"
+  ],
+  [
+   2672.39,
+   2672.58,
+   "C"
+  ],
+  [
+   2679.33,
+   2679.52,
+   "C"
+  ],
+  [
+   2684.26,
+   2694.19,
+   "B"
+  ],
+  [
+   2684.62,
+   2688.12,
+   "C"
+  ],
+  [
+   2686.95,
+   2687.92,
+   "A"
+  ],
+  [
+   2693.21,
+   2697.88,
+   "C"
+  ],
+  [
+   2693.26,
+   2696.71,
+   "A"
+  ],
+  [
+   2697.24,
+   2709.75,
+   "B"
+  ],
+  [
+   2705.6,
+   2705.87,
+   "C"
+  ],
+  [
+   2707.57,
+   2722.32,
+   "C"
+  ],
+  [
+   2712.07,
+   2719.03,
+   "B"
+  ],
+  [
+   2716.44,
+   2716.84,
+   "A"
+  ],
+  [
+   2720.28,
+   2733.33,
+   "A"
+  ],
+  [
+   2721.31,
+   2723.73,
+   "B"
+  ],
+  [
+   2724.28,
+   2724.59,
+   "C"
+  ],
+  [
+   2726.7,
+   2739.11,
+   "C"
+  ],
+  [
+   2729.81,
+   2730.98,
+   "B"
+  ],
+  [
+   2740.23,
+   2742.17,
+   "A"
+  ],
+  [
+   2742.49,
+   2745.57,
+   "C"
+  ],
+  [
+   2742.86,
+   2750.08,
+   "B"
+  ],
+  [
+   2745.03,
+   2745.84,
+   "A"
+  ],
+  [
+   2748.79,
+   2766.25,
+   "C"
+  ],
+  [
+   2762.82,
+   2780.75,
+   "B"
+  ],
+  [
+   2776.86,
+   2777.02,
+   "C"
+  ],
+  [
+   2779.57,
+   2791.11,
+   "C"
+  ],
+  [
+   2790.29,
+   2790.56,
+   "A"
+  ],
+  [
+   2791.24,
+   2807.98,
+   "B"
+  ],
+  [
+   2793.18,
+   2793.73,
+   "C"
+  ],
+  [
+   2800.26,
+   2800.58,
+   "C"
+  ],
+  [
+   2808.21,
+   2817.73,
+   "C"
+  ],
+  [
+   2811.42,
+   2818.21,
+   "A"
+  ],
+  [
+   2813.23,
+   2816.77,
+   "B"
+  ],
+  [
+   2819.2,
+   2819.41,
+   "C"
+  ],
+  [
+   2819.96,
+   2831.9,
+   "B"
+  ],
+  [
+   2825.76,
+   2829.86,
+   "C"
+  ],
+  [
+   2831.54,
+   2832.56,
+   "A"
+  ],
+  [
+   2832.24,
+   2837.52,
+   "C"
+  ],
+  [
+   2834.41,
+   2836.62,
+   "B"
+  ],
+  [
+   2836.12,
+   2845.42,
+   "A"
+  ],
+  [
+   2845.79,
+   2846.2,
+   "B"
+  ],
+  [
+   2846.79,
+   2847.02,
+   "C"
+  ],
+  [
+   2847.83,
+   2848.13,
+   "B"
+  ],
+  [
+   2849.34,
+   2852.07,
+   "A"
+  ],
+  [
+   2854.1,
+   2854.98,
+   "A"
+  ],
+  [
+   2858.5,
+   2860.22,
+   "A"
+  ],
+  [
+   2866.77,
+   2867.19,
+   "B"
+  ],
+  [
+   2874.89,
+   2875.36,
+   "B"
+  ],
+  [
+   2876.28,
+   2877.07,
+   "C"
+  ],
+  [
+   2876.35,
+   2878.81,
+   "A"
+  ],
+  [
+   2877.33,
+   2882.03,
+   "B"
+  ],
+  [
+   2880.18,
+   2880.57,
+   "C"
+  ],
+  [
+   2882.21,
+   2882.9,
+   "C"
+  ],
+  [
+   2889.09,
+   2889.64,
+   "C"
+  ]
+ ],
+ "summary": null
+}

@@ -1,0 +1,130 @@
+{
+ "model": "small",
+ "n_ref_words": 89537,
+ "n_deleted": 19311,
+ "deletion_rate": 0.21567620090018652,
+ "backchannel_share_of_deletions": 0.15721609445393817,
+ "backchannel_share_of_reference": 0.055854004489764006,
+ "top_deleted": [
+  {
+   "word": "yeah",
+   "deleted": 1961,
+   "occurrences": 3137,
+   "deleted_frac": 0.6251195409627032
+  },
+  {
+   "word": "it",
+   "deleted": 721,
+   "occurrences": 2885,
+   "deleted_frac": 0.24991334488734834
+  },
+  {
+   "word": "i",
+   "deleted": 682,
+   "occurrences": 2479,
+   "deleted_frac": 0.27511093182734975
+  },
+  {
+   "word": "is",
+   "deleted": 681,
+   "occurrences": 2609,
+   "deleted_frac": 0.26101954771943275
+  },
+  {
+   "word": "the",
+   "deleted": 584,
+   "occurrences": 3698,
+   "deleted_frac": 0.15792320173066524
+  },
+  {
+   "word": "okay",
+   "deleted": 510,
+   "occurrences": 906,
+   "deleted_frac": 0.5629139072847682
+  },
+  {
+   "word": "that",
+   "deleted": 504,
+   "occurrences": 2344,
+   "deleted_frac": 0.2150170648464164
+  },
+  {
+   "word": "you",
+   "deleted": 485,
+   "occurrences": 2159,
+   "deleted_frac": 0.22464103751736916
+  },
+  {
+   "word": "a",
+   "deleted": 365,
+   "occurrences": 1921,
+   "deleted_frac": 0.19000520562207185
+  },
+  {
+   "word": "so",
+   "deleted": 308,
+   "occurrences": 1198,
+   "deleted_frac": 0.2570951585976628
+  },
+  {
+   "word": "and",
+   "deleted": 306,
+   "occurrences": 1860,
+   "deleted_frac": 0.16451612903225807
+  },
+  {
+   "word": "we",
+   "deleted": 305,
+   "occurrences": 1895,
+   "deleted_frac": 0.16094986807387862
+  },
+  {
+   "word": "not",
+   "deleted": 299,
+   "occurrences": 1282,
+   "deleted_frac": 0.23322932917316694
+  },
+  {
+   "word": "to",
+   "deleted": 265,
+   "occurrences": 2176,
+   "deleted_frac": 0.12178308823529412
+  },
+  {
+   "word": "0",
+   "deleted": 228,
+   "occurrences": 336,
+   "deleted_frac": 0.6785714285714286
+  },
+  {
+   "word": "right",
+   "deleted": 204,
+   "occurrences": 388,
+   "deleted_frac": 0.5257731958762887
+  },
+  {
+   "word": "no",
+   "deleted": 200,
+   "occurrences": 438,
+   "deleted_frac": 0.45662100456621
+  },
+  {
+   "word": "do",
+   "deleted": 192,
+   "occurrences": 982,
+   "deleted_frac": 0.1955193482688391
+  },
+  {
+   "word": "have",
+   "deleted": 190,
+   "occurrences": 1259,
+   "deleted_frac": 0.15091342335186655
+  },
+  {
+   "word": "but",
+   "deleted": 182,
+   "occurrences": 671,
+   "deleted_frac": 0.27123695976154993
+  }
+ ]
+}

@@ -1,0 +1,7881 @@
+{
+ "meeting": "TS3004c",
+ "roles": {
+  "A": "PM",
+  "C": "ID",
+  "B": "UI",
+  "D": "ME"
+ },
+ "text": "Bonjour It's It won't wake up Yeah I was a bit early Like Why What No I just came in Uh normally I was one of them Okay Come on Check check Hello check check Why Oop won't it wake up Is it on The power light doesn't work You turned it off But how Ah there it is Okay Okay Uh I received an email with uh a few possibilities on uh the materials So I'll discuss them Okay we're Okay just with you going Yeah to the later Yeah I received So an we're email going to as talk well about the conceptual model Oh Hmm Which one was mine So that's me Uh okay So Uh okay Okay so I just show you the m the no mm mm the the the the the the minutes minute What's it called I dunno Whatever The minutes Okay so we just talked about uh Oh you want me to show that there or Uh No Mm just no tell Okay us we just talked about it looks Has to look nice Usability is very important People don't want to spend money on something that's similar to cheaper ones Um It has to be very basic not too many buttons Light switches on if you use a button Uh text T_V_ still has to be a possibility And it has to be easy to learn That were the things I uh make minutes of And the functions are volume channel to choose channels an on-off a mute uh button and a text T_V_ button That are the functions That right Yeah Yes Okay So I just want to give you uh Mike again the first uh presentation of your Shall I start Yeah No Okay well I received an email Okay I searched the web uh and uh I searched uh on this d document recent investigation of the remote control market It has been done in Italy uh Italy and in uh another country in Europe I forget it Uh but uh they found out the most important aspect for remote controls happens to be a fancy look-and-feel instead of the current functional look and feel So it's very important for us to create something new So what Michael just said it must be uh some very different from ordinary uh remote controls Fancy stands for an original look-and-feel of the case and interface Uh this uh aspect is the most important one Uh it came out of the research It uh is twice important as the following The second uh most important aspect is that a remote control should it uh technological innovative Uh that stands for uh uh new technical uh features And then uh that uh This is a point of discussion because we just decided that we don't make use of uh L_C_D_ or uh speech recognition Hmm But um this is the second uh important uh aspect and I think uh we must use some of the new technology to be uh innovative But we already have the flashing flashing light on the Uh maybe maybe something Yeah new more We have Hmm to discuss about it s uh Well Okay I'll I'll get back Okay on it uh features not uh do not exist in current remote controls And that's very hard I think Uh the third one is the aspect of the remote control should be easy to use But uh that was an overall uh point We already discussed that Um I've got one picture Uh d our our target group uh we thought about was young and trendy Yeah So I took uh that part of the webpage And it says uh fashion-watchers of uh uh Pari uh France and uh Italy yeah uh have detected the following trends This trends I th uh trend I think it's not um that meaningful for us maybe But it's about uh clothes and shoes But the Hmm uh the next uh aspect also in contrast to last year the feel of material is expe uh uh is expected to be spongy Spongy But spongy what what does spongy Spongy says Spongy Spongy like sponge Okay So rubber kind of Uh soft materials Yeah But maybe th that's al definitely a good idea because you've you're you drop y your remote control very often on the ground Yeah So it has but to be Yeah Yeah flexible Yeah it's something that uh it stand there But I didn't knew uh knew what it means So spongy means y It's like Yeah a sponge Soft sponge So it's also a stress-ball That's a good Yeah That's a good somewhat idea If it's like de like that That's Yeah good a but good idea Yeah How are Is it you a gonna bit make like it like the the the the remote control R_ soft Uh Yeah I've some uh material uh information but I'll give you it later Okay in my presentation Okay What do I think Uh because a fancy look is the most important thing uh for remote control uh control I think about changeable fronts Yeah Uh maybe a see-through one in a a fruit front Because it's uh it's hot And uh some basic uh colour fronts Uh so we can make uh five different fronts to start with or something Uh maybe an extraordinary shape like a sponge Uh or uh yeah just another shape than a normal uh remote control ha uh has Just Yeah uh something round in it or uh maybe not uh not uh Yeah I dun dunno We have to discuss about that Uh y yeah Main point uh still uh is the technolo technological innovative Yeah how do we do that Maybe speech We ma must have some kind of gadget Yeah I'll get back on that So Hmm It's very uh difficult to to Intro to Yeah do it Because it's only twelve and a half Euros you have to spend Yeah on every Well that's remote the problem control That's I the main got problem f also an email from So the the technology department Maybe we watch the first They uh have done the next uh two research presentations about it and uh even more possibilities now with speech So they recommended using it Okay Well Hmm Okay Uh let's I'll check what they exact first mean watch Paul's presentation So first then uh Yeah well actually we have don't have an idea how much it's gonna cost But maybe it's cheap and Yeah it's th easy that's to the implement only problem I d They don't say how much it will cost so Um but uh if Oh we implement It's mass production uh speech So you can recognition say you can I think it would be better to implement L_C_D_ as well Since you have to uh configure speech But thing that's definitely more expensive than Yeah that's that's something I dunno Yeah But how uh we we're gonna make many of those So we can start a mass production and then Yeah but a the telephone cost will still Okay will be yeah But a telephone also have a L_C_D_ and Yeah so uh we and gotta it's about de t two hundred Euros So uh We have to decide Yeah on that Okay That was this Mm uh Oh I got an email uh And it says uh the chip can be uh simple regular or advanced And Um They say uh a display requires an advanced chip And this is more expensive than all the other chips So it's m L_D_C_ the most doesn't expensive require Yeah it says in the email The display requires an advanced chip Okay And speech recognition Yeah probably too Advanced I I haven't Yeah got anything about speech recognition but I'll I'll give Well you my it d design That's that's the most expensive chip we need If we're doing uh Yeah if okay we're doing So a we display Well we can I had uh to make a sort of a design So I did some searching on the internet I watched the old remote controls and news com remote como uh remote controls I think we should um This is one of the modern remote controls of the moment I think we should go more to the iPod and M_P_ three players Yeah just Mobile phones modern modern but still More modern uh basic Y yes Um you probably have to make it a bit bigger and a bit smaller 'Cause remote con control you can see it here you have to bo reach both out both sides And here you just have one few buttons So that's that's the main difference But looks uh I definitely think we should go like this And then changeable fonts so Hmm It's the most important part I think But And the home base is something like that something simple Well and then I just ordered the the buttons a bit Uh basic buttons On-off mute And th maybe two others I dunno Yeah Text maybe buttons the teletext Yeah tel text button maybe there and there And then the colour buttons if we want it on I don't find it very usable but No No I don't it's Uh I don't think it's uh I don't like fits in it the the modern theme as well Hmm So and then yeah we saw the the pla display in the the iPod They can put the basic buttons one two three four And uh f above ten And But it I think That's on on the display No no That th there is no display there But it's on the place of the display And I think we should uh light this up much more than that part So Yeah the focus is on these two parts Yeah So you don't see all the buttons you else But need it sounds very difficult to use Because um the volume and channel is on the on Uh the well the bottom um of it So you can't use your thumb for it This is how it is now Um Here uh Well we have volume I think Yeah it is down on there uh on the bottom too But it's not not the Yeah best best Well here we have also side scrolls I dunno Yeah if we can okay use that Yeah Do Yeah we for want volume I've to use I've got something of For volume that uh too or a channel Yeah For why volume not Well then Scroll we can even simplify it more By just putting the volume on the side And And the channels and as well just channel buttons here Oh yeah Yeah But or I think uh uh maybe uh The channel buttons are often used And you can't use them now with your thumb because the thing is not it's Well not easy to Yeah well it's control Basically it's it's here Yeah okay m maybe we cho should put that on top and Yeah that's buttons better we They're we on don't top use on in Yeah the bottom just th th th other buttons like text T_V_ Put that on the button bottom Because uh You mean you uh can't hold it these You can't hold Mm-hmm to the it low th the Yeah control and push the buttons Except from the on-off button Oh okay Well yeah But I I think w you'll use uh the switch channels buttons uh more often than the normal uh channel buttons like one two three So maybe we can Mm put that on the bottom Maybe I dunno but yeah we'll Like zapping is just switching Yeah one maybe channel it's at not a time easy if it's below It's harder to zap So I think uh it should be should be easy to I think it's pretty standard these rubber buttons on the top Yeah okay That's And that's good uh but if you don't light 'em up they don't uh you don't see 'em very good I think it's modern to light this area up and to light this area up So the focus gets on these parts and not on there Yeah okay But uh the position of course can be different It's s We have to look uh what's easy to use and how it's easier to use Yeah So we can uh switch these to Hmm I dunno if it l will look good if you put those on t on the bottom half No I think th the the top buttons are okay Okay They sh Those should be on top Yeah But maybe uh we we can switch those two Those yeah two yeah And uh yeah you have to make sure it's easy to uh Yes it has to be big enough so you can hold it Okay right Well that's that's my findings So uh my personal opinion is that we should go more modern look M_P_ three player And uh well um if we want to put in speech rec recognition or something we I don't think we should put it on top then I think that if we're gonna put in more technology that you need to be able to uh switch it open Yeah To Yeah use Yeah that's cool So if you put in uh speech recognition you need so more uh many more buttons Which won't look good on the front side I think Okay No So that's something we have to decide on Yeah we have to keep it simple Yeah We have to decide this this lecture or this this this uh What we're gonna do fifty minutes yeah Okay how it is gonna look Okay the component design I looked at uh some similar devices and uh my own common knowledge So uh this was on the web site If you aim at a young public you should use materials that are soft with primary colours like green blue red So flashy kinda colours Uh shapes should be curved so round shapes Not Nothing square-like Okay so Hmm okay Yeah well uh iPod is trendy And Yeah it is well curved Square square Like Yeah but mm is uh has round corners I Okay think So So not we shouldn't have too square corners Yeah and okay that Not kind of uh the thing old uh Yeah box look And um sports and gaming device style characteristics I don't know exactly what that means but it should be well yeah popular kind of Mm looking Yeah we have to I think put our Real Reaction logo as well on the Okay on the remote control Mm Yeah So the it's colours also So we have ha to ma make it in black black yellow Yeah Black yellow control Maybe the sides Yeah in mm yellow n and the the the top in Not black that weird because we definitely want to make it kind of flashy to attract a young public Yeah but uh I don't think the the colours black and yellow go well together But No We okay make i Maybe That's you can a put that's yellow a sen on the side and black on the on the front That's just a matter of tastes but Yeah okay We have to use uh kind of flashy colours Uh can't I think we use um different uh fron uh fronts with all with the the logo on it Yeah Yeah Can it's we do cool that Yep Like So fronts And in in still red trans and yellow Yes and blue and Oh yeah So Still still transparent Okay Yeah But with all with logo on it Okay Well this is a remote control a very old one Um Then the components The case has just a Here's black But Yeah we we are make making it som it uh Maybe we have to make it from soft material Uh I'm not sure Yeah I dunno Yeah Maybe But anyways uh it should be transparent We decided that huh Well S one of the options You can Just like a mobile phone you can make um Okay different fronts on it So you can just replace them I think Yeah we could That do was that the idea or just uh Yeah release one Just give five with them just in a box Five Yeah uh different Or just Yeah but uh y you sell could different ones you could make 'em uh uh like blue and transparent So you can Yeah still Yeah Cool th look Yeah through it Um the buttons Normal rubber I think Like normal ordinary buttons Yeah Soft I uh I dunno Yeah A more It it could be like a Nokia like Yeah just plastic Uh uh uh With the That's hard better hard prob buttons I think Yeah uh rubber really has an odd look Okay Yeah Yeah The the the new uh new modern uh remote controls uh the buttons are part of the uh the style I think is part of the remote control itself Yeah It it's one uh a one uh out of one shape Uh it's n doesn't Is uh a button uh um How do you say it Yeah It it's it it's didn't all it on i one it level don't come out of the Yeah on on one the background level It is in uh the c a remote Yeah control uh Yeah I know what you mean So we have to keep it on the one level Like Yeah Yeah like mobile th the phones top it's Like Yeah uh the iPod Uh just Yeah okay Okay it's Yeah chos that's cool So that should be hard plastic Then the buttons I think Or I maybe dunno what uh kind of material it is But But Yeah maybe you can m make a uh round fluff or soft material Just only the Oops basic uh basic remote control from normal plastic and Yeah the rounds of it from softer s Okay Yeah And um I dunno Then the L_E_D_ The normal infrared L_E_D_ I think s sufficient And back light L_E_D_s Y So Yeah Cool But I think we have to make the case transparent otherwise the back light won't work So if you put Yeah Uh you Y i can if you just The make numbers them around could be the buttons can be Yeah uh that's Yeah right Okay Or it runs the whole Yeah but we can still make it transparent So They can Yeah choose you Or can no halfs transparent or just that it's comes out a bit Yeah okay Good And in green colour the back lights or Different I think also Yeah Blue Blue or red Yeah Whatever you want it I think Uh depends on the colour Yeah but of you the can't choo You Uh can't choose i it when you buy it You Yeah have that's to true choose But No but I think there are multiple colour LEDs So Is it Yeah Okay but can you change I I it know if you already I dunno Is bought the the Yeah remote it control can You 'Cause this Yeah okay a mo mib uh mobile Maybe phone it's as it's well more impor Maybe more put some different expensive ones in it Doesn't I matter think It's it's just I have No the mo just mi some I LED have a blinking light on my phone And I can change the colour of it Okay cool Just make it some different colours Blue red and green or something Yeah I dunno Maybe it's too expensive but it Well I th we don't I don't put think so put in any fancier technology yet Hmm So Then uh some more technical things I don't know what it is but it should be there I think Um this is the normal circuit board like a chip board in in a lot of uh things Yeah we have to hurry W up a bit So so we d we just need this and this transistors and resonators There's all these kind of things Um I'm they sure they basically we can fit said in that that's almost the same on any uh remote controls So I guess we j we just need that Yeah I don't know what they do or Okay Yeah okay yeah We just you can you can change Yeah No Nah but they just said we need it Okay Uh the battery contacts like normal batteries ca you can put Yeah in a recharger maybe Yeah we Yeah have to okay make sure Yeah We to still uh but want to have a recharger don't we Is Yes that still Yes the Yeah but it i We don't wanna have a ar an How do you call it Accu A recha Oh no Re recharger Y Uh uh Base Battery just station It's just just a batteries battery rechargeable Yeah Yeah batteries batteries Yes rechargeable Okay batteries I think's best Not a separate No just Okay rechargeable batteries And uh a chip that's this one Then uh I received some possibilities Um for the energy source we can use batteries or a kinetic uh Like with the pulse watch So it operates Ah on cool your wrist kinda Okay So if you If you hold But hold it normally it it gets you powered put a remote control on the table Yeah or I don't on think the it will work couch and Or we can also use solar cells But you mostly It's dark use in it the room indoors No It's so just batteries that's cheaper Yeah and and we can use the home station kind of thing Yeah Um cases flat so uncurved Uh two D_ curved is um like front to the back And three D_ curved is also in depth Okay So that's possible Uh but with three D_ uh curved uh remote controls we must use rubber buttons So we can't Mm use the flat So buttons we need uh two D_ Yeah Yeah I think Definitely Um these kinda materials can be used But it doesn't really matter we just make it plastic Yeah Yeah I think so too The scroll wheels that's cool That's for the volume Yeah scroll wheels um Yeah Yeah that's good We can use multiple scroll wheels w if we want to But I Yeah think just the volume is enough Uh For channels it's not Okay handy because you scroll too fast And uh the L_C_D_ So we need Mm uh the expensive most expensive chip if we use an L_C_D_ I don't think that's an opportunity Just skip it Because we don't have time for that to Okay then we to put it we in use m must use the second most expensive chip So th so the regular chip Because we use scroll wheels Yeah okay Okay And um Yeah that was it I Okay guess Uh are are we using a a rubber case or Oh We haven't just decided sk Maybe yet you have to skip that one as well It's Uh I don't think Uh a rubber L case Yeah i looks but we it have it should to be do soft something about the trend You said so The trend is uh spong spongy uh and uh fruit or fresh fresh Yeah okay That And Uh fruit uh now and we veg have nothing or about uh about those those two Yeah fruit and veg can be just the covers Uh yeah i Just So you Just can on front the the spongy yeah I dunno I can't imagine No a soft Neith remote uh I control don't like it uh neither No I just can't imagine it So just hard plastic Yeah Okay Yeah I think Titanium It's mentioned here uh Titanium uh I think it's too expensive But maybe the form has to be a bit different Not the sh the square form Just a bit Yeah you can make more it curved rounded or Yeah mm round But just in two D_ not Yeah in depth Yeah that's Okay right So We have to decide which one we're going to choose from these What exactly Because we have to know it So the energy uh is the recharger We already know that Yeah Just We a have normal batteries battery Okay The chip-on-print is a normal one Yeah Regular Okay the case is just a plastic Yeah th one yeah the chip is the the regular one Yeah You re have Yeah the simple regular one regular Yeah and okay advanced So it's Yeah b should regular be regular uh the second Okay I think I'll just And check we it need a plastic case with a scroll wheel Yes That's pretty much it Yeah User And interface a flashy concept light So uh I'm not sure But we do I don't know if we expected to draw on this one at this moment But I dunno either Mm Or should we do Uh it in the next meeting I_D_ and U_I_D_ work together on prototype drawing on smart board Yeah So That's we for should the next did it one here So That's for we're th staying here Or should we Uh do it in the that next I meeting think that's the next next meeting Okay But you definitely get a specific instruction Okay so Yeah now we're ka thirty minutes alone again But th think about something that's more rounded Just And more Yeah uh It has I dunno to be But the iPod and etcetera M_P_ three players mobile phones Uh a bit Just just on the top Just or on the a bit bottom cur Okay I'll see if I can see any of those Maybe the wheel can be uh like uh like this O um if you draw it like this you get a What the fuck is it Okay Mm Doesn't work You see what I mean If I draw here What It draws about four centimetres Oh lower than Nah okay Okay Just Maybe you can make it like this And this is all the wheel for volume So that you just um It's all rounded so you can do Like a uh very turn big this one scroll-wheel Yeah but just not on the top but uh on the side of it Okay Maybe I dunno Hmm Okay so we have this at the moment I think uh you'll get a a lot of uh volume changing when Yeah you it's not wanted Yeah Okay so we'd have this Is that okay Yeah Yeah I that's think a little it's problem probably of course better as well And Yeah but maybe we can make a a plastic so that you i if you like drop it it won't change the volume Yeah Only maybe if you you just use your have to finger make it uh That's not scrollable too easy Like this And uh what's the channel choose Where do we uh put that I think in Still middle on the bottom or Uh wh what is the middle part That's the numbers Uh I Numbers think th the okay numbers should be in the bottom and and the switch channel in the middle Yeah I agree as well Use the It dz doesn't make a difference if you put the s uh the switch channels on side of each other or on top of each other Because you already have the volume here so You can also put it here one butt and the other one there Next to each other Yeah that's back right and forth So you can also can put it all on the top and this you keep this empty Because you have to hold it as well Or you could do the switch channel up button above the the numbers and switch channel down button But that's below not want to zap very quick so Yeah Yeah I okay think uh zapping Yeah is the highest priority And then you use those Is uh this a opportunity or you don't want Yeah a different of course uh Uh but I think we we should bu uh put 'em on top of each other so Why Because then it's it's easy to know m if I push the the But still the the up next It's still the next one Yeah Doesn't but the top make the top button is is like you switch channel up and down button is Yeah but fo If you put from them left to right is exactly the same Yeah It ma it doesn't make I a big I difference think it's But It's uh but it's obvious I I think I think uh left to right is more often associated with volume and top down is more with uh Yeah channel changing that's not not But it's In It's exactly uh not On al most uh always th on most the same remote Every controls remote control's Yeah I think uh So so if we different use that they will probably have a long learning uh time I dunno No I You uh already I have think the volume on the side so you can't make it you can't ma make a Yeah mistake So it's I think uh it's s so I simple dunno you just Okay So but that's for that's for you 'cause Yeah it's okay I'll d I'll take a look at it Okay so hmm What did What else we have to discuss about I dunno Think we need to work uh thirty minutes again Yeah we have to care that it r uh looks really new Because uh we still hold on to the uh ordinary uh uh square uh Yeah remote control 'Cause wha what I see the only difference i i i in fact is that we use a scroll-wheel on the outside And the No LED you have Yeah uh but i i It it is should be round in Uh in shape the current So uh controllers are all black and plastic You have to look at that image of the iPod Yes More Okay that uh kind of style And a bit uh Not not the old grey Uh black Some some Yeah kind of bling bling uh Where mm you can put a can ve we have Uh we have If we do it like that we have below have we uh a lot of room to put a nice logo Yeah Uh the logo was has to be on there Yeah that's right Uh and how many uh fronts uh fronts do we put on the market then Uh five or something Yeah Or more five or Let's give five Maybe you can buy separate ones And and uh um uh uh buy the product You buy you get one And uh basic Or you Yeah can Um choose one uh I if think you buy Yeah the project No That's tha your that choice will be I think huh So y you can put the bottom of the remote control in recharger Is that is that a good good opportunity Yes Yeah So you so could put it like top that down okay Hmm Yeah you sl uh you let it slide in the docking station Do we have to design that w as well Yeah Uh I'm The not docking sure station Yeah I think so Hmm Yeah we But can b th Yeah that can be very simple Least It c it could be Yeah just just just a recharger a square just Yeah a just packet where you're around something Li Yeah we had one example But we have to make contacts on the on the remote control and the recharger as well Mm Mm Yeah but that's a round Which w one Maybe we can choose then Here you see one that's very round Oh yeah okay So I think that can be all kind of shapes But maybe you can just round up the corners a bit Of That's the remote all control Yeah Yeah Yeah Yeah Just Yeah round it so up y you don't want uh this uh like the iPod But No More rounded Yeah Yeah Yeah I think it will just look like more like this one Since it's This is also rounded No I think just i just the corners Yeah okay tho those are al already a bit cornered Mm Okay Yeah but we can we can do all kinds of uh As long as it isn is in two D_ we can use all kind of Shapes round shapes Yeah okay but then Not we in have depth to think of something totally new Yeah but Yeah if if we want to make it kind of yeah new I've uh I had a lot of picture of old ones And all curves have already been done It's a bit annoying isn't it Yeah What do we do wrong Hmm Just just more like this and not uh a square Yeah okay Okay yeah well Yeah but we could do a lot of lot more curving I would do it Yeah I know we can do a lot more but Yeah it Like in this kind of shape or Uh it's very annoying Okay I dunno I dunno if it's handy I think it will only Uh look more like the old remote controls This Yeah The olden the olden ones had looked like just a square Yeah thing okay But uh I had a lot of pictures Oh I can show you here what the old ones look like Mm Curves curves Yeah You've more there as well Yeah okay It wasn't very small one Yeah very simple That is for elderly So we have to make a decision what kind of form it's gonna have t going to have Yeah I don't know Yeah I think if w My opinion If we just uh take the iPod and Yeah the same look So uh light or just whatever colour but the same light colours Mm-hmm And uh just with uh together with uh the back-lights b look will look very new No rubber buttons or something Just together with the back-lights you'll get a totally new look More like the M_P_ three player M_ um P_ M_ P_ three player Yeah And you have the scroll button inside Yes Okay Just Yeah a simple But why scrollb do we have to round it on the t bottom then Of Skip that one as well Doesn't have to be Okay Yeah it's cool Yeah though that's a trend If we want to make it But yeah I'm not a Trendwatcher you are So Uh the t the trend is Rubber spongy spongy and fruity But yeah Yeah No Spongeball Spongy kinda and It's not not a lot of trends I uh I found uh Okay so we have s still one minute left So Uh just I think it's okay if you just keep it a bit square Mm Okay It The Yeah I d th I th don't know n something about ergonomic kind No of fits-in-the-hand Yeah uh But stuff I I think it's still for older people You j still have older people It's only annoying if it if it's like that f formed like that like f Whatever Just There is Yeah one you have but a normal we're we're aiming at a young There's public just one overall important aspect is that we must make it fancy and it looks original and I hope we can uh make it look not like the iPod itself It must have uh uh uh Yeah a very idea different But you're If you look at the way remote controls are now Yeah they're all And the same if you But make i it it is look it like is the iPod it is already fancy Because of the lights on the bottom Yeah of it That's okay already So fancy that's already Uh a very big maybe change maybe compared make to the the mm the wha what's it called uh scroll wheel Make it in in yellow or something Just like the colours of Real Hmm Reaction Ye yeah Well uh Yeah we could do that Could Uh yeah but uh if you the f uh front the scroll wheel will still uh Yeah be yellow No I think Oh It's right Think the scroll wheel won't be very big Since if you put it uh somewhere the chances that it will scroll are too big Yeah So it will just be a small small scroll wheel So it won't uh stick out much Yeah Maybe the ones we are going to draw there Maybe we have to ask uh to the the mm to her if it has if it can work better than this Because it doesn't work properly No So maybe you Yeah have okay to ask Well her maybe we can just open images there and I'll paint and paint Okay I'll Yeah be able to do That's a better probably job If you set the pen yeah he will draw here Doesn't work Okay so just finish it So we make it a bit like m that one probably Yeah Yeah Is that okay Bu I'll see it Yeah I Yeah agree more Okay like iPod only the colour and the flashy light and Yes the Just We just a we just skip the the the voca or was it the the speech Speech recognition Yeah do we s keep that Yeah I think Or keep that It's okay But you'd definitely S need a Well Uh uh then yeah advanced it I w chip don't Uh know Yeah I think so And we we have to build in a microphone and Well that's very easy We already have uh the beeping of the Yeah and I do I home don't station know anything so about that I d No I didn't receive any information Uh strange on speech that recognition I received so the Oh that's hard information But about So that Uh the ma the main points I I I uh just said We have to be original and uh technological innovative Becau Yeah Can we just But put it speech recognition in it as well okay So shall we Ma it open then Yeah So we can put all the The function of that in there Yeah Okay And we need Fine a Probably we need a uh advanced chip then Yeah we But probably it doesn't say do anything Yeah about it does it No Oh yeah But we don't I have any f information about the cost No We started with information about I the just cost Yeah was uh now I I just th received have I the have some some information about the cost But just a about Yeah the chip And how much is the chip The the the I don't know how much but Yeah our division has Just developed in inexpensive a new speech recognition or feature the integrated programmable sample sensor simple speaker u unit This is a very small electronic unit will give a standard answer after it recognise a question And how how does it work Is it Doesn't say Just You say record followed by your question sample and after a few seconds the answer uh sample Because uh So it works like uh good morning remote control and then the remote control says good morning It doesn't has to say anything No Just You have to just talk Does to Yeah it say uh th that's does it say just something Okay back we have to stop It's it now a So No just Yeah it Well that's integrated in the chip so if you use the speech recognition Okay that's a r that's That's that's in it a But i it's advanced a separate chip I dunno but if we use speech recognition that will be in it as well Okay Yeah I don't know anything about Um this but Yeah we Nah just decide not to put it in because it's too difficult I dunno Well it it would be would be a good feature Yeah feature Okay we just put it in because Okay it's a good feature No We no worries about have the to cost stop now etcetera Okay And there's just a chip We in have it to stop that it will now Okay Fine",
+ "turns": [
+  {
+   "spk": "D",
+   "start": 46.06,
+   "end": 46.57,
+   "text": "Bonjour."
+  },
+  {
+   "spk": "B",
+   "start": 46.07,
+   "end": 48.52,
+   "text": "It's It won't wake up."
+  },
+  {
+   "spk": "B",
+   "start": 51.2,
+   "end": 52.78,
+   "text": "Yeah. I was a bit early. Like"
+  },
+  {
+   "spk": "D",
+   "start": 56.81,
+   "end": 57.37,
+   "text": "Why?"
+  },
+  {
+   "spk": "B",
+   "start": 56.85,
+   "end": 60.76,
+   "text": "What? No, I just came in. Uh normally I was one of them."
+  },
+  {
+   "spk": "D",
+   "start": 61.38,
+   "end": 61.79,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 63.89,
+   "end": 64.53,
+   "text": "Come on."
+  },
+  {
+   "spk": "D",
+   "start": 64.32,
+   "end": 66.06,
+   "text": "Check check check check."
+  },
+  {
+   "spk": "A",
+   "start": 64.71,
+   "end": 67.04,
+   "text": "Hello. Oop."
+  },
+  {
+   "spk": "B",
+   "start": 66.45,
+   "end": 67.64,
+   "text": "Why won't it wake up?"
+  },
+  {
+   "spk": "B",
+   "start": 78.2,
+   "end": 78.7,
+   "text": "Is it on?"
+  },
+  {
+   "spk": "D",
+   "start": 87.57,
+   "end": 90.98,
+   "text": "The power light doesn't work. You turned it off."
+  },
+  {
+   "spk": "B",
+   "start": 92.08,
+   "end": 92.54,
+   "text": "But how?"
+  },
+  {
+   "spk": "B",
+   "start": 94.96,
+   "end": 95.77,
+   "text": "Ah, there it is."
+  },
+  {
+   "spk": "C",
+   "start": 96.04,
+   "end": 96.39,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 97.9,
+   "end": 98.39,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 98.79,
+   "end": 98.97,
+   "text": "Uh."
+  },
+  {
+   "spk": "C",
+   "start": 99.44,
+   "end": 108.7,
+   "text": "I received an email with uh a few possibilities on uh the materials. So I'll discuss them with you. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 106.88,
+   "end": 109.71,
+   "text": "Okay, we're just going to the later."
+  },
+  {
+   "spk": "D",
+   "start": 107.27,
+   "end": 107.92,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 112.29,
+   "end": 114.74,
+   "text": "Yeah, I received an email as well."
+  },
+  {
+   "spk": "A",
+   "start": 113.65,
+   "end": 116.13,
+   "text": "So we're going to talk about the conceptual model."
+  },
+  {
+   "spk": "D",
+   "start": 115.74,
+   "end": 115.98,
+   "text": "Oh."
+  },
+  {
+   "spk": "D",
+   "start": 130.85,
+   "end": 131.34,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 131.68,
+   "end": 132.67,
+   "text": "Which one was mine?"
+  },
+  {
+   "spk": "A",
+   "start": 133.43,
+   "end": 138.37,
+   "text": "So that's me. Uh okay. So Uh okay."
+  },
+  {
+   "spk": "A",
+   "start": 141.21,
+   "end": 152.54,
+   "text": "Okay, so I just show you the m the no mm mm the the the the the the minutes, minute. What's it called, I dunno. Whatever."
+  },
+  {
+   "spk": "B",
+   "start": 155.27,
+   "end": 155.81,
+   "text": "The minutes."
+  },
+  {
+   "spk": "A",
+   "start": 170.38,
+   "end": 174.42,
+   "text": "Okay, so we just talked about uh Oh you want me to show that there or"
+  },
+  {
+   "spk": "D",
+   "start": 175.01,
+   "end": 175.5,
+   "text": "Uh"
+  },
+  {
+   "spk": "C",
+   "start": 175.42,
+   "end": 176.45,
+   "text": "Mm no."
+  },
+  {
+   "spk": "B",
+   "start": 175.42,
+   "end": 176.63,
+   "text": "No, just tell us."
+  },
+  {
+   "spk": "A",
+   "start": 176.25,
+   "end": 187.93,
+   "text": "Okay, we just talked about it looks. Has to look nice. Usability is very important. People don't want to spend money on something that's similar to cheaper ones. Um"
+  },
+  {
+   "spk": "A",
+   "start": 189.25,
+   "end": 191.77,
+   "text": "It has to be very basic, not too many buttons."
+  },
+  {
+   "spk": "A",
+   "start": 193.44,
+   "end": 199.41,
+   "text": "Light switches on if you use a button. Uh text T_V_ still has to be a possibility."
+  },
+  {
+   "spk": "A",
+   "start": 201.17,
+   "end": 203.24,
+   "text": "And it has to be easy to learn."
+  },
+  {
+   "spk": "A",
+   "start": 204.42,
+   "end": 217.44,
+   "text": "That were the things I uh make minutes of. And the functions are volume, channel to choose channels, an on-off, a mute uh button, and a text T_V_ button. That are the functions. That right?"
+  },
+  {
+   "spk": "C",
+   "start": 217.75,
+   "end": 218.11,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 218.21,
+   "end": 218.71,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 218.5,
+   "end": 223.43,
+   "text": "Okay. So I just want to give you uh Mike again, the first uh"
+  },
+  {
+   "spk": "A",
+   "start": 224.56,
+   "end": 225.82,
+   "text": "presentation of your"
+  },
+  {
+   "spk": "D",
+   "start": 226.23,
+   "end": 226.98,
+   "text": "Shall I start?"
+  },
+  {
+   "spk": "A",
+   "start": 227.27,
+   "end": 227.67,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 236.6,
+   "end": 236.81,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 239.41,
+   "end": 240.16,
+   "text": "Okay well"
+  },
+  {
+   "spk": "D",
+   "start": 241.55,
+   "end": 242.91,
+   "text": "I received an email"
+  },
+  {
+   "spk": "D",
+   "start": 245.0,
+   "end": 245.51,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 254.42,
+   "end": 266.69,
+   "text": "I searched the web, uh and uh I searched uh on this d document, recent investigation of the remote control market. It has been done in Italy uh Italy and in"
+  },
+  {
+   "spk": "D",
+   "start": 268.2,
+   "end": 294.87,
+   "text": "uh another country in Europe, I forget it. Uh but uh they found out the most important aspect for remote controls happens to be a fancy look-and-feel, instead of the current functional look and feel. So it's very important for us to create something new. So what Michael just said, it must be uh some very different from ordinary uh remote controls. Fancy stands for an original look-and-feel of the case and interface."
+  },
+  {
+   "spk": "D",
+   "start": 296.23,
+   "end": 338.23,
+   "text": "Uh this uh aspect is the most important one. Uh it came out of the research. It uh is twice important as the following. The second uh most important aspect is that a remote control should it uh technological innovative. Uh that stands for uh uh new technical uh features. And then uh that uh This is a point of discussion, because we just decided that we don't make use of uh L_C_D_ or uh speech recognition. But um this is the second uh important uh aspect, and I think uh we must use some of the new technology, to be uh innovative."
+  },
+  {
+   "spk": "B",
+   "start": 326.52,
+   "end": 326.74,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 338.27,
+   "end": 340.61,
+   "text": "But we already have the flashing flashing light on the"
+  },
+  {
+   "spk": "D",
+   "start": 340.64,
+   "end": 352.06,
+   "text": "Uh maybe maybe something new. We have to discuss about it s uh Okay, uh features not uh do not exist in current remote controls. And that's very hard I think."
+  },
+  {
+   "spk": "B",
+   "start": 341.48,
+   "end": 342.54,
+   "text": "Yeah, more."
+  },
+  {
+   "spk": "C",
+   "start": 342.79,
+   "end": 343.12,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 343.98,
+   "end": 346.59,
+   "text": "Well, I'll I'll get back on it."
+  },
+  {
+   "spk": "A",
+   "start": 344.41,
+   "end": 344.77,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 353.08,
+   "end": 406.81,
+   "text": "Uh the third one is the aspect of the remote control should be easy to use. But uh that was an overall uh point. We already discussed that. Um I've got one picture. Uh d our our target group uh we thought about was young and trendy. So I took uh that part of the webpage. And it says uh fashion-watchers of uh uh Pari uh France and uh Italy, yeah, uh have detected the following trends. This trends I th uh trend I think it's not um that meaningful for us, maybe. But it's about uh clothes and shoes. But the uh the next uh aspect also in contrast to last year, the feel of material is expe uh uh is expected to be spongy. But spongy, what what does spongy says? Spongy."
+  },
+  {
+   "spk": "A",
+   "start": 370.09,
+   "end": 370.4,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 394.77,
+   "end": 394.94,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 402.78,
+   "end": 403.22,
+   "text": "Spongy."
+  },
+  {
+   "spk": "C",
+   "start": 405.38,
+   "end": 406.07,
+   "text": "Spongy."
+  },
+  {
+   "spk": "B",
+   "start": 406.12,
+   "end": 407.48,
+   "text": "Spongy, like sponge."
+  },
+  {
+   "spk": "D",
+   "start": 408.77,
+   "end": 409.68,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 409.69,
+   "end": 411.05,
+   "text": "So rubber, kind of."
+  },
+  {
+   "spk": "B",
+   "start": 410.86,
+   "end": 412.54,
+   "text": "Uh soft materials."
+  },
+  {
+   "spk": "C",
+   "start": 412.13,
+   "end": 412.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 412.36,
+   "end": 421.07,
+   "text": "But maybe th that's al definitely a good idea, because you've you're you drop y your remote control very often on the ground. So it has to be flexible."
+  },
+  {
+   "spk": "B",
+   "start": 418.91,
+   "end": 420.52,
+   "text": "Yeah, but Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 419.88,
+   "end": 428.5,
+   "text": "Yeah. Yeah, it's something that uh it stand there. But I didn't knew uh knew what it means. So spongy means y Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 427.89,
+   "end": 428.69,
+   "text": "It's like a sponge."
+  },
+  {
+   "spk": "B",
+   "start": 428.72,
+   "end": 430.07,
+   "text": "Soft, sponge."
+  },
+  {
+   "spk": "D",
+   "start": 430.45,
+   "end": 431.95,
+   "text": "So it's also a stress-ball."
+  },
+  {
+   "spk": "A",
+   "start": 432.68,
+   "end": 440.06,
+   "text": "That's a good That's a good idea. If it's de like that. That's good, a good idea. Is it a bit like like the the the the remote control?"
+  },
+  {
+   "spk": "C",
+   "start": 432.98,
+   "end": 434.46,
+   "text": "Yeah, somewhat like"
+  },
+  {
+   "spk": "B",
+   "start": 435.12,
+   "end": 437.35,
+   "text": "Yeah, but Yeah. How are you gonna make it?"
+  },
+  {
+   "spk": "A",
+   "start": 441.31,
+   "end": 442.01,
+   "text": "R_ soft."
+  },
+  {
+   "spk": "D",
+   "start": 442.0,
+   "end": 442.51,
+   "text": "Uh"
+  },
+  {
+   "spk": "C",
+   "start": 442.48,
+   "end": 448.35,
+   "text": "Yeah, I've some uh material uh information, but I'll give you it later in my presentation."
+  },
+  {
+   "spk": "A",
+   "start": 446.87,
+   "end": 447.33,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 448.24,
+   "end": 449.07,
+   "text": "Okay?"
+  },
+  {
+   "spk": "D",
+   "start": 450.26,
+   "end": 458.89,
+   "text": "What do I think? Uh because a fancy look is the most important thing uh for remote control uh control, I think about changeable fronts."
+  },
+  {
+   "spk": "A",
+   "start": 460.08,
+   "end": 460.59,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 460.11,
+   "end": 504.75,
+   "text": "Uh maybe a see-through one in a a fruit front. Because it's uh it's hot. And uh some basic uh colour fronts. Uh so we can make uh five different fronts to start with or something. Uh maybe an extraordinary shape, like a sponge. Uh or uh, yeah, just another shape than a normal uh remote control ha uh has. Just uh something round in it, or uh maybe not uh not uh Yeah, I dun dunno. We have to discuss about that. Uh y yeah. Main point uh still uh is the technolo technological innovative. Yeah, how do we do that? Maybe speech? We ma must have some kind of gadget."
+  },
+  {
+   "spk": "B",
+   "start": 484.57,
+   "end": 484.77,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 505.21,
+   "end": 506.42,
+   "text": "Yeah, I'll get back on that."
+  },
+  {
+   "spk": "D",
+   "start": 507.88,
+   "end": 508.38,
+   "text": "So"
+  },
+  {
+   "spk": "C",
+   "start": 507.89,
+   "end": 508.31,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 509.36,
+   "end": 515.98,
+   "text": "It's very uh difficult to to to do it. Because it's only twelve and a half Euros you have to spend on every remote control."
+  },
+  {
+   "spk": "D",
+   "start": 512.08,
+   "end": 512.61,
+   "text": "Intro Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 514.78,
+   "end": 516.67,
+   "text": "Yeah, that's the problem. That's the main problem."
+  },
+  {
+   "spk": "B",
+   "start": 515.03,
+   "end": 518.14,
+   "text": "Well, I got f also an email from"
+  },
+  {
+   "spk": "D",
+   "start": 519.06,
+   "end": 519.61,
+   "text": "So"
+  },
+  {
+   "spk": "B",
+   "start": 519.24,
+   "end": 532.35,
+   "text": "the the technology department. They have done uh research about it, and uh even more possibilities now with speech. So they recommended using it. Well"
+  },
+  {
+   "spk": "D",
+   "start": 520.82,
+   "end": 523.84,
+   "text": "Maybe we watch the first uh the next two presentations."
+  },
+  {
+   "spk": "A",
+   "start": 531.7,
+   "end": 532.36,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 532.27,
+   "end": 532.58,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 532.27,
+   "end": 537.93,
+   "text": "Okay. Uh let's first watch Paul's presentation first then."
+  },
+  {
+   "spk": "B",
+   "start": 533.57,
+   "end": 535.07,
+   "text": "I'll check what they exact mean."
+  },
+  {
+   "spk": "B",
+   "start": 537.12,
+   "end": 538.32,
+   "text": "So uh"
+  },
+  {
+   "spk": "C",
+   "start": 537.88,
+   "end": 543.9,
+   "text": "Yeah, well actually we have don't have an idea how much it's gonna cost. But maybe it's cheap and it's easy to implement."
+  },
+  {
+   "spk": "B",
+   "start": 542.67,
+   "end": 555.51,
+   "text": "Yeah, th that's the only problem. I d They don't say how much it will cost, so Um but uh if we implement uh speech recognition, I think it would be better to implement L_C_D_ as well."
+  },
+  {
+   "spk": "D",
+   "start": 549.09,
+   "end": 552.86,
+   "text": "Oh. It's mass production. So you can say, you can"
+  },
+  {
+   "spk": "B",
+   "start": 556.71,
+   "end": 559.08,
+   "text": "Since you have to uh configure speech thing."
+  },
+  {
+   "spk": "A",
+   "start": 558.83,
+   "end": 561.68,
+   "text": "But that's definitely more expensive than"
+  },
+  {
+   "spk": "B",
+   "start": 560.92,
+   "end": 562.39,
+   "text": "Yeah, that's that's something I dunno."
+  },
+  {
+   "spk": "D",
+   "start": 563.31,
+   "end": 572.19,
+   "text": "Yeah. But how uh we we're gonna make many of those. So we can start a mass production, and then the cost will still will be."
+  },
+  {
+   "spk": "A",
+   "start": 569.11,
+   "end": 577.95,
+   "text": "Yeah, but a telephone Okay, yeah. But a telephone also have a L_C_D_ and and it's about t two hundred Euros. So uh"
+  },
+  {
+   "spk": "B",
+   "start": 574.79,
+   "end": 576.33,
+   "text": "Yeah, so uh we gotta de"
+  },
+  {
+   "spk": "B",
+   "start": 578.21,
+   "end": 579.22,
+   "text": "We have to decide on that."
+  },
+  {
+   "spk": "D",
+   "start": 578.58,
+   "end": 579.0,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 580.54,
+   "end": 581.09,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 583.03,
+   "end": 583.86,
+   "text": "That was this?"
+  },
+  {
+   "spk": "B",
+   "start": 585.25,
+   "end": 586.18,
+   "text": "Mm uh"
+  },
+  {
+   "spk": "C",
+   "start": 586.13,
+   "end": 588.33,
+   "text": "Oh I got an email uh"
+  },
+  {
+   "spk": "C",
+   "start": 589.88,
+   "end": 596.82,
+   "text": "And it says uh the chip can be uh simple, regular or advanced. And"
+  },
+  {
+   "spk": "C",
+   "start": 598.0,
+   "end": 598.53,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 601.1,
+   "end": 612.45,
+   "text": "They say uh a display requires an advanced chip. And this is more expensive than all the other chips. So it's m the most expensive."
+  },
+  {
+   "spk": "B",
+   "start": 611.29,
+   "end": 612.96,
+   "text": "L_D_C_ doesn't require"
+  },
+  {
+   "spk": "C",
+   "start": 613.92,
+   "end": 617.38,
+   "text": "Yeah, it says in the email. The display requires an advanced chip."
+  },
+  {
+   "spk": "B",
+   "start": 617.68,
+   "end": 619.78,
+   "text": "Okay. And speech recognition?"
+  },
+  {
+   "spk": "C",
+   "start": 620.84,
+   "end": 625.91,
+   "text": "Yeah, probably too. I I haven't got anything about speech recognition, but"
+  },
+  {
+   "spk": "B",
+   "start": 621.99,
+   "end": 622.97,
+   "text": "Advanced. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 627.78,
+   "end": 629.27,
+   "text": "I'll I'll give you my design."
+  },
+  {
+   "spk": "C",
+   "start": 628.47,
+   "end": 634.98,
+   "text": "Well it d That's that's the most expensive chip, we need. If we're doing uh if we're doing a display."
+  },
+  {
+   "spk": "B",
+   "start": 633.85,
+   "end": 636.84,
+   "text": "Yeah okay. So we Well we can"
+  },
+  {
+   "spk": "B",
+   "start": 648.09,
+   "end": 648.84,
+   "text": "I had uh"
+  },
+  {
+   "spk": "B",
+   "start": 650.29,
+   "end": 692.92,
+   "text": "to make a sort of a design. So I did some searching on the internet. I watched the old remote controls and news com remote como uh remote controls. I think we should um This is one of the modern remote controls of the moment. I think we should go more to the iPod and M_P_ three players. Mobile phones. More modern. Y yes. Um you probably have to make it a bit bigger and a bit smaller. 'Cause remote con control, you can see it here, you have to bo reach both out both sides. And here you just have one, few buttons. So that's that's the main difference. But looks uh I definitely think we should go like this."
+  },
+  {
+   "spk": "A",
+   "start": 670.4,
+   "end": 673.35,
+   "text": "Yeah, just modern modern but still uh basic."
+  },
+  {
+   "spk": "B",
+   "start": 694.15,
+   "end": 697.0,
+   "text": "And then changeable fonts, so"
+  },
+  {
+   "spk": "C",
+   "start": 697.67,
+   "end": 697.95,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 698.48,
+   "end": 704.73,
+   "text": "It's the most important part, I think. But And the home base is something like that, something simple."
+  },
+  {
+   "spk": "B",
+   "start": 706.23,
+   "end": 739.04,
+   "text": "Well and then I just ordered the the buttons a bit. Uh basic buttons. On-off, mute. And th maybe two others, I dunno. Text buttons. Yeah, text button, maybe there and there. And then the colour buttons, if we want it on. I don't find it very usable, but it's Uh I don't think it's fits in the the modern theme as well. So and then yeah we saw the the pla display, in the the iPod. They can put the basic buttons, one, two, three, four. And uh f above ten. And I think"
+  },
+  {
+   "spk": "A",
+   "start": 714.77,
+   "end": 716.6,
+   "text": "Yeah, maybe the teletext tel"
+  },
+  {
+   "spk": "D",
+   "start": 722.33,
+   "end": 725.12,
+   "text": "No, I don't uh I don't like it."
+  },
+  {
+   "spk": "A",
+   "start": 722.44,
+   "end": 722.87,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 726.96,
+   "end": 727.3,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 738.39,
+   "end": 740.02,
+   "text": "But it That's on on the display."
+  },
+  {
+   "spk": "B",
+   "start": 740.5,
+   "end": 746.48,
+   "text": "No no. That th there is no display there. But it's on the place of the display. And I think we should uh light this up"
+  },
+  {
+   "spk": "B",
+   "start": 747.75,
+   "end": 752.51,
+   "text": "much more than that part. So the focus is on these two parts."
+  },
+  {
+   "spk": "A",
+   "start": 749.79,
+   "end": 750.0,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 753.2,
+   "end": 753.35,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 753.64,
+   "end": 756.37,
+   "text": "So you don't see all the buttons you else need."
+  },
+  {
+   "spk": "A",
+   "start": 756.02,
+   "end": 765.34,
+   "text": "But it sounds very difficult to use. Because um the volume and channel is on the on the the bottom of it. So you can't use your thumb for it."
+  },
+  {
+   "spk": "B",
+   "start": 762.06,
+   "end": 763.17,
+   "text": "Uh well um"
+  },
+  {
+   "spk": "B",
+   "start": 767.35,
+   "end": 769.87,
+   "text": "This is how it is now. Um"
+  },
+  {
+   "spk": "B",
+   "start": 771.34,
+   "end": 773.2,
+   "text": "Here uh Well we have volume."
+  },
+  {
+   "spk": "C",
+   "start": 774.56,
+   "end": 776.57,
+   "text": "I think it is on uh on the bottom too."
+  },
+  {
+   "spk": "A",
+   "start": 774.82,
+   "end": 775.57,
+   "text": "Yeah, down there."
+  },
+  {
+   "spk": "A",
+   "start": 776.82,
+   "end": 778.49,
+   "text": "But it's not not the best best."
+  },
+  {
+   "spk": "B",
+   "start": 777.51,
+   "end": 780.23,
+   "text": "Yeah. Well here we have also side scrolls."
+  },
+  {
+   "spk": "B",
+   "start": 781.49,
+   "end": 783.72,
+   "text": "I dunno if we can use that. Do we want to use"
+  },
+  {
+   "spk": "C",
+   "start": 781.7,
+   "end": 785.07,
+   "text": "Yeah, okay. Yeah, I've I've got something of that uh too."
+  },
+  {
+   "spk": "A",
+   "start": 782.97,
+   "end": 786.27,
+   "text": "Yeah, for volume. For volume, or a channel. Yeah, why not."
+  },
+  {
+   "spk": "B",
+   "start": 785.94,
+   "end": 789.01,
+   "text": "For volume? Well then we can even simplify it more."
+  },
+  {
+   "spk": "C",
+   "start": 787.03,
+   "end": 787.6,
+   "text": "Scroll."
+  },
+  {
+   "spk": "B",
+   "start": 790.7,
+   "end": 795.39,
+   "text": "By just putting the volume on the side. And and just channel buttons here."
+  },
+  {
+   "spk": "A",
+   "start": 793.34,
+   "end": 794.34,
+   "text": "And the channels as well."
+  },
+  {
+   "spk": "A",
+   "start": 795.42,
+   "end": 795.79,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "C",
+   "start": 796.6,
+   "end": 806.72,
+   "text": "Yeah, or uh maybe uh The channel buttons are often used. And you can't use them now with your thumb, because the thing is not, it's not easy to control."
+  },
+  {
+   "spk": "B",
+   "start": 796.62,
+   "end": 797.93,
+   "text": "But I think uh"
+  },
+  {
+   "spk": "B",
+   "start": 804.61,
+   "end": 806.5,
+   "text": "Well. Yeah, well it's"
+  },
+  {
+   "spk": "B",
+   "start": 808.41,
+   "end": 810.37,
+   "text": "Basically it's it's here."
+  },
+  {
+   "spk": "C",
+   "start": 811.54,
+   "end": 818.23,
+   "text": "Yeah okay, m maybe we cho should put that on top, and buttons we we don't use on, in the bottom."
+  },
+  {
+   "spk": "A",
+   "start": 815.17,
+   "end": 816.0,
+   "text": "Yeah, that's better."
+  },
+  {
+   "spk": "B",
+   "start": 816.68,
+   "end": 817.32,
+   "text": "They're on top?"
+  },
+  {
+   "spk": "A",
+   "start": 817.82,
+   "end": 822.51,
+   "text": "Yeah, just th th th other buttons like text T_V_. Put that on the button bottom."
+  },
+  {
+   "spk": "C",
+   "start": 823.99,
+   "end": 828.36,
+   "text": "Because uh you can't hold it. You can't hold it th the control and push the buttons."
+  },
+  {
+   "spk": "B",
+   "start": 824.53,
+   "end": 826.74,
+   "text": "You mean uh these to the low?"
+  },
+  {
+   "spk": "A",
+   "start": 826.07,
+   "end": 827.07,
+   "text": "Mm-hmm. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 828.36,
+   "end": 830.07,
+   "text": "Except from the on-off button."
+  },
+  {
+   "spk": "B",
+   "start": 831.04,
+   "end": 832.27,
+   "text": "Oh okay. Well, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 832.88,
+   "end": 841.61,
+   "text": "But I I think w you'll use uh the switch channels buttons uh more often than the normal uh channel buttons, like one two three."
+  },
+  {
+   "spk": "C",
+   "start": 842.81,
+   "end": 844.33,
+   "text": "So maybe we can put that on the bottom."
+  },
+  {
+   "spk": "B",
+   "start": 843.33,
+   "end": 844.3,
+   "text": "Mm"
+  },
+  {
+   "spk": "B",
+   "start": 845.62,
+   "end": 847.14,
+   "text": "Maybe. I dunno, but yeah we'll"
+  },
+  {
+   "spk": "C",
+   "start": 849.78,
+   "end": 853.1,
+   "text": "Like zapping is just switching one channel at a time."
+  },
+  {
+   "spk": "B",
+   "start": 852.04,
+   "end": 857.66,
+   "text": "Yeah, maybe it's not easy if it's below. It's harder to zap. So I think uh it should be"
+  },
+  {
+   "spk": "B",
+   "start": 858.9,
+   "end": 860.4,
+   "text": "should be easy to."
+  },
+  {
+   "spk": "B",
+   "start": 861.7,
+   "end": 864.73,
+   "text": "I think it's pretty standard, these rubber buttons on the top."
+  },
+  {
+   "spk": "C",
+   "start": 865.22,
+   "end": 866.75,
+   "text": "Yeah okay. That's that's good, but"
+  },
+  {
+   "spk": "B",
+   "start": 865.97,
+   "end": 879.36,
+   "text": "And uh if you don't light 'em up, they don't uh you don't see 'em very good. I think it's modern to light this area up, and to light this area up. So the focus gets on these parts and not on there."
+  },
+  {
+   "spk": "C",
+   "start": 879.96,
+   "end": 880.43,
+   "text": "Yeah okay."
+  },
+  {
+   "spk": "B",
+   "start": 882.08,
+   "end": 887.29,
+   "text": "But uh the position of course can be different. It's s We have to look uh what's easy to use, and how it's easier to use."
+  },
+  {
+   "spk": "C",
+   "start": 887.5,
+   "end": 887.78,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 888.52,
+   "end": 896.45,
+   "text": "So we can uh switch these to I dunno if it l will look good, if you put those on t on the bottom half."
+  },
+  {
+   "spk": "C",
+   "start": 890.91,
+   "end": 891.16,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 896.69,
+   "end": 903.43,
+   "text": "No, I think th the the top buttons are okay. They sh Those should be on top. But uh we we can switch those two, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 900.14,
+   "end": 910.53,
+   "text": "Okay. Yeah, maybe Those two, yeah. And uh, yeah, you have to make sure it's easy to uh Yes, it has to be big enough so you can hold it, right."
+  },
+  {
+   "spk": "D",
+   "start": 909.95,
+   "end": 910.48,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 912.05,
+   "end": 933.99,
+   "text": "Well that's that's my findings. So uh my personal opinion is that we should go more modern look. M_P_ three player. And uh well um if we want to put in speech rec recognition or something, we I don't think we should put it on top then. I think that, if we're gonna put in more technology, that you need to be able to uh switch it open."
+  },
+  {
+   "spk": "C",
+   "start": 935.48,
+   "end": 936.02,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 935.52,
+   "end": 936.03,
+   "text": "To use"
+  },
+  {
+   "spk": "A",
+   "start": 935.65,
+   "end": 936.54,
+   "text": "Yeah. Yeah, that's cool."
+  },
+  {
+   "spk": "B",
+   "start": 937.13,
+   "end": 945.12,
+   "text": "So if you put in uh speech recognition, you need so more uh many more buttons. Which won't look good on the front side I think."
+  },
+  {
+   "spk": "A",
+   "start": 945.55,
+   "end": 945.92,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 946.1,
+   "end": 946.36,
+   "text": "No."
+  },
+  {
+   "spk": "B",
+   "start": 948.21,
+   "end": 950.05,
+   "text": "So that's something we have to decide on."
+  },
+  {
+   "spk": "C",
+   "start": 950.43,
+   "end": 951.68,
+   "text": "Yeah, we have to keep it simple."
+  },
+  {
+   "spk": "B",
+   "start": 952.4,
+   "end": 952.62,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 952.58,
+   "end": 957.94,
+   "text": "We have to decide this this lecture, or this this this uh fifty minutes, yeah, how it is gonna look."
+  },
+  {
+   "spk": "B",
+   "start": 955.76,
+   "end": 957.27,
+   "text": "What we're gonna do. Okay."
+  },
+  {
+   "spk": "C",
+   "start": 977.5,
+   "end": 979.2,
+   "text": "Okay, the component design."
+  },
+  {
+   "spk": "C",
+   "start": 982.5,
+   "end": 986.7,
+   "text": "I looked at uh some similar devices, and uh my own common knowledge."
+  },
+  {
+   "spk": "C",
+   "start": 989.44,
+   "end": 1002.07,
+   "text": "So uh this was on the web site. If you aim at a young public, you should use materials that are soft with primary colours like green, blue, red. So"
+  },
+  {
+   "spk": "C",
+   "start": 1003.59,
+   "end": 1011.53,
+   "text": "flashy kinda colours. Uh shapes should be curved, so round shapes. Not Nothing square-like."
+  },
+  {
+   "spk": "A",
+   "start": 1011.63,
+   "end": 1014.19,
+   "text": "Okay, so Hmm, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1014.49,
+   "end": 1020.3,
+   "text": "Yeah well uh iPod is trendy. And it is well curved square."
+  },
+  {
+   "spk": "C",
+   "start": 1017.39,
+   "end": 1017.86,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1019.4,
+   "end": 1020.37,
+   "text": "Square. Like."
+  },
+  {
+   "spk": "C",
+   "start": 1020.77,
+   "end": 1028.16,
+   "text": "Yeah, but mm is uh has round corners I think. So we shouldn't have too square corners and that kind of thing."
+  },
+  {
+   "spk": "B",
+   "start": 1022.86,
+   "end": 1025.37,
+   "text": "Okay. So not"
+  },
+  {
+   "spk": "B",
+   "start": 1027.13,
+   "end": 1030.34,
+   "text": "Yeah okay. Not uh the old uh box look."
+  },
+  {
+   "spk": "C",
+   "start": 1029.18,
+   "end": 1029.45,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1031.11,
+   "end": 1035.29,
+   "text": "And um sports and gaming device style characteristics."
+  },
+  {
+   "spk": "C",
+   "start": 1036.4,
+   "end": 1043.02,
+   "text": "I don't know exactly what that means, but it should be, well yeah, popular kind of"
+  },
+  {
+   "spk": "D",
+   "start": 1044.2,
+   "end": 1044.68,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 1044.52,
+   "end": 1045.46,
+   "text": "looking, I think."
+  },
+  {
+   "spk": "A",
+   "start": 1044.62,
+   "end": 1055.17,
+   "text": "Yeah, we have to put our Real Reaction logo as well on the on the remote control. So the colours also. So we have ha to ma make it in black, black, yellow."
+  },
+  {
+   "spk": "C",
+   "start": 1049.16,
+   "end": 1049.54,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1050.99,
+   "end": 1052.38,
+   "text": "Mm Yeah, it's"
+  },
+  {
+   "spk": "C",
+   "start": 1055.8,
+   "end": 1056.22,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1056.26,
+   "end": 1057.29,
+   "text": "Black yellow control."
+  },
+  {
+   "spk": "A",
+   "start": 1058.02,
+   "end": 1060.88,
+   "text": "Maybe the sides in yellow and the the the top in black."
+  },
+  {
+   "spk": "C",
+   "start": 1058.44,
+   "end": 1059.05,
+   "text": "Yeah, mm n"
+  },
+  {
+   "spk": "C",
+   "start": 1060.34,
+   "end": 1068.07,
+   "text": "Not that weird, because we definitely want to make it kind of flashy, to attract a young public."
+  },
+  {
+   "spk": "B",
+   "start": 1068.25,
+   "end": 1073.31,
+   "text": "Yeah, but uh I don't think the the colours black and yellow go well together. But"
+  },
+  {
+   "spk": "C",
+   "start": 1074.08,
+   "end": 1075.79,
+   "text": "No, okay. That's a that's a sen"
+  },
+  {
+   "spk": "A",
+   "start": 1074.15,
+   "end": 1077.79,
+   "text": "We make i Maybe you can put yellow on the side and black on the on the front."
+  },
+  {
+   "spk": "C",
+   "start": 1078.48,
+   "end": 1079.97,
+   "text": "That's just a matter of tastes, but"
+  },
+  {
+   "spk": "B",
+   "start": 1080.42,
+   "end": 1080.97,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "C",
+   "start": 1081.1,
+   "end": 1083.8,
+   "text": "We have to use uh kind of flashy colours, I think."
+  },
+  {
+   "spk": "B",
+   "start": 1083.33,
+   "end": 1092.13,
+   "text": "Uh can't we use um different uh fron uh fronts, with all with the the logo on it? Can we do that? So"
+  },
+  {
+   "spk": "C",
+   "start": 1090.49,
+   "end": 1094.92,
+   "text": "Yeah. Like fronts in in red and yellow and blue and"
+  },
+  {
+   "spk": "A",
+   "start": 1090.56,
+   "end": 1093.54,
+   "text": "Yeah, it's cool. Yep. And still trans"
+  },
+  {
+   "spk": "B",
+   "start": 1093.87,
+   "end": 1095.66,
+   "text": "Yes. So"
+  },
+  {
+   "spk": "D",
+   "start": 1094.78,
+   "end": 1095.09,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1095.17,
+   "end": 1096.54,
+   "text": "Still still transparent."
+  },
+  {
+   "spk": "C",
+   "start": 1096.96,
+   "end": 1097.42,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1097.16,
+   "end": 1099.57,
+   "text": "Yeah. But with all with logo on it."
+  },
+  {
+   "spk": "A",
+   "start": 1099.56,
+   "end": 1099.99,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1101.03,
+   "end": 1103.34,
+   "text": "Well this is a remote control, a very old one."
+  },
+  {
+   "spk": "C",
+   "start": 1105.57,
+   "end": 1115.34,
+   "text": "Um Then the components. The case has just a Here's black. But we are making it uh"
+  },
+  {
+   "spk": "A",
+   "start": 1114.29,
+   "end": 1118.06,
+   "text": "Yeah, we make it som Maybe we have to make it from soft material. Uh I'm not sure."
+  },
+  {
+   "spk": "C",
+   "start": 1118.0,
+   "end": 1118.97,
+   "text": "Yeah, I dunno."
+  },
+  {
+   "spk": "B",
+   "start": 1119.69,
+   "end": 1119.99,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1120.93,
+   "end": 1121.4,
+   "text": "Maybe."
+  },
+  {
+   "spk": "C",
+   "start": 1123.67,
+   "end": 1127.39,
+   "text": "But anyways uh it should be transparent. We decided that, huh? S"
+  },
+  {
+   "spk": "B",
+   "start": 1127.14,
+   "end": 1136.03,
+   "text": "Well one of the options. You can Just like a mobile phone, you can make um different fronts on it. So you can just replace them I think."
+  },
+  {
+   "spk": "C",
+   "start": 1132.9,
+   "end": 1133.53,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1136.79,
+   "end": 1137.79,
+   "text": "Yeah, we could do that."
+  },
+  {
+   "spk": "B",
+   "start": 1137.24,
+   "end": 1139.73,
+   "text": "That was the idea, or just uh release one."
+  },
+  {
+   "spk": "A",
+   "start": 1138.63,
+   "end": 1143.59,
+   "text": "Yeah. Just give five with them, just in a box. Five different"
+  },
+  {
+   "spk": "B",
+   "start": 1142.77,
+   "end": 1145.05,
+   "text": "Yeah, uh Or just uh sell different ones."
+  },
+  {
+   "spk": "C",
+   "start": 1143.56,
+   "end": 1150.54,
+   "text": "Yeah, but y you could you could make 'em uh uh like blue and transparent. So you can still th look through it."
+  },
+  {
+   "spk": "A",
+   "start": 1149.38,
+   "end": 1150.32,
+   "text": "Yeah. Cool."
+  },
+  {
+   "spk": "B",
+   "start": 1149.7,
+   "end": 1150.34,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1151.75,
+   "end": 1158.01,
+   "text": "Um the buttons. Normal rubber I think. Like normal ordinary buttons. Soft."
+  },
+  {
+   "spk": "B",
+   "start": 1157.44,
+   "end": 1159.29,
+   "text": "Yeah, I uh I dunno. A more"
+  },
+  {
+   "spk": "A",
+   "start": 1158.15,
+   "end": 1163.58,
+   "text": "Yeah. It it could be like a Nokia, like plastic. That's better prob Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1160.69,
+   "end": 1161.67,
+   "text": "Yeah, just uh"
+  },
+  {
+   "spk": "D",
+   "start": 1161.23,
+   "end": 1161.66,
+   "text": "Uh uh"
+  },
+  {
+   "spk": "C",
+   "start": 1162.02,
+   "end": 1163.51,
+   "text": "With the hard hard buttons."
+  },
+  {
+   "spk": "B",
+   "start": 1163.13,
+   "end": 1165.37,
+   "text": "I think uh rubber really has an odd look."
+  },
+  {
+   "spk": "C",
+   "start": 1166.12,
+   "end": 1166.5,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1166.25,
+   "end": 1196.22,
+   "text": "Yeah. The the the new uh new modern uh remote controls, uh the buttons are part of the uh the style, I think is part of the remote control itself. It it's one uh a one uh out of one shape. Uh it's n doesn't Is uh a button uh um How do you say it? It it didn't it i it don't come out of the on the background. It is in uh the c a remote control uh"
+  },
+  {
+   "spk": "A",
+   "start": 1166.28,
+   "end": 1166.6,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1178.13,
+   "end": 1178.56,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1189.51,
+   "end": 1191.14,
+   "text": "Yeah, it's it's all on one level."
+  },
+  {
+   "spk": "C",
+   "start": 1192.18,
+   "end": 1193.54,
+   "text": "Yeah, on one level."
+  },
+  {
+   "spk": "B",
+   "start": 1195.1,
+   "end": 1195.25,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1196.5,
+   "end": 1197.48,
+   "text": "Yeah, I know what you mean."
+  },
+  {
+   "spk": "C",
+   "start": 1199.62,
+   "end": 1203.98,
+   "text": "So we have to keep it on the one level. Like th the top it's Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1201.81,
+   "end": 1202.2,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1202.16,
+   "end": 1205.18,
+   "text": "Yeah, like mobile phones. Like uh the iPod. Uh just"
+  },
+  {
+   "spk": "C",
+   "start": 1205.16,
+   "end": 1205.86,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "C",
+   "start": 1207.17,
+   "end": 1210.95,
+   "text": "Okay, it's chos So that should be hard plastic. Then the buttons?"
+  },
+  {
+   "spk": "A",
+   "start": 1207.39,
+   "end": 1207.97,
+   "text": "Yeah, that's cool."
+  },
+  {
+   "spk": "C",
+   "start": 1212.25,
+   "end": 1213.58,
+   "text": "I think. Or maybe"
+  },
+  {
+   "spk": "B",
+   "start": 1212.95,
+   "end": 1215.11,
+   "text": "I dunno what uh kind of material it is. But"
+  },
+  {
+   "spk": "C",
+   "start": 1215.55,
+   "end": 1215.82,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1215.55,
+   "end": 1222.0,
+   "text": "But maybe you can m make a uh round fluff or soft material. Just only the basic uh"
+  },
+  {
+   "spk": "B",
+   "start": 1220.7,
+   "end": 1220.94,
+   "text": "Oops."
+  },
+  {
+   "spk": "A",
+   "start": 1223.05,
+   "end": 1225.32,
+   "text": "basic remote control from normal plastic, and"
+  },
+  {
+   "spk": "C",
+   "start": 1225.81,
+   "end": 1226.15,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1226.49,
+   "end": 1228.01,
+   "text": "the rounds of it from softer s"
+  },
+  {
+   "spk": "C",
+   "start": 1228.65,
+   "end": 1229.04,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1229.39,
+   "end": 1229.57,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1230.15,
+   "end": 1251.29,
+   "text": "And um Then the L_E_D_. The normal infrared L_E_D_ I think s sufficient. And back light L_E_D_s. So But I think we have to make the case transparent, otherwise the back light won't work. So if you put"
+  },
+  {
+   "spk": "A",
+   "start": 1231.24,
+   "end": 1231.55,
+   "text": "I dunno."
+  },
+  {
+   "spk": "A",
+   "start": 1244.06,
+   "end": 1244.19,
+   "text": "Y"
+  },
+  {
+   "spk": "B",
+   "start": 1244.88,
+   "end": 1245.13,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1245.6,
+   "end": 1246.02,
+   "text": "Cool."
+  },
+  {
+   "spk": "A",
+   "start": 1250.71,
+   "end": 1253.78,
+   "text": "Yeah. Y i if you The numbers could be can be Yeah, that's right."
+  },
+  {
+   "spk": "B",
+   "start": 1250.75,
+   "end": 1253.54,
+   "text": "Uh you can just make them around the buttons uh Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1253.72,
+   "end": 1254.34,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1255.42,
+   "end": 1256.73,
+   "text": "Or it runs the whole"
+  },
+  {
+   "spk": "C",
+   "start": 1257.26,
+   "end": 1260.78,
+   "text": "Yeah, but we can still make it transparent. So Or no"
+  },
+  {
+   "spk": "A",
+   "start": 1259.92,
+   "end": 1260.79,
+   "text": "They can choose."
+  },
+  {
+   "spk": "B",
+   "start": 1260.08,
+   "end": 1264.29,
+   "text": "Yeah, you can halfs transparent, or just that it's comes out a bit."
+  },
+  {
+   "spk": "C",
+   "start": 1264.58,
+   "end": 1269.23,
+   "text": "Yeah okay. Good. And in green colour, the back lights or"
+  },
+  {
+   "spk": "B",
+   "start": 1269.28,
+   "end": 1270.91,
+   "text": "Different, I think, also."
+  },
+  {
+   "spk": "C",
+   "start": 1271.24,
+   "end": 1271.46,
+   "text": "Yeah?"
+  },
+  {
+   "spk": "A",
+   "start": 1271.68,
+   "end": 1272.88,
+   "text": "Blue."
+  },
+  {
+   "spk": "B",
+   "start": 1272.9,
+   "end": 1276.7,
+   "text": "Blue or red. Whatever you want it, I think. Uh depends on the colour of the"
+  },
+  {
+   "spk": "D",
+   "start": 1273.57,
+   "end": 1274.01,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1276.01,
+   "end": 1279.58,
+   "text": "Yeah, but you can't choo You can't choose it when you buy it. You have to choose"
+  },
+  {
+   "spk": "D",
+   "start": 1277.03,
+   "end": 1278.73,
+   "text": "Uh i"
+  },
+  {
+   "spk": "B",
+   "start": 1278.74,
+   "end": 1279.99,
+   "text": "Yeah, that's true. But"
+  },
+  {
+   "spk": "C",
+   "start": 1279.78,
+   "end": 1284.21,
+   "text": "No, but I think there are multiple colour LEDs. So"
+  },
+  {
+   "spk": "A",
+   "start": 1284.76,
+   "end": 1285.55,
+   "text": "Is it Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1285.21,
+   "end": 1288.7,
+   "text": "Yeah, but can you change it if you already bought the the remote control? You"
+  },
+  {
+   "spk": "C",
+   "start": 1285.93,
+   "end": 1287.06,
+   "text": "I I know I dunno. Is"
+  },
+  {
+   "spk": "B",
+   "start": 1287.72,
+   "end": 1290.75,
+   "text": "Yeah, it can. 'Cause this a mo mib uh mobile phone as well."
+  },
+  {
+   "spk": "A",
+   "start": 1288.79,
+   "end": 1289.53,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "C",
+   "start": 1289.98,
+   "end": 1293.31,
+   "text": "Maybe it's it's more impor more expensive. I think it's"
+  },
+  {
+   "spk": "A",
+   "start": 1291.15,
+   "end": 1294.38,
+   "text": "Maybe put some different ones in it. Doesn't matter. It's just No, just some LED."
+  },
+  {
+   "spk": "B",
+   "start": 1293.25,
+   "end": 1297.48,
+   "text": "I have the mo mi I have a blinking light on my phone. And I can change the colour of it."
+  },
+  {
+   "spk": "A",
+   "start": 1297.77,
+   "end": 1300.86,
+   "text": "Okay, cool. Just make it some different colours. Blue, red and green, or something."
+  },
+  {
+   "spk": "C",
+   "start": 1300.71,
+   "end": 1304.61,
+   "text": "Yeah, I dunno. Maybe it's too expensive, but it I th I don't think so."
+  },
+  {
+   "spk": "B",
+   "start": 1303.12,
+   "end": 1307.1,
+   "text": "Well, we don't put put in any fancier technology yet. So"
+  },
+  {
+   "spk": "D",
+   "start": 1306.82,
+   "end": 1307.19,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1307.37,
+   "end": 1310.06,
+   "text": "Then uh some more technical things."
+  },
+  {
+   "spk": "C",
+   "start": 1311.47,
+   "end": 1342.04,
+   "text": "I don't know what it is, but it should be there I think. Um this is the normal circuit board, like a chip board in in a lot of uh things. W So we d we just need this and this transistors and resonators. There's all these kind of things. Um they they basically said that that's almost the same on any uh remote controls. So I guess we j we just need that. I don't know what they do or"
+  },
+  {
+   "spk": "A",
+   "start": 1323.62,
+   "end": 1325.66,
+   "text": "Yeah, we have to hurry up a bit, so"
+  },
+  {
+   "spk": "B",
+   "start": 1333.24,
+   "end": 1334.48,
+   "text": "I'm sure we can fit in."
+  },
+  {
+   "spk": "B",
+   "start": 1340.27,
+   "end": 1340.45,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1343.04,
+   "end": 1346.22,
+   "text": "Okay yeah, you can you can change Yeah. No."
+  },
+  {
+   "spk": "B",
+   "start": 1343.09,
+   "end": 1344.09,
+   "text": "Yeah okay. We just"
+  },
+  {
+   "spk": "C",
+   "start": 1347.9,
+   "end": 1356.37,
+   "text": "Nah, but they just said we need it. Uh the battery contacts, like normal batteries ca you can put in."
+  },
+  {
+   "spk": "A",
+   "start": 1350.52,
+   "end": 1351.16,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1355.92,
+   "end": 1357.25,
+   "text": "Yeah, a recharger maybe."
+  },
+  {
+   "spk": "B",
+   "start": 1357.3,
+   "end": 1358.61,
+   "text": "Yeah, we have to make sure to uh"
+  },
+  {
+   "spk": "C",
+   "start": 1357.58,
+   "end": 1358.78,
+   "text": "Yeah okay. Yeah but"
+  },
+  {
+   "spk": "A",
+   "start": 1358.43,
+   "end": 1360.65,
+   "text": "We still want to have a recharger, don't we? Is that still the"
+  },
+  {
+   "spk": "B",
+   "start": 1360.04,
+   "end": 1360.79,
+   "text": "Yes. Yes."
+  },
+  {
+   "spk": "C",
+   "start": 1361.33,
+   "end": 1365.89,
+   "text": "Yeah, but it i We don't wanna have a ar an How do you call it? Accu."
+  },
+  {
+   "spk": "A",
+   "start": 1366.95,
+   "end": 1369.95,
+   "text": "A recha Oh no. Uh Battery. It's just a battery. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1367.61,
+   "end": 1372.91,
+   "text": "Re recharger. Base station. Yeah, batteries. Yes, rechargeable batteries, I think's best."
+  },
+  {
+   "spk": "C",
+   "start": 1368.0,
+   "end": 1378.97,
+   "text": "Y uh just just batteries, rechargeable batteries. Okay. Not a separate Okay. And uh a chip, that's this one."
+  },
+  {
+   "spk": "A",
+   "start": 1374.44,
+   "end": 1375.93,
+   "text": "No, just rechargeable batteries."
+  },
+  {
+   "spk": "C",
+   "start": 1380.58,
+   "end": 1395.42,
+   "text": "Then uh I received some possibilities. Um for the energy source we can use batteries or a kinetic uh Like with the pulse watch. So it operates on your wrist kinda."
+  },
+  {
+   "spk": "D",
+   "start": 1392.58,
+   "end": 1393.31,
+   "text": "Ah cool."
+  },
+  {
+   "spk": "D",
+   "start": 1395.14,
+   "end": 1395.64,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1396.23,
+   "end": 1397.75,
+   "text": "So if you hold it, it gets powered."
+  },
+  {
+   "spk": "C",
+   "start": 1396.49,
+   "end": 1397.13,
+   "text": "If you hold it."
+  },
+  {
+   "spk": "A",
+   "start": 1396.69,
+   "end": 1400.67,
+   "text": "But normally you put a remote control on the table or on the couch."
+  },
+  {
+   "spk": "C",
+   "start": 1399.05,
+   "end": 1405.23,
+   "text": "Yeah, I don't think it will work, and Or we can also use solar cells. But you mostly use it indoors, so"
+  },
+  {
+   "spk": "A",
+   "start": 1403.35,
+   "end": 1406.41,
+   "text": "It's dark in the room. No. It's just batteries, that's cheaper."
+  },
+  {
+   "spk": "C",
+   "start": 1406.43,
+   "end": 1421.36,
+   "text": "Yeah, and and we can use the home station kind of thing. Um cases, flat, so uncurved. Uh two D_ curved is um like front to the back. And three D_ curved is also in depth."
+  },
+  {
+   "spk": "A",
+   "start": 1409.01,
+   "end": 1409.31,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1421.86,
+   "end": 1422.32,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1423.35,
+   "end": 1435.88,
+   "text": "So that's possible. Uh but with three D_ uh curved uh remote controls, we must use rubber buttons. So we can't use the flat buttons."
+  },
+  {
+   "spk": "B",
+   "start": 1434.2,
+   "end": 1436.99,
+   "text": "Mm. So we need uh two D_."
+  },
+  {
+   "spk": "C",
+   "start": 1437.36,
+   "end": 1438.12,
+   "text": "Yeah, I think."
+  },
+  {
+   "spk": "A",
+   "start": 1437.47,
+   "end": 1439.27,
+   "text": "Yeah. Definitely."
+  },
+  {
+   "spk": "C",
+   "start": 1439.48,
+   "end": 1442.32,
+   "text": "Um these kinda materials can be used."
+  },
+  {
+   "spk": "A",
+   "start": 1443.53,
+   "end": 1445.73,
+   "text": "But it doesn't really matter, we just make it plastic."
+  },
+  {
+   "spk": "B",
+   "start": 1445.95,
+   "end": 1446.24,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1446.87,
+   "end": 1448.42,
+   "text": "Yeah, I think so too."
+  },
+  {
+   "spk": "A",
+   "start": 1448.66,
+   "end": 1450.48,
+   "text": "The scroll wheels, that's cool. That's for the volume."
+  },
+  {
+   "spk": "C",
+   "start": 1450.98,
+   "end": 1452.8,
+   "text": "Yeah, scroll wheels um"
+  },
+  {
+   "spk": "B",
+   "start": 1453.4,
+   "end": 1453.58,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1455.25,
+   "end": 1461.24,
+   "text": "Yeah, that's good. We can use multiple scroll wheels, w if we want to. But I think just the volume is enough."
+  },
+  {
+   "spk": "A",
+   "start": 1459.58,
+   "end": 1459.98,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1461.57,
+   "end": 1465.88,
+   "text": "Uh For channels it's not handy, because you scroll too fast."
+  },
+  {
+   "spk": "A",
+   "start": 1463.79,
+   "end": 1464.1,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1465.68,
+   "end": 1473.47,
+   "text": "And uh the L_C_D_. So we need uh the expensive, most expensive chip, if we use an L_C_D_."
+  },
+  {
+   "spk": "D",
+   "start": 1467.75,
+   "end": 1468.18,
+   "text": "Mm"
+  },
+  {
+   "spk": "A",
+   "start": 1473.21,
+   "end": 1479.13,
+   "text": "I don't think that's an opportunity. Just skip it. Because we don't have time for that to to put it in."
+  },
+  {
+   "spk": "C",
+   "start": 1477.73,
+   "end": 1485.28,
+   "text": "Okay, then we we use m must use the second most expensive chip. So th so the regular chip. Because we use scroll wheels."
+  },
+  {
+   "spk": "A",
+   "start": 1485.63,
+   "end": 1486.5,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1486.12,
+   "end": 1486.47,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1487.0,
+   "end": 1488.27,
+   "text": "And um"
+  },
+  {
+   "spk": "C",
+   "start": 1489.73,
+   "end": 1496.37,
+   "text": "Yeah, that was it I guess. Uh are are we using a a rubber case, or We haven't decided yet."
+  },
+  {
+   "spk": "A",
+   "start": 1490.76,
+   "end": 1491.41,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1495.37,
+   "end": 1497.95,
+   "text": "Oh just sk Maybe you have to skip that one as well. It's"
+  },
+  {
+   "spk": "B",
+   "start": 1497.88,
+   "end": 1500.03,
+   "text": "Uh I don't think a rubber case looks"
+  },
+  {
+   "spk": "D",
+   "start": 1498.83,
+   "end": 1513.86,
+   "text": "Uh but we have to do something about the trend. The trend is uh spong spongy uh and uh fruit or fresh fresh. And uh now we have nothing about uh about those those two."
+  },
+  {
+   "spk": "C",
+   "start": 1499.16,
+   "end": 1502.34,
+   "text": "L Yeah, i it it should be soft. You said so?"
+  },
+  {
+   "spk": "B",
+   "start": 1509.94,
+   "end": 1512.12,
+   "text": "Yeah, okay. That Uh fruit and veg, or"
+  },
+  {
+   "spk": "B",
+   "start": 1513.98,
+   "end": 1515.84,
+   "text": "Yeah, fruit and veg can be just the covers."
+  },
+  {
+   "spk": "D",
+   "start": 1516.12,
+   "end": 1518.17,
+   "text": "Uh yeah i Just Just on front."
+  },
+  {
+   "spk": "B",
+   "start": 1517.04,
+   "end": 1524.02,
+   "text": "So you can the the spongy yeah, I dunno. I can't imagine a soft remote control."
+  },
+  {
+   "spk": "A",
+   "start": 1522.07,
+   "end": 1522.36,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 1522.58,
+   "end": 1524.8,
+   "text": "Neith uh I don't like it uh neither."
+  },
+  {
+   "spk": "A",
+   "start": 1525.48,
+   "end": 1527.82,
+   "text": "No."
+  },
+  {
+   "spk": "B",
+   "start": 1526.02,
+   "end": 1527.1,
+   "text": "I just can't imagine it."
+  },
+  {
+   "spk": "C",
+   "start": 1527.71,
+   "end": 1530.13,
+   "text": "So just hard plastic? Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1529.11,
+   "end": 1529.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1529.9,
+   "end": 1533.45,
+   "text": "Yeah, I think. Titanium. It's mentioned here uh."
+  },
+  {
+   "spk": "C",
+   "start": 1533.4,
+   "end": 1535.6,
+   "text": "Titanium, uh I think it's too expensive."
+  },
+  {
+   "spk": "A",
+   "start": 1535.41,
+   "end": 1540.15,
+   "text": "But maybe the form has to be a bit different. Not the sh the square form. Just a bit"
+  },
+  {
+   "spk": "C",
+   "start": 1541.13,
+   "end": 1545.69,
+   "text": "Yeah, you can make it curved or mm round. But just in two D_, not in depth."
+  },
+  {
+   "spk": "A",
+   "start": 1541.67,
+   "end": 1543.29,
+   "text": "more rounded. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1545.13,
+   "end": 1545.35,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1546.61,
+   "end": 1547.43,
+   "text": "Yeah, that's right."
+  },
+  {
+   "spk": "B",
+   "start": 1546.97,
+   "end": 1547.82,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1556.69,
+   "end": 1557.48,
+   "text": "So"
+  },
+  {
+   "spk": "A",
+   "start": 1560.68,
+   "end": 1575.6,
+   "text": "We have to decide which one we're going to choose from these. What exactly. Because we have to know it. So the energy uh is the recharger. We already know that. Just a normal battery. Okay. The chip-on-print is a normal one."
+  },
+  {
+   "spk": "B",
+   "start": 1569.98,
+   "end": 1571.7,
+   "text": "Yeah. We have batteries."
+  },
+  {
+   "spk": "C",
+   "start": 1576.27,
+   "end": 1576.51,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1576.8,
+   "end": 1577.22,
+   "text": "Regular."
+  },
+  {
+   "spk": "A",
+   "start": 1577.3,
+   "end": 1579.31,
+   "text": "Okay, the case is just a plastic one."
+  },
+  {
+   "spk": "C",
+   "start": 1578.72,
+   "end": 1584.54,
+   "text": "Yeah th yeah, the chip is the the regular one. You have the simple one, regular and advanced. So it's b should be regular uh the second."
+  },
+  {
+   "spk": "A",
+   "start": 1580.52,
+   "end": 1583.78,
+   "text": "Yeah, re Yeah, regular. Yeah, okay. Yeah, regular."
+  },
+  {
+   "spk": "A",
+   "start": 1585.1,
+   "end": 1585.57,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1587.66,
+   "end": 1589.7,
+   "text": "I think I'll just check it."
+  },
+  {
+   "spk": "A",
+   "start": 1588.56,
+   "end": 1593.8,
+   "text": "And we need a plastic case, with a scroll wheel."
+  },
+  {
+   "spk": "B",
+   "start": 1594.63,
+   "end": 1595.1,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 1595.85,
+   "end": 1596.59,
+   "text": "That's pretty much it."
+  },
+  {
+   "spk": "C",
+   "start": 1597.01,
+   "end": 1597.36,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1599.5,
+   "end": 1600.8,
+   "text": "User interface concept."
+  },
+  {
+   "spk": "A",
+   "start": 1599.63,
+   "end": 1601.35,
+   "text": "And a flashy light."
+  },
+  {
+   "spk": "A",
+   "start": 1605.67,
+   "end": 1612.58,
+   "text": "So uh I'm not sure. But we do I don't know if we expected to draw on this one at this moment. But"
+  },
+  {
+   "spk": "B",
+   "start": 1613.99,
+   "end": 1614.69,
+   "text": "I dunno either."
+  },
+  {
+   "spk": "C",
+   "start": 1615.33,
+   "end": 1618.14,
+   "text": "Mm. Or should we do it in the next meeting?"
+  },
+  {
+   "spk": "B",
+   "start": 1617.07,
+   "end": 1622.08,
+   "text": "Uh I_D_ and U_I_D_ work together on prototype drawing on smart board."
+  },
+  {
+   "spk": "A",
+   "start": 1621.87,
+   "end": 1624.13,
+   "text": "Yeah. That's for the next one. That's for th"
+  },
+  {
+   "spk": "C",
+   "start": 1622.23,
+   "end": 1623.47,
+   "text": "So we should did it here?"
+  },
+  {
+   "spk": "B",
+   "start": 1623.6,
+   "end": 1624.58,
+   "text": "So we're staying here?"
+  },
+  {
+   "spk": "C",
+   "start": 1625.08,
+   "end": 1626.72,
+   "text": "Or should we do it in the next meeting?"
+  },
+  {
+   "spk": "A",
+   "start": 1625.51,
+   "end": 1627.99,
+   "text": "Uh that I think that's the next next meeting."
+  },
+  {
+   "spk": "C",
+   "start": 1627.99,
+   "end": 1628.51,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1629.49,
+   "end": 1632.55,
+   "text": "But you definitely get a specific instruction."
+  },
+  {
+   "spk": "B",
+   "start": 1632.33,
+   "end": 1635.33,
+   "text": "Okay, so now we're ka thirty minutes alone again?"
+  },
+  {
+   "spk": "C",
+   "start": 1632.8,
+   "end": 1633.16,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1636.74,
+   "end": 1640.7,
+   "text": "But th think about something that's more rounded. Just And more"
+  },
+  {
+   "spk": "B",
+   "start": 1641.63,
+   "end": 1646.23,
+   "text": "Yeah, uh I dunno. But the iPod and etcetera, M_P_ three players, mobile phones."
+  },
+  {
+   "spk": "A",
+   "start": 1641.99,
+   "end": 1642.5,
+   "text": "It has to be"
+  },
+  {
+   "spk": "A",
+   "start": 1646.4,
+   "end": 1648.75,
+   "text": "Uh a bit. Just just on the top or on the bottom."
+  },
+  {
+   "spk": "B",
+   "start": 1647.94,
+   "end": 1652.74,
+   "text": "Just a bit cur Okay, I'll see if I can see any of those."
+  },
+  {
+   "spk": "A",
+   "start": 1652.81,
+   "end": 1658.06,
+   "text": "Maybe the wheel can be uh like uh like this. O um if you draw it like this, you get a"
+  },
+  {
+   "spk": "A",
+   "start": 1660.65,
+   "end": 1661.33,
+   "text": "What the fuck is it?"
+  },
+  {
+   "spk": "A",
+   "start": 1664.67,
+   "end": 1665.93,
+   "text": "Okay. Mm"
+  },
+  {
+   "spk": "A",
+   "start": 1667.79,
+   "end": 1672.26,
+   "text": "Doesn't work. You see what I mean? If I draw here"
+  },
+  {
+   "spk": "C",
+   "start": 1673.35,
+   "end": 1673.68,
+   "text": "What?"
+  },
+  {
+   "spk": "A",
+   "start": 1674.46,
+   "end": 1679.15,
+   "text": "It draws about four centimetres lower than Nah okay. Just."
+  },
+  {
+   "spk": "C",
+   "start": 1676.31,
+   "end": 1676.67,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 1678.36,
+   "end": 1678.71,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1681.09,
+   "end": 1682.37,
+   "text": "Maybe you can make it like this."
+  },
+  {
+   "spk": "A",
+   "start": 1686.96,
+   "end": 1698.31,
+   "text": "And this is all the wheel for volume. So that you just um It's all rounded, so you can do uh turn this one. Yeah, but just not on the top, but uh on the side of it."
+  },
+  {
+   "spk": "C",
+   "start": 1693.64,
+   "end": 1696.23,
+   "text": "Like a very big scroll-wheel."
+  },
+  {
+   "spk": "C",
+   "start": 1698.69,
+   "end": 1699.34,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1700.12,
+   "end": 1701.19,
+   "text": "Maybe, I dunno."
+  },
+  {
+   "spk": "C",
+   "start": 1701.91,
+   "end": 1702.24,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1703.28,
+   "end": 1705.98,
+   "text": "Okay, so we have this at the moment."
+  },
+  {
+   "spk": "C",
+   "start": 1706.24,
+   "end": 1712.84,
+   "text": "I think uh you'll get a a lot of uh volume changing when it's not wanted."
+  },
+  {
+   "spk": "B",
+   "start": 1711.48,
+   "end": 1712.85,
+   "text": "Yeah, you Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1712.8,
+   "end": 1714.77,
+   "text": "Okay, so we'd have this. Is that okay?"
+  },
+  {
+   "spk": "C",
+   "start": 1714.91,
+   "end": 1725.37,
+   "text": "Yeah. I think it's probably better. Yeah, but maybe we can make a a plastic, so that you i if you like drop it, it won't change the volume. Only if you use your finger."
+  },
+  {
+   "spk": "B",
+   "start": 1715.37,
+   "end": 1717.05,
+   "text": "Yeah, that's a little problem, of course, as well."
+  },
+  {
+   "spk": "A",
+   "start": 1716.95,
+   "end": 1718.06,
+   "text": "And"
+  },
+  {
+   "spk": "B",
+   "start": 1724.02,
+   "end": 1726.19,
+   "text": "Yeah, maybe you just have to make it uh"
+  },
+  {
+   "spk": "B",
+   "start": 1728.01,
+   "end": 1729.67,
+   "text": "That's not scrollable too easy."
+  },
+  {
+   "spk": "A",
+   "start": 1730.24,
+   "end": 1733.35,
+   "text": "Like this. And uh what's the channel choose? Where do we uh put that?"
+  },
+  {
+   "spk": "C",
+   "start": 1734.72,
+   "end": 1735.58,
+   "text": "I think in middle."
+  },
+  {
+   "spk": "A",
+   "start": 1735.15,
+   "end": 1736.2,
+   "text": "Still on the bottom or"
+  },
+  {
+   "spk": "B",
+   "start": 1736.4,
+   "end": 1738.37,
+   "text": "Uh wh what is the middle part?"
+  },
+  {
+   "spk": "A",
+   "start": 1738.64,
+   "end": 1739.58,
+   "text": "That's the numbers."
+  },
+  {
+   "spk": "C",
+   "start": 1740.23,
+   "end": 1744.21,
+   "text": "Uh I think th the numbers should be in the bottom, and and the switch channel in the middle."
+  },
+  {
+   "spk": "B",
+   "start": 1740.41,
+   "end": 1741.38,
+   "text": "Numbers, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1744.16,
+   "end": 1745.16,
+   "text": "Yeah, I agree as well."
+  },
+  {
+   "spk": "B",
+   "start": 1746.37,
+   "end": 1747.09,
+   "text": "Use the dz"
+  },
+  {
+   "spk": "A",
+   "start": 1746.84,
+   "end": 1757.52,
+   "text": "It doesn't make a difference, if you put the s uh the switch channels on side of each other or on top of each other. Because you already have the volume here, so You can also put it here one butt and the other one there."
+  },
+  {
+   "spk": "A",
+   "start": 1758.56,
+   "end": 1766.45,
+   "text": "Next to each other. back and forth. So you can also can put it all on the top, and this, you keep this empty. Because you have to hold it as well."
+  },
+  {
+   "spk": "B",
+   "start": 1759.54,
+   "end": 1760.64,
+   "text": "Yeah, that's right."
+  },
+  {
+   "spk": "C",
+   "start": 1766.63,
+   "end": 1773.61,
+   "text": "Or you could do the switch channel up button above the the numbers and switch channel down button below."
+  },
+  {
+   "spk": "A",
+   "start": 1773.08,
+   "end": 1775.65,
+   "text": "But that's not want to zap very quick, so"
+  },
+  {
+   "spk": "B",
+   "start": 1775.56,
+   "end": 1780.13,
+   "text": "Yeah, I think uh zapping is the highest priority. And then you use those uh"
+  },
+  {
+   "spk": "C",
+   "start": 1775.76,
+   "end": 1776.3,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "A",
+   "start": 1776.67,
+   "end": 1776.89,
+   "text": "Yeah?"
+  },
+  {
+   "spk": "A",
+   "start": 1779.59,
+   "end": 1782.24,
+   "text": "Is this a opportunity, or you don't want a different"
+  },
+  {
+   "spk": "B",
+   "start": 1781.75,
+   "end": 1782.75,
+   "text": "Yeah, of course uh."
+  },
+  {
+   "spk": "C",
+   "start": 1783.04,
+   "end": 1787.0,
+   "text": "Uh but I think we we should bu uh put 'em on top of each other, so"
+  },
+  {
+   "spk": "A",
+   "start": 1787.82,
+   "end": 1788.11,
+   "text": "Why?"
+  },
+  {
+   "spk": "C",
+   "start": 1788.78,
+   "end": 1794.37,
+   "text": "Because then it's it's easy to know m if I push the the the up"
+  },
+  {
+   "spk": "A",
+   "start": 1793.49,
+   "end": 1796.24,
+   "text": "But still the next It's still the next one. Doesn't make"
+  },
+  {
+   "spk": "C",
+   "start": 1795.73,
+   "end": 1802.34,
+   "text": "Yeah, but the top the top button is is like you switch channel up, and down button is If you put them"
+  },
+  {
+   "spk": "A",
+   "start": 1801.02,
+   "end": 1804.96,
+   "text": "Yeah, but fo from left to right is exactly the same. It ma it doesn't make a big difference."
+  },
+  {
+   "spk": "B",
+   "start": 1803.45,
+   "end": 1807.56,
+   "text": "Yeah. I I think it's It's it's obvious, I think."
+  },
+  {
+   "spk": "C",
+   "start": 1806.24,
+   "end": 1813.88,
+   "text": "But uh but I I think uh left to right is more often associated with volume, and top down is more with uh channel changing."
+  },
+  {
+   "spk": "D",
+   "start": 1813.09,
+   "end": 1819.4,
+   "text": "Yeah, that's not not It's not al uh always the same. Every remote control's uh different."
+  },
+  {
+   "spk": "A",
+   "start": 1814.96,
+   "end": 1815.88,
+   "text": "But it's exactly th"
+  },
+  {
+   "spk": "C",
+   "start": 1815.13,
+   "end": 1823.3,
+   "text": "In uh On most on most remote controls. So so if we use that, they will probably have a long learning uh time."
+  },
+  {
+   "spk": "B",
+   "start": 1817.35,
+   "end": 1817.96,
+   "text": "Yeah, I think"
+  },
+  {
+   "spk": "A",
+   "start": 1823.72,
+   "end": 1828.52,
+   "text": "I dunno. I You already have the volume on the side, so you can't make it you can't ma make a mistake. So it's uh"
+  },
+  {
+   "spk": "B",
+   "start": 1824.19,
+   "end": 1825.5,
+   "text": "No, uh I think"
+  },
+  {
+   "spk": "B",
+   "start": 1827.45,
+   "end": 1830.45,
+   "text": "Yeah. I think it's s so simple you just"
+  },
+  {
+   "spk": "C",
+   "start": 1829.34,
+   "end": 1829.87,
+   "text": "I dunno."
+  },
+  {
+   "spk": "C",
+   "start": 1831.21,
+   "end": 1831.48,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1831.43,
+   "end": 1833.71,
+   "text": "So but that's for that's for you, 'cause it's"
+  },
+  {
+   "spk": "B",
+   "start": 1833.3,
+   "end": 1835.38,
+   "text": "Yeah, okay I'll d I'll take a look at it."
+  },
+  {
+   "spk": "A",
+   "start": 1837.68,
+   "end": 1838.88,
+   "text": "Okay, so hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1840.5,
+   "end": 1842.94,
+   "text": "What did What else we have to discuss about? I dunno."
+  },
+  {
+   "spk": "B",
+   "start": 1844.38,
+   "end": 1846.25,
+   "text": "Think we need to work uh thirty minutes again?"
+  },
+  {
+   "spk": "D",
+   "start": 1850.56,
+   "end": 1858.19,
+   "text": "Yeah, we have to care that it r uh looks really new. Because uh we still hold on to the uh ordinary uh"
+  },
+  {
+   "spk": "D",
+   "start": 1859.37,
+   "end": 1868.18,
+   "text": "uh square uh remote control. 'Cause wha what I see the only difference i i i in fact is that we use a scroll-wheel on the outside."
+  },
+  {
+   "spk": "A",
+   "start": 1861.01,
+   "end": 1861.31,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1868.13,
+   "end": 1868.71,
+   "text": "And the LED."
+  },
+  {
+   "spk": "B",
+   "start": 1868.31,
+   "end": 1877.17,
+   "text": "No, you have uh It is Uh the current uh controllers are all black and plastic. You have to look at that image of the iPod."
+  },
+  {
+   "spk": "C",
+   "start": 1869.17,
+   "end": 1872.04,
+   "text": "Yeah, but i i it should be round in in shape. So"
+  },
+  {
+   "spk": "D",
+   "start": 1877.88,
+   "end": 1879.35,
+   "text": "Yes. Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1878.66,
+   "end": 1883.66,
+   "text": "More that uh kind of style. Not not the old grey black"
+  },
+  {
+   "spk": "D",
+   "start": 1880.77,
+   "end": 1882.05,
+   "text": "And a bit uh"
+  },
+  {
+   "spk": "A",
+   "start": 1883.17,
+   "end": 1884.34,
+   "text": "Uh Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1883.48,
+   "end": 1888.13,
+   "text": "Some some kind of bling bling uh mm can we have"
+  },
+  {
+   "spk": "B",
+   "start": 1886.96,
+   "end": 1893.29,
+   "text": "Where you can put a ve Uh we have If we do it like that we have below have we uh a lot of room to put a nice logo."
+  },
+  {
+   "spk": "A",
+   "start": 1893.88,
+   "end": 1896.21,
+   "text": "Yeah. Uh the logo was has to be on there. Yeah, that's right."
+  },
+  {
+   "spk": "D",
+   "start": 1896.21,
+   "end": 1902.57,
+   "text": "Uh and how many uh fronts uh fronts do we put on the market then? Uh five or something? Or more or"
+  },
+  {
+   "spk": "A",
+   "start": 1901.7,
+   "end": 1903.19,
+   "text": "Yeah, five. Let's give five."
+  },
+  {
+   "spk": "B",
+   "start": 1904.95,
+   "end": 1906.9,
+   "text": "Maybe you can buy separate ones and uh"
+  },
+  {
+   "spk": "D",
+   "start": 1906.38,
+   "end": 1916.28,
+   "text": "And um uh uh buy the product. You buy, you get one. And uh basic. Or you can choose one uh if you buy the project."
+  },
+  {
+   "spk": "B",
+   "start": 1913.43,
+   "end": 1918.34,
+   "text": "Yeah. Um I think Yeah. That's your choice, I think huh."
+  },
+  {
+   "spk": "C",
+   "start": 1916.68,
+   "end": 1918.34,
+   "text": "No, tha that will be"
+  },
+  {
+   "spk": "A",
+   "start": 1918.23,
+   "end": 1925.88,
+   "text": "So y you can put the bottom of the remote control in recharger? Is that is that a good good opportunity? So you could put it like that, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1923.81,
+   "end": 1924.41,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 1924.32,
+   "end": 1926.68,
+   "text": "Yeah, so top down. Hmm?"
+  },
+  {
+   "spk": "D",
+   "start": 1927.08,
+   "end": 1930.54,
+   "text": "Yeah, you sl uh you let it slide in the docking station."
+  },
+  {
+   "spk": "C",
+   "start": 1931.68,
+   "end": 1933.32,
+   "text": "Do we have to design that w as well?"
+  },
+  {
+   "spk": "D",
+   "start": 1933.12,
+   "end": 1933.95,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1934.12,
+   "end": 1935.24,
+   "text": "Uh I'm not sure."
+  },
+  {
+   "spk": "C",
+   "start": 1934.55,
+   "end": 1935.49,
+   "text": "The docking station?"
+  },
+  {
+   "spk": "B",
+   "start": 1936.16,
+   "end": 1937.08,
+   "text": "Yeah, I think so."
+  },
+  {
+   "spk": "C",
+   "start": 1938.5,
+   "end": 1938.76,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1941.41,
+   "end": 1941.92,
+   "text": "Yeah, we can b"
+  },
+  {
+   "spk": "B",
+   "start": 1941.68,
+   "end": 1943.34,
+   "text": "But th Yeah, that can be very simple."
+  },
+  {
+   "spk": "B",
+   "start": 1944.6,
+   "end": 1944.96,
+   "text": "Least."
+  },
+  {
+   "spk": "D",
+   "start": 1944.99,
+   "end": 1948.91,
+   "text": "It c it could be just just a square, just a packet."
+  },
+  {
+   "spk": "C",
+   "start": 1945.91,
+   "end": 1947.5,
+   "text": "Yeah, just a recharger."
+  },
+  {
+   "spk": "B",
+   "start": 1947.97,
+   "end": 1950.55,
+   "text": "Yeah, just where you're around something."
+  },
+  {
+   "spk": "B",
+   "start": 1952.65,
+   "end": 1954.11,
+   "text": "Li Yeah, we had one example."
+  },
+  {
+   "spk": "C",
+   "start": 1955.64,
+   "end": 1961.53,
+   "text": "But we have to make contacts on the on the remote control and the recharger as well."
+  },
+  {
+   "spk": "B",
+   "start": 1963.31,
+   "end": 1964.82,
+   "text": "Mm. Mm."
+  },
+  {
+   "spk": "D",
+   "start": 1965.4,
+   "end": 1968.6,
+   "text": "Yeah, but that's a round one. Maybe we can choose then."
+  },
+  {
+   "spk": "B",
+   "start": 1966.32,
+   "end": 1966.74,
+   "text": "Which w"
+  },
+  {
+   "spk": "B",
+   "start": 1970.52,
+   "end": 1973.35,
+   "text": "Here you see one that's very round."
+  },
+  {
+   "spk": "C",
+   "start": 1974.36,
+   "end": 1975.3,
+   "text": "Oh yeah, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1975.78,
+   "end": 1978.25,
+   "text": "So I think that can be all kind of shapes."
+  },
+  {
+   "spk": "A",
+   "start": 1979.04,
+   "end": 1981.33,
+   "text": "But maybe you can just round up the corners a bit."
+  },
+  {
+   "spk": "C",
+   "start": 1982.65,
+   "end": 1983.71,
+   "text": "Of the remote control?"
+  },
+  {
+   "spk": "A",
+   "start": 1982.72,
+   "end": 1983.75,
+   "text": "That's all. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1984.0,
+   "end": 1984.34,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1985.25,
+   "end": 1986.03,
+   "text": "Yeah Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1986.23,
+   "end": 1987.37,
+   "text": "Just round it up."
+  },
+  {
+   "spk": "B",
+   "start": 1986.36,
+   "end": 1990.85,
+   "text": "Yeah, so y you don't want uh this uh like the iPod. But"
+  },
+  {
+   "spk": "A",
+   "start": 1992.14,
+   "end": 1993.47,
+   "text": "No. Yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1992.37,
+   "end": 1992.95,
+   "text": "More rounded."
+  },
+  {
+   "spk": "B",
+   "start": 1994.88,
+   "end": 2002.31,
+   "text": "Yeah, I think it will just look like more like this one. Since it's This is also rounded. I think i"
+  },
+  {
+   "spk": "A",
+   "start": 2001.8,
+   "end": 2003.07,
+   "text": "No, just just the corners."
+  },
+  {
+   "spk": "B",
+   "start": 2003.78,
+   "end": 2007.65,
+   "text": "Yeah okay, tho those are al already a bit cornered. Mm"
+  },
+  {
+   "spk": "A",
+   "start": 2006.4,
+   "end": 2006.77,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 2006.99,
+   "end": 2014.98,
+   "text": "Yeah, but we can we can do all kinds of uh As long as it isn is in two D_ we can use all kind of round shapes."
+  },
+  {
+   "spk": "A",
+   "start": 2013.78,
+   "end": 2014.33,
+   "text": "Shapes."
+  },
+  {
+   "spk": "B",
+   "start": 2015.17,
+   "end": 2019.4,
+   "text": "Yeah okay, but then we have to think of something totally new."
+  },
+  {
+   "spk": "C",
+   "start": 2016.0,
+   "end": 2016.85,
+   "text": "Not in depth."
+  },
+  {
+   "spk": "C",
+   "start": 2020.55,
+   "end": 2022.71,
+   "text": "Yeah, but Yeah, if if we want to make it"
+  },
+  {
+   "spk": "C",
+   "start": 2023.91,
+   "end": 2025.99,
+   "text": "kind of, yeah, new."
+  },
+  {
+   "spk": "B",
+   "start": 2026.89,
+   "end": 2032.14,
+   "text": "I've uh I had a lot of picture of old ones. And all curves have already been done."
+  },
+  {
+   "spk": "A",
+   "start": 2038.29,
+   "end": 2039.36,
+   "text": "It's a bit annoying, isn't it?"
+  },
+  {
+   "spk": "D",
+   "start": 2040.02,
+   "end": 2040.4,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2042.2,
+   "end": 2048.16,
+   "text": "What do we do wrong? Hmm. Just just more like this and not uh a square. Okay."
+  },
+  {
+   "spk": "B",
+   "start": 2047.28,
+   "end": 2048.49,
+   "text": "Yeah okay, yeah well"
+  },
+  {
+   "spk": "C",
+   "start": 2048.48,
+   "end": 2052.71,
+   "text": "Yeah, but we could do a lot of, lot more curving."
+  },
+  {
+   "spk": "C",
+   "start": 2054.37,
+   "end": 2054.93,
+   "text": "I would do it"
+  },
+  {
+   "spk": "B",
+   "start": 2056.12,
+   "end": 2058.16,
+   "text": "Yeah. I know we can do a lot more, but"
+  },
+  {
+   "spk": "D",
+   "start": 2059.1,
+   "end": 2059.73,
+   "text": "Yeah, it"
+  },
+  {
+   "spk": "C",
+   "start": 2064.91,
+   "end": 2066.36,
+   "text": "Like in this kind of shape or"
+  },
+  {
+   "spk": "D",
+   "start": 2069.14,
+   "end": 2072.15,
+   "text": "Uh it's very annoying. Okay."
+  },
+  {
+   "spk": "C",
+   "start": 2072.21,
+   "end": 2072.79,
+   "text": "I dunno."
+  },
+  {
+   "spk": "C",
+   "start": 2075.09,
+   "end": 2076.02,
+   "text": "I dunno if it's handy."
+  },
+  {
+   "spk": "B",
+   "start": 2078.79,
+   "end": 2082.75,
+   "text": "I think it will only look more like the old remote controls."
+  },
+  {
+   "spk": "D",
+   "start": 2079.62,
+   "end": 2080.01,
+   "text": "Uh"
+  },
+  {
+   "spk": "C",
+   "start": 2083.45,
+   "end": 2088.35,
+   "text": "This? The olden the olden ones had looked like just a square thing."
+  },
+  {
+   "spk": "B",
+   "start": 2084.18,
+   "end": 2084.43,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2087.96,
+   "end": 2091.44,
+   "text": "Yeah okay. But uh I had a lot of pictures Oh I can show you here"
+  },
+  {
+   "spk": "B",
+   "start": 2093.66,
+   "end": 2095.13,
+   "text": "what the old ones look like."
+  },
+  {
+   "spk": "C",
+   "start": 2101.97,
+   "end": 2102.21,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 2104.66,
+   "end": 2105.59,
+   "text": "Curves, curves."
+  },
+  {
+   "spk": "C",
+   "start": 2106.93,
+   "end": 2107.36,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2107.68,
+   "end": 2109.76,
+   "text": "You've more there as well."
+  },
+  {
+   "spk": "C",
+   "start": 2110.18,
+   "end": 2110.84,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "B",
+   "start": 2112.97,
+   "end": 2114.39,
+   "text": "It wasn't very small one."
+  },
+  {
+   "spk": "C",
+   "start": 2115.83,
+   "end": 2116.14,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2116.62,
+   "end": 2117.36,
+   "text": "very simple."
+  },
+  {
+   "spk": "B",
+   "start": 2120.07,
+   "end": 2121.18,
+   "text": "That is for elderly."
+  },
+  {
+   "spk": "A",
+   "start": 2120.76,
+   "end": 2123.97,
+   "text": "So we have to make a decision, what kind of form it's gonna have t going to have."
+  },
+  {
+   "spk": "C",
+   "start": 2125.39,
+   "end": 2126.7,
+   "text": "Yeah, I don't know."
+  },
+  {
+   "spk": "D",
+   "start": 2130.57,
+   "end": 2131.11,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2132.2,
+   "end": 2159.54,
+   "text": "I think if w My opinion. If we just uh take the iPod, and the same look. So uh light or just whatever colour, but the same light colours. And uh just with uh together with uh the back-lights b look will look very new. No rubber buttons or something. Just together with the back-lights you'll get a totally new look. More like the M_P_ three player M_ um P_ M_ P_ three player."
+  },
+  {
+   "spk": "D",
+   "start": 2137.95,
+   "end": 2138.29,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2144.99,
+   "end": 2145.46,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 2160.02,
+   "end": 2160.26,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2160.49,
+   "end": 2167.9,
+   "text": "And you have the scroll button inside. Okay. But why do we have to round it on the t bottom then? Of Skip that one as well."
+  },
+  {
+   "spk": "B",
+   "start": 2162.48,
+   "end": 2164.59,
+   "text": "Yes. Just a simple scrollb"
+  },
+  {
+   "spk": "D",
+   "start": 2163.23,
+   "end": 2163.58,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2168.71,
+   "end": 2169.54,
+   "text": "Doesn't have to be."
+  },
+  {
+   "spk": "A",
+   "start": 2170.12,
+   "end": 2171.48,
+   "text": "Okay. Yeah, it's cool."
+  },
+  {
+   "spk": "C",
+   "start": 2171.57,
+   "end": 2177.61,
+   "text": "Yeah, though that's a trend. If we want to make it. But yeah, I'm not a Trendwatcher, you are. So"
+  },
+  {
+   "spk": "D",
+   "start": 2177.8,
+   "end": 2179.22,
+   "text": "Uh the t the trend is"
+  },
+  {
+   "spk": "A",
+   "start": 2180.0,
+   "end": 2181.2,
+   "text": "Rubber spongy."
+  },
+  {
+   "spk": "D",
+   "start": 2181.07,
+   "end": 2183.4,
+   "text": "spongy and fruity. But yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2183.12,
+   "end": 2185.03,
+   "text": "Yeah. No. Spongy and"
+  },
+  {
+   "spk": "C",
+   "start": 2183.63,
+   "end": 2184.9,
+   "text": "Spongeball kinda."
+  },
+  {
+   "spk": "D",
+   "start": 2185.48,
+   "end": 2189.48,
+   "text": "It's not not a lot of trends I uh I found uh"
+  },
+  {
+   "spk": "A",
+   "start": 2188.66,
+   "end": 2194.47,
+   "text": "Okay, so we have s still one minute left. So just I think it's okay if you just keep it a bit square."
+  },
+  {
+   "spk": "D",
+   "start": 2190.89,
+   "end": 2191.6,
+   "text": "Uh"
+  },
+  {
+   "spk": "B",
+   "start": 2195.16,
+   "end": 2195.35,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 2196.94,
+   "end": 2205.07,
+   "text": "Okay. Yeah, I d I don't know n something about ergonomic kind of fits-in-the-hand uh stuff."
+  },
+  {
+   "spk": "D",
+   "start": 2197.98,
+   "end": 2199.05,
+   "text": "It The th th"
+  },
+  {
+   "spk": "A",
+   "start": 2202.31,
+   "end": 2202.61,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 2203.49,
+   "end": 2203.63,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2204.53,
+   "end": 2214.43,
+   "text": "But I I think it's still for older people. You j still have older people. It's only annoying if it if it's like that f formed like that, like f Whatever. Just you have a normal"
+  },
+  {
+   "spk": "D",
+   "start": 2213.5,
+   "end": 2214.13,
+   "text": "There is one"
+  },
+  {
+   "spk": "C",
+   "start": 2213.75,
+   "end": 2215.93,
+   "text": "Yeah, but we're we're aiming at a young public."
+  },
+  {
+   "spk": "D",
+   "start": 2215.32,
+   "end": 2227.94,
+   "text": "There's just one overall important aspect is that we must make it fancy and it looks original, and I hope we can uh make it look not like the iPod itself. It must have uh uh uh a very different"
+  },
+  {
+   "spk": "B",
+   "start": 2226.88,
+   "end": 2231.45,
+   "text": "Yeah, idea. But you're If you look at the way remote controls are now"
+  },
+  {
+   "spk": "D",
+   "start": 2233.17,
+   "end": 2234.08,
+   "text": "Yeah, they're all the same."
+  },
+  {
+   "spk": "B",
+   "start": 2233.62,
+   "end": 2235.37,
+   "text": "And if you make it look like the iPod"
+  },
+  {
+   "spk": "A",
+   "start": 2233.98,
+   "end": 2248.25,
+   "text": "But i it is it is it is already fancy. Because of the lights on the bottom of it. That's already fancy. Uh maybe maybe make the the mm the wha what's it called uh scroll wheel. Make it in in yellow or something. Just like the colours of Real Reaction."
+  },
+  {
+   "spk": "B",
+   "start": 2237.62,
+   "end": 2240.89,
+   "text": "Yeah okay. So that's already a very big change compared to"
+  },
+  {
+   "spk": "C",
+   "start": 2247.48,
+   "end": 2248.0,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 2248.4,
+   "end": 2250.41,
+   "text": "Ye yeah. Well uh"
+  },
+  {
+   "spk": "C",
+   "start": 2250.59,
+   "end": 2251.63,
+   "text": "Yeah, we could do that."
+  },
+  {
+   "spk": "B",
+   "start": 2252.1,
+   "end": 2252.37,
+   "text": "Could."
+  },
+  {
+   "spk": "D",
+   "start": 2252.68,
+   "end": 2258.34,
+   "text": "Uh yeah, but uh if you the f uh front, the scroll wheel will still uh be yellow."
+  },
+  {
+   "spk": "A",
+   "start": 2257.35,
+   "end": 2257.67,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2257.86,
+   "end": 2258.79,
+   "text": "No, I think Oh."
+  },
+  {
+   "spk": "A",
+   "start": 2259.1,
+   "end": 2259.8,
+   "text": "It's right."
+  },
+  {
+   "spk": "B",
+   "start": 2260.87,
+   "end": 2270.1,
+   "text": "Think the scroll wheel won't be very big. Since if you put it uh somewhere, the chances that it will scroll are too big. So it will just be a small"
+  },
+  {
+   "spk": "A",
+   "start": 2268.73,
+   "end": 2269.03,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2271.48,
+   "end": 2275.46,
+   "text": "small scroll wheel. So it won't uh stick out much."
+  },
+  {
+   "spk": "A",
+   "start": 2275.51,
+   "end": 2288.34,
+   "text": "Yeah. Maybe the ones we are going to draw there. Maybe we have to ask uh to the the mm to her if it has if it can work better than this. Because it doesn't work properly."
+  },
+  {
+   "spk": "D",
+   "start": 2289.32,
+   "end": 2289.61,
+   "text": "No."
+  },
+  {
+   "spk": "A",
+   "start": 2289.36,
+   "end": 2290.37,
+   "text": "So maybe you have to ask her."
+  },
+  {
+   "spk": "B",
+   "start": 2289.65,
+   "end": 2293.82,
+   "text": "Yeah okay. Well, maybe we can just open images there, and I'll paint and paint."
+  },
+  {
+   "spk": "A",
+   "start": 2294.34,
+   "end": 2296.39,
+   "text": "Okay. Yeah. That's probably"
+  },
+  {
+   "spk": "B",
+   "start": 2295.27,
+   "end": 2296.31,
+   "text": "I'll be able to do a better job."
+  },
+  {
+   "spk": "D",
+   "start": 2296.59,
+   "end": 2298.44,
+   "text": "If you set the pen yeah, he will draw here."
+  },
+  {
+   "spk": "D",
+   "start": 2301.0,
+   "end": 2301.5,
+   "text": "Doesn't work."
+  },
+  {
+   "spk": "A",
+   "start": 2303.1,
+   "end": 2307.84,
+   "text": "Okay, so just finish it. So we make it a bit like m that one probably."
+  },
+  {
+   "spk": "D",
+   "start": 2309.39,
+   "end": 2310.91,
+   "text": "Yeah, I'll see it."
+  },
+  {
+   "spk": "A",
+   "start": 2309.64,
+   "end": 2310.52,
+   "text": "Yeah. Is that okay?"
+  },
+  {
+   "spk": "B",
+   "start": 2310.06,
+   "end": 2312.38,
+   "text": "Bu Yeah, I agree more like iPod."
+  },
+  {
+   "spk": "C",
+   "start": 2311.02,
+   "end": 2311.24,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2311.6,
+   "end": 2319.3,
+   "text": "Okay, only the colour and the flashy light and the We just we just skip the the the voca or was it the the speech recognition."
+  },
+  {
+   "spk": "B",
+   "start": 2314.22,
+   "end": 2315.77,
+   "text": "Yes. Just a"
+  },
+  {
+   "spk": "B",
+   "start": 2318.18,
+   "end": 2320.88,
+   "text": "Speech. Yeah, do we s keep that? Yeah, I think"
+  },
+  {
+   "spk": "A",
+   "start": 2321.08,
+   "end": 2323.66,
+   "text": "Or keep that? It's okay. But you'd definitely need a"
+  },
+  {
+   "spk": "C",
+   "start": 2323.03,
+   "end": 2330.26,
+   "text": "S Uh yeah, I don't know. Yeah, I think so. And we we have to build in a microphone and"
+  },
+  {
+   "spk": "B",
+   "start": 2324.13,
+   "end": 2325.45,
+   "text": "Well uh then it w"
+  },
+  {
+   "spk": "A",
+   "start": 2324.7,
+   "end": 2325.5,
+   "text": "advanced chip."
+  },
+  {
+   "spk": "D",
+   "start": 2325.54,
+   "end": 2325.84,
+   "text": "Uh"
+  },
+  {
+   "spk": "B",
+   "start": 2330.76,
+   "end": 2336.69,
+   "text": "Well that's very easy. We already have uh the beeping of the home station, so"
+  },
+  {
+   "spk": "C",
+   "start": 2334.84,
+   "end": 2340.37,
+   "text": "Yeah, and I do I don't know anything about that. I d I didn't receive any information on speech recognition, so"
+  },
+  {
+   "spk": "D",
+   "start": 2337.61,
+   "end": 2338.02,
+   "text": "No."
+  },
+  {
+   "spk": "B",
+   "start": 2338.91,
+   "end": 2342.68,
+   "text": "Uh strange that I received the information about that."
+  },
+  {
+   "spk": "D",
+   "start": 2340.6,
+   "end": 2346.2,
+   "text": "Oh that's hard. But Uh the ma the main points I I I uh just said."
+  },
+  {
+   "spk": "A",
+   "start": 2342.4,
+   "end": 2342.78,
+   "text": "So"
+  },
+  {
+   "spk": "D",
+   "start": 2347.88,
+   "end": 2354.31,
+   "text": "We have to be original and uh technological innovative. Becau Yeah. But"
+  },
+  {
+   "spk": "A",
+   "start": 2353.59,
+   "end": 2356.15,
+   "text": "Can we just put it speech recognition in it as well, okay?"
+  },
+  {
+   "spk": "B",
+   "start": 2356.38,
+   "end": 2359.58,
+   "text": "So shall we it open then? So we can put all the"
+  },
+  {
+   "spk": "D",
+   "start": 2356.75,
+   "end": 2357.39,
+   "text": "Ma"
+  },
+  {
+   "spk": "A",
+   "start": 2357.97,
+   "end": 2358.43,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2360.29,
+   "end": 2365.8,
+   "text": "The function of that in there. Yeah. And we need a Probably we need a uh advanced chip then."
+  },
+  {
+   "spk": "B",
+   "start": 2361.5,
+   "end": 2362.04,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 2363.29,
+   "end": 2363.79,
+   "text": "Fine."
+  },
+  {
+   "spk": "C",
+   "start": 2366.97,
+   "end": 2368.43,
+   "text": "Yeah, we probably do."
+  },
+  {
+   "spk": "A",
+   "start": 2367.65,
+   "end": 2369.35,
+   "text": "But it doesn't say anything about it, does it?"
+  },
+  {
+   "spk": "B",
+   "start": 2368.4,
+   "end": 2368.76,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2369.8,
+   "end": 2370.06,
+   "text": "No."
+  },
+  {
+   "spk": "B",
+   "start": 2370.88,
+   "end": 2371.55,
+   "text": "Oh yeah, I"
+  },
+  {
+   "spk": "D",
+   "start": 2371.12,
+   "end": 2373.2,
+   "text": "But we don't have any f information about the cost."
+  },
+  {
+   "spk": "B",
+   "start": 2373.87,
+   "end": 2374.08,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 2374.26,
+   "end": 2377.27,
+   "text": "We started with information about the cost was now th"
+  },
+  {
+   "spk": "B",
+   "start": 2375.29,
+   "end": 2377.16,
+   "text": "I just I just received the"
+  },
+  {
+   "spk": "C",
+   "start": 2375.62,
+   "end": 2380.92,
+   "text": "Yeah, uh I have I have some some information about the cost. But just a about the chip."
+  },
+  {
+   "spk": "B",
+   "start": 2380.32,
+   "end": 2380.83,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2382.31,
+   "end": 2384.6,
+   "text": "And how much is the chip? The the the"
+  },
+  {
+   "spk": "C",
+   "start": 2384.52,
+   "end": 2385.77,
+   "text": "I don't know how much, but"
+  },
+  {
+   "spk": "B",
+   "start": 2386.0,
+   "end": 2397.77,
+   "text": "Yeah, our division has developed a new speech recognition feature, the integrated programmable sample sensor simple speaker u unit. This is a very small electronic unit, will give a standard answer after it recognise a question."
+  },
+  {
+   "spk": "C",
+   "start": 2386.98,
+   "end": 2388.44,
+   "text": "Just in inexpensive or"
+  },
+  {
+   "spk": "D",
+   "start": 2397.75,
+   "end": 2400.01,
+   "text": "And how how does it work? Is it"
+  },
+  {
+   "spk": "B",
+   "start": 2400.28,
+   "end": 2406.52,
+   "text": "Doesn't say. Just You say record, followed by your question sample, and after a few seconds the answer uh sample."
+  },
+  {
+   "spk": "B",
+   "start": 2408.72,
+   "end": 2409.34,
+   "text": "Because uh"
+  },
+  {
+   "spk": "B",
+   "start": 2410.61,
+   "end": 2415.28,
+   "text": "So it works like uh good morning remote control, and then the remote control says good morning."
+  },
+  {
+   "spk": "A",
+   "start": 2416.07,
+   "end": 2418.78,
+   "text": "It doesn't has to say anything. Just You have to just talk to"
+  },
+  {
+   "spk": "D",
+   "start": 2417.51,
+   "end": 2420.28,
+   "text": "No. Does it say does it say something back?"
+  },
+  {
+   "spk": "B",
+   "start": 2418.65,
+   "end": 2425.96,
+   "text": "Yeah uh th that's just It's a No. Yeah, it Well that's integrated in the chip, so if you use the speech recognition, that's in it."
+  },
+  {
+   "spk": "A",
+   "start": 2419.94,
+   "end": 2421.94,
+   "text": "Okay, we have to stop it now. So just"
+  },
+  {
+   "spk": "A",
+   "start": 2424.5,
+   "end": 2426.82,
+   "text": "Okay, that's a r That's that's a advanced"
+  },
+  {
+   "spk": "C",
+   "start": 2425.84,
+   "end": 2427.41,
+   "text": "But i it's a separate chip."
+  },
+  {
+   "spk": "B",
+   "start": 2428.48,
+   "end": 2432.36,
+   "text": "I dunno, but if we use speech recognition, that will be in it as well."
+  },
+  {
+   "spk": "D",
+   "start": 2432.83,
+   "end": 2433.3,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 2435.46,
+   "end": 2438.68,
+   "text": "Yeah, I don't know anything about this, but Nah."
+  },
+  {
+   "spk": "D",
+   "start": 2437.07,
+   "end": 2437.34,
+   "text": "Um"
+  },
+  {
+   "spk": "A",
+   "start": 2438.04,
+   "end": 2440.72,
+   "text": "Yeah, we just decide not to put it in, because it's too difficult."
+  },
+  {
+   "spk": "C",
+   "start": 2441.97,
+   "end": 2443.36,
+   "text": "I dunno."
+  },
+  {
+   "spk": "B",
+   "start": 2442.72,
+   "end": 2445.4,
+   "text": "Well it it would be would be a good feature feature."
+  },
+  {
+   "spk": "D",
+   "start": 2444.93,
+   "end": 2445.34,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2445.43,
+   "end": 2451.59,
+   "text": "Okay, we just put it in, because it's a good feature. We have to stop now. Okay, just We have to stop it now."
+  },
+  {
+   "spk": "B",
+   "start": 2446.67,
+   "end": 2452.3,
+   "text": "Okay. No no worries about the cost, etcetera. And there's a chip in it that will Okay."
+  },
+  {
+   "spk": "D",
+   "start": 2452.34,
+   "end": 2452.69,
+   "text": "Fine."
+  }
+ ],
+ "diarization": [
+  [
+   46.06,
+   46.57,
+   "D"
+  ],
+  [
+   46.07,
+   48.52,
+   "B"
+  ],
+  [
+   51.2,
+   52.78,
+   "B"
+  ],
+  [
+   56.81,
+   57.37,
+   "D"
+  ],
+  [
+   56.85,
+   60.76,
+   "B"
+  ],
+  [
+   61.38,
+   61.79,
+   "D"
+  ],
+  [
+   63.89,
+   64.53,
+   "B"
+  ],
+  [
+   64.32,
+   66.06,
+   "D"
+  ],
+  [
+   64.71,
+   67.04,
+   "A"
+  ],
+  [
+   66.45,
+   67.64,
+   "B"
+  ],
+  [
+   78.2,
+   78.7,
+   "B"
+  ],
+  [
+   87.57,
+   90.98,
+   "D"
+  ],
+  [
+   92.08,
+   92.54,
+   "B"
+  ],
+  [
+   94.96,
+   95.77,
+   "B"
+  ],
+  [
+   96.04,
+   96.39,
+   "C"
+  ],
+  [
+   97.9,
+   98.39,
+   "A"
+  ],
+  [
+   98.79,
+   98.97,
+   "B"
+  ],
+  [
+   99.44,
+   108.7,
+   "C"
+  ],
+  [
+   106.88,
+   109.71,
+   "A"
+  ],
+  [
+   107.27,
+   107.92,
+   "D"
+  ],
+  [
+   112.29,
+   114.74,
+   "B"
+  ],
+  [
+   113.65,
+   116.13,
+   "A"
+  ],
+  [
+   115.74,
+   115.98,
+   "D"
+  ],
+  [
+   130.85,
+   131.34,
+   "D"
+  ],
+  [
+   131.68,
+   132.67,
+   "B"
+  ],
+  [
+   133.43,
+   138.37,
+   "A"
+  ],
+  [
+   141.21,
+   152.54,
+   "A"
+  ],
+  [
+   155.27,
+   155.81,
+   "B"
+  ],
+  [
+   170.38,
+   174.42,
+   "A"
+  ],
+  [
+   175.01,
+   175.5,
+   "D"
+  ],
+  [
+   175.42,
+   176.45,
+   "C"
+  ],
+  [
+   175.42,
+   176.63,
+   "B"
+  ],
+  [
+   176.25,
+   187.93,
+   "A"
+  ],
+  [
+   189.25,
+   191.77,
+   "A"
+  ],
+  [
+   193.44,
+   199.41,
+   "A"
+  ],
+  [
+   201.17,
+   203.24,
+   "A"
+  ],
+  [
+   204.42,
+   217.44,
+   "A"
+  ],
+  [
+   217.75,
+   218.11,
+   "C"
+  ],
+  [
+   218.21,
+   218.71,
+   "B"
+  ],
+  [
+   218.5,
+   223.43,
+   "A"
+  ],
+  [
+   224.56,
+   225.82,
+   "A"
+  ],
+  [
+   226.23,
+   226.98,
+   "D"
+  ],
+  [
+   227.27,
+   227.67,
+   "A"
+  ],
+  [
+   236.6,
+   236.81,
+   "D"
+  ],
+  [
+   239.41,
+   240.16,
+   "D"
+  ],
+  [
+   241.55,
+   242.91,
+   "D"
+  ],
+  [
+   245.0,
+   245.51,
+   "D"
+  ],
+  [
+   254.42,
+   266.69,
+   "D"
+  ],
+  [
+   268.2,
+   294.87,
+   "D"
+  ],
+  [
+   296.23,
+   310.43,
+   "D"
+  ],
+  [
+   311.03,
+   326.14,
+   "D"
+  ],
+  [
+   326.52,
+   326.74,
+   "B"
+  ],
+  [
+   326.65,
+   338.23,
+   "D"
+  ],
+  [
+   338.27,
+   340.61,
+   "A"
+  ],
+  [
+   340.64,
+   352.06,
+   "D"
+  ],
+  [
+   341.48,
+   342.54,
+   "B"
+  ],
+  [
+   342.79,
+   343.12,
+   "C"
+  ],
+  [
+   343.98,
+   346.59,
+   "B"
+  ],
+  [
+   344.41,
+   344.77,
+   "A"
+  ],
+  [
+   353.08,
+   369.82,
+   "D"
+  ],
+  [
+   370.09,
+   370.4,
+   "A"
+  ],
+  [
+   370.76,
+   383.53,
+   "D"
+  ],
+  [
+   384.36,
+   406.81,
+   "D"
+  ],
+  [
+   394.77,
+   394.94,
+   "A"
+  ],
+  [
+   402.78,
+   403.22,
+   "B"
+  ],
+  [
+   405.38,
+   406.07,
+   "C"
+  ],
+  [
+   406.12,
+   407.48,
+   "B"
+  ],
+  [
+   408.77,
+   409.68,
+   "D"
+  ],
+  [
+   409.69,
+   411.05,
+   "C"
+  ],
+  [
+   410.86,
+   412.54,
+   "B"
+  ],
+  [
+   412.13,
+   412.41,
+   "C"
+  ],
+  [
+   412.36,
+   421.07,
+   "A"
+  ],
+  [
+   418.91,
+   420.52,
+   "B"
+  ],
+  [
+   419.88,
+   428.5,
+   "D"
+  ],
+  [
+   427.89,
+   428.69,
+   "C"
+  ],
+  [
+   428.72,
+   430.07,
+   "B"
+  ],
+  [
+   430.45,
+   431.95,
+   "D"
+  ],
+  [
+   432.68,
+   440.06,
+   "A"
+  ],
+  [
+   432.98,
+   434.46,
+   "C"
+  ],
+  [
+   435.12,
+   437.35,
+   "B"
+  ],
+  [
+   441.31,
+   442.01,
+   "A"
+  ],
+  [
+   442.0,
+   442.51,
+   "D"
+  ],
+  [
+   442.48,
+   448.35,
+   "C"
+  ],
+  [
+   446.87,
+   447.33,
+   "A"
+  ],
+  [
+   448.24,
+   449.07,
+   "D"
+  ],
+  [
+   450.26,
+   458.89,
+   "D"
+  ],
+  [
+   460.08,
+   460.59,
+   "A"
+  ],
+  [
+   460.11,
+   468.93,
+   "D"
+  ],
+  [
+   469.84,
+   492.31,
+   "D"
+  ],
+  [
+   484.57,
+   484.77,
+   "B"
+  ],
+  [
+   492.87,
+   504.75,
+   "D"
+  ],
+  [
+   505.21,
+   506.42,
+   "B"
+  ],
+  [
+   507.88,
+   508.38,
+   "D"
+  ],
+  [
+   507.89,
+   508.31,
+   "C"
+  ],
+  [
+   509.36,
+   515.98,
+   "A"
+  ],
+  [
+   512.08,
+   512.61,
+   "D"
+  ],
+  [
+   514.78,
+   516.67,
+   "D"
+  ],
+  [
+   515.03,
+   518.14,
+   "B"
+  ],
+  [
+   519.06,
+   519.61,
+   "D"
+  ],
+  [
+   519.24,
+   521.06,
+   "B"
+  ],
+  [
+   520.82,
+   523.84,
+   "D"
+  ],
+  [
+   522.01,
+   532.35,
+   "B"
+  ],
+  [
+   531.7,
+   532.36,
+   "A"
+  ],
+  [
+   532.27,
+   532.58,
+   "C"
+  ],
+  [
+   532.27,
+   537.93,
+   "D"
+  ],
+  [
+   533.57,
+   535.07,
+   "B"
+  ],
+  [
+   537.12,
+   538.32,
+   "B"
+  ],
+  [
+   537.88,
+   543.9,
+   "C"
+  ],
+  [
+   542.67,
+   555.51,
+   "B"
+  ],
+  [
+   549.09,
+   552.86,
+   "D"
+  ],
+  [
+   556.71,
+   559.08,
+   "B"
+  ],
+  [
+   558.83,
+   561.68,
+   "A"
+  ],
+  [
+   560.92,
+   562.39,
+   "B"
+  ],
+  [
+   563.31,
+   572.19,
+   "D"
+  ],
+  [
+   569.11,
+   577.95,
+   "A"
+  ],
+  [
+   574.79,
+   576.33,
+   "B"
+  ],
+  [
+   578.21,
+   579.22,
+   "B"
+  ],
+  [
+   578.58,
+   579.0,
+   "D"
+  ],
+  [
+   580.54,
+   581.09,
+   "D"
+  ],
+  [
+   583.03,
+   583.86,
+   "D"
+  ],
+  [
+   585.25,
+   586.18,
+   "B"
+  ],
+  [
+   586.13,
+   588.33,
+   "C"
+  ],
+  [
+   589.88,
+   596.82,
+   "C"
+  ],
+  [
+   598.0,
+   598.53,
+   "C"
+  ],
+  [
+   601.1,
+   612.45,
+   "C"
+  ],
+  [
+   611.29,
+   612.96,
+   "B"
+  ],
+  [
+   613.92,
+   617.38,
+   "C"
+  ],
+  [
+   617.68,
+   619.78,
+   "B"
+  ],
+  [
+   620.84,
+   625.91,
+   "C"
+  ],
+  [
+   621.99,
+   622.97,
+   "B"
+  ],
+  [
+   627.78,
+   629.27,
+   "B"
+  ],
+  [
+   628.47,
+   634.98,
+   "C"
+  ],
+  [
+   633.85,
+   636.84,
+   "B"
+  ],
+  [
+   648.09,
+   648.84,
+   "B"
+  ],
+  [
+   650.29,
+   659.3,
+   "B"
+  ],
+  [
+   660.15,
+   692.92,
+   "B"
+  ],
+  [
+   670.4,
+   673.35,
+   "A"
+  ],
+  [
+   694.15,
+   697.0,
+   "B"
+  ],
+  [
+   697.67,
+   697.95,
+   "C"
+  ],
+  [
+   698.48,
+   704.73,
+   "B"
+  ],
+  [
+   706.23,
+   715.73,
+   "B"
+  ],
+  [
+   714.77,
+   716.6,
+   "A"
+  ],
+  [
+   716.27,
+   726.43,
+   "B"
+  ],
+  [
+   722.33,
+   725.12,
+   "D"
+  ],
+  [
+   722.44,
+   722.87,
+   "A"
+  ],
+  [
+   726.96,
+   727.3,
+   "C"
+  ],
+  [
+   727.23,
+   739.04,
+   "B"
+  ],
+  [
+   738.39,
+   740.02,
+   "C"
+  ],
+  [
+   740.5,
+   746.48,
+   "B"
+  ],
+  [
+   747.75,
+   752.51,
+   "B"
+  ],
+  [
+   749.79,
+   750.0,
+   "A"
+  ],
+  [
+   753.2,
+   753.35,
+   "A"
+  ],
+  [
+   753.64,
+   756.37,
+   "B"
+  ],
+  [
+   756.02,
+   765.34,
+   "A"
+  ],
+  [
+   762.06,
+   763.17,
+   "B"
+  ],
+  [
+   767.35,
+   769.87,
+   "B"
+  ],
+  [
+   771.34,
+   773.2,
+   "B"
+  ],
+  [
+   774.56,
+   776.57,
+   "C"
+  ],
+  [
+   774.82,
+   775.57,
+   "A"
+  ],
+  [
+   776.82,
+   778.49,
+   "A"
+  ],
+  [
+   777.51,
+   780.23,
+   "B"
+  ],
+  [
+   781.49,
+   783.72,
+   "B"
+  ],
+  [
+   781.7,
+   785.07,
+   "C"
+  ],
+  [
+   782.97,
+   786.27,
+   "A"
+  ],
+  [
+   785.94,
+   789.01,
+   "B"
+  ],
+  [
+   787.03,
+   787.6,
+   "C"
+  ],
+  [
+   790.7,
+   795.39,
+   "B"
+  ],
+  [
+   793.34,
+   794.34,
+   "A"
+  ],
+  [
+   795.42,
+   795.79,
+   "A"
+  ],
+  [
+   796.6,
+   806.72,
+   "C"
+  ],
+  [
+   796.62,
+   797.93,
+   "B"
+  ],
+  [
+   804.61,
+   806.5,
+   "B"
+  ],
+  [
+   808.41,
+   810.37,
+   "B"
+  ],
+  [
+   811.54,
+   818.23,
+   "C"
+  ],
+  [
+   815.17,
+   816.0,
+   "A"
+  ],
+  [
+   816.68,
+   817.32,
+   "B"
+  ],
+  [
+   817.82,
+   822.51,
+   "A"
+  ],
+  [
+   823.99,
+   828.36,
+   "C"
+  ],
+  [
+   824.53,
+   826.74,
+   "B"
+  ],
+  [
+   826.07,
+   827.07,
+   "A"
+  ],
+  [
+   828.36,
+   830.07,
+   "A"
+  ],
+  [
+   831.04,
+   832.27,
+   "B"
+  ],
+  [
+   832.88,
+   841.61,
+   "C"
+  ],
+  [
+   842.81,
+   844.33,
+   "C"
+  ],
+  [
+   843.33,
+   844.3,
+   "B"
+  ],
+  [
+   845.62,
+   847.14,
+   "B"
+  ],
+  [
+   849.78,
+   853.1,
+   "C"
+  ],
+  [
+   852.04,
+   857.66,
+   "B"
+  ],
+  [
+   858.9,
+   860.4,
+   "B"
+  ],
+  [
+   861.7,
+   864.73,
+   "B"
+  ],
+  [
+   865.22,
+   866.75,
+   "C"
+  ],
+  [
+   865.97,
+   879.36,
+   "B"
+  ],
+  [
+   879.96,
+   880.43,
+   "C"
+  ],
+  [
+   882.08,
+   887.29,
+   "B"
+  ],
+  [
+   887.5,
+   887.78,
+   "C"
+  ],
+  [
+   888.52,
+   896.45,
+   "B"
+  ],
+  [
+   890.91,
+   891.16,
+   "C"
+  ],
+  [
+   896.69,
+   903.43,
+   "C"
+  ],
+  [
+   900.14,
+   910.53,
+   "B"
+  ],
+  [
+   909.95,
+   910.48,
+   "D"
+  ],
+  [
+   912.05,
+   933.99,
+   "B"
+  ],
+  [
+   935.48,
+   936.02,
+   "C"
+  ],
+  [
+   935.52,
+   936.03,
+   "B"
+  ],
+  [
+   935.65,
+   936.54,
+   "A"
+  ],
+  [
+   937.13,
+   945.12,
+   "B"
+  ],
+  [
+   945.55,
+   945.92,
+   "A"
+  ],
+  [
+   946.1,
+   946.36,
+   "C"
+  ],
+  [
+   948.21,
+   950.05,
+   "B"
+  ],
+  [
+   950.43,
+   951.68,
+   "C"
+  ],
+  [
+   952.4,
+   952.62,
+   "B"
+  ],
+  [
+   952.58,
+   957.94,
+   "A"
+  ],
+  [
+   955.76,
+   957.27,
+   "B"
+  ],
+  [
+   977.5,
+   979.2,
+   "C"
+  ],
+  [
+   982.5,
+   986.7,
+   "C"
+  ],
+  [
+   989.44,
+   1002.07,
+   "C"
+  ],
+  [
+   1003.59,
+   1011.53,
+   "C"
+  ],
+  [
+   1011.63,
+   1014.19,
+   "A"
+  ],
+  [
+   1014.49,
+   1020.3,
+   "B"
+  ],
+  [
+   1017.39,
+   1017.86,
+   "C"
+  ],
+  [
+   1019.4,
+   1020.37,
+   "D"
+  ],
+  [
+   1020.77,
+   1028.16,
+   "C"
+  ],
+  [
+   1022.86,
+   1025.37,
+   "B"
+  ],
+  [
+   1027.13,
+   1030.34,
+   "B"
+  ],
+  [
+   1029.18,
+   1029.45,
+   "C"
+  ],
+  [
+   1031.11,
+   1035.29,
+   "C"
+  ],
+  [
+   1036.4,
+   1043.02,
+   "C"
+  ],
+  [
+   1044.2,
+   1044.68,
+   "D"
+  ],
+  [
+   1044.52,
+   1045.46,
+   "C"
+  ],
+  [
+   1044.62,
+   1055.17,
+   "A"
+  ],
+  [
+   1049.16,
+   1049.54,
+   "C"
+  ],
+  [
+   1050.99,
+   1052.38,
+   "B"
+  ],
+  [
+   1055.8,
+   1056.22,
+   "C"
+  ],
+  [
+   1056.26,
+   1057.29,
+   "B"
+  ],
+  [
+   1058.02,
+   1060.88,
+   "A"
+  ],
+  [
+   1058.44,
+   1059.05,
+   "C"
+  ],
+  [
+   1060.34,
+   1068.07,
+   "C"
+  ],
+  [
+   1068.25,
+   1073.31,
+   "B"
+  ],
+  [
+   1074.08,
+   1075.79,
+   "C"
+  ],
+  [
+   1074.15,
+   1077.79,
+   "A"
+  ],
+  [
+   1078.48,
+   1079.97,
+   "C"
+  ],
+  [
+   1080.42,
+   1080.97,
+   "B"
+  ],
+  [
+   1081.1,
+   1083.8,
+   "C"
+  ],
+  [
+   1083.33,
+   1092.13,
+   "B"
+  ],
+  [
+   1090.49,
+   1090.93,
+   "C"
+  ],
+  [
+   1090.56,
+   1093.54,
+   "A"
+  ],
+  [
+   1091.9,
+   1094.92,
+   "C"
+  ],
+  [
+   1093.87,
+   1095.66,
+   "B"
+  ],
+  [
+   1094.78,
+   1095.09,
+   "D"
+  ],
+  [
+   1095.17,
+   1096.54,
+   "A"
+  ],
+  [
+   1096.96,
+   1097.42,
+   "C"
+  ],
+  [
+   1097.16,
+   1099.57,
+   "B"
+  ],
+  [
+   1099.56,
+   1099.99,
+   "A"
+  ],
+  [
+   1101.03,
+   1103.34,
+   "C"
+  ],
+  [
+   1105.57,
+   1115.34,
+   "C"
+  ],
+  [
+   1114.29,
+   1118.06,
+   "A"
+  ],
+  [
+   1118.0,
+   1118.97,
+   "C"
+  ],
+  [
+   1119.69,
+   1119.99,
+   "B"
+  ],
+  [
+   1120.93,
+   1121.4,
+   "C"
+  ],
+  [
+   1123.67,
+   1127.39,
+   "C"
+  ],
+  [
+   1127.14,
+   1136.03,
+   "B"
+  ],
+  [
+   1132.9,
+   1133.53,
+   "C"
+  ],
+  [
+   1136.79,
+   1137.79,
+   "C"
+  ],
+  [
+   1137.24,
+   1139.73,
+   "B"
+  ],
+  [
+   1138.63,
+   1143.59,
+   "A"
+  ],
+  [
+   1142.77,
+   1145.05,
+   "B"
+  ],
+  [
+   1143.56,
+   1150.54,
+   "C"
+  ],
+  [
+   1149.38,
+   1150.32,
+   "A"
+  ],
+  [
+   1149.7,
+   1150.34,
+   "B"
+  ],
+  [
+   1151.75,
+   1158.01,
+   "C"
+  ],
+  [
+   1157.44,
+   1159.29,
+   "B"
+  ],
+  [
+   1158.15,
+   1163.58,
+   "A"
+  ],
+  [
+   1160.69,
+   1161.67,
+   "B"
+  ],
+  [
+   1161.23,
+   1161.66,
+   "D"
+  ],
+  [
+   1162.02,
+   1163.51,
+   "C"
+  ],
+  [
+   1163.13,
+   1165.37,
+   "B"
+  ],
+  [
+   1166.12,
+   1166.5,
+   "C"
+  ],
+  [
+   1166.25,
+   1196.22,
+   "D"
+  ],
+  [
+   1166.28,
+   1166.6,
+   "A"
+  ],
+  [
+   1178.13,
+   1178.56,
+   "B"
+  ],
+  [
+   1189.51,
+   1191.14,
+   "C"
+  ],
+  [
+   1192.18,
+   1193.54,
+   "C"
+  ],
+  [
+   1195.1,
+   1195.25,
+   "B"
+  ],
+  [
+   1196.5,
+   1197.48,
+   "C"
+  ],
+  [
+   1199.62,
+   1203.98,
+   "C"
+  ],
+  [
+   1201.81,
+   1202.2,
+   "D"
+  ],
+  [
+   1202.16,
+   1205.18,
+   "B"
+  ],
+  [
+   1205.16,
+   1205.86,
+   "C"
+  ],
+  [
+   1207.17,
+   1210.95,
+   "C"
+  ],
+  [
+   1207.39,
+   1207.97,
+   "A"
+  ],
+  [
+   1212.25,
+   1213.58,
+   "C"
+  ],
+  [
+   1212.95,
+   1215.11,
+   "B"
+  ],
+  [
+   1215.55,
+   1215.82,
+   "C"
+  ],
+  [
+   1215.55,
+   1222.0,
+   "A"
+  ],
+  [
+   1220.7,
+   1220.94,
+   "B"
+  ],
+  [
+   1223.05,
+   1225.32,
+   "A"
+  ],
+  [
+   1225.81,
+   1226.15,
+   "C"
+  ],
+  [
+   1226.49,
+   1228.01,
+   "A"
+  ],
+  [
+   1228.65,
+   1229.04,
+   "C"
+  ],
+  [
+   1229.39,
+   1229.57,
+   "B"
+  ],
+  [
+   1230.15,
+   1251.29,
+   "C"
+  ],
+  [
+   1231.24,
+   1231.55,
+   "A"
+  ],
+  [
+   1244.06,
+   1244.19,
+   "A"
+  ],
+  [
+   1244.88,
+   1245.13,
+   "B"
+  ],
+  [
+   1245.6,
+   1246.02,
+   "A"
+  ],
+  [
+   1250.71,
+   1253.78,
+   "A"
+  ],
+  [
+   1250.75,
+   1253.54,
+   "B"
+  ],
+  [
+   1253.72,
+   1254.34,
+   "C"
+  ],
+  [
+   1255.42,
+   1256.73,
+   "B"
+  ],
+  [
+   1257.26,
+   1260.78,
+   "C"
+  ],
+  [
+   1259.92,
+   1260.79,
+   "A"
+  ],
+  [
+   1260.08,
+   1264.29,
+   "B"
+  ],
+  [
+   1264.58,
+   1269.23,
+   "C"
+  ],
+  [
+   1269.28,
+   1270.91,
+   "B"
+  ],
+  [
+   1271.24,
+   1271.46,
+   "C"
+  ],
+  [
+   1271.68,
+   1272.88,
+   "A"
+  ],
+  [
+   1272.9,
+   1276.7,
+   "B"
+  ],
+  [
+   1273.57,
+   1274.01,
+   "D"
+  ],
+  [
+   1276.01,
+   1279.58,
+   "A"
+  ],
+  [
+   1277.03,
+   1278.73,
+   "D"
+  ],
+  [
+   1278.74,
+   1279.99,
+   "B"
+  ],
+  [
+   1279.78,
+   1284.21,
+   "C"
+  ],
+  [
+   1284.76,
+   1285.55,
+   "A"
+  ],
+  [
+   1285.21,
+   1288.7,
+   "D"
+  ],
+  [
+   1285.93,
+   1287.06,
+   "C"
+  ],
+  [
+   1287.72,
+   1290.75,
+   "B"
+  ],
+  [
+   1288.79,
+   1289.53,
+   "A"
+  ],
+  [
+   1289.98,
+   1293.31,
+   "C"
+  ],
+  [
+   1291.15,
+   1294.38,
+   "A"
+  ],
+  [
+   1293.25,
+   1297.48,
+   "B"
+  ],
+  [
+   1297.77,
+   1300.86,
+   "A"
+  ],
+  [
+   1300.71,
+   1304.61,
+   "C"
+  ],
+  [
+   1303.12,
+   1307.1,
+   "B"
+  ],
+  [
+   1306.82,
+   1307.19,
+   "D"
+  ],
+  [
+   1307.37,
+   1310.06,
+   "C"
+  ],
+  [
+   1311.47,
+   1342.04,
+   "C"
+  ],
+  [
+   1323.62,
+   1325.66,
+   "A"
+  ],
+  [
+   1333.24,
+   1334.48,
+   "B"
+  ],
+  [
+   1340.27,
+   1340.45,
+   "B"
+  ],
+  [
+   1343.04,
+   1346.22,
+   "D"
+  ],
+  [
+   1343.09,
+   1344.09,
+   "B"
+  ],
+  [
+   1347.9,
+   1356.37,
+   "C"
+  ],
+  [
+   1350.52,
+   1351.16,
+   "A"
+  ],
+  [
+   1355.92,
+   1357.25,
+   "A"
+  ],
+  [
+   1357.3,
+   1358.61,
+   "B"
+  ],
+  [
+   1357.58,
+   1358.78,
+   "C"
+  ],
+  [
+   1358.43,
+   1360.65,
+   "A"
+  ],
+  [
+   1360.04,
+   1360.79,
+   "B"
+  ],
+  [
+   1361.33,
+   1365.89,
+   "C"
+  ],
+  [
+   1366.95,
+   1369.95,
+   "A"
+  ],
+  [
+   1367.61,
+   1369.0,
+   "B"
+  ],
+  [
+   1368.0,
+   1370.76,
+   "C"
+  ],
+  [
+   1369.98,
+   1372.91,
+   "B"
+  ],
+  [
+   1371.7,
+   1378.97,
+   "C"
+  ],
+  [
+   1374.44,
+   1375.93,
+   "A"
+  ],
+  [
+   1380.58,
+   1395.42,
+   "C"
+  ],
+  [
+   1392.58,
+   1393.31,
+   "D"
+  ],
+  [
+   1395.14,
+   1395.64,
+   "D"
+  ],
+  [
+   1396.23,
+   1397.75,
+   "B"
+  ],
+  [
+   1396.49,
+   1397.13,
+   "C"
+  ],
+  [
+   1396.69,
+   1400.67,
+   "A"
+  ],
+  [
+   1399.05,
+   1405.23,
+   "C"
+  ],
+  [
+   1403.35,
+   1406.41,
+   "A"
+  ],
+  [
+   1406.43,
+   1421.36,
+   "C"
+  ],
+  [
+   1409.01,
+   1409.31,
+   "A"
+  ],
+  [
+   1421.86,
+   1422.32,
+   "D"
+  ],
+  [
+   1423.35,
+   1435.88,
+   "C"
+  ],
+  [
+   1434.2,
+   1436.99,
+   "B"
+  ],
+  [
+   1437.36,
+   1438.12,
+   "C"
+  ],
+  [
+   1437.47,
+   1437.74,
+   "A"
+  ],
+  [
+   1438.7,
+   1439.27,
+   "A"
+  ],
+  [
+   1439.48,
+   1442.32,
+   "C"
+  ],
+  [
+   1443.53,
+   1445.73,
+   "A"
+  ],
+  [
+   1445.95,
+   1446.24,
+   "B"
+  ],
+  [
+   1446.87,
+   1448.42,
+   "C"
+  ],
+  [
+   1448.66,
+   1450.48,
+   "A"
+  ],
+  [
+   1450.98,
+   1452.8,
+   "C"
+  ],
+  [
+   1453.4,
+   1453.58,
+   "B"
+  ],
+  [
+   1455.25,
+   1461.24,
+   "C"
+  ],
+  [
+   1459.58,
+   1459.98,
+   "A"
+  ],
+  [
+   1461.57,
+   1465.88,
+   "B"
+  ],
+  [
+   1463.79,
+   1464.1,
+   "A"
+  ],
+  [
+   1465.68,
+   1473.47,
+   "C"
+  ],
+  [
+   1467.75,
+   1468.18,
+   "D"
+  ],
+  [
+   1473.21,
+   1479.13,
+   "A"
+  ],
+  [
+   1477.73,
+   1485.28,
+   "C"
+  ],
+  [
+   1485.63,
+   1486.5,
+   "A"
+  ],
+  [
+   1486.12,
+   1486.47,
+   "B"
+  ],
+  [
+   1487.0,
+   1488.27,
+   "C"
+  ],
+  [
+   1489.73,
+   1496.37,
+   "C"
+  ],
+  [
+   1490.76,
+   1491.41,
+   "A"
+  ],
+  [
+   1495.37,
+   1497.95,
+   "A"
+  ],
+  [
+   1497.88,
+   1500.03,
+   "B"
+  ],
+  [
+   1498.83,
+   1513.86,
+   "D"
+  ],
+  [
+   1499.16,
+   1502.34,
+   "C"
+  ],
+  [
+   1509.94,
+   1512.12,
+   "B"
+  ],
+  [
+   1513.98,
+   1515.84,
+   "B"
+  ],
+  [
+   1516.12,
+   1518.17,
+   "D"
+  ],
+  [
+   1517.04,
+   1524.02,
+   "B"
+  ],
+  [
+   1522.07,
+   1522.36,
+   "A"
+  ],
+  [
+   1522.58,
+   1524.8,
+   "D"
+  ],
+  [
+   1525.48,
+   1527.82,
+   "A"
+  ],
+  [
+   1526.02,
+   1527.1,
+   "B"
+  ],
+  [
+   1527.71,
+   1530.13,
+   "C"
+  ],
+  [
+   1529.11,
+   1529.41,
+   "A"
+  ],
+  [
+   1529.9,
+   1533.45,
+   "B"
+  ],
+  [
+   1533.4,
+   1535.6,
+   "C"
+  ],
+  [
+   1535.41,
+   1540.15,
+   "A"
+  ],
+  [
+   1541.13,
+   1545.69,
+   "C"
+  ],
+  [
+   1541.67,
+   1543.29,
+   "A"
+  ],
+  [
+   1545.13,
+   1545.35,
+   "A"
+  ],
+  [
+   1546.61,
+   1547.43,
+   "A"
+  ],
+  [
+   1546.97,
+   1547.82,
+   "B"
+  ],
+  [
+   1556.69,
+   1557.48,
+   "A"
+  ],
+  [
+   1560.68,
+   1575.6,
+   "A"
+  ],
+  [
+   1569.98,
+   1571.7,
+   "B"
+  ],
+  [
+   1576.27,
+   1576.51,
+   "C"
+  ],
+  [
+   1576.8,
+   1577.22,
+   "B"
+  ],
+  [
+   1577.3,
+   1579.31,
+   "A"
+  ],
+  [
+   1578.72,
+   1584.54,
+   "C"
+  ],
+  [
+   1580.52,
+   1583.78,
+   "A"
+  ],
+  [
+   1585.1,
+   1585.57,
+   "A"
+  ],
+  [
+   1587.66,
+   1589.7,
+   "C"
+  ],
+  [
+   1588.56,
+   1593.8,
+   "A"
+  ],
+  [
+   1594.63,
+   1595.1,
+   "B"
+  ],
+  [
+   1595.85,
+   1596.59,
+   "A"
+  ],
+  [
+   1597.01,
+   1597.36,
+   "C"
+  ],
+  [
+   1599.5,
+   1600.8,
+   "B"
+  ],
+  [
+   1599.63,
+   1601.35,
+   "A"
+  ],
+  [
+   1605.67,
+   1612.58,
+   "A"
+  ],
+  [
+   1613.99,
+   1614.69,
+   "B"
+  ],
+  [
+   1615.33,
+   1618.14,
+   "C"
+  ],
+  [
+   1617.07,
+   1622.08,
+   "B"
+  ],
+  [
+   1621.87,
+   1624.13,
+   "A"
+  ],
+  [
+   1622.23,
+   1623.47,
+   "C"
+  ],
+  [
+   1623.6,
+   1624.58,
+   "B"
+  ],
+  [
+   1625.08,
+   1626.72,
+   "C"
+  ],
+  [
+   1625.51,
+   1627.99,
+   "A"
+  ],
+  [
+   1627.99,
+   1628.51,
+   "C"
+  ],
+  [
+   1629.49,
+   1632.55,
+   "A"
+  ],
+  [
+   1632.33,
+   1635.33,
+   "B"
+  ],
+  [
+   1632.8,
+   1633.16,
+   "C"
+  ],
+  [
+   1636.74,
+   1640.7,
+   "A"
+  ],
+  [
+   1641.63,
+   1646.23,
+   "B"
+  ],
+  [
+   1641.99,
+   1642.5,
+   "A"
+  ],
+  [
+   1646.4,
+   1648.75,
+   "A"
+  ],
+  [
+   1647.94,
+   1652.74,
+   "B"
+  ],
+  [
+   1652.81,
+   1658.06,
+   "A"
+  ],
+  [
+   1660.65,
+   1661.33,
+   "A"
+  ],
+  [
+   1664.67,
+   1665.93,
+   "A"
+  ],
+  [
+   1667.79,
+   1672.26,
+   "A"
+  ],
+  [
+   1673.35,
+   1673.68,
+   "C"
+  ],
+  [
+   1674.46,
+   1679.15,
+   "A"
+  ],
+  [
+   1676.31,
+   1676.67,
+   "C"
+  ],
+  [
+   1678.36,
+   1678.71,
+   "C"
+  ],
+  [
+   1681.09,
+   1682.37,
+   "A"
+  ],
+  [
+   1686.96,
+   1698.31,
+   "A"
+  ],
+  [
+   1693.64,
+   1696.23,
+   "C"
+  ],
+  [
+   1698.69,
+   1699.34,
+   "C"
+  ],
+  [
+   1700.12,
+   1701.19,
+   "A"
+  ],
+  [
+   1701.91,
+   1702.24,
+   "C"
+  ],
+  [
+   1703.28,
+   1705.98,
+   "A"
+  ],
+  [
+   1706.24,
+   1712.84,
+   "C"
+  ],
+  [
+   1711.48,
+   1712.85,
+   "B"
+  ],
+  [
+   1712.8,
+   1714.77,
+   "A"
+  ],
+  [
+   1714.91,
+   1725.37,
+   "C"
+  ],
+  [
+   1715.37,
+   1717.05,
+   "B"
+  ],
+  [
+   1716.95,
+   1718.06,
+   "A"
+  ],
+  [
+   1724.02,
+   1726.19,
+   "B"
+  ],
+  [
+   1728.01,
+   1729.67,
+   "B"
+  ],
+  [
+   1730.24,
+   1733.35,
+   "A"
+  ],
+  [
+   1734.72,
+   1735.58,
+   "C"
+  ],
+  [
+   1735.15,
+   1736.2,
+   "A"
+  ],
+  [
+   1736.4,
+   1738.37,
+   "B"
+  ],
+  [
+   1738.64,
+   1739.58,
+   "A"
+  ],
+  [
+   1740.23,
+   1744.21,
+   "C"
+  ],
+  [
+   1740.41,
+   1741.38,
+   "B"
+  ],
+  [
+   1744.16,
+   1745.16,
+   "B"
+  ],
+  [
+   1746.37,
+   1747.09,
+   "B"
+  ],
+  [
+   1746.84,
+   1757.52,
+   "A"
+  ],
+  [
+   1758.56,
+   1766.45,
+   "A"
+  ],
+  [
+   1759.54,
+   1760.64,
+   "B"
+  ],
+  [
+   1766.63,
+   1773.61,
+   "C"
+  ],
+  [
+   1773.08,
+   1775.65,
+   "A"
+  ],
+  [
+   1775.56,
+   1780.13,
+   "B"
+  ],
+  [
+   1775.76,
+   1776.3,
+   "C"
+  ],
+  [
+   1776.67,
+   1776.89,
+   "A"
+  ],
+  [
+   1779.59,
+   1782.24,
+   "A"
+  ],
+  [
+   1781.75,
+   1782.75,
+   "B"
+  ],
+  [
+   1783.04,
+   1787.0,
+   "C"
+  ],
+  [
+   1787.82,
+   1788.11,
+   "A"
+  ],
+  [
+   1788.78,
+   1794.37,
+   "C"
+  ],
+  [
+   1793.49,
+   1796.24,
+   "A"
+  ],
+  [
+   1795.73,
+   1802.34,
+   "C"
+  ],
+  [
+   1801.02,
+   1804.96,
+   "A"
+  ],
+  [
+   1803.45,
+   1805.31,
+   "B"
+  ],
+  [
+   1806.24,
+   1813.88,
+   "C"
+  ],
+  [
+   1806.3,
+   1807.56,
+   "B"
+  ],
+  [
+   1813.09,
+   1819.4,
+   "D"
+  ],
+  [
+   1814.96,
+   1815.88,
+   "A"
+  ],
+  [
+   1815.13,
+   1823.3,
+   "C"
+  ],
+  [
+   1817.35,
+   1817.96,
+   "B"
+  ],
+  [
+   1823.72,
+   1828.52,
+   "A"
+  ],
+  [
+   1824.19,
+   1825.5,
+   "B"
+  ],
+  [
+   1827.45,
+   1830.45,
+   "B"
+  ],
+  [
+   1829.34,
+   1829.87,
+   "C"
+  ],
+  [
+   1831.21,
+   1831.48,
+   "C"
+  ],
+  [
+   1831.43,
+   1833.71,
+   "A"
+  ],
+  [
+   1833.3,
+   1835.38,
+   "B"
+  ],
+  [
+   1837.68,
+   1838.88,
+   "A"
+  ],
+  [
+   1840.5,
+   1842.94,
+   "A"
+  ],
+  [
+   1844.38,
+   1846.25,
+   "B"
+  ],
+  [
+   1850.56,
+   1858.19,
+   "D"
+  ],
+  [
+   1859.37,
+   1868.18,
+   "D"
+  ],
+  [
+   1861.01,
+   1861.31,
+   "A"
+  ],
+  [
+   1868.13,
+   1868.71,
+   "A"
+  ],
+  [
+   1868.31,
+   1877.17,
+   "B"
+  ],
+  [
+   1869.17,
+   1872.04,
+   "C"
+  ],
+  [
+   1877.88,
+   1879.35,
+   "D"
+  ],
+  [
+   1878.66,
+   1880.67,
+   "B"
+  ],
+  [
+   1880.77,
+   1882.05,
+   "D"
+  ],
+  [
+   1881.66,
+   1883.66,
+   "B"
+  ],
+  [
+   1883.17,
+   1884.34,
+   "A"
+  ],
+  [
+   1883.48,
+   1888.13,
+   "D"
+  ],
+  [
+   1886.96,
+   1893.29,
+   "B"
+  ],
+  [
+   1893.88,
+   1896.21,
+   "A"
+  ],
+  [
+   1896.21,
+   1902.57,
+   "D"
+  ],
+  [
+   1901.7,
+   1903.19,
+   "A"
+  ],
+  [
+   1904.95,
+   1906.9,
+   "B"
+  ],
+  [
+   1906.38,
+   1916.28,
+   "D"
+  ],
+  [
+   1913.43,
+   1915.91,
+   "B"
+  ],
+  [
+   1916.68,
+   1918.34,
+   "C"
+  ],
+  [
+   1916.9,
+   1918.34,
+   "B"
+  ],
+  [
+   1918.23,
+   1925.88,
+   "A"
+  ],
+  [
+   1923.81,
+   1924.41,
+   "B"
+  ],
+  [
+   1924.32,
+   1926.68,
+   "C"
+  ],
+  [
+   1927.08,
+   1930.54,
+   "D"
+  ],
+  [
+   1931.68,
+   1933.32,
+   "C"
+  ],
+  [
+   1933.12,
+   1933.95,
+   "D"
+  ],
+  [
+   1934.12,
+   1935.24,
+   "A"
+  ],
+  [
+   1934.55,
+   1935.49,
+   "C"
+  ],
+  [
+   1936.16,
+   1937.08,
+   "B"
+  ],
+  [
+   1938.5,
+   1938.76,
+   "C"
+  ],
+  [
+   1941.41,
+   1941.92,
+   "D"
+  ],
+  [
+   1941.68,
+   1943.34,
+   "B"
+  ],
+  [
+   1944.6,
+   1944.96,
+   "B"
+  ],
+  [
+   1944.99,
+   1948.91,
+   "D"
+  ],
+  [
+   1945.91,
+   1947.5,
+   "C"
+  ],
+  [
+   1947.97,
+   1950.55,
+   "B"
+  ],
+  [
+   1952.65,
+   1954.11,
+   "B"
+  ],
+  [
+   1955.64,
+   1961.53,
+   "C"
+  ],
+  [
+   1963.31,
+   1964.82,
+   "B"
+  ],
+  [
+   1965.4,
+   1968.6,
+   "D"
+  ],
+  [
+   1966.32,
+   1966.74,
+   "B"
+  ],
+  [
+   1970.52,
+   1973.35,
+   "B"
+  ],
+  [
+   1974.36,
+   1975.3,
+   "C"
+  ],
+  [
+   1975.78,
+   1978.25,
+   "B"
+  ],
+  [
+   1979.04,
+   1981.33,
+   "A"
+  ],
+  [
+   1982.65,
+   1983.71,
+   "C"
+  ],
+  [
+   1982.72,
+   1983.75,
+   "A"
+  ],
+  [
+   1984.0,
+   1984.34,
+   "D"
+  ],
+  [
+   1985.25,
+   1986.03,
+   "C"
+  ],
+  [
+   1986.23,
+   1987.37,
+   "A"
+  ],
+  [
+   1986.36,
+   1990.85,
+   "B"
+  ],
+  [
+   1992.14,
+   1993.47,
+   "A"
+  ],
+  [
+   1992.37,
+   1992.95,
+   "B"
+  ],
+  [
+   1994.88,
+   2002.31,
+   "B"
+  ],
+  [
+   2001.8,
+   2003.07,
+   "A"
+  ],
+  [
+   2003.78,
+   2007.65,
+   "B"
+  ],
+  [
+   2006.4,
+   2006.77,
+   "A"
+  ],
+  [
+   2006.99,
+   2014.98,
+   "C"
+  ],
+  [
+   2013.78,
+   2014.33,
+   "A"
+  ],
+  [
+   2015.17,
+   2019.4,
+   "B"
+  ],
+  [
+   2016.0,
+   2016.85,
+   "C"
+  ],
+  [
+   2020.55,
+   2022.71,
+   "C"
+  ],
+  [
+   2023.91,
+   2025.99,
+   "C"
+  ],
+  [
+   2026.89,
+   2032.14,
+   "B"
+  ],
+  [
+   2038.29,
+   2039.36,
+   "A"
+  ],
+  [
+   2040.02,
+   2040.4,
+   "D"
+  ],
+  [
+   2042.2,
+   2048.16,
+   "D"
+  ],
+  [
+   2047.28,
+   2048.49,
+   "B"
+  ],
+  [
+   2048.48,
+   2052.71,
+   "C"
+  ],
+  [
+   2054.37,
+   2054.93,
+   "C"
+  ],
+  [
+   2056.12,
+   2058.16,
+   "B"
+  ],
+  [
+   2059.1,
+   2059.73,
+   "D"
+  ],
+  [
+   2064.91,
+   2066.36,
+   "C"
+  ],
+  [
+   2069.14,
+   2072.15,
+   "D"
+  ],
+  [
+   2072.21,
+   2072.79,
+   "C"
+  ],
+  [
+   2075.09,
+   2076.02,
+   "C"
+  ],
+  [
+   2078.79,
+   2082.75,
+   "B"
+  ],
+  [
+   2079.62,
+   2080.01,
+   "D"
+  ],
+  [
+   2083.45,
+   2088.35,
+   "C"
+  ],
+  [
+   2084.18,
+   2084.43,
+   "B"
+  ],
+  [
+   2087.96,
+   2091.44,
+   "B"
+  ],
+  [
+   2093.66,
+   2095.13,
+   "B"
+  ],
+  [
+   2101.97,
+   2102.21,
+   "C"
+  ],
+  [
+   2104.66,
+   2105.59,
+   "B"
+  ],
+  [
+   2106.93,
+   2107.36,
+   "C"
+  ],
+  [
+   2107.68,
+   2109.76,
+   "B"
+  ],
+  [
+   2110.18,
+   2110.84,
+   "C"
+  ],
+  [
+   2112.97,
+   2114.39,
+   "B"
+  ],
+  [
+   2115.83,
+   2116.14,
+   "C"
+  ],
+  [
+   2116.62,
+   2117.36,
+   "B"
+  ],
+  [
+   2120.07,
+   2121.18,
+   "B"
+  ],
+  [
+   2120.76,
+   2123.97,
+   "A"
+  ],
+  [
+   2125.39,
+   2126.7,
+   "C"
+  ],
+  [
+   2130.57,
+   2131.11,
+   "D"
+  ],
+  [
+   2132.2,
+   2144.35,
+   "B"
+  ],
+  [
+   2137.95,
+   2138.29,
+   "D"
+  ],
+  [
+   2144.99,
+   2145.46,
+   "C"
+  ],
+  [
+   2145.13,
+   2159.54,
+   "B"
+  ],
+  [
+   2160.02,
+   2160.26,
+   "C"
+  ],
+  [
+   2160.49,
+   2167.9,
+   "A"
+  ],
+  [
+   2162.48,
+   2164.59,
+   "B"
+  ],
+  [
+   2163.23,
+   2163.58,
+   "D"
+  ],
+  [
+   2168.71,
+   2169.54,
+   "B"
+  ],
+  [
+   2170.12,
+   2171.48,
+   "A"
+  ],
+  [
+   2171.57,
+   2177.61,
+   "C"
+  ],
+  [
+   2177.8,
+   2179.22,
+   "D"
+  ],
+  [
+   2180.0,
+   2181.2,
+   "A"
+  ],
+  [
+   2181.07,
+   2183.4,
+   "D"
+  ],
+  [
+   2183.12,
+   2185.03,
+   "B"
+  ],
+  [
+   2183.63,
+   2184.9,
+   "C"
+  ],
+  [
+   2185.48,
+   2189.48,
+   "D"
+  ],
+  [
+   2188.66,
+   2194.47,
+   "A"
+  ],
+  [
+   2190.89,
+   2191.6,
+   "D"
+  ],
+  [
+   2195.16,
+   2195.35,
+   "B"
+  ],
+  [
+   2196.94,
+   2205.07,
+   "C"
+  ],
+  [
+   2197.98,
+   2199.05,
+   "D"
+  ],
+  [
+   2202.31,
+   2202.61,
+   "A"
+  ],
+  [
+   2203.49,
+   2203.63,
+   "D"
+  ],
+  [
+   2204.53,
+   2214.43,
+   "A"
+  ],
+  [
+   2213.5,
+   2214.13,
+   "D"
+  ],
+  [
+   2213.75,
+   2215.93,
+   "C"
+  ],
+  [
+   2215.32,
+   2227.94,
+   "D"
+  ],
+  [
+   2226.88,
+   2231.45,
+   "B"
+  ],
+  [
+   2233.17,
+   2234.08,
+   "D"
+  ],
+  [
+   2233.62,
+   2235.37,
+   "B"
+  ],
+  [
+   2233.98,
+   2248.25,
+   "A"
+  ],
+  [
+   2237.62,
+   2240.89,
+   "B"
+  ],
+  [
+   2247.48,
+   2248.0,
+   "C"
+  ],
+  [
+   2248.4,
+   2250.41,
+   "B"
+  ],
+  [
+   2250.59,
+   2251.63,
+   "C"
+  ],
+  [
+   2252.1,
+   2252.37,
+   "B"
+  ],
+  [
+   2252.68,
+   2258.34,
+   "D"
+  ],
+  [
+   2257.35,
+   2257.67,
+   "A"
+  ],
+  [
+   2257.86,
+   2258.79,
+   "B"
+  ],
+  [
+   2259.1,
+   2259.8,
+   "A"
+  ],
+  [
+   2260.87,
+   2270.1,
+   "B"
+  ],
+  [
+   2268.73,
+   2269.03,
+   "A"
+  ],
+  [
+   2271.48,
+   2275.46,
+   "B"
+  ],
+  [
+   2275.51,
+   2288.34,
+   "A"
+  ],
+  [
+   2289.32,
+   2289.61,
+   "D"
+  ],
+  [
+   2289.36,
+   2290.37,
+   "A"
+  ],
+  [
+   2289.65,
+   2293.82,
+   "B"
+  ],
+  [
+   2294.34,
+   2296.39,
+   "A"
+  ],
+  [
+   2295.27,
+   2296.31,
+   "B"
+  ],
+  [
+   2296.59,
+   2298.44,
+   "D"
+  ],
+  [
+   2301.0,
+   2301.5,
+   "D"
+  ],
+  [
+   2303.1,
+   2307.84,
+   "A"
+  ],
+  [
+   2309.39,
+   2310.91,
+   "D"
+  ],
+  [
+   2309.64,
+   2310.52,
+   "A"
+  ],
+  [
+   2310.06,
+   2312.38,
+   "B"
+  ],
+  [
+   2311.02,
+   2311.24,
+   "C"
+  ],
+  [
+   2311.6,
+   2319.3,
+   "A"
+  ],
+  [
+   2314.22,
+   2315.77,
+   "B"
+  ],
+  [
+   2318.18,
+   2320.88,
+   "B"
+  ],
+  [
+   2321.08,
+   2323.66,
+   "A"
+  ],
+  [
+   2323.03,
+   2330.26,
+   "C"
+  ],
+  [
+   2324.13,
+   2325.45,
+   "B"
+  ],
+  [
+   2324.7,
+   2325.5,
+   "A"
+  ],
+  [
+   2325.54,
+   2325.84,
+   "D"
+  ],
+  [
+   2330.76,
+   2336.69,
+   "B"
+  ],
+  [
+   2334.84,
+   2340.37,
+   "C"
+  ],
+  [
+   2337.61,
+   2338.02,
+   "D"
+  ],
+  [
+   2338.91,
+   2342.68,
+   "B"
+  ],
+  [
+   2340.6,
+   2342.27,
+   "D"
+  ],
+  [
+   2342.4,
+   2342.78,
+   "A"
+  ],
+  [
+   2343.01,
+   2346.2,
+   "D"
+  ],
+  [
+   2347.88,
+   2354.31,
+   "D"
+  ],
+  [
+   2353.59,
+   2356.15,
+   "A"
+  ],
+  [
+   2356.38,
+   2359.58,
+   "B"
+  ],
+  [
+   2356.75,
+   2357.39,
+   "D"
+  ],
+  [
+   2357.97,
+   2358.43,
+   "A"
+  ],
+  [
+   2360.29,
+   2361.84,
+   "A"
+  ],
+  [
+   2361.5,
+   2362.04,
+   "B"
+  ],
+  [
+   2362.71,
+   2365.8,
+   "A"
+  ],
+  [
+   2363.29,
+   2363.79,
+   "C"
+  ],
+  [
+   2366.97,
+   2368.43,
+   "C"
+  ],
+  [
+   2367.65,
+   2369.35,
+   "A"
+  ],
+  [
+   2368.4,
+   2368.76,
+   "B"
+  ],
+  [
+   2369.8,
+   2370.06,
+   "C"
+  ],
+  [
+   2370.88,
+   2371.55,
+   "B"
+  ],
+  [
+   2371.12,
+   2373.2,
+   "D"
+  ],
+  [
+   2373.87,
+   2374.08,
+   "B"
+  ],
+  [
+   2374.26,
+   2377.27,
+   "D"
+  ],
+  [
+   2375.29,
+   2377.16,
+   "B"
+  ],
+  [
+   2375.62,
+   2380.92,
+   "C"
+  ],
+  [
+   2380.32,
+   2380.83,
+   "B"
+  ],
+  [
+   2382.31,
+   2384.6,
+   "D"
+  ],
+  [
+   2384.52,
+   2385.77,
+   "C"
+  ],
+  [
+   2386.0,
+   2397.77,
+   "B"
+  ],
+  [
+   2386.98,
+   2388.44,
+   "C"
+  ],
+  [
+   2397.75,
+   2400.01,
+   "D"
+  ],
+  [
+   2400.28,
+   2406.52,
+   "B"
+  ],
+  [
+   2408.72,
+   2409.34,
+   "B"
+  ],
+  [
+   2410.61,
+   2415.28,
+   "B"
+  ],
+  [
+   2416.07,
+   2418.78,
+   "A"
+  ],
+  [
+   2417.51,
+   2420.28,
+   "D"
+  ],
+  [
+   2418.65,
+   2425.96,
+   "B"
+  ],
+  [
+   2419.94,
+   2421.94,
+   "A"
+  ],
+  [
+   2424.5,
+   2426.82,
+   "A"
+  ],
+  [
+   2425.84,
+   2427.41,
+   "C"
+  ],
+  [
+   2428.48,
+   2432.36,
+   "B"
+  ],
+  [
+   2432.83,
+   2433.3,
+   "D"
+  ],
+  [
+   2435.46,
+   2438.68,
+   "C"
+  ],
+  [
+   2437.07,
+   2437.34,
+   "D"
+  ],
+  [
+   2438.04,
+   2440.72,
+   "A"
+  ],
+  [
+   2441.97,
+   2443.36,
+   "C"
+  ],
+  [
+   2442.72,
+   2445.4,
+   "B"
+  ],
+  [
+   2444.93,
+   2445.34,
+   "D"
+  ],
+  [
+   2445.43,
+   2451.59,
+   "A"
+  ],
+  [
+   2446.67,
+   2452.3,
+   "B"
+  ],
+  [
+   2452.34,
+   2452.69,
+   "D"
+  ]
+ ],
+ "summary": {
+  "abstract": [
+   "The Project Manager reviewed the minutes from the previous meeting.",
+   "The Marketing Expert gave a trendwatching report.",
+   "He found that a fancy look and feel was most important for users.",
+   "He also discussed the trend towards spongy materials.",
+   "The group discussed the cost of adding speech recognition, the LCD screen, and the advanced chip.",
+   "The User Interface Designer discussed the look of the interface with the group.",
+   "They discussed the placement and design of the buttons and decided to use scroll wheels for volume.",
+   "The Industrial Designer advised that flashy colors and rounded shapes be used.",
+   "The group discussed how to incorporate the logo and including changeable faces.",
+   "They discussed materials for the buttons and the backlight.",
+   "The group decided to use rechargeable batteries and a stand, to use plastic for the casing and buttons, and to not include an LCD screen.",
+   "The User Interface Designer and the Industrial Designer were instructed to draw the prototype at the next meeting, and the User Interface Designer was instructed to finalize the button placement.",
+   "The group finalized the look of the product, and eventually decided to incorporate speech recognition and an advanced chip."
+  ],
+  "decisions": [
+   "The group decided to use a scroll button for volume control.",
+   "It will be small and yellow, to use one of the colors of the Real Reaction logo.",
+   "The remote will include rechargeable batteries and will be used with a recharging stand.",
+   "The remote will feature plastic buttons and casing, rather than rubber.",
+   "The remote will not feature an LCD screen.",
+   "The remote will feature a double-curved, rounded square design.",
+   "The group decided to design five changeable faces for the device.",
+   "They eventually decided to incorporate speech recognition and an advanced chip."
+  ],
+  "actions": [
+   "The User Interface Designer and the Industrial Designer will draw the prototype design on the smartboard at the next meeting.",
+   "The User Interface Designer was instructed to finalize the placement of the buttons."
+  ],
+  "problems": [
+   "The group had difficulties deciding on the placement of the buttons, the shape of the device, and whether or not to include speech recognition."
+  ]
+ }
+}

@@ -1,0 +1,2868 @@
+{
+ "meeting": "ES2004a",
+ "roles": {
+  "B": "PM",
+  "C": "ID",
+  "A": "UI",
+  "D": "ME"
+ },
+ "text": "Hmm hmm hmm Are we we're not allowed to dim the lights so people can see that a bit better Yeah Okay that's fine Am I supposed to be standing up there So Okay we've got both of these clipped on She gonna answer me Yeah or not I've got Right both of them okay Yes God Jesus it's gonna fall off Okay Yep yep Okay Okay Tu tu tu tu Hello everybody Hi good morning Um I'm Sarah the Project Manager and this is our first meeting surprisingly enough Okay this is our agenda um we will do some stuff get to know each other a bit better to feel more comfortable with each other Um then we'll go do tool training talk about the project plan discuss our own ideas and everything um and we've got twenty five minutes to do that as far as I can understand Now we're developing a remote control which you probably already know Um we want it to be original something that's uh people haven't thought of that's not out in the shops um trendy appealing to a wide market but you know not a hunk of metal and user-friendly grannies to kids maybe even pooches should be able to use it Okay um first is the functional design um this is where we all go off and do our individual work um what needs need to be fulfilled by the product um what effects the product has to have and how it's actually going to do that Um conceptual design what we're thinking how it's gonna go and then the detailed design how we're actually gonna put it into practice and make it work 'Kay Okay right We're gonna practice with the pens and draw our favourite animal on the white board I'll go first and um sum up the characteristics of that animal So Oops Okay I'll leave space for everyone else Um What's missing We're running out of blue Okay I'm not gonna ask you to guess I'm going to tell you that's supposed to be a tiger Mm And I see them Oh as sorry majestic Mm-hmm and independent and proud Now who would like to go next Yeah me 'Kay Cat Where did this come from Is that your lapel then Uh There you go yep Thank you Uh maybe you can guess what I'm trying to make A kind of dog Yep It's actually sitting so Sorry It's sitting it's sitting down it's not Uh standing Okay I see it as one thing it's very supportive It's your best friend and your you can talk to a dog it can be your best friend it doesn't discriminate between you based on what you are Second it's loyal and third thing it's got intuition dogs can som sometimes can make out between a thief and a Mm-hmm person so basically these are the three unique features I think belong to a dog Okay thank you Thank you Yeah I'll Okay have a go Sorry Please please Thanks leave me a space at the bottom I'm little you Alright can get to okay the top with standing on a chair Well since you guys have chosen the ones I wanted to do I'll have Okay to have to Does go it for look something like a dog a bit actually random And also my drawing skill isn't that great Well so as you can see the quality yeah Mm of the work today is um I think it's outstandingly good Okay now I'm gonna have to change what is was originally gonna be because that looks like a beak now so Crocodile Gonna be Yeah a it bird can be a crocodile it can be Is a it crocodile gonna be Well it was it was it's an gonna at be first a bird firstly it was an attempt at a T_ Rex and then it sort O of changed into a pelican but it can be a crocodile now actually That's lovely Yeah Beauti and that's uh I'll have to think on the spot of uh things that it is Um uh scary uh strong yeah that's about it I think Okay it's fine Okay Um I'm very impressed with your artistic skills Uh mine's are dreadful uh Oops this is now coming apart let me just put the top in Wo I hope that clicks in I'll just I'll hold it on okay Oops oh dear what happened there Technical help Hopefully Hmm that'll stay on two-handed version Okay Okay uh Again this is off the top of my head I was gonna do a big cat Uh too um Oh Hmm dear it doesn't look what like what I want it to be S Uh Uh It's not a vampire bat honestly Okay yeah Uh and somewhere there's a body behind Okay That's some my dreadful sort of that's the worst yet bird that's it's meant to be an eagle A seagu Ah Eagle right eagle okay right not you okay can a seagull tell it's a flying animal could have been a seagull I never thought of a seagull An eagle um again I'm thinking on my feet goodness I suppose they're all so independent I'd put that one down again Da dum um They're good at golf Indepen independent right did you say they're good at golf Yeah Are they no yeah Eagle Oh an eagle Oh right okay I'm not good at golf I'd say they're quite free-spirited flying around everywhere doing their own thing And uh birds of prey aren't they oh dear Mm-hmm intrepid I'll put that intrepid There we go That's hope lovely that pen's gonna be okay Whoops Okay That was fun right Um finance-wise we've got a selling price at twenty five Euros which I don't actually know what that is in Pounds at all Any ideas It's about Seventeen mm One point mm four yeah or something like that One point four Euro would make a Pound or something Yeah like that yeah something like that so Yeah that D yeah about seventeen fifteen Seventeen Seventeen seventeen Pounds Pounds Okay something like that that's expensive Should we be making notes of this We can just refer to this later can't But I we think so Yeah I think okay so I'll be able to um pull it up or Okay I could put it Havi in the shared folder or having something said that though if you wanna get one of those the the ones on the market at the moment they're s they're about twenty pounds anyway So Right Really it'd still be yeah we had to So buy one Mm so I I suppose think later it depends if we want to undercut the price we d or or is it going to make our product look a cheapie-cheapie option Yeah Hmm um production cost's at twelve fifty so Okay pretty huge margin half of the selling price is Yeah taken Mm up by building it Mm-hmm Um and profit aim is fifty million Euros which is uh In our first year Yi yes um yeah I presume so Mm-hmm So Um then You've got market range international and you did say earlier it's got to be a um accessible and usable by sort of all age groups Mm-hmm just t we're not focusing on business market any particular thing it's No everyone user-friendly yeah to everyone Okay Big So target group yes yes I don't think we have to I don't think it's a case of worrying about different languages and things like that No um making that a key point just that it's going to be in the international market like Mm Australia America things like that Okay What are your experiences with remote controls I mean I've got we got um we had three videos a T_V_ and a sort of amp thing all Mm-hmm set up Yeah so we got one of the universal remote controls Alright Yeah Yeah um that c that you programme each of your things into but that kept losing the signals so we'd have to re-programme it every now and again I think it was quite a cheapie as well Mm-hmm Yeah so uh that might have had something to do with it but that was quite good the fact that you could Use all the ones You didn't at the same have time six remote controls sitting Right in front of you Okay you wanna integrate everything into one like Yeah Mm-hmm Okay 'cause My you experience has only been being given the remote control with the object I buy not doing any tampering with it and programming using it to programme T_V_ and uh uh videos and things But basically on off volume up and down channel one two th that basic functions Mm I don't think I could go any further with it than that so I suppose it's got to be something usable by someone like me as well Yeah the main that's the main stuff anyway Mm-hmm I mean and you don't want to I hate I hate looking at a control and seeing a million tiny little buttons with tiny little words Mm saying what they all do and just Yeah sitting there searching for the teletext Mm button or And something symbols like that that you don't necessarily Yeah understand symbols you're meant to understand that you don't So simplification Um of symbols you could think When of they're when you've got the main things on the front of it and a section opens up or something to the other functions where you can do sound or options Oh yeah kind of recording things like that inside it Mm-hmm 'Cause it doesn't make when you pick it up it doesn't make it really complicated to Mm look at it's obvious Mm-hmm what Mm you're doing um Actually that just raises a point I wonder what our design people think but you know on a mobile phone Mm-hmm you can press a key and it gives you a menu it's Menu got a menu alright display I wonder if incorporating that into the design of a remote control might be useful Yeah so you've got a little Uh L_C_D_ uh display Right I was thinking on the same lines you instead of having too many b buttons and make it complicated for the user may h maybe have an L_C_D_ di display or something like that like a mobile With menus yeah and with yeah menus yeah And if it's s somewhat similar to what you have on mobile phone people might find it easier to browse and navigate also Yeah maybe What about the older generation What about granny and grandads Um You mean to save it lesser my grandad number can answer his mobile phone but Yeah he couldn't even dream Mm-hmm of texting or something Mm-hmm like that Can he programme his remote control or is it basic Right with that too I don't think they tape things Yeah I Right don't think my they grandad's use actually better than me at using teletext so Right So that's a problem regardless of of any design modifications you you come up with Yeah that's gonna be a problem anyway with the older generation Mm yeah perhaps the and age that's another gap issue Yeah how we tackle that what it just needs to be as long as it's sort of self-intuitive and you can can work out what everything's doing 'cause I mean menus on sort of new phones now they've sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do Mm Mm-hmm I don't But know I I d don't know how I don't like the you know the new phones that have kind of got a Windows-based Oh yeah running system Mm-hmm I find it really confusing I kept getting lost in the phone I di I've not got a new one but uh my Right friend got a new one and I was trying to do things with it and I just kept getting lost but that's just me Yeah I don't I don't know how for twenty fi or twelve Euros fifty how much of a excellent screen you could get Yeah you'd you'd have to sort of keep Mm-hmm it down to a black and white L_C_D_ thing anyway Is I'd it possible assume that that for the older generation you could have like an extra button that you press for large print like you do in large print books Okay Obviously Teletext it displays has got that less option on as the well screen it displays less on the screen but as long as they can read it that's the main thing Yeah Or what about kind of a dual function In that you've got the basic buttons just for your play volume programme things Mm-hmm and also and then a menu to go into with obvious pictures obvious symbols and Yeah that's where you control Mm-hmm recording and things like that Mm The other thing is just ch chucking into mobile phone f design features again it could have a flip top remote control so that when you flip over the top your screen is you can have a bigger screen in Mm-hmm the Mm okay the flip over I think S that's a cost thing Y I don't It I Yeah might don't know how much we're gonna know about it might save a b bit of space it's i instead Mm-hmm of looking bulky it might look Yes small no Yeah that's important Yeah But it might have like its smaller cost implications Okay And there's no reason we need to make it look as fashionable and stylish as a mobile phone it can still be lightweight plastic Mm you know Right Something that's easily moulded and produced Yeah Sorry I'm treading on your territory guys No uh uh Um right okay we've got half an hour before the next meeting so we're all gonna go off and do our individual things Um I think that's probably about it and then we'll come back and liaise again Yeah and I get to do another fantastic PowerPoint presentation Just just a quick thing about Sure the um about what you're saying about the uh does does it need to be fashionable The sort of I I had a quick look at the company website and it's like the the uh we put the fashion into electronics Ah so right I think Okay Okay think the Okay whole design thing might be qui Sure I mean b you don't you y yeah you can still have plastic and it'd look quite But good but yeah I mean it doesn't have to be that you know th that was my main point Yeah we don't have to use metal I don't know if using Mm plastic does make it cheaper I presume it would Yeah Yeah I would Yeah it yeah would probably yeah I mean there's Sky remote controls and everything They're kind of moulded and look a bit different and the Telewest remote controls are silver plastic which Right looks a bit smarter so yeah I guess that's stuff we can think Okay about Okay so let's break it up there 'Kay Okay Okay So see you in half an hour Do we go back to our room I think Mm so yeah Yep yeah",
+ "turns": [
+  {
+   "spk": "A",
+   "start": 0.37,
+   "end": 1.76,
+   "text": "Hmm hmm hmm."
+  },
+  {
+   "spk": "B",
+   "start": 10.99,
+   "end": 14.53,
+   "text": "Are we we're not allowed to dim the lights so people can see that a bit better?"
+  },
+  {
+   "spk": "A",
+   "start": 17.88,
+   "end": 18.15,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 18.87,
+   "end": 20.29,
+   "text": "Okay, that's fine."
+  },
+  {
+   "spk": "B",
+   "start": 22.37,
+   "end": 23.81,
+   "text": "Am I supposed to be standing up there?"
+  },
+  {
+   "spk": "D",
+   "start": 25.15,
+   "end": 26.83,
+   "text": "So we've got both of these clipped on?"
+  },
+  {
+   "spk": "B",
+   "start": 25.18,
+   "end": 25.6,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 29.12,
+   "end": 33.39,
+   "text": "She gonna answer me or not? Right, both of them, okay."
+  },
+  {
+   "spk": "B",
+   "start": 29.86,
+   "end": 31.98,
+   "text": "Yeah, I've got"
+  },
+  {
+   "spk": "B",
+   "start": 34.26,
+   "end": 34.72,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 42.63,
+   "end": 43.29,
+   "text": "God."
+  },
+  {
+   "spk": "D",
+   "start": 49.75,
+   "end": 53.18,
+   "text": "Jesus, it's gonna fall off."
+  },
+  {
+   "spk": "A",
+   "start": 63.81,
+   "end": 66.33,
+   "text": "Okay. Yep, yep."
+  },
+  {
+   "spk": "A",
+   "start": 71.95,
+   "end": 72.06,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 80.49,
+   "end": 94.62,
+   "text": "Okay. Hello everybody. Um I'm Sarah, the Project Manager and this is our first meeting, surprisingly enough. Okay, this is our agenda, um"
+  },
+  {
+   "spk": "A",
+   "start": 80.5,
+   "end": 81.66,
+   "text": "Tu tu tu tu"
+  },
+  {
+   "spk": "A",
+   "start": 83.22,
+   "end": 84.03,
+   "text": "Hi, good morning."
+  },
+  {
+   "spk": "B",
+   "start": 95.68,
+   "end": 115.89,
+   "text": "we will do some stuff, get to know each other a bit better to feel more comfortable with each other. Um then we'll go do tool training, talk about the project plan, discuss our own ideas and everything um and we've got twenty five minutes to do that, as far as I can understand."
+  },
+  {
+   "spk": "B",
+   "start": 117.62,
+   "end": 160.95,
+   "text": "Now, we're developing a remote control which you probably already know. Um, we want it to be original, something that's uh people haven't thought of, that's not out in the shops, um, trendy, appealing to a wide market, but you know, not a hunk of metal, and user-friendly, grannies to kids, maybe even pooches should be able to use it. Okay, um, first is the functional design, um this is where we all go off and do our individual work, um what needs need to be fulfilled by the product, um what effects the product has to have and how it's actually going to do that. Um, conceptual design,"
+  },
+  {
+   "spk": "B",
+   "start": 162.31,
+   "end": 167.8,
+   "text": "what we're thinking, how it's gonna go and then the detailed design, how we're actually gonna put it into practice and make it work."
+  },
+  {
+   "spk": "A",
+   "start": 168.79,
+   "end": 168.88,
+   "text": "'Kay."
+  },
+  {
+   "spk": "B",
+   "start": 170.38,
+   "end": 185.8,
+   "text": "Okay, right. We're gonna practice with the pens and draw our favourite animal on the white board, I'll go first, and um sum up the characteristics of that animal. So"
+  },
+  {
+   "spk": "A",
+   "start": 188.28,
+   "end": 188.43,
+   "text": "Oops."
+  },
+  {
+   "spk": "B",
+   "start": 188.83,
+   "end": 192.93,
+   "text": "Okay, I'll leave space for everyone else. Um"
+  },
+  {
+   "spk": "B",
+   "start": 211.46,
+   "end": 211.97,
+   "text": "What's missing?"
+  },
+  {
+   "spk": "B",
+   "start": 243.22,
+   "end": 244.33,
+   "text": "We're running out of blue."
+  },
+  {
+   "spk": "B",
+   "start": 246.93,
+   "end": 250.6,
+   "text": "Okay. I'm not gonna ask you to guess, I'm going to tell you that's supposed to be a tiger."
+  },
+  {
+   "spk": "A",
+   "start": 252.48,
+   "end": 252.56,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 254.53,
+   "end": 257.24,
+   "text": "And I see them as majestic,"
+  },
+  {
+   "spk": "A",
+   "start": 255.91,
+   "end": 256.25,
+   "text": "Oh sorry."
+  },
+  {
+   "spk": "A",
+   "start": 258.31,
+   "end": 258.64,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 259.89,
+   "end": 262.25,
+   "text": "and independent,"
+  },
+  {
+   "spk": "B",
+   "start": 266.18,
+   "end": 266.97,
+   "text": "and"
+  },
+  {
+   "spk": "B",
+   "start": 268.71,
+   "end": 269.06,
+   "text": "proud."
+  },
+  {
+   "spk": "B",
+   "start": 272.31,
+   "end": 275.8,
+   "text": "Now, who would like to go next? 'Kay."
+  },
+  {
+   "spk": "A",
+   "start": 275.09,
+   "end": 275.45,
+   "text": "Yeah, me."
+  },
+  {
+   "spk": "A",
+   "start": 279.18,
+   "end": 279.75,
+   "text": "Cat."
+  },
+  {
+   "spk": "A",
+   "start": 285.15,
+   "end": 286.61,
+   "text": "Where did this come from?"
+  },
+  {
+   "spk": "B",
+   "start": 287.57,
+   "end": 290.1,
+   "text": "Is that your lapel then? There you go."
+  },
+  {
+   "spk": "A",
+   "start": 289.09,
+   "end": 296.02,
+   "text": "Uh, yep. Thank you. Uh, maybe you can guess what I'm trying to make?"
+  },
+  {
+   "spk": "D",
+   "start": 306.38,
+   "end": 307.2,
+   "text": "A kind of dog?"
+  },
+  {
+   "spk": "A",
+   "start": 309.22,
+   "end": 310.08,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 313.47,
+   "end": 321.86,
+   "text": "It's actually sitting, so it's sitting, it's not standing. Okay, I see it as one thing it's very supportive."
+  },
+  {
+   "spk": "D",
+   "start": 315.85,
+   "end": 316.3,
+   "text": "Sorry?"
+  },
+  {
+   "spk": "C",
+   "start": 316.65,
+   "end": 317.4,
+   "text": "It's sitting down."
+  },
+  {
+   "spk": "D",
+   "start": 317.9,
+   "end": 318.62,
+   "text": "Uh."
+  },
+  {
+   "spk": "A",
+   "start": 324.13,
+   "end": 351.47,
+   "text": "It's your best friend and your you can talk to a dog, it can be your best friend, it doesn't discriminate between you, based on what you are. Second it's loyal and third thing it's got intuition. dogs can som sometimes can make out between a thief and a person so basically these are the three unique features I think belong to a dog. Thank you."
+  },
+  {
+   "spk": "D",
+   "start": 344.91,
+   "end": 345.36,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 350.01,
+   "end": 351.09,
+   "text": "Okay, thank you."
+  },
+  {
+   "spk": "C",
+   "start": 353.48,
+   "end": 355.55,
+   "text": "Yeah I'll have a go."
+  },
+  {
+   "spk": "A",
+   "start": 354.11,
+   "end": 354.82,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 356.33,
+   "end": 356.9,
+   "text": "Sorry."
+  },
+  {
+   "spk": "D",
+   "start": 356.51,
+   "end": 362.14,
+   "text": "Please, please leave me a space at the bottom, I'm little, you can get to the top, with standing on a chair."
+  },
+  {
+   "spk": "C",
+   "start": 356.98,
+   "end": 357.37,
+   "text": "Thanks."
+  },
+  {
+   "spk": "C",
+   "start": 359.11,
+   "end": 367.65,
+   "text": "Alright, okay. Well since you guys have chosen the ones I wanted to do, I'll have to have to go for something a bit random."
+  },
+  {
+   "spk": "B",
+   "start": 364.81,
+   "end": 366.01,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 365.93,
+   "end": 367.84,
+   "text": "Does it look like a dog actually?"
+  },
+  {
+   "spk": "C",
+   "start": 371.43,
+   "end": 375.29,
+   "text": "And also, my drawing skill isn't that great so, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 373.84,
+   "end": 376.83,
+   "text": "Well, as you can see, the quality of the work today is um"
+  },
+  {
+   "spk": "A",
+   "start": 375.08,
+   "end": 375.43,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 376.8,
+   "end": 378.94,
+   "text": "I think it's outstandingly good."
+  },
+  {
+   "spk": "C",
+   "start": 379.6,
+   "end": 384.48,
+   "text": "Okay, now I'm gonna have to change what is was originally gonna be because that looks like a beak now, so."
+  },
+  {
+   "spk": "D",
+   "start": 391.13,
+   "end": 391.74,
+   "text": "Crocodile?"
+  },
+  {
+   "spk": "B",
+   "start": 393.99,
+   "end": 394.92,
+   "text": "Gonna be a bird."
+  },
+  {
+   "spk": "C",
+   "start": 394.38,
+   "end": 406.27,
+   "text": "Yeah, it can be a crocodile, it can be a crocodile. Well it was it was an at first firstly it was an attempt at a T_ Rex and then it sort of changed into a pelican but it can be a crocodile now actually."
+  },
+  {
+   "spk": "B",
+   "start": 396.31,
+   "end": 399.8,
+   "text": "Is it gonna be it's gonna be a bird."
+  },
+  {
+   "spk": "D",
+   "start": 403.24,
+   "end": 403.35,
+   "text": "O"
+  },
+  {
+   "spk": "B",
+   "start": 420.11,
+   "end": 420.95,
+   "text": "That's lovely."
+  },
+  {
+   "spk": "C",
+   "start": 421.2,
+   "end": 426.55,
+   "text": "Yeah and uh I'll have to think on the spot of uh things that it is. Um"
+  },
+  {
+   "spk": "D",
+   "start": 421.44,
+   "end": 422.26,
+   "text": "Beauti that's"
+  },
+  {
+   "spk": "C",
+   "start": 428.12,
+   "end": 430.22,
+   "text": "uh scary,"
+  },
+  {
+   "spk": "C",
+   "start": 432.48,
+   "end": 434.37,
+   "text": "uh strong,"
+  },
+  {
+   "spk": "C",
+   "start": 438.74,
+   "end": 441.99,
+   "text": "yeah that's about it I think."
+  },
+  {
+   "spk": "B",
+   "start": 439.85,
+   "end": 441.77,
+   "text": "Okay it's fine."
+  },
+  {
+   "spk": "D",
+   "start": 441.59,
+   "end": 442.12,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 443.16,
+   "end": 450.85,
+   "text": "Um, I'm very impressed with your artistic skills, mine's are dreadful. Oops this is now coming apart, let me just put the top in."
+  },
+  {
+   "spk": "C",
+   "start": 445.23,
+   "end": 446.45,
+   "text": "Uh uh"
+  },
+  {
+   "spk": "C",
+   "start": 450.45,
+   "end": 451.69,
+   "text": "Wo"
+  },
+  {
+   "spk": "D",
+   "start": 454.0,
+   "end": 456.94,
+   "text": "I hope that clicks in, I'll just I'll hold it on, okay."
+  },
+  {
+   "spk": "D",
+   "start": 457.97,
+   "end": 460.57,
+   "text": "Oops, oh dear, what happened there?"
+  },
+  {
+   "spk": "B",
+   "start": 461.09,
+   "end": 462.16,
+   "text": "Technical help."
+  },
+  {
+   "spk": "D",
+   "start": 465.38,
+   "end": 470.42,
+   "text": "Hopefully that'll stay on, two-handed version. Okay, uh"
+  },
+  {
+   "spk": "C",
+   "start": 465.48,
+   "end": 465.99,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 467.94,
+   "end": 468.7,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 474.41,
+   "end": 479.35,
+   "text": "Again this is off the top of my head, I was gonna do a big cat too, um."
+  },
+  {
+   "spk": "C",
+   "start": 476.71,
+   "end": 477.64,
+   "text": "Uh"
+  },
+  {
+   "spk": "D",
+   "start": 481.26,
+   "end": 484.68,
+   "text": "Oh dear, it doesn't look what like what I want it to be."
+  },
+  {
+   "spk": "B",
+   "start": 481.27,
+   "end": 481.66,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 484.48,
+   "end": 484.72,
+   "text": "S"
+  },
+  {
+   "spk": "D",
+   "start": 487.1,
+   "end": 487.71,
+   "text": "Uh."
+  },
+  {
+   "spk": "C",
+   "start": 487.43,
+   "end": 487.82,
+   "text": "Uh"
+  },
+  {
+   "spk": "D",
+   "start": 488.77,
+   "end": 491.41,
+   "text": "It's not a vampire bat honestly."
+  },
+  {
+   "spk": "B",
+   "start": 489.88,
+   "end": 491.34,
+   "text": "Okay, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 492.9,
+   "end": 518.66,
+   "text": "Uh and somewhere there's a body behind. That's my dreadful that's the worst yet, that's it's meant to be an eagle you can tell it's a flying animal could have been a seagull, I never thought of a seagull. An eagle, um again I'm thinking on my feet goodness. I suppose they're all so independent, I'd put that one down again. Da dum um."
+  },
+  {
+   "spk": "C",
+   "start": 497.4,
+   "end": 499.98,
+   "text": "Okay, some sort of bird."
+  },
+  {
+   "spk": "B",
+   "start": 501.19,
+   "end": 504.66,
+   "text": "A seagu right, not a seagull."
+  },
+  {
+   "spk": "C",
+   "start": 501.76,
+   "end": 503.22,
+   "text": "Ah eagle, right okay."
+  },
+  {
+   "spk": "A",
+   "start": 501.78,
+   "end": 502.67,
+   "text": "Eagle, okay."
+  },
+  {
+   "spk": "C",
+   "start": 519.87,
+   "end": 520.95,
+   "text": "They're good at golf."
+  },
+  {
+   "spk": "D",
+   "start": 520.28,
+   "end": 536.6,
+   "text": "Indepen independent, right, did you say they're good at golf? Are they? Oh. Oh right, okay, I'm not good at golf. I'd say they're quite free-spirited, flying around everywhere, doing their own thing."
+  },
+  {
+   "spk": "C",
+   "start": 524.31,
+   "end": 528.63,
+   "text": "Yeah, no yeah, an eagle."
+  },
+  {
+   "spk": "B",
+   "start": 525.5,
+   "end": 525.96,
+   "text": "Eagle."
+  },
+  {
+   "spk": "D",
+   "start": 541.43,
+   "end": 549.53,
+   "text": "And uh, birds of prey aren't they, oh dear, intrepid. I'll put that, intrepid."
+  },
+  {
+   "spk": "B",
+   "start": 545.31,
+   "end": 545.64,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 553.66,
+   "end": 556.77,
+   "text": "There we go, hope that pen's gonna be okay."
+  },
+  {
+   "spk": "B",
+   "start": 554.48,
+   "end": 555.15,
+   "text": "That's lovely."
+  },
+  {
+   "spk": "D",
+   "start": 558.67,
+   "end": 559.33,
+   "text": "Whoops."
+  },
+  {
+   "spk": "B",
+   "start": 561.11,
+   "end": 561.6,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 563.12,
+   "end": 575.32,
+   "text": "That was fun, right. Um finance-wise, we've got a selling price at twenty five Euros, which I don't actually know what that is in Pounds, at all. Any ideas?"
+  },
+  {
+   "spk": "C",
+   "start": 575.11,
+   "end": 577.66,
+   "text": "It's about mm, mm yeah."
+  },
+  {
+   "spk": "D",
+   "start": 576.51,
+   "end": 577.21,
+   "text": "Seventeen."
+  },
+  {
+   "spk": "A",
+   "start": 576.76,
+   "end": 581.5,
+   "text": "One point four or something like that. One point four Euro would make a Pound or something like that."
+  },
+  {
+   "spk": "C",
+   "start": 580.85,
+   "end": 587.57,
+   "text": "Yeah, yeah, something like that, so that yeah about seventeen, seventeen Pounds, something like that."
+  },
+  {
+   "spk": "A",
+   "start": 582.6,
+   "end": 582.92,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 583.85,
+   "end": 587.98,
+   "text": "D fifteen? Seventeen. Okay, that's expensive."
+  },
+  {
+   "spk": "D",
+   "start": 584.88,
+   "end": 585.97,
+   "text": "Seventeen Pounds."
+  },
+  {
+   "spk": "D",
+   "start": 588.37,
+   "end": 592.28,
+   "text": "Should we be making notes of this? We can just refer to this later can't we? Yeah, okay."
+  },
+  {
+   "spk": "C",
+   "start": 590.86,
+   "end": 591.19,
+   "text": "But"
+  },
+  {
+   "spk": "B",
+   "start": 590.98,
+   "end": 595.93,
+   "text": "I think so, I think so, I'll be able to um pull it up, or I could put it in the shared folder or something."
+  },
+  {
+   "spk": "D",
+   "start": 593.81,
+   "end": 594.27,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 594.19,
+   "end": 608.09,
+   "text": "Havi having said that though, if you wanna get one of those the the ones on the market at the moment they're s they're about twenty pounds anyway. So, it'd still be yeah, we had to buy one."
+  },
+  {
+   "spk": "D",
+   "start": 603.51,
+   "end": 604.22,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 603.88,
+   "end": 604.22,
+   "text": "Really?"
+  },
+  {
+   "spk": "D",
+   "start": 605.84,
+   "end": 606.02,
+   "text": "So"
+  },
+  {
+   "spk": "B",
+   "start": 606.66,
+   "end": 607.02,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 608.09,
+   "end": 613.93,
+   "text": "so I suppose later it depends if we want to undercut the price, we d or or is it going to make our product look a cheapie-cheapie option?"
+  },
+  {
+   "spk": "B",
+   "start": 608.13,
+   "end": 608.98,
+   "text": "I think"
+  },
+  {
+   "spk": "B",
+   "start": 613.51,
+   "end": 617.82,
+   "text": "Yeah, um production cost's at twelve fifty, so"
+  },
+  {
+   "spk": "C",
+   "start": 614.07,
+   "end": 614.89,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 617.54,
+   "end": 619.59,
+   "text": "Okay, pretty huge margin."
+  },
+  {
+   "spk": "B",
+   "start": 619.13,
+   "end": 629.37,
+   "text": "half of the selling price is taken up by building it. Um, and profit aim is fifty million Euros, which is uh"
+  },
+  {
+   "spk": "C",
+   "start": 621.46,
+   "end": 622.16,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 622.02,
+   "end": 622.23,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 623.85,
+   "end": 624.23,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 630.37,
+   "end": 631.2,
+   "text": "In our first year?"
+  },
+  {
+   "spk": "B",
+   "start": 631.29,
+   "end": 637.07,
+   "text": "Yi yes, um yeah, I presume so. Um"
+  },
+  {
+   "spk": "D",
+   "start": 635.54,
+   "end": 635.88,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 636.39,
+   "end": 637.0,
+   "text": "So then"
+  },
+  {
+   "spk": "D",
+   "start": 638.1,
+   "end": 651.49,
+   "text": "You've got market range international and you did say earlier it's got to be a um accessible and usable by sort of all age groups just t we're not focusing on business market, any particular thing, it's everyone user-friendly to everyone. Okay."
+  },
+  {
+   "spk": "B",
+   "start": 645.18,
+   "end": 645.59,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 649.13,
+   "end": 650.29,
+   "text": "No, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 653.41,
+   "end": 655.4,
+   "text": "Big target group."
+  },
+  {
+   "spk": "B",
+   "start": 653.57,
+   "end": 670.24,
+   "text": "So yes, yes, I don't think we have to I don't think it's a case of worrying about different languages and things like that, um making that a key point, just that it's going to be in the international market like Australia, America, things like that. Okay."
+  },
+  {
+   "spk": "D",
+   "start": 661.85,
+   "end": 662.2,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 666.69,
+   "end": 666.94,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 675.2,
+   "end": 704.72,
+   "text": "What are your experiences with remote controls? I mean I've got we got um we had three videos, a T_V_ and a sort of amp thing all set up so we got one of the universal remote controls, um that you programme each of your things into, but that kept losing the signals so we'd have to re-programme it every now and again. I think it was quite a cheapie as well, so that might have had something to do with it, but that was quite good, the fact that you could"
+  },
+  {
+   "spk": "A",
+   "start": 687.25,
+   "end": 687.56,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 688.13,
+   "end": 688.44,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 691.12,
+   "end": 691.89,
+   "text": "Alright."
+  },
+  {
+   "spk": "C",
+   "start": 691.23,
+   "end": 692.13,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 691.49,
+   "end": 692.22,
+   "text": "Yeah, that c"
+  },
+  {
+   "spk": "D",
+   "start": 701.09,
+   "end": 701.69,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 701.1,
+   "end": 701.88,
+   "text": "Yeah uh."
+  },
+  {
+   "spk": "C",
+   "start": 705.18,
+   "end": 706.72,
+   "text": "Use all the ones at the same time."
+  },
+  {
+   "spk": "B",
+   "start": 705.96,
+   "end": 708.91,
+   "text": "You didn't have six remote controls sitting in front of you."
+  },
+  {
+   "spk": "D",
+   "start": 708.07,
+   "end": 708.55,
+   "text": "Right."
+  },
+  {
+   "spk": "A",
+   "start": 708.61,
+   "end": 710.93,
+   "text": "Okay, you wanna integrate everything into one like"
+  },
+  {
+   "spk": "C",
+   "start": 711.24,
+   "end": 713.24,
+   "text": "Yeah, 'cause you"
+  },
+  {
+   "spk": "D",
+   "start": 711.88,
+   "end": 736.05,
+   "text": "Mm-hmm. My experience has only been being given the remote control with the object I buy, not doing any tampering with it and programming, using it to programme T_V_ and uh uh videos and things. But basically on, off, volume up and down, channel one, two, th that basic functions, I don't think I could go any further with it than that, so, I suppose it's got to be something usable by someone like me as well."
+  },
+  {
+   "spk": "A",
+   "start": 712.33,
+   "end": 712.72,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 727.67,
+   "end": 728.16,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 734.98,
+   "end": 752.95,
+   "text": "Yeah, the main that's the main stuff anyway, I mean and you don't want to I hate I hate looking at a control and seeing a million tiny little buttons with tiny little words saying what they all do and just sitting there searching for the teletext button or something like that. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 737.29,
+   "end": 737.67,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 746.42,
+   "end": 746.84,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 747.66,
+   "end": 747.95,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 749.82,
+   "end": 755.29,
+   "text": "Mm. And symbols that you don't necessarily understand, symbols you're meant to understand that you don't."
+  },
+  {
+   "spk": "A",
+   "start": 755.18,
+   "end": 758.06,
+   "text": "So simplification of symbols you could think of."
+  },
+  {
+   "spk": "B",
+   "start": 755.68,
+   "end": 755.92,
+   "text": "Um."
+  },
+  {
+   "spk": "B",
+   "start": 757.43,
+   "end": 779.79,
+   "text": "When they're when you've got the main things on the front of it and a section opens up or something to the other functions where you can do sound or options kind of recording, things like that inside it. 'Cause it doesn't make when you pick it up it doesn't make it really complicated to look at, it's obvious what you're doing, um."
+  },
+  {
+   "spk": "D",
+   "start": 768.52,
+   "end": 768.98,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "D",
+   "start": 772.32,
+   "end": 772.69,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 775.6,
+   "end": 775.84,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 777.34,
+   "end": 777.65,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 777.92,
+   "end": 778.66,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 779.78,
+   "end": 794.48,
+   "text": "Actually that just raises a point, I wonder what our design people think, but you know on a mobile phone, you can press a key and it gives you a menu, it's got a menu display, I wonder if incorporating that into the design of a remote control might be useful, so you've got a little L_C_D_ display."
+  },
+  {
+   "spk": "A",
+   "start": 784.99,
+   "end": 785.28,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 787.08,
+   "end": 787.74,
+   "text": "Menu, alright."
+  },
+  {
+   "spk": "C",
+   "start": 792.17,
+   "end": 792.62,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 792.89,
+   "end": 793.44,
+   "text": "Uh uh"
+  },
+  {
+   "spk": "A",
+   "start": 794.46,
+   "end": 812.03,
+   "text": "Right, I was thinking on the same lines you, instead of having too many b buttons and make it complicated for the user, may h maybe have an L_C_D_ di display or something like that, like a mobile, yeah and with menus. And if it's s somewhat similar to what you have on mobile phone, people might find it easier to browse and navigate also maybe."
+  },
+  {
+   "spk": "D",
+   "start": 803.8,
+   "end": 805.92,
+   "text": "With menus, yeah, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 811.15,
+   "end": 811.49,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 812.35,
+   "end": 815.09,
+   "text": "What about the older generation? What about granny and grandads?"
+  },
+  {
+   "spk": "B",
+   "start": 816.15,
+   "end": 823.63,
+   "text": "Um, my grandad can answer his mobile phone, but he couldn't even dream of texting or something like that."
+  },
+  {
+   "spk": "A",
+   "start": 816.27,
+   "end": 818.96,
+   "text": "You mean to save it lesser number."
+  },
+  {
+   "spk": "C",
+   "start": 819.96,
+   "end": 820.26,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 821.35,
+   "end": 827.97,
+   "text": "Mm-hmm. Mm-hmm. Can he programme his remote control or is it basic with that too?"
+  },
+  {
+   "spk": "A",
+   "start": 826.06,
+   "end": 826.35,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 828.12,
+   "end": 831.44,
+   "text": "I don't think they tape things, I don't think they use"
+  },
+  {
+   "spk": "C",
+   "start": 829.37,
+   "end": 834.05,
+   "text": "Yeah, my grandad's actually better than me at using teletext, so."
+  },
+  {
+   "spk": "D",
+   "start": 830.05,
+   "end": 830.6,
+   "text": "Right."
+  },
+  {
+   "spk": "D",
+   "start": 833.26,
+   "end": 844.64,
+   "text": "Right. So that's a problem regardless of of any design modifications you you come up with, that's gonna be a problem anyway with the older generation perhaps, and that's another issue how we tackle that."
+  },
+  {
+   "spk": "C",
+   "start": 838.64,
+   "end": 839.0,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 841.2,
+   "end": 843.24,
+   "text": "Mm, yeah, the age gap."
+  },
+  {
+   "spk": "C",
+   "start": 843.73,
+   "end": 849.58,
+   "text": "Yeah, what it just needs to be as long as it's sort of self-intuitive and you can can work out"
+  },
+  {
+   "spk": "C",
+   "start": 850.98,
+   "end": 861.94,
+   "text": "what everything's doing, 'cause I mean, menus on sort of new phones now they've sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do."
+  },
+  {
+   "spk": "B",
+   "start": 862.33,
+   "end": 862.76,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 863.21,
+   "end": 863.53,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 864.3,
+   "end": 871.74,
+   "text": "I don't know, I d I don't like the, you know the new phones that have kind of got a Windows-based running system."
+  },
+  {
+   "spk": "C",
+   "start": 864.43,
+   "end": 865.77,
+   "text": "But I don't know how"
+  },
+  {
+   "spk": "C",
+   "start": 870.18,
+   "end": 870.69,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "D",
+   "start": 872.2,
+   "end": 872.59,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 872.95,
+   "end": 883.24,
+   "text": "I find it really confusing, I kept getting lost in the phone, I di I've not got a new one but uh my friend got a new one and I was trying to do things with it and I just kept getting lost, but"
+  },
+  {
+   "spk": "D",
+   "start": 878.36,
+   "end": 878.8,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 884.38,
+   "end": 885.17,
+   "text": "that's just me."
+  },
+  {
+   "spk": "C",
+   "start": 885.18,
+   "end": 899.31,
+   "text": "Yeah, I don't I don't know how for twenty fi, or twelve Euros fifty how much of a excellent screen you could get, you'd you'd have to sort of keep it down to a black and white L_C_D_ thing anyway, I'd assume."
+  },
+  {
+   "spk": "B",
+   "start": 893.63,
+   "end": 894.31,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 895.43,
+   "end": 895.75,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 898.71,
+   "end": 911.78,
+   "text": "Is it possible that that for the older generation you could have like an extra button that you press for large print like you do in large print books? Obviously it displays less on the screen, it displays less on the screen but as long as they can read it that's the main thing."
+  },
+  {
+   "spk": "A",
+   "start": 905.32,
+   "end": 905.7,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 905.77,
+   "end": 907.5,
+   "text": "Teletext has got that option as well."
+  },
+  {
+   "spk": "B",
+   "start": 911.86,
+   "end": 912.35,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 913.69,
+   "end": 934.88,
+   "text": "Or what about kind of a dual function? In that you've got the basic buttons just for your play, volume, programme things and also and then a menu to go into with obvious pictures, obvious symbols and that's where you control recording and things like that."
+  },
+  {
+   "spk": "D",
+   "start": 923.65,
+   "end": 924.04,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 930.83,
+   "end": 931.44,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 932.99,
+   "end": 933.37,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 934.74,
+   "end": 947.56,
+   "text": "Mm. The other thing is, just ch chucking into mobile phone f design features again, it could have a flip top remote control so that when you flip over the top, your screen is you can have a bigger screen in the the flip over."
+  },
+  {
+   "spk": "B",
+   "start": 945.43,
+   "end": 945.84,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 946.04,
+   "end": 946.66,
+   "text": "Mm, okay."
+  },
+  {
+   "spk": "B",
+   "start": 948.48,
+   "end": 953.06,
+   "text": "I think that's a cost thing, I don't I don't know how much we're gonna know about"
+  },
+  {
+   "spk": "A",
+   "start": 948.6,
+   "end": 949.09,
+   "text": "S"
+  },
+  {
+   "spk": "C",
+   "start": 949.9,
+   "end": 950.21,
+   "text": "Y"
+  },
+  {
+   "spk": "A",
+   "start": 950.91,
+   "end": 959.24,
+   "text": "It might it might save a b bit of space, it's i instead of looking bulky, it might look small. But it might have its cost implications."
+  },
+  {
+   "spk": "D",
+   "start": 951.06,
+   "end": 951.41,
+   "text": "Yeah?"
+  },
+  {
+   "spk": "D",
+   "start": 954.93,
+   "end": 955.27,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 956.02,
+   "end": 958.07,
+   "text": "Yes, no that's important."
+  },
+  {
+   "spk": "D",
+   "start": 956.78,
+   "end": 958.6,
+   "text": "Yeah, like smaller."
+  },
+  {
+   "spk": "C",
+   "start": 957.25,
+   "end": 957.6,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 959.48,
+   "end": 960.29,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 959.69,
+   "end": 972.45,
+   "text": "And there's no reason we need to make it look as fashionable and stylish as a mobile phone, it can still be lightweight plastic, you know? Something that's easily moulded and produced. Sorry I'm treading on your territory guys."
+  },
+  {
+   "spk": "B",
+   "start": 965.1,
+   "end": 965.57,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 966.22,
+   "end": 966.48,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 968.84,
+   "end": 969.23,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 970.68,
+   "end": 971.68,
+   "text": "No uh uh"
+  },
+  {
+   "spk": "B",
+   "start": 972.92,
+   "end": 979.94,
+   "text": "Um, right, okay we've got half an hour before the next meeting, so we're all gonna go off and do our individual things. Um"
+  },
+  {
+   "spk": "B",
+   "start": 981.2,
+   "end": 989.51,
+   "text": "I think that's probably about it and then we'll come back and liaise again and I get to do another fantastic PowerPoint presentation."
+  },
+  {
+   "spk": "C",
+   "start": 985.49,
+   "end": 1014.64,
+   "text": "Yeah. Just just a quick thing about the um about what you're saying about the uh does does it need to be fashionable? The sort of I I had a quick look at the company website and it's like the the uh we put the fashion into electronics, so I think think the whole design thing might be qui I mean you don't you you can still have plastic and it'd look quite good but"
+  },
+  {
+   "spk": "B",
+   "start": 991.07,
+   "end": 991.47,
+   "text": "Sure."
+  },
+  {
+   "spk": "D",
+   "start": 1005.06,
+   "end": 1005.74,
+   "text": "Ah right."
+  },
+  {
+   "spk": "A",
+   "start": 1005.79,
+   "end": 1006.25,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1005.86,
+   "end": 1006.44,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1006.9,
+   "end": 1007.5,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1009.16,
+   "end": 1011.3,
+   "text": "Sure b y yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1013.7,
+   "end": 1024.41,
+   "text": "But yeah, I mean it doesn't have to be that, you know th that was my main point, we don't have to use metal, I don't know if using plastic does make it cheaper, I presume it would. Yeah, yeah, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1018.54,
+   "end": 1018.91,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1019.99,
+   "end": 1020.49,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 1022.0,
+   "end": 1022.96,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1022.32,
+   "end": 1023.99,
+   "text": "I would it would probably."
+  },
+  {
+   "spk": "B",
+   "start": 1025.04,
+   "end": 1044.16,
+   "text": "I mean there's Sky remote controls and everything. They're kind of moulded and look a bit different, and the Telewest remote controls are silver plastic, which looks a bit smarter, so yeah I guess that's stuff we can think about. Okay, so let's break it up there. Okay? So, see you in half an hour."
+  },
+  {
+   "spk": "D",
+   "start": 1032.93,
+   "end": 1033.35,
+   "text": "Right."
+  },
+  {
+   "spk": "D",
+   "start": 1037.32,
+   "end": 1037.95,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1042.19,
+   "end": 1042.3,
+   "text": "'Kay."
+  },
+  {
+   "spk": "C",
+   "start": 1042.58,
+   "end": 1043.43,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1046.42,
+   "end": 1048.48,
+   "text": "Do we go back to our room? Yep?"
+  },
+  {
+   "spk": "B",
+   "start": 1047.76,
+   "end": 1049.04,
+   "text": "I think so, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1048.05,
+   "end": 1048.38,
+   "text": "Mm, yeah."
+  }
+ ],
+ "diarization": [
+  [
+   0.37,
+   1.76,
+   "A"
+  ],
+  [
+   10.99,
+   14.53,
+   "B"
+  ],
+  [
+   17.88,
+   18.15,
+   "A"
+  ],
+  [
+   18.87,
+   20.29,
+   "B"
+  ],
+  [
+   22.37,
+   23.81,
+   "B"
+  ],
+  [
+   25.15,
+   26.83,
+   "D"
+  ],
+  [
+   25.18,
+   25.6,
+   "B"
+  ],
+  [
+   29.12,
+   30.48,
+   "D"
+  ],
+  [
+   29.86,
+   31.98,
+   "B"
+  ],
+  [
+   31.3,
+   33.39,
+   "D"
+  ],
+  [
+   34.26,
+   34.72,
+   "B"
+  ],
+  [
+   42.63,
+   43.29,
+   "D"
+  ],
+  [
+   49.75,
+   53.18,
+   "D"
+  ],
+  [
+   63.81,
+   66.33,
+   "A"
+  ],
+  [
+   71.95,
+   72.06,
+   "A"
+  ],
+  [
+   80.49,
+   94.62,
+   "B"
+  ],
+  [
+   80.5,
+   81.66,
+   "A"
+  ],
+  [
+   83.22,
+   84.03,
+   "A"
+  ],
+  [
+   95.68,
+   115.89,
+   "B"
+  ],
+  [
+   117.62,
+   160.95,
+   "B"
+  ],
+  [
+   162.31,
+   167.8,
+   "B"
+  ],
+  [
+   168.79,
+   168.88,
+   "A"
+  ],
+  [
+   170.38,
+   185.8,
+   "B"
+  ],
+  [
+   188.28,
+   188.43,
+   "A"
+  ],
+  [
+   188.83,
+   192.93,
+   "B"
+  ],
+  [
+   211.46,
+   211.97,
+   "B"
+  ],
+  [
+   243.22,
+   244.33,
+   "B"
+  ],
+  [
+   246.93,
+   250.6,
+   "B"
+  ],
+  [
+   252.48,
+   252.56,
+   "A"
+  ],
+  [
+   254.53,
+   257.24,
+   "B"
+  ],
+  [
+   255.91,
+   256.25,
+   "A"
+  ],
+  [
+   258.31,
+   258.64,
+   "A"
+  ],
+  [
+   259.89,
+   262.25,
+   "B"
+  ],
+  [
+   266.18,
+   266.97,
+   "B"
+  ],
+  [
+   268.71,
+   269.06,
+   "B"
+  ],
+  [
+   272.31,
+   275.8,
+   "B"
+  ],
+  [
+   275.09,
+   275.45,
+   "A"
+  ],
+  [
+   279.18,
+   279.75,
+   "A"
+  ],
+  [
+   285.15,
+   286.61,
+   "A"
+  ],
+  [
+   287.57,
+   290.1,
+   "B"
+  ],
+  [
+   289.09,
+   296.02,
+   "A"
+  ],
+  [
+   306.38,
+   307.2,
+   "D"
+  ],
+  [
+   309.22,
+   310.08,
+   "A"
+  ],
+  [
+   313.47,
+   321.86,
+   "A"
+  ],
+  [
+   315.85,
+   316.3,
+   "D"
+  ],
+  [
+   316.65,
+   317.4,
+   "C"
+  ],
+  [
+   317.9,
+   318.62,
+   "D"
+  ],
+  [
+   324.13,
+   351.47,
+   "A"
+  ],
+  [
+   344.91,
+   345.36,
+   "D"
+  ],
+  [
+   350.01,
+   351.09,
+   "B"
+  ],
+  [
+   353.48,
+   355.55,
+   "C"
+  ],
+  [
+   354.11,
+   354.82,
+   "A"
+  ],
+  [
+   356.33,
+   356.9,
+   "A"
+  ],
+  [
+   356.51,
+   362.14,
+   "D"
+  ],
+  [
+   356.98,
+   357.37,
+   "C"
+  ],
+  [
+   359.11,
+   367.65,
+   "C"
+  ],
+  [
+   364.81,
+   366.01,
+   "B"
+  ],
+  [
+   365.93,
+   367.84,
+   "A"
+  ],
+  [
+   371.43,
+   375.29,
+   "C"
+  ],
+  [
+   373.84,
+   376.83,
+   "B"
+  ],
+  [
+   375.08,
+   375.43,
+   "A"
+  ],
+  [
+   376.8,
+   378.94,
+   "D"
+  ],
+  [
+   379.6,
+   384.48,
+   "C"
+  ],
+  [
+   391.13,
+   391.74,
+   "D"
+  ],
+  [
+   393.99,
+   394.92,
+   "B"
+  ],
+  [
+   394.38,
+   406.27,
+   "C"
+  ],
+  [
+   396.31,
+   399.8,
+   "B"
+  ],
+  [
+   403.24,
+   403.35,
+   "D"
+  ],
+  [
+   420.11,
+   420.95,
+   "B"
+  ],
+  [
+   421.2,
+   426.55,
+   "C"
+  ],
+  [
+   421.44,
+   422.26,
+   "D"
+  ],
+  [
+   428.12,
+   430.22,
+   "C"
+  ],
+  [
+   432.48,
+   434.37,
+   "C"
+  ],
+  [
+   438.74,
+   441.99,
+   "C"
+  ],
+  [
+   439.85,
+   441.77,
+   "B"
+  ],
+  [
+   441.59,
+   442.12,
+   "D"
+  ],
+  [
+   443.16,
+   450.85,
+   "D"
+  ],
+  [
+   445.23,
+   446.45,
+   "C"
+  ],
+  [
+   450.45,
+   451.69,
+   "C"
+  ],
+  [
+   454.0,
+   456.94,
+   "D"
+  ],
+  [
+   457.97,
+   460.57,
+   "D"
+  ],
+  [
+   461.09,
+   462.16,
+   "B"
+  ],
+  [
+   465.38,
+   470.42,
+   "D"
+  ],
+  [
+   465.48,
+   465.99,
+   "C"
+  ],
+  [
+   467.94,
+   468.7,
+   "C"
+  ],
+  [
+   474.41,
+   479.35,
+   "D"
+  ],
+  [
+   476.71,
+   477.64,
+   "C"
+  ],
+  [
+   481.26,
+   484.68,
+   "D"
+  ],
+  [
+   481.27,
+   481.66,
+   "B"
+  ],
+  [
+   484.48,
+   484.72,
+   "C"
+  ],
+  [
+   487.1,
+   487.71,
+   "D"
+  ],
+  [
+   487.43,
+   487.82,
+   "C"
+  ],
+  [
+   488.77,
+   491.41,
+   "D"
+  ],
+  [
+   489.88,
+   491.34,
+   "B"
+  ],
+  [
+   492.9,
+   518.66,
+   "D"
+  ],
+  [
+   497.4,
+   499.98,
+   "C"
+  ],
+  [
+   501.19,
+   504.66,
+   "B"
+  ],
+  [
+   501.76,
+   503.22,
+   "C"
+  ],
+  [
+   501.78,
+   502.67,
+   "A"
+  ],
+  [
+   519.87,
+   520.95,
+   "C"
+  ],
+  [
+   520.28,
+   536.6,
+   "D"
+  ],
+  [
+   524.31,
+   528.63,
+   "C"
+  ],
+  [
+   525.5,
+   525.96,
+   "B"
+  ],
+  [
+   541.43,
+   549.53,
+   "D"
+  ],
+  [
+   545.31,
+   545.64,
+   "B"
+  ],
+  [
+   553.66,
+   556.77,
+   "D"
+  ],
+  [
+   554.48,
+   555.15,
+   "B"
+  ],
+  [
+   558.67,
+   559.33,
+   "D"
+  ],
+  [
+   561.11,
+   561.6,
+   "B"
+  ],
+  [
+   563.12,
+   575.32,
+   "B"
+  ],
+  [
+   575.11,
+   577.66,
+   "C"
+  ],
+  [
+   576.51,
+   577.21,
+   "D"
+  ],
+  [
+   576.76,
+   581.5,
+   "A"
+  ],
+  [
+   580.85,
+   587.57,
+   "C"
+  ],
+  [
+   582.6,
+   582.92,
+   "A"
+  ],
+  [
+   583.85,
+   587.98,
+   "B"
+  ],
+  [
+   584.88,
+   585.97,
+   "D"
+  ],
+  [
+   588.37,
+   592.28,
+   "D"
+  ],
+  [
+   590.86,
+   591.19,
+   "C"
+  ],
+  [
+   590.98,
+   595.93,
+   "B"
+  ],
+  [
+   593.81,
+   594.27,
+   "D"
+  ],
+  [
+   594.19,
+   608.09,
+   "C"
+  ],
+  [
+   603.51,
+   604.22,
+   "D"
+  ],
+  [
+   603.88,
+   604.22,
+   "B"
+  ],
+  [
+   605.84,
+   606.02,
+   "D"
+  ],
+  [
+   606.66,
+   607.02,
+   "B"
+  ],
+  [
+   608.09,
+   613.93,
+   "D"
+  ],
+  [
+   608.13,
+   608.98,
+   "B"
+  ],
+  [
+   613.51,
+   617.82,
+   "B"
+  ],
+  [
+   614.07,
+   614.89,
+   "C"
+  ],
+  [
+   617.54,
+   619.59,
+   "A"
+  ],
+  [
+   619.13,
+   629.37,
+   "B"
+  ],
+  [
+   621.46,
+   622.16,
+   "C"
+  ],
+  [
+   622.02,
+   622.23,
+   "D"
+  ],
+  [
+   623.85,
+   624.23,
+   "D"
+  ],
+  [
+   630.37,
+   631.2,
+   "D"
+  ],
+  [
+   631.29,
+   637.07,
+   "B"
+  ],
+  [
+   635.54,
+   635.88,
+   "D"
+  ],
+  [
+   636.39,
+   637.0,
+   "A"
+  ],
+  [
+   638.1,
+   651.49,
+   "D"
+  ],
+  [
+   645.18,
+   645.59,
+   "B"
+  ],
+  [
+   649.13,
+   650.29,
+   "B"
+  ],
+  [
+   653.41,
+   655.4,
+   "D"
+  ],
+  [
+   653.57,
+   670.24,
+   "B"
+  ],
+  [
+   661.85,
+   662.2,
+   "D"
+  ],
+  [
+   666.69,
+   666.94,
+   "D"
+  ],
+  [
+   675.2,
+   704.72,
+   "B"
+  ],
+  [
+   687.25,
+   687.56,
+   "A"
+  ],
+  [
+   688.13,
+   688.44,
+   "C"
+  ],
+  [
+   691.12,
+   691.89,
+   "D"
+  ],
+  [
+   691.23,
+   692.13,
+   "C"
+  ],
+  [
+   691.49,
+   692.22,
+   "A"
+  ],
+  [
+   701.09,
+   701.69,
+   "D"
+  ],
+  [
+   701.1,
+   701.88,
+   "C"
+  ],
+  [
+   705.18,
+   706.72,
+   "C"
+  ],
+  [
+   705.96,
+   708.91,
+   "B"
+  ],
+  [
+   708.07,
+   708.55,
+   "D"
+  ],
+  [
+   708.61,
+   710.93,
+   "A"
+  ],
+  [
+   711.24,
+   713.24,
+   "C"
+  ],
+  [
+   711.88,
+   736.05,
+   "D"
+  ],
+  [
+   712.33,
+   712.72,
+   "A"
+  ],
+  [
+   727.67,
+   728.16,
+   "B"
+  ],
+  [
+   734.98,
+   751.76,
+   "B"
+  ],
+  [
+   737.29,
+   737.67,
+   "D"
+  ],
+  [
+   746.42,
+   746.84,
+   "D"
+  ],
+  [
+   747.66,
+   747.95,
+   "C"
+  ],
+  [
+   749.82,
+   755.29,
+   "D"
+  ],
+  [
+   752.59,
+   752.95,
+   "B"
+  ],
+  [
+   755.18,
+   758.06,
+   "A"
+  ],
+  [
+   755.68,
+   755.92,
+   "B"
+  ],
+  [
+   757.43,
+   779.79,
+   "B"
+  ],
+  [
+   768.52,
+   768.98,
+   "D"
+  ],
+  [
+   772.32,
+   772.69,
+   "D"
+  ],
+  [
+   775.6,
+   775.84,
+   "D"
+  ],
+  [
+   777.34,
+   777.65,
+   "D"
+  ],
+  [
+   777.92,
+   778.66,
+   "C"
+  ],
+  [
+   779.78,
+   794.48,
+   "D"
+  ],
+  [
+   784.99,
+   785.28,
+   "A"
+  ],
+  [
+   787.08,
+   787.74,
+   "A"
+  ],
+  [
+   792.17,
+   792.62,
+   "C"
+  ],
+  [
+   792.89,
+   793.44,
+   "A"
+  ],
+  [
+   794.46,
+   812.03,
+   "A"
+  ],
+  [
+   803.8,
+   805.92,
+   "D"
+  ],
+  [
+   811.15,
+   811.49,
+   "D"
+  ],
+  [
+   812.35,
+   815.09,
+   "B"
+  ],
+  [
+   816.15,
+   823.63,
+   "B"
+  ],
+  [
+   816.27,
+   818.96,
+   "A"
+  ],
+  [
+   819.96,
+   820.26,
+   "C"
+  ],
+  [
+   821.35,
+   827.97,
+   "D"
+  ],
+  [
+   826.06,
+   826.35,
+   "A"
+  ],
+  [
+   828.12,
+   831.44,
+   "B"
+  ],
+  [
+   829.37,
+   834.05,
+   "C"
+  ],
+  [
+   830.05,
+   830.6,
+   "D"
+  ],
+  [
+   833.26,
+   833.8,
+   "D"
+  ],
+  [
+   834.64,
+   844.64,
+   "D"
+  ],
+  [
+   838.64,
+   839.0,
+   "C"
+  ],
+  [
+   841.2,
+   843.24,
+   "B"
+  ],
+  [
+   843.73,
+   849.58,
+   "C"
+  ],
+  [
+   850.98,
+   861.94,
+   "C"
+  ],
+  [
+   862.33,
+   862.76,
+   "B"
+  ],
+  [
+   863.21,
+   863.53,
+   "A"
+  ],
+  [
+   864.3,
+   871.74,
+   "B"
+  ],
+  [
+   864.43,
+   865.77,
+   "C"
+  ],
+  [
+   870.18,
+   870.69,
+   "C"
+  ],
+  [
+   872.2,
+   872.59,
+   "D"
+  ],
+  [
+   872.95,
+   883.24,
+   "B"
+  ],
+  [
+   878.36,
+   878.8,
+   "D"
+  ],
+  [
+   884.38,
+   885.17,
+   "B"
+  ],
+  [
+   885.18,
+   899.31,
+   "C"
+  ],
+  [
+   893.63,
+   894.31,
+   "B"
+  ],
+  [
+   895.43,
+   895.75,
+   "D"
+  ],
+  [
+   898.71,
+   911.78,
+   "D"
+  ],
+  [
+   905.32,
+   905.7,
+   "A"
+  ],
+  [
+   905.77,
+   907.5,
+   "B"
+  ],
+  [
+   911.86,
+   912.35,
+   "B"
+  ],
+  [
+   913.69,
+   934.88,
+   "B"
+  ],
+  [
+   923.65,
+   924.04,
+   "D"
+  ],
+  [
+   930.83,
+   931.44,
+   "D"
+  ],
+  [
+   932.99,
+   933.37,
+   "D"
+  ],
+  [
+   934.74,
+   947.56,
+   "D"
+  ],
+  [
+   945.43,
+   945.84,
+   "B"
+  ],
+  [
+   946.04,
+   946.66,
+   "A"
+  ],
+  [
+   948.48,
+   953.06,
+   "B"
+  ],
+  [
+   948.6,
+   949.09,
+   "A"
+  ],
+  [
+   949.9,
+   950.21,
+   "C"
+  ],
+  [
+   950.91,
+   959.24,
+   "A"
+  ],
+  [
+   951.06,
+   951.41,
+   "D"
+  ],
+  [
+   954.93,
+   955.27,
+   "D"
+  ],
+  [
+   956.02,
+   958.07,
+   "B"
+  ],
+  [
+   956.78,
+   958.6,
+   "D"
+  ],
+  [
+   957.25,
+   957.6,
+   "C"
+  ],
+  [
+   959.48,
+   960.29,
+   "B"
+  ],
+  [
+   959.69,
+   972.45,
+   "D"
+  ],
+  [
+   965.1,
+   965.57,
+   "B"
+  ],
+  [
+   966.22,
+   966.48,
+   "A"
+  ],
+  [
+   968.84,
+   969.23,
+   "B"
+  ],
+  [
+   970.68,
+   971.68,
+   "C"
+  ],
+  [
+   972.92,
+   979.94,
+   "B"
+  ],
+  [
+   981.2,
+   989.51,
+   "B"
+  ],
+  [
+   985.49,
+   1014.64,
+   "C"
+  ],
+  [
+   991.07,
+   991.47,
+   "B"
+  ],
+  [
+   1005.06,
+   1005.74,
+   "D"
+  ],
+  [
+   1005.79,
+   1006.25,
+   "A"
+  ],
+  [
+   1005.86,
+   1006.44,
+   "B"
+  ],
+  [
+   1006.9,
+   1007.5,
+   "D"
+  ],
+  [
+   1009.16,
+   1011.3,
+   "D"
+  ],
+  [
+   1013.7,
+   1024.41,
+   "D"
+  ],
+  [
+   1018.54,
+   1018.91,
+   "C"
+  ],
+  [
+   1019.99,
+   1020.49,
+   "B"
+  ],
+  [
+   1022.0,
+   1022.96,
+   "C"
+  ],
+  [
+   1022.32,
+   1023.99,
+   "B"
+  ],
+  [
+   1025.04,
+   1041.56,
+   "B"
+  ],
+  [
+   1032.93,
+   1033.35,
+   "D"
+  ],
+  [
+   1037.32,
+   1037.95,
+   "D"
+  ],
+  [
+   1042.19,
+   1042.3,
+   "D"
+  ],
+  [
+   1042.4,
+   1044.16,
+   "B"
+  ],
+  [
+   1042.58,
+   1043.43,
+   "C"
+  ],
+  [
+   1046.42,
+   1048.48,
+   "D"
+  ],
+  [
+   1047.76,
+   1049.04,
+   "B"
+  ],
+  [
+   1048.05,
+   1048.38,
+   "A"
+  ]
+ ],
+ "summary": {
+  "abstract": [
+   "The Project Manager gave an introduction to the goal of the project, to create a trendy yet user-friendly remote.",
+   "She presented a long-range agenda for the whole project.",
+   "The group introduced themselves to each other and practiced with the meeting room tools by drawing on the board.",
+   "The Project Manager presented the project budget, the projected price point, and the projected profit aim for the project.",
+   "Then the group began a discussion about their own experiences with remote controls to generate initial design ideas for making the product user-friendly.",
+   "They discussed grouping features into a menu and adding an LCD display.",
+   "They also discussed the look of various materials that may be used in the design, in keeping with the company's goal to create fashionable electronics."
+  ],
+  "decisions": [],
+  "actions": [
+   "The group will prepare for the functional design meeting to discuss the components and functions of the product."
+  ],
+  "problems": [
+   "There may not be enough money in the budget to allow the addition of all the features the group discussed, such as the LCD display."
+  ]
+ }
+}

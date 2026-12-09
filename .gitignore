@@ -26,6 +26,7 @@ models_cache/
 17-meeting-assistant/data/audio/
 17-meeting-assistant/data/cache/vad/
 17-meeting-assistant/data/cache/diar/
+17-meeting-assistant/data/raw/
 15-object-detection/sorties/
 # Projet 16 : poids des U-Net (57 Mo et 13 Mo), reproduits par make train
 16-medical-segmentation/models/*.pt

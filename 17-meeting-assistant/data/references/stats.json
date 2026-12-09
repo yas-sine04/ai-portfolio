@@ -1,0 +1,274 @@
+{
+ "ES2011a": {
+  "split": "dev",
+  "duree_min": 18.56,
+  "mots": 2461,
+  "locuteurs": 4,
+  "parole_min": 15.64,
+  "resume_humain": true
+ },
+ "ES2011b": {
+  "split": "dev",
+  "duree_min": 26.35,
+  "mots": 4531,
+  "locuteurs": 4,
+  "parole_min": 24.31,
+  "resume_humain": true
+ },
+ "ES2011c": {
+  "split": "dev",
+  "duree_min": 26.93,
+  "mots": 4729,
+  "locuteurs": 4,
+  "parole_min": 25.98,
+  "resume_humain": true
+ },
+ "ES2011d": {
+  "split": "dev",
+  "duree_min": 33.04,
+  "mots": 4516,
+  "locuteurs": 4,
+  "parole_min": 27.13,
+  "resume_humain": true
+ },
+ "IS1008a": {
+  "split": "dev",
+  "duree_min": 15.73,
+  "mots": 2504,
+  "locuteurs": 4,
+  "parole_min": 13.16,
+  "resume_humain": true
+ },
+ "IS1008b": {
+  "split": "dev",
+  "duree_min": 29.48,
+  "mots": 4314,
+  "locuteurs": 4,
+  "parole_min": 24.24,
+  "resume_humain": true
+ },
+ "IS1008c": {
+  "split": "dev",
+  "duree_min": 25.77,
+  "mots": 4048,
+  "locuteurs": 4,
+  "parole_min": 23.26,
+  "resume_humain": true
+ },
+ "IS1008d": {
+  "split": "dev",
+  "duree_min": 24.68,
+  "mots": 4123,
+  "locuteurs": 4,
+  "parole_min": 22.59,
+  "resume_humain": true
+ },
+ "TS3004a": {
+  "split": "dev",
+  "duree_min": 22.42,
+  "mots": 3045,
+  "locuteurs": 4,
+  "parole_min": 16.75,
+  "resume_humain": true
+ },
+ "TS3004b": {
+  "split": "dev",
+  "duree_min": 37.43,
+  "mots": 6462,
+  "locuteurs": 4,
+  "parole_min": 35.7,
+  "resume_humain": true
+ },
+ "TS3004c": {
+  "split": "dev",
+  "duree_min": 49.5,
+  "mots": 6890,
+  "locuteurs": 4,
+  "parole_min": 37.51,
+  "resume_humain": true
+ },
+ "TS3004d": {
+  "split": "dev",
+  "duree_min": 45.85,
+  "mots": 6248,
+  "locuteurs": 4,
+  "parole_min": 35.19,
+  "resume_humain": true
+ },
+ "IB4001": {
+  "split": "dev",
+  "duree_min": 29.68,
+  "mots": 4658,
+  "locuteurs": 4,
+  "parole_min": 26.29,
+  "resume_humain": false
+ },
+ "IB4002": {
+  "split": "dev",
+  "duree_min": 31.37,
+  "mots": 4237,
+  "locuteurs": 4,
+  "parole_min": 26.01,
+  "resume_humain": false
+ },
+ "IB4003": {
+  "split": "dev",
+  "duree_min": 33.72,
+  "mots": 6614,
+  "locuteurs": 4,
+  "parole_min": 35.3,
+  "resume_humain": true
+ },
+ "IB4004": {
+  "split": "dev",
+  "duree_min": 39.88,
+  "mots": 7893,
+  "locuteurs": 4,
+  "parole_min": 43.82,
+  "resume_humain": false
+ },
+ "IB4010": {
+  "split": "dev",
+  "duree_min": 49.34,
+  "mots": 9625,
+  "locuteurs": 4,
+  "parole_min": 52.7,
+  "resume_humain": true
+ },
+ "IB4011": {
+  "split": "dev",
+  "duree_min": 40.28,
+  "mots": 7532,
+  "locuteurs": 4,
+  "parole_min": 41.0,
+  "resume_humain": true
+ },
+ "ES2004a": {
+  "split": "test",
+  "duree_min": 17.49,
+  "mots": 2614,
+  "locuteurs": 4,
+  "parole_min": 15.39,
+  "resume_humain": true
+ },
+ "ES2004b": {
+  "split": "test",
+  "duree_min": 39.09,
+  "mots": 6763,
+  "locuteurs": 4,
+  "parole_min": 37.22,
+  "resume_humain": true
+ },
+ "ES2004c": {
+  "split": "test",
+  "duree_min": 38.91,
+  "mots": 6968,
+  "locuteurs": 4,
+  "parole_min": 37.41,
+  "resume_humain": true
+ },
+ "ES2004d": {
+  "split": "test",
+  "duree_min": 37.04,
+  "mots": 6134,
+  "locuteurs": 4,
+  "parole_min": 33.45,
+  "resume_humain": true
+ },
+ "IS1009a": {
+  "split": "test",
+  "duree_min": 13.98,
+  "mots": 1986,
+  "locuteurs": 4,
+  "parole_min": 11.61,
+  "resume_humain": true
+ },
+ "IS1009b": {
+  "split": "test",
+  "duree_min": 34.21,
+  "mots": 6091,
+  "locuteurs": 4,
+  "parole_min": 33.07,
+  "resume_humain": true
+ },
+ "IS1009c": {
+  "split": "test",
+  "duree_min": 30.35,
+  "mots": 4461,
+  "locuteurs": 4,
+  "parole_min": 26.42,
+  "resume_humain": true
+ },
+ "IS1009d": {
+  "split": "test",
+  "duree_min": 32.41,
+  "mots": 4712,
+  "locuteurs": 4,
+  "parole_min": 29.01,
+  "resume_humain": true
+ },
+ "TS3003a": {
+  "split": "test",
+  "duree_min": 25.09,
+  "mots": 2518,
+  "locuteurs": 4,
+  "parole_min": 17.1,
+  "resume_humain": true
+ },
+ "TS3003b": {
+  "split": "test",
+  "duree_min": 36.84,
+  "mots": 4836,
+  "locuteurs": 4,
+  "parole_min": 30.37,
+  "resume_humain": true
+ },
+ "TS3003c": {
+  "split": "test",
+  "duree_min": 42.83,
+  "mots": 4588,
+  "locuteurs": 4,
+  "parole_min": 31.6,
+  "resume_humain": true
+ },
+ "TS3003d": {
+  "split": "test",
+  "duree_min": 43.64,
+  "mots": 5305,
+  "locuteurs": 4,
+  "parole_min": 34.53,
+  "resume_humain": true
+ },
+ "EN2002a": {
+  "split": "test",
+  "duree_min": 35.71,
+  "mots": 7516,
+  "locuteurs": 4,
+  "parole_min": 42.17,
+  "resume_humain": false
+ },
+ "EN2002b": {
+  "split": "test",
+  "duree_min": 29.78,
+  "mots": 6002,
+  "locuteurs": 4,
+  "parole_min": 32.39,
+  "resume_humain": false
+ },
+ "EN2002c": {
+  "split": "test",
+  "duree_min": 49.54,
+  "mots": 10595,
+  "locuteurs": 3,
+  "parole_min": 55.73,
+  "resume_humain": false
+ },
+ "EN2002d": {
+  "split": "test",
+  "duree_min": 36.83,
+  "mots": 7739,
+  "locuteurs": 4,
+  "parole_min": 44.6,
+  "resume_humain": false
+ }
+}

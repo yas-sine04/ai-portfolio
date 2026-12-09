@@ -1,0 +1,6089 @@
+{
+ "meeting": "TS3004b",
+ "roles": {
+  "A": "PM",
+  "C": "ID",
+  "B": "UI",
+  "D": "ME"
+ },
+ "text": "I just forgot their name so uh you're i sorry I just forgot them all So I have to write it down Okay So Fine Do you know them or The names Yeah For for for my sur um Yeah Jens Yeah no but your b your surname Uh Damman D_ A_ W_ W_O_ Uh uh da M_ Okay M_ I mean M_ Double M_ Okay And what's your name Paul Wiezer Paul Wiezer W_I_E_S_ A_ z Z_ E_ or Z_ S_ Uh zee zee uh zee E_ R_ Okay What's your name Uh Martijn Yeah but your surname What Your surname Uh Abbing A_ B_ B_ I_ N_ G_ Okay thanks I Uh was a little short on time Yeah but me too so that's Yeah not same here No no no I just fi first my Oh Sorry Uh let's see Which one was So mine let's have a look we have forty minutes so it's it's more than enough Okay perfect So we have Oh no what's that So so we have uh forty minutes for this uh for this second meeting and we have to Good make uh sure that we going t that we are sure that we are that we know what we're going to make uh th what the product is going to like look like Uh first I have the notes of the last meeting so I showed uh show them to you Oh sorry about that I just escape this one How do I escape this What How do I I escape this s uh presentation Uh Uh left Ah okay Just So Yeah And show sorry Okay so let's have a look s at this one Okay so the f the f the points we had last meeting was the um Should be a univ uh universal remote control No that's I uh s I just got a email from the from the personal coach and it should be a T_V_ remote control only So have you changed that part Okay Okay Um so yeah it still has to be uh f a r a remote control for kids and elderly It's it's still the same Um All these points uh we have to look at You all know them But uh there's another point The um uh the main uh people of interest of this company are forty plus people So they're old and not younger people So we have to look at that as well 'Specially old people maybe bi bigger buttons or something I dunno Yeah okay Uh so So yeah that's it so just you can do your presentation for uh Which one first Okay Oh it doesn't matter just start with the Okay Mm Uh Functional requirements yeah Okay Well my name is Jens Damman but we're in a group and I I will start it Wait Um I've used a marketing report on uh the site Uh I think you've uh read it too Uh and uh f and furthermore I uh surfed the o the other site I I didn't read i read it so it's You not didn't for me read it I didn't get No it uh anyway I didn Oh okay It's don't only thing for you I we I got was the it only one who get it Yeah Yes Okay it was uh uh uh um um a report about uh an experiment with uh a lot of users And uh they had a lot of findings in their report uh with statistical uh uh uh thing uh with statistical uh proof So I um I had three pages with findings and sev a lot of uh a lot of findings So we can use this uh to uh create our own remote control Uh seventy five percent of the users find uh most remote controls ugly Yeah I think uh uh that's a lot so we have to make a beautiful remote control Uh eighty percent of users would spend when uh a remote control will l uh look fancy I think this fits uh at the uh what what uh Michael said about uh older people Older people will uh spend more money uh for uh something uh uh what's good Because younger people are more critical uh about uh uh where they spend their money money at Uh seventy five percent uh seventy five percent of the users say they zap a lot Well okay that's uh normal I think uh we we have to make uh good zap buttons But that's one of our requirements The last point is quite an interesting Yes fifty percent of users say they only use ten percent of the buttons Um Martijn So if alr we already said it Yeah And uh maybe our uh fold open system is is a good one but I don't think it's uh Yeah we should have the ten percent reachable on the on the top then you're you're Yeah the ten percent on the Yeah top yeah That that's a good one Um uh page two Remote controls are often lost somewhere in the room That's exactly what we said about um maybe a home station for uh for it uh to uh recharge the batteries or something Uh I thought mo maybe we could make a clap system so when you clap your hands it will beep or something Uh you must find it uh Uh quickly Maybe just a button on the home station So remote control beeps when you click that button on the home station Okay yeah Yeah we can uh combine that Uh it takes too much time to learn how to use a r new remote control Uh I think we must t uh take a look at this It's only uh th thirty four of the thirty four percent But it's uh a tough one Because if we make a ha whole new product our own style we we c uh this is so difficult uh a difficulty I think Uh next remote controls are bad for R_S_I_ Yeah but only if they zap a lot and they watch over five hours T_V_ or something I don't We we haven't Uh we mustn't look too much at uh the last point Okay last page Uh the last uh experiment uh was about gadgets like uh speech recognition We didn't uh think about that already And uh an L_C_D_ on the remote control We already thought about that Um uh they finally had a conclusion that younger people um uh under an age of f forty five are uh more interested in new features And but they're more critical And older people uh want to spend uh more money But uh they uh they don't want to uh have a lot of uh new features because they're in their old uh thinking way And they want to keep the old uh things the old things So we have uh a new uh age But of forty y But you plus but you already said that the uh company was about uh forty plus uh People So clients yeah so we just can skip the L_C_D_ I r on the remote I Yeah think control we because can speak uh we can skip speech recognition uh directly because Yeah it's not It's reachable too for Okay twenty five Euros Yeah Um then I have my personal uh preference Okay that's not very good because I thought about television D_V_D_ player stereo and V_C_R_ I had a question about But it's already out of the question this Um my point is well I If we ma uh make a a remote uh control for only television I think it's hard to uh sell it for twenty five Euros But it's the exercise Because it's too expensive Yeah Yeah only probably only for television uh On the market you can now buy for twenty Euros a remote control for everything And we only make it for television so we mi mm we m must made it make it uh very special Yeah but good usability so you can use it Okay I told about the home station Uh it must be simple because uh our the the elderly people uh needs to use it And I I found a motto And we put the fashion in electronics And that's uh the motto we are uh referenced to uh for our uh our style We we have to make a a new product We have to be um Yeah One of a kind I think So it has to look uh uh Unique uh unique The company is but about our uh th th their own fashion their own style Yeah Yeah I reckon But old people are not looking for that Uh I think Not mm really Yeah Uh I think the main thing is the usability that's where we can uh Yeah make it Yeah a special product to Okay k to keep it simple Yeah when But you Yeah Sorry uh I thought we about also it yes have to stand out 'cause there are already like you said so many controls out that support lot of stuff But we have to make sure that we're better usability and stand out by just looks of it So make it just a different colour or different shape Yeah so Okay Okay this was uh my presentation Thanks Okay I don't Yeah So Paul You can you ask can some do questions the next one if you want Okay or something Yeah well Uh It's on the on the uh net net There uh it is thing isn't it Okay Technical functions design Okay well so we have s mm uh broad audience Isn't that isn't true anymore But um we have elderly people so we need to keep it simple Uh the way I want to keep it simple is to use the sen uh standard So standardised uh methods like uh on all uh remote controls Not too full like uh Jens already said only ten percent is being used So what do you think of only the numbers and the on-off button or Yeah I have it on the next page But Okay yes uh basic functions like numbers and that sort of stuff Um so the options that we put on there should be easy to use and 'cause you have more room then and for elderly people big buttons Uh an icon on it or text on it so it's very clear what that buttons does So it doesn't take much time to figure out uh how to use it Um a way to find out uh what people use is maybe just to use uh questionnaires on the internet or just ask some random people elderly people what they use what they want on a remote control Yeah to find out But there is already in a one done Of functions I could think of Uh volume channels the the basic according to Just one two three etcetera Uh text service options Um basic on-off And I found an uh Could I think of favourites I always look up the same um pages on text and always have to click the number Okay But if you could make a new option that you just have to press one button and you get on your Yeah but then you have to remember what favourite is what channel So you might as well remember the number Or not No Maybe y i maybe it's too complicated but not sure Well It's a good it's idea It but was just a thought So I'm I u I would find it handy I think when you just press one button and you get on six six six Yeah okay But um how can you remember what uh channel uh connects to what Well favourite uh button Uh what I was reading on the page Uh a remote control just sends commands basics commands to uh the television So switch to channel six Yeah So uh button six says says six And if you make favourites it can say six six six in a row Just numbers That Yeah can okay be But in uh the uh in the for a user to to remember if I press that button it goes to that channel Well if you said a favourite Yeah but isn't it hard to remember Like favourite one and Uh Well mayb i Mm for me it's as If as I hard use my telephone as I never use those buttons to to to call Never sh Never No neither Oh do I Oh So are you And Okay now m maybe not If I don't do it maybe old people No maybe elderly people uh Yeah I Right dunno They don't like new features So maybe not Mm-hmm Um well play pause I dunno if that's usable It's not it's when still not It's not anymore n Not uh anymore for T_V_ Right on off I dunno miss Did I miss any other buttons basic buttons Um I couldn't think of any other 'specially not for T_V_ Just on the front as well No that's the only th the only thing you need Is Uh uh the p uh next and previous Previous I know but next channel Just the I channel don't thi um uh What I mean is Forward uh Li like a web Six browser seven so eight Oh okay or Just five But very uh simple um there's also a button to uh go to the channel you've been before Like a web browser back Um button I dunno Uh I don't have Uh Yeah I I did know what it is but I think it's all No too difficult Yeah I don't for think old you people use Uh Yeah that Y only okay when you want to go to Yeah just use uh when you wanna switch between channels all the time And Yeah how do you want to uh do it like if you have a channel above ten Normally you can press one Yeah zero I think or um f Especially for older peo elderly people use standard buttons So you have that uh A ten plus or Yeah the ten plus button Just uh one one pressing or quickly after each other Okay To just keep it simple and standard uh features Yeah w wouldn't it be a problem to uh Because you h have to be fast enough Maybe the elderly people Uh yeah mayb It gets some seconds But I think that's in the T_V_ as well That's how the uh the T_V_ T_V_ handles it But you can have a button that says um two Yeah Oh it's okay it's no two st Yeah it's two not stripes a So you have uh like a Yeah but five that's seconds th mm period to press those two buttons It's what Paul says It's not a remote control uh uh that um uh makes the T_V_ um do one two It's the T_V_ who depends that it must Okay be two seconds or three seconds or one second that you must uh type one So if or you two have a Yeah universal T_V_ controller you needed one button that has two uh stripes Yeah So we have a a period of I dunno five seconds to press those buttons and that Yeah And not for elderly people to look one two uh press and aim and But do we still need a two level remote control Because if we only have It's that only l for television now So only I I f don't think so No No Uh I just thought of another one Most things in modern T_V_s are also on the menu Yeah So you also need a menu button And then uh navigation uh But we can Yeah integrate that with volume and previous and next so you have I I think you ha four really arrows have to divide between functions you often use like um uh m maybe uh switch channels and uh volume and k that kind of things and uh the menu button Because you n almost never use menu button Yeah So okay but um Maybe it's still still a good idea I'm not sure You'll also have to use a mute button to to Yeah a mute button Yes Maybe Don't think not so I don't know where where you have to put it Yeah well that's that's I think that's the layers that produce Now I have to figure out what's uh what to put on Okay What we're Yeah gonna use Yeah Okay That's right And later we can d uh do the design Okay uh now my personal preferences Uh using the standards basic Um I think that we should stand out uh unique being unique with the design So we have to I dunno uh make a different shape than usual So when you are in the shop and you see our T_V_ controller hanging that it stands out Not just in in the row when you see all the same uh remote controls Yeah Does Um it have to be Uh it has to be uh with different colours or I dunno Different colours um Maybe we can give it out in different colours You can choose blue It's like or a yellow iMac or or something Just to Mm-hmm make it Yeah Well why not Or That's Yeah fa That's fancy That's uh fashion But it looks cheap as well because it's a small thing It's only twenty five Euros It looks very cheap if you make it Well maybe you can look at uh mobile phones Oh you just I dunno Oh what happened Who Yeah we have to look at mobile phones that's right They Just they're uh designed very well And Yeah well basically are the same just a bit smaller You think you can't make a T_V_ controller too small 'cause then you will always lo always lose it Yeah But uh well I think that's a good example Okay Okay we hurry up a bit because otherwise Okay we won't make sorry it Is Well it fin Are you finished uh Okay Yeah I I'm finished I think we discussed everything Okay Well the working design The method I used is uh search the web Just the web page provided Um Basically I'm I'm not very technical uh uh educated but uh I could figure it out Um basically what happens is you press a button uh then a circuit gets closed by pressing the button uh like a switch And by closing that certain circuit the chip knows uh what bu button is pressed So like you press a one that circuit is closed and uh Then the chip produces a pattern Like a Morse code to uh And and sends that to the uh L_E_D_ That's the uh light emitting diode I think Um and the light emitting diode is uh producing infrared light That's un uh invisible to the human eye And uh transmit that uh to the T_V_ However it has also an uh a visible uh diode that's uh blinking red if you look in it Mm-hmm And that's uh another diode I believe Because infrared is not visible So that's er uh do two different So things we but we also have to have a LED li Yeah LED I I think light so on it Uh I j I'm not sure if Is it's the Yeah same it's thing I think Ain't it's it usable just to to indicate that it's Yeah transmitting that's active Yeah Yeah So Or just a green one because it's If you use it it's green or the red it's r green Yeah Maybe uh I I think it's in the case that it's active It's not uh Yeah when Yeah you that's press right But it if you So I it's it's just uh the the Two Red's l shows up like something's wrong and green is like it's okay you press Mm the button Yeah I dunno Maybe Ma on depends on most on uh on most uh uh remote controls it's red Yeah So I Yes Yeah know Okay we make it red So But maybe I know Well we don't have to make it red Maybe integrate it in the design as well You have to The whole the whole uh remote control becomes uh green if you press the buttons Uh that's cool Uh Oh maybe it's it is would an I e I No think uh the batteries will Just be uh uh a No we have little a recharger Empty in it Oh so Yeah okay Uh If maybe we can still make that then Yeah but it doesn't have to be red It's just to indicate something's Yeah on Yeah That it's working That it's not Yeah not the But batteries it's cool It's are if low it was it's green not very important Green or so red or whatever it Yeah is cool yeah I know Just to indicate it's working So mm And uh the receptor in the T_V_ senses the pattern So we have to understand what patterns are used to you know to make it universal So that it can be used with all the T_V_s We have to really understand what patterns are used so we can uh o On the Otherwise it won't work So we have to uh make buttons for that as well to make No it I uh I uh The chip um uh is producing the pattern So we have to make a chip that produces patterns to Okay y you know to An automatically Yeah That are search working function for each television or Yeah something or I dunno how it's uh exactly how it works It wasn't explained there Well Uh I I kno I use a universal uh remote control and list of all the T_V_s you have etcetera And you have to put in a number Yeah so it works on your T_V_ Okay Oh I have a modern one And the modern one you you uh you type uh search and the LED began to blink blink blink And uh uh uh after uh a short time the television turns off And then you know oh it it's the right one And you can stop it and then it's okay Ah okay So you don't have to search for your television or your code Okay It uh search uh the pattern for itself Okay Okay yeah so we use that So it uh We have to make a a s a bit more intelligent chip than the standard one Yes Because Yep you have to Yeah I just say Can you s just say it again because I was just looking Uh There's okay just a short Well uh y you have this chip Yeah That's uh when the circuit is closed Mm-hmm it produces the pattern But uh ma basically for uh brands of T_V_ these patterns are different So like when you press a one on one T_V_ it go go to one And on the other T_V_ it won't work basically So uh basically what you have to do is uh get these patterns right Yeah And uh by d uh that can be done by uh just uh Changing the cha signal yeah changing this pattern all the time And um What he's doing when he's configuring this pattern this chip uh is trying to switch off the television And when it's uh switched off you can push a button as uh it's working now so And then he saves that setting Okay and Yeah then um it's working Yeah that's the right uh Okay option Well uh the components Yeah that's a bit technical and I hadn't I w I was a little short on time Um but I think I understand it Um the energy source is uh the battery basically Yeah Um that's connecting to all the components Because it has to be fed with energy Okay Uh the subcomponent is uh w I I think it is uh the button pressed So basically when you press a button a switch get closed Um that's connecting to a chip So the chip knows what button you pressed And the chip sends out uh the pattern to the infrared bulb I didn didn't put the description by this one Th this is a normal bulb So the normal flashing light Okay So that's the LED Yeah Yeah L_E_D_ and this is a LED too But this one is producing infrared light Yeah okay that's invisible And this one is producing normal light So we can make the normal one also a normal light Not a LED light but as a normal one Yeah To flash up your Uh if you if you use the buttons uh both of them works But one you can't see and one indicates that you use a button Yeah Yeah presu Yeah yeah yeah Because uh when you button press a button and it doesn't work it can Basically if the battery is low it Yeah won't work Yeah So and you have to indicate that it's Maybe you have to uh put uh a small light around the button you push So you see green if you push that button Huh Mm I that's think a good it's unnecessary idea power uh you use then Yeah but if you No u if y you do that you Yeah know that you're uh sending a signal Okay And it's you But also then have know to be which on button the you in p the all uh remote control have to be LEDs Yeah that's right But Everywhere it in the r But does it make any difference for the energy you use You got No still I don't one think LED so but Yeah i it it will look different and I think we need to find something else That looks different yeah Yeah Hmm 'Cause otherwise we will just make another standard and our uh motto also is Is LEDs uh beneath the the buttons Yeah w around the buttons or in the buttons even Yeah okay Yeah but mm like when you push it Yeah then then n won't n Then you Yeah won't see it You have your finger over the button So you can see It must be around it then Yeah Or or m maybe on top of the A green Yeah light then is flashing Yeah Not or not not not here but Yeah here There Yeah Maybe uh The same as a telephone or a mobile phone or Yeah what we're do thinking you mean about it Uh on If you a mobile push phone in the dark uh It lights up Everything lights up everything That's a good lights idea up Yeah Why ain't that on a remote It control it only takes a l a little energy Yeah and it's not if that uh much a mobile Okay phone a phone can do it it's Yeah It's f Yeah Maybe that's a good idea for old people as well Yeah i Mm-hmm if you're in the dark you can't see the remote It's only Yeah few LEDs Only four or something Four LED No I dunno But if we use a battery station which I think we will use Yeah I uh Yeah that's a good idea Yeah okay We'll have enough power to Everything agre Everyone agrees with that or Yeah Yeah Okay Yep Maybe what Paul said uh under the on Yeah the and then on you the home station uh a button to uh to call your uh remote control that Okay it beeps yeah And also But you it's have to make a sound device in it then Yeah there must be sound in it Hmm But Yeah Okay I dunno it shouldn't take Yeah much B maybe it's that that's a little too hard to make Especially for that kind of money Because Mm it's uh i twenty it five has Euros to be I think we can Uh make Yeah I Production th it cost Bec is uh t uh twelve and a half Twelve and a half okay But but we only have to make it for television and Yeah okay um I think we must have something uh special you also So have uh remote controls with a lot of options But we lose about ninety percent of those options So Uh I think you can uh We have to give our customers some extras Yeah Yeah I okay think we will save money with that Okay Are you almost finished or just Yeah the the personal preference I didn't fill it out Because Okay I was short on time Okay No worry But um Basically what we could do too is uh have a Bluetooth uh integration Yeah I just want to talk some about some more So maybe you Yeah have to Yeah Okay Okay So this Oh sorry Wh what's that So uh Oh sorry We have some new uh project requirements We have to have a look what they are They're still in um Uh teletext has become outdated since the popularity of internet So a teletext option maybe we have to skip that one I'm not sure I don't No think No so and I but I think a lot of people use Yeah uh teletext and it's it's on your still comp it's on use your television It's only one button So I Uh don't think Yeah it is Hmm We definitely should use it Um Yeah that's uh what I told you The remote control should only be used for a television So that's maybe easier And um the the forty plus people I already told you Oh no sorry Oh this is a problem Oh sorry about that The new product should reach a new market with customers are the younger than forty So it should be flashy or just Okay Oh more interesting Okay Mm that's It changes I'm sorry about things that I just I just didn't read it well So does it make some Changes decision about that Um Yeah That kinda changes Uh the whole situation Well yeah then we have to make some nice features I think uh the thing in the dark is a good way to make it more That still like stays a mobile phone Yeah More modern Yeah That's important I think and L_C_D_ doesn't work for uh twelve and a half Euros I think And I d I don't don't think it's very usable in a remote control especially when you only have T_V_ functions on Oh it Yeah Mm So ah I I don't y you'll use it often because you can see on the television Oh wh what I'm channel watching you uh the channel one Okay No Yeah it's I not tho I think that's not usable No So but uh Yeah What other features can we put in Yeah I think you you have to make it a bit flashy and and popular And uh then the usability is not that required because the Like in the mobile phones usability is not that But good I uh think some of you had uh something to read about um uh speech uh recognition About you said one and the television turns on one Is that reachable maybe That's very I didn't That's read fancy That's cool It's I very Twelve didn't fashion read and any b you've Yeah got twelve Yeah okay Mm Only I the I numbers know only numbers Uh furthermore nothing But only the numbers one to twenty or something Mm That should be cool Yeah maybe we have to integrate that as well If it's possible If it's But possible I dunno Yeah I I don't didn't know I don't read think it it's Mm very expensive actually Why should it Uh if Yeah i I think You if only i have a it's microphone in it Yeah I didn't have But information it has about to that work And and and does it have to work only in English or in Dutch too Nah or maybe Ah that's a problem but And and Uh only uh in w English What Only But in English Yeah uh I think I dunno how that works then Uh does your Yeah uh it's Does probably it lie my in the job centre to of figure the room that out and but can you scream from wherever No uh that one to have in channel Yeah one then th we have to think about that But do do we do it It's Yeah more I dunno if we So if we do it is it very usable That's what I'm looking at And and do you have to speak in in like in Yeah a thing or Is Maybe maybe it's too hard to uh to realise that It We have short Yeah I time dunno to to put it on the market so that Okay We Mm have to Yeah do a well lot of testing before we can do that Yeah I think so We Yeah and make uh and uh make uh uh we can make It's th th the new remote control very flashy In uh indeed uh the languages are a difficult thing Uh because I Yeah d we we Yeah have I don't a lot think of And languages and it's uh useful enough to take the effort to design something with uh speech recognition Yeah Yeah and also I think if so if you have a good speech uh speech recognition you can just throw Yeah the uh A uh someone says that the remote uh away give me one Coke and the Mm T_V_ turns Hmm uh to one Mm Yeah it's not Yeah uh Yeah Well okay yeah that's the right command And But then you have to say uh T_V_ channel one or something Hmm Not yeah just one but Okay T_V_ but one th that becomes your f Uh uh because that's very hard for uh speech recognition Well Yeah I dunno But I don't think it just ain't useful enough Mm-hmm So we have to make some decisions So you Okay can see no speech on the recognition uh So we have to know what we're going to put on Do we do we make uh a light under the under the n under the numbers and everything Yeah Do I think If so you press something it lights up for a few seconds so you can see what other but buttons there are okay Yeah that's good Yep Okay we just take that one And what else we have Also the one in the dark So uh It lights up when it's dark Yeah I but didn't it's Oh th I thought would that that would be the same If you Okay push something Yeah Yeah it Yeah it yeah but all it lights um up it mustn't work all the time Yes It uh that's uh it what have I mean to work only when you use it So Or if you can you switch it on or something No Or if maybe you use when you one button yeah it must turn uh It on lights for up all twenty seconds Yeah that's and right then You it have must to turn off Yeah that's right That's what Okay I said It's yeah the D same as the telephone Yeah alright Yeah Yeah And do we use a a Uh what's it called Like a iMac if you can look through it Or just a normal Maybe Mm remote control maybe just as an it's option a good idea w like we discussed like iPod Different colours uh maybe use even different fonts Yeah Oh yeah Like uh phones Different colours Okay so Hmm y A see-through you just make it th through Mm You look Yeah that's through cool it Uh Okay as an option maybe And so the buttons we have this is yeah this is normal We put in It's the the standard the simple buttons on the top and probably Yeah the the uh the more complicated buttons But you have Yeah You down we had but a lot we of don't there different buttons We don't really Hmm have any Yeah complicated maybe you buttons have you have to Uh when you use teletec teletext you can press a green or a red button Yeah to okay go to but the next one or to go Yeah to the previous well one w I think the buttons are very easy With just uh standard buttons we just have so O but maybe you little can put um the g the options of teletext on the second level of the remote control No I don't Because need you ne don't almost need never use it Uh teletext options are only four buttons or something Yeah but younger people I think um more often use the internet and elderly people often use teletext Yeah So that's I use No right uh teletext I use as well te teletext every day I think Hmm Okay Yeah For me too it is So we just keep it one level then Yeah yeah one Okay level Mm And I think uh 'cause um we don't have that many buttons I think the design is most important Yeah You can d uh integrate the buttons in the design very much Yeah 'Cause simple buttons If you Okay put one above it it's clear Okay So that's it for toda for We're going to have a lunch lunch break Um How long is lunch break So yeah you know what you have to do This is uh this is it You get your meal and everything so Trendwatching Okay Yeah That's fine Yo So we're finished for t for this time We're going to have some lunch Okay Bye Yeah Yeah Mm Uh",
+ "turns": [
+  {
+   "spk": "A",
+   "start": 34.67,
+   "end": 40.03,
+   "text": "I just forgot their name, so uh you're i sorry, I just forgot them all. So I have to write it down."
+  },
+  {
+   "spk": "D",
+   "start": 40.34,
+   "end": 40.92,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 41.4,
+   "end": 41.81,
+   "text": "So"
+  },
+  {
+   "spk": "D",
+   "start": 42.24,
+   "end": 43.06,
+   "text": "Fine."
+  },
+  {
+   "spk": "A",
+   "start": 43.85,
+   "end": 44.83,
+   "text": "Do you know them or"
+  },
+  {
+   "spk": "D",
+   "start": 45.83,
+   "end": 46.7,
+   "text": "The names?"
+  },
+  {
+   "spk": "A",
+   "start": 46.45,
+   "end": 46.72,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 48.32,
+   "end": 50.75,
+   "text": "For for for my sur um Jens."
+  },
+  {
+   "spk": "A",
+   "start": 49.76,
+   "end": 50.04,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 51.38,
+   "end": 53.4,
+   "text": "Yeah, no, but your b your surname."
+  },
+  {
+   "spk": "D",
+   "start": 53.66,
+   "end": 54.33,
+   "text": "Uh Damman."
+  },
+  {
+   "spk": "D",
+   "start": 56.72,
+   "end": 58.86,
+   "text": "D_ A_ W_."
+  },
+  {
+   "spk": "A",
+   "start": 62.78,
+   "end": 64.31,
+   "text": "W_O_ da. Okay."
+  },
+  {
+   "spk": "D",
+   "start": 62.88,
+   "end": 66.07,
+   "text": "Uh uh M_ M_. I mean M_. Double M_."
+  },
+  {
+   "spk": "A",
+   "start": 67.3,
+   "end": 67.69,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 69.33,
+   "end": 70.95,
+   "text": "And what's your name?"
+  },
+  {
+   "spk": "B",
+   "start": 71.31,
+   "end": 73.16,
+   "text": "Paul Wiezer. Paul Wiezer."
+  },
+  {
+   "spk": "A",
+   "start": 75.26,
+   "end": 83.33,
+   "text": "W_I_E_S_ z Z_ or S_? Uh uh zee. Okay. What's your name?"
+  },
+  {
+   "spk": "B",
+   "start": 75.33,
+   "end": 79.47,
+   "text": "A_ E_ Z_ zee zee"
+  },
+  {
+   "spk": "B",
+   "start": 80.87,
+   "end": 81.3,
+   "text": "E_ R_."
+  },
+  {
+   "spk": "C",
+   "start": 84.0,
+   "end": 84.73,
+   "text": "Uh Martijn."
+  },
+  {
+   "spk": "A",
+   "start": 85.28,
+   "end": 86.83,
+   "text": "Yeah, but your surname."
+  },
+  {
+   "spk": "C",
+   "start": 87.41,
+   "end": 87.73,
+   "text": "What?"
+  },
+  {
+   "spk": "A",
+   "start": 87.86,
+   "end": 88.42,
+   "text": "Your surname."
+  },
+  {
+   "spk": "C",
+   "start": 89.01,
+   "end": 92.88,
+   "text": "Uh Abbing. A_ B_ B_ I_ N_ G_."
+  },
+  {
+   "spk": "A",
+   "start": 92.84,
+   "end": 94.0,
+   "text": "Okay, thanks."
+  },
+  {
+   "spk": "C",
+   "start": 97.16,
+   "end": 99.35,
+   "text": "I was a little short on time, but"
+  },
+  {
+   "spk": "B",
+   "start": 97.23,
+   "end": 97.36,
+   "text": "Uh."
+  },
+  {
+   "spk": "A",
+   "start": 98.82,
+   "end": 104.49,
+   "text": "Yeah, me too, so that's not No no no, I just fi first my"
+  },
+  {
+   "spk": "B",
+   "start": 99.89,
+   "end": 101.27,
+   "text": "Yeah, same here."
+  },
+  {
+   "spk": "D",
+   "start": 102.72,
+   "end": 104.03,
+   "text": "Oh. Sorry."
+  },
+  {
+   "spk": "B",
+   "start": 106.89,
+   "end": 109.84,
+   "text": "Uh let's see. Which one was mine?"
+  },
+  {
+   "spk": "A",
+   "start": 109.33,
+   "end": 114.17,
+   "text": "So let's have a look, we have forty minutes, so it's it's more than enough."
+  },
+  {
+   "spk": "A",
+   "start": 119.34,
+   "end": 123.27,
+   "text": "Okay, perfect. So we have Oh no, what's that?"
+  },
+  {
+   "spk": "A",
+   "start": 126.21,
+   "end": 135.57,
+   "text": "So so we have uh forty minutes for this uh for this second meeting, and we have to make uh sure that we going t that we are sure, that we are,"
+  },
+  {
+   "spk": "B",
+   "start": 131.16,
+   "end": 131.96,
+   "text": "Good."
+  },
+  {
+   "spk": "A",
+   "start": 137.03,
+   "end": 145.73,
+   "text": "that we know what we're going to make uh th what the product is going to like look like. Uh first I have the notes of the last meeting, so I showed uh show them to you."
+  },
+  {
+   "spk": "A",
+   "start": 147.78,
+   "end": 150.05,
+   "text": "Oh, sorry about that, I just escape this one."
+  },
+  {
+   "spk": "A",
+   "start": 151.83,
+   "end": 152.72,
+   "text": "How do I escape this?"
+  },
+  {
+   "spk": "C",
+   "start": 153.95,
+   "end": 154.18,
+   "text": "What?"
+  },
+  {
+   "spk": "A",
+   "start": 154.37,
+   "end": 156.71,
+   "text": "How do I I escape this s uh presentation?"
+  },
+  {
+   "spk": "B",
+   "start": 157.69,
+   "end": 160.05,
+   "text": "Uh left. So"
+  },
+  {
+   "spk": "C",
+   "start": 157.77,
+   "end": 158.4,
+   "text": "Uh"
+  },
+  {
+   "spk": "A",
+   "start": 159.02,
+   "end": 166.53,
+   "text": "Ah okay. And show, sorry. Okay, so let's have a look s at this one."
+  },
+  {
+   "spk": "C",
+   "start": 159.61,
+   "end": 160.18,
+   "text": "Just Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 167.75,
+   "end": 194.69,
+   "text": "Okay, so the f the f the points we had last meeting was the um Should be a univ uh universal remote control No, that's I uh s I just got a email from the from the personal coach and it should be a T_V_ remote control only. So have you changed that part? Um so yeah, it still has to be uh f a r a remote control for kids and elderly. It's it's still the same. Um"
+  },
+  {
+   "spk": "B",
+   "start": 184.53,
+   "end": 185.06,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 184.67,
+   "end": 185.46,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 196.04,
+   "end": 197.23,
+   "text": "All these points uh we have to"
+  },
+  {
+   "spk": "A",
+   "start": 198.55,
+   "end": 204.75,
+   "text": "look at. You all know them. But uh there's another point. The um uh the main"
+  },
+  {
+   "spk": "A",
+   "start": 206.1,
+   "end": 219.34,
+   "text": "uh people of interest of this company are forty plus people. So they're old and not younger people. So we have to look at that as well. 'Specially old people, maybe bi bigger buttons or something, I dunno."
+  },
+  {
+   "spk": "B",
+   "start": 219.65,
+   "end": 220.16,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "A",
+   "start": 225.01,
+   "end": 225.58,
+   "text": "Uh so"
+  },
+  {
+   "spk": "A",
+   "start": 229.75,
+   "end": 234.11,
+   "text": "So yeah, that's it, so just you can do your presentation for uh"
+  },
+  {
+   "spk": "B",
+   "start": 234.24,
+   "end": 235.17,
+   "text": "Which one first?"
+  },
+  {
+   "spk": "D",
+   "start": 235.03,
+   "end": 235.68,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 235.61,
+   "end": 237.16,
+   "text": "Oh it doesn't matter, just start with the"
+  },
+  {
+   "spk": "B",
+   "start": 237.45,
+   "end": 237.9,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 240.63,
+   "end": 241.19,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 249.67,
+   "end": 250.53,
+   "text": "Uh"
+  },
+  {
+   "spk": "B",
+   "start": 251.55,
+   "end": 252.75,
+   "text": "Functional requirements, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 260.2,
+   "end": 270.65,
+   "text": "Okay. Well my name is Jens Damman, but we're in a group, and I I will start it. Wait. Um I've"
+  },
+  {
+   "spk": "D",
+   "start": 272.68,
+   "end": 282.96,
+   "text": "used a marketing report on uh the site. Uh I think you've uh read it too. Uh and uh f and furthermore I uh surfed the o the other site."
+  },
+  {
+   "spk": "A",
+   "start": 283.68,
+   "end": 289.94,
+   "text": "I I didn't read i read it, so it's not for me, I didn't get it uh anyway. It's only for you. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 285.97,
+   "end": 286.65,
+   "text": "You didn't read it?"
+  },
+  {
+   "spk": "B",
+   "start": 286.93,
+   "end": 290.23,
+   "text": "No, I didn don't thing we got it. Yes."
+  },
+  {
+   "spk": "D",
+   "start": 287.91,
+   "end": 355.64,
+   "text": "Oh okay, I I was the only one who get it. Okay it was uh uh uh um um a report about uh an experiment with uh a lot of users. And uh they had a lot of findings in their report uh with statistical uh uh uh thing uh with statistical uh proof. So I um I had three pages with findings and sev a lot of uh a lot of findings. So we can use this uh to uh create our own remote control. Uh seventy five percent of the users find uh most remote controls ugly. Yeah, I think uh uh that's a lot, so we have to make a beautiful remote control. Uh eighty percent of users would spend when uh a remote control will l uh look fancy. I think this fits uh at the uh what what uh Michael said about uh older people. Older people will uh spend more money uh for uh something uh uh what's good. Because younger people are more critical uh about uh uh where they spend their money money at."
+  },
+  {
+   "spk": "D",
+   "start": 356.96,
+   "end": 370.28,
+   "text": "Uh seventy five percent uh seventy five percent of the users say they zap a lot. Well okay, that's uh normal. I think uh we we have to make uh good zap buttons. But that's one of our requirements."
+  },
+  {
+   "spk": "A",
+   "start": 369.77,
+   "end": 372.34,
+   "text": "The last point is quite an interesting"
+  },
+  {
+   "spk": "D",
+   "start": 371.73,
+   "end": 382.87,
+   "text": "Yes, fifty percent of users say they only use ten percent of the buttons. Um Martijn alr already said it. And uh maybe our uh fold open system is is a good one, but"
+  },
+  {
+   "spk": "A",
+   "start": 375.68,
+   "end": 376.23,
+   "text": "So if we"
+  },
+  {
+   "spk": "A",
+   "start": 377.57,
+   "end": 377.77,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 384.34,
+   "end": 385.77,
+   "text": "I don't think it's uh"
+  },
+  {
+   "spk": "A",
+   "start": 386.0,
+   "end": 389.04,
+   "text": "Yeah, we should have the ten percent on the on the top, then you're you're"
+  },
+  {
+   "spk": "D",
+   "start": 386.87,
+   "end": 387.45,
+   "text": "reachable."
+  },
+  {
+   "spk": "D",
+   "start": 388.96,
+   "end": 416.44,
+   "text": "Yeah, the ten percent on the top, yeah. That that's a good one. Um uh page two. Remote controls are often lost somewhere in the room. That's exactly what we said about um maybe a home station for uh for it uh to uh recharge the batteries or something. Uh I thought mo maybe we could make a clap system, so when you clap your hands it will beep or something. Uh you must find it uh quickly."
+  },
+  {
+   "spk": "C",
+   "start": 389.83,
+   "end": 390.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 415.66,
+   "end": 422.94,
+   "text": "Uh. Maybe just a button on the home station. So remote control beeps when you click that button on the home station."
+  },
+  {
+   "spk": "D",
+   "start": 423.07,
+   "end": 450.65,
+   "text": "Okay, yeah. Yeah, we can uh combine that. Uh it takes too much time to learn how to use a r new remote control. Uh I think we must t uh take a look at this. It's only uh th thirty four of the thirty four percent. But it's uh a tough one. Because if we make a ha whole new product, our own style, we we c uh this is so difficult, uh a difficulty I think."
+  },
+  {
+   "spk": "D",
+   "start": 452.34,
+   "end": 510.98,
+   "text": "Uh next, remote controls are bad for R_S_I_. Yeah, but only if they zap a lot, and they watch over five hours T_V_ or something. I don't We we haven't Uh we mustn't look too much at uh the last point. Okay, last page. Uh the last uh experiment uh was about gadgets, like uh speech recognition. We didn't uh think about that already. And uh an L_C_D_ on the remote control. We already thought about that. Um uh they finally had a conclusion that younger people um uh under an age of f forty five are uh more interested in new features. And but they're more critical. And older people uh want to spend uh more money. But uh they uh they don't want to uh have a lot of uh new features, because they're in their old uh thinking way. And they want to keep the old uh things the old things."
+  },
+  {
+   "spk": "A",
+   "start": 511.16,
+   "end": 514.96,
+   "text": "So we have uh a new uh age of forty plus."
+  },
+  {
+   "spk": "D",
+   "start": 513.61,
+   "end": 519.25,
+   "text": "But y But you but you already said that the uh company was about uh forty plus uh clients?"
+  },
+  {
+   "spk": "A",
+   "start": 518.2,
+   "end": 523.23,
+   "text": "People. So yeah, so we just can skip the L_C_D_ r on the remote control, because"
+  },
+  {
+   "spk": "D",
+   "start": 521.42,
+   "end": 532.98,
+   "text": "I I think we can speak, uh we can skip speech recognition uh directly, because it's not reachable for twenty five Euros. Um then"
+  },
+  {
+   "spk": "B",
+   "start": 522.37,
+   "end": 522.71,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 526.89,
+   "end": 528.93,
+   "text": "Yeah. It's too Okay."
+  },
+  {
+   "spk": "C",
+   "start": 530.86,
+   "end": 531.14,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 534.25,
+   "end": 560.13,
+   "text": "I have my personal uh preference. Okay, that's not very good, because I thought about television, D_V_D_ player, stereo and V_C_R_. I had a question about. But it's already out of the question, this. Um my point is, well, I If we ma uh make a a remote uh control for only television, I think it's hard to uh sell it for twenty five Euros. But it's the exercise."
+  },
+  {
+   "spk": "A",
+   "start": 560.2,
+   "end": 562.43,
+   "text": "Because it's too expensive. Yeah, probably."
+  },
+  {
+   "spk": "D",
+   "start": 561.29,
+   "end": 573.86,
+   "text": "Yeah, only only for television uh On the market you can now buy for twenty Euros a remote control for everything. And we only make it for television, so we mi mm we m must made it make it uh very special."
+  },
+  {
+   "spk": "B",
+   "start": 573.89,
+   "end": 576.53,
+   "text": "Yeah, but good usability, so you can use it."
+  },
+  {
+   "spk": "D",
+   "start": 577.0,
+   "end": 602.8,
+   "text": "Okay, I told about the home station. Uh it must be simple, because uh our the the elderly people uh needs to use it. And I I found a motto. And we put the fashion in electronics. And that's uh the motto we are uh referenced to uh for our uh our style. We we have to make a a new product. We have to be um Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 604.39,
+   "end": 606.29,
+   "text": "One of a kind, I think."
+  },
+  {
+   "spk": "A",
+   "start": 605.86,
+   "end": 609.3,
+   "text": "So it has to look uh uh uh unique, but"
+  },
+  {
+   "spk": "B",
+   "start": 608.0,
+   "end": 608.44,
+   "text": "Unique."
+  },
+  {
+   "spk": "D",
+   "start": 608.7,
+   "end": 612.25,
+   "text": "The company is about our uh th th their own fashion, their own style."
+  },
+  {
+   "spk": "B",
+   "start": 612.09,
+   "end": 613.2,
+   "text": "Yeah, I reckon"
+  },
+  {
+   "spk": "A",
+   "start": 612.14,
+   "end": 615.02,
+   "text": "Yeah. But old people are not looking for that."
+  },
+  {
+   "spk": "B",
+   "start": 615.51,
+   "end": 618.13,
+   "text": "Uh I think mm Uh"
+  },
+  {
+   "spk": "A",
+   "start": 616.38,
+   "end": 616.96,
+   "text": "Not really."
+  },
+  {
+   "spk": "C",
+   "start": 617.45,
+   "end": 625.62,
+   "text": "Yeah. I think the main thing is the usability, that's where we can uh make it a special product. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 622.21,
+   "end": 622.45,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 623.22,
+   "end": 626.9,
+   "text": "Yeah, to k to keep it simple when you Sorry I thought about it, yes."
+  },
+  {
+   "spk": "A",
+   "start": 624.0,
+   "end": 624.81,
+   "text": "Okay. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 625.15,
+   "end": 641.35,
+   "text": "But uh we also have to stand out, 'cause there are already, like you said, so many controls out that support lot of stuff. But we have to make sure that we're better usability, and stand out by just looks of it. So make it just a different colour or different shape, so"
+  },
+  {
+   "spk": "A",
+   "start": 640.84,
+   "end": 642.24,
+   "text": "Yeah. Okay."
+  },
+  {
+   "spk": "D",
+   "start": 643.07,
+   "end": 644.97,
+   "text": "Okay, this was uh my presentation."
+  },
+  {
+   "spk": "A",
+   "start": 644.29,
+   "end": 644.64,
+   "text": "Thanks."
+  },
+  {
+   "spk": "C",
+   "start": 645.72,
+   "end": 646.03,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 648.48,
+   "end": 651.52,
+   "text": "I don't Yeah. You can ask some questions or something."
+  },
+  {
+   "spk": "A",
+   "start": 649.13,
+   "end": 651.01,
+   "text": "So Paul, you can do the next one if you want."
+  },
+  {
+   "spk": "B",
+   "start": 650.87,
+   "end": 652.95,
+   "text": "Okay. Yeah well"
+  },
+  {
+   "spk": "B",
+   "start": 654.98,
+   "end": 655.83,
+   "text": "Uh."
+  },
+  {
+   "spk": "A",
+   "start": 654.99,
+   "end": 659.07,
+   "text": "It's on the on the uh net net uh thing, isn't it?"
+  },
+  {
+   "spk": "B",
+   "start": 657.61,
+   "end": 658.05,
+   "text": "There it is."
+  },
+  {
+   "spk": "B",
+   "start": 666.05,
+   "end": 668.43,
+   "text": "Okay. Technical functions design."
+  },
+  {
+   "spk": "B",
+   "start": 670.23,
+   "end": 683.57,
+   "text": "Okay, well, so we have s mm uh broad audience. Isn't that isn't true anymore. But um we have elderly people, so we need to keep it simple. Uh the way I want to keep it simple is to use the sen uh standard."
+  },
+  {
+   "spk": "B",
+   "start": 684.8,
+   "end": 696.37,
+   "text": "So standardised uh methods like uh on all uh remote controls. Not too full, like uh Jens already said, only ten percent is being used."
+  },
+  {
+   "spk": "A",
+   "start": 697.08,
+   "end": 700.28,
+   "text": "So what do you think of only the numbers and the on-off button or"
+  },
+  {
+   "spk": "B",
+   "start": 700.16,
+   "end": 726.27,
+   "text": "Yeah, I have it on the next page. But yes uh basic functions like numbers and that sort of stuff. Um so the options that we put on there should be easy to use, and 'cause you have more room then, and for elderly people big buttons. Uh an icon on it or text on it, so it's very clear what that buttons does. So it doesn't take much time to figure out uh how to use it."
+  },
+  {
+   "spk": "A",
+   "start": 701.88,
+   "end": 702.16,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 727.49,
+   "end": 735.44,
+   "text": "Um a way to find out uh what people use is maybe just to use uh questionnaires on the internet or"
+  },
+  {
+   "spk": "B",
+   "start": 736.75,
+   "end": 742.97,
+   "text": "just ask some random people, elderly people what they use, what they want on a remote control"
+  },
+  {
+   "spk": "A",
+   "start": 742.74,
+   "end": 743.07,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 744.32,
+   "end": 746.94,
+   "text": "to find out. But there is already in a"
+  },
+  {
+   "spk": "B",
+   "start": 748.3,
+   "end": 754.84,
+   "text": "one done. Of functions I could think of. Uh volume, channels, the the basic according to."
+  },
+  {
+   "spk": "B",
+   "start": 756.13,
+   "end": 759.34,
+   "text": "Just one two three etcetera. Uh text service options."
+  },
+  {
+   "spk": "B",
+   "start": 760.5,
+   "end": 778.54,
+   "text": "Um basic on-off. And I found an uh Could I think of favourites? I always look up the same um pages on text and always have to click the number. But if you could make a new option, that you just have to press one button and you get on your"
+  },
+  {
+   "spk": "A",
+   "start": 773.36,
+   "end": 773.83,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 778.78,
+   "end": 785.41,
+   "text": "Yeah, but then you have to remember what favourite is what channel. So you might as well remember the number."
+  },
+  {
+   "spk": "C",
+   "start": 786.66,
+   "end": 786.96,
+   "text": "Or not?"
+  },
+  {
+   "spk": "B",
+   "start": 787.48,
+   "end": 787.95,
+   "text": "No y"
+  },
+  {
+   "spk": "A",
+   "start": 787.56,
+   "end": 791.48,
+   "text": "Maybe i maybe it's too complicated, but not sure. It's a good idea, but"
+  },
+  {
+   "spk": "B",
+   "start": 789.65,
+   "end": 797.26,
+   "text": "Well it's It was just a thought. So I'm, I u I would find it handy, I think, when you just press one button and you get on six six six."
+  },
+  {
+   "spk": "C",
+   "start": 797.8,
+   "end": 806.95,
+   "text": "Yeah, okay. But um how can you remember what uh channel uh connects to what favourite button?"
+  },
+  {
+   "spk": "B",
+   "start": 806.13,
+   "end": 828.08,
+   "text": "Well uh what I was reading on the page. Uh a remote control just sends commands, basics commands to uh the television. So switch to channel six. So uh button six says says six. And if you make favourites, it can say six six six in a row. Just numbers. That can be in the in the"
+  },
+  {
+   "spk": "A",
+   "start": 807.45,
+   "end": 807.89,
+   "text": "Uh"
+  },
+  {
+   "spk": "C",
+   "start": 818.33,
+   "end": 818.56,
+   "text": "Yeah?"
+  },
+  {
+   "spk": "C",
+   "start": 826.65,
+   "end": 832.06,
+   "text": "Yeah okay. But uh uh for a user to to remember, if I press that button it goes to that channel."
+  },
+  {
+   "spk": "B",
+   "start": 833.07,
+   "end": 834.39,
+   "text": "Well if you said a favourite"
+  },
+  {
+   "spk": "C",
+   "start": 834.71,
+   "end": 839.4,
+   "text": "Yeah, but isn't it hard to remember? Like favourite one and"
+  },
+  {
+   "spk": "A",
+   "start": 840.21,
+   "end": 848.26,
+   "text": "Uh mayb for me it's If I use my telephone, I never use those buttons to to to call sh Never. So And"
+  },
+  {
+   "spk": "B",
+   "start": 840.27,
+   "end": 840.96,
+   "text": "Well i"
+  },
+  {
+   "spk": "C",
+   "start": 840.69,
+   "end": 842.68,
+   "text": "Mm as as hard as"
+  },
+  {
+   "spk": "B",
+   "start": 845.29,
+   "end": 849.57,
+   "text": "Never? Oh. Oh are you? Okay now, m maybe not."
+  },
+  {
+   "spk": "C",
+   "start": 845.75,
+   "end": 846.68,
+   "text": "No, neither do I."
+  },
+  {
+   "spk": "A",
+   "start": 850.15,
+   "end": 853.5,
+   "text": "If I don't do it, maybe old people"
+  },
+  {
+   "spk": "B",
+   "start": 853.77,
+   "end": 858.13,
+   "text": "No, maybe elderly people uh. Right. They don't like new features. So maybe not."
+  },
+  {
+   "spk": "C",
+   "start": 855.28,
+   "end": 856.13,
+   "text": "Yeah, I dunno."
+  },
+  {
+   "spk": "D",
+   "start": 858.3,
+   "end": 858.63,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 859.42,
+   "end": 863.67,
+   "text": "Um well play, pause. I dunno if that's usable when"
+  },
+  {
+   "spk": "A",
+   "start": 862.83,
+   "end": 865.09,
+   "text": "It's not, it's still not It's not anymore n uh"
+  },
+  {
+   "spk": "B",
+   "start": 864.8,
+   "end": 871.22,
+   "text": "Not anymore for T_V_. Right, on off. I dunno, miss Did I miss any other buttons, basic buttons?"
+  },
+  {
+   "spk": "D",
+   "start": 873.09,
+   "end": 873.87,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 873.31,
+   "end": 876.3,
+   "text": "I couldn't think of any other, 'specially not for T_V_."
+  },
+  {
+   "spk": "A",
+   "start": 876.49,
+   "end": 879.45,
+   "text": "Just on the front as well. No, that's the only th the only thing you need."
+  },
+  {
+   "spk": "B",
+   "start": 879.53,
+   "end": 879.9,
+   "text": "Is"
+  },
+  {
+   "spk": "C",
+   "start": 879.64,
+   "end": 885.71,
+   "text": "Uh uh the p uh next and previous. Previous I know, but next channel? I don't thi"
+  },
+  {
+   "spk": "B",
+   "start": 884.96,
+   "end": 892.09,
+   "text": "Just the channel um uh What I mean is uh Six seven eight or five."
+  },
+  {
+   "spk": "D",
+   "start": 887.73,
+   "end": 888.29,
+   "text": "Forward."
+  },
+  {
+   "spk": "C",
+   "start": 888.5,
+   "end": 897.5,
+   "text": "Li like a web browser, so Oh, okay. But uh um there's also a button to uh go to the channel you've been before."
+  },
+  {
+   "spk": "A",
+   "start": 891.21,
+   "end": 892.16,
+   "text": "Just very simple."
+  },
+  {
+   "spk": "C",
+   "start": 898.66,
+   "end": 900.74,
+   "text": "Like a web browser back button."
+  },
+  {
+   "spk": "B",
+   "start": 900.05,
+   "end": 903.31,
+   "text": "Um I dunno. I don't have Uh I did"
+  },
+  {
+   "spk": "A",
+   "start": 902.06,
+   "end": 906.49,
+   "text": "Uh Yeah, I know what it is, but I think it's all too difficult for old people."
+  },
+  {
+   "spk": "D",
+   "start": 904.82,
+   "end": 906.52,
+   "text": "No. Uh"
+  },
+  {
+   "spk": "B",
+   "start": 905.22,
+   "end": 908.28,
+   "text": "Yeah, I don't think you use that. Y only when you want to go to"
+  },
+  {
+   "spk": "C",
+   "start": 906.43,
+   "end": 907.21,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "B",
+   "start": 909.49,
+   "end": 913.1,
+   "text": "Yeah, just use uh when you wanna switch between channels all the time."
+  },
+  {
+   "spk": "A",
+   "start": 913.02,
+   "end": 920.62,
+   "text": "And how do you want to uh do it, like if you have a channel above ten? Normally you can press one, zero or"
+  },
+  {
+   "spk": "C",
+   "start": 913.11,
+   "end": 913.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 919.74,
+   "end": 926.3,
+   "text": "Yeah, I think um f Especially for older peo elderly people use standard buttons. So you have that uh"
+  },
+  {
+   "spk": "A",
+   "start": 927.55,
+   "end": 928.7,
+   "text": "A ten plus or"
+  },
+  {
+   "spk": "B",
+   "start": 928.34,
+   "end": 933.23,
+   "text": "Yeah, the ten plus button. Just uh one one pressing, or quickly after each other."
+  },
+  {
+   "spk": "A",
+   "start": 933.27,
+   "end": 933.58,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 935.05,
+   "end": 937.68,
+   "text": "To just keep it simple and standard uh features."
+  },
+  {
+   "spk": "C",
+   "start": 938.0,
+   "end": 944.56,
+   "text": "Yeah, w wouldn't it be a problem to uh Because you h have to be fast enough. Maybe the elderly people"
+  },
+  {
+   "spk": "B",
+   "start": 944.53,
+   "end": 953.71,
+   "text": "Uh yeah mayb But I think that's in the T_V_ as well. That's how the uh the T_V_ T_V_ handles it. But you can have a button that says um"
+  },
+  {
+   "spk": "D",
+   "start": 945.52,
+   "end": 946.91,
+   "text": "It gets some seconds."
+  },
+  {
+   "spk": "B",
+   "start": 955.48,
+   "end": 962.03,
+   "text": "two two st two stripes. So you have uh like a five seconds period to press those two buttons."
+  },
+  {
+   "spk": "D",
+   "start": 955.65,
+   "end": 957.82,
+   "text": "Yeah, it's it's no it's not a"
+  },
+  {
+   "spk": "C",
+   "start": 955.85,
+   "end": 957.56,
+   "text": "Oh okay. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 959.47,
+   "end": 960.85,
+   "text": "Yeah, but that's th mm"
+  },
+  {
+   "spk": "D",
+   "start": 962.05,
+   "end": 976.18,
+   "text": "It's what Paul says. It's not a remote control uh uh that um uh makes the T_V_ um do one two. It's the T_V_ who depends that it must be two seconds or three seconds or one second that you must uh type one or two."
+  },
+  {
+   "spk": "C",
+   "start": 972.34,
+   "end": 972.82,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 975.67,
+   "end": 992.28,
+   "text": "So if you have a universal T_V_ controller, you needed one button that has two uh stripes. So we have a a period of, I dunno, five seconds to press those buttons, and that And not for elderly people to look, one two uh press and aim and"
+  },
+  {
+   "spk": "C",
+   "start": 976.47,
+   "end": 976.83,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 981.43,
+   "end": 981.79,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 986.84,
+   "end": 987.23,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 993.22,
+   "end": 999.94,
+   "text": "But do we still need a two level remote control? Because if we only have that l only f No."
+  },
+  {
+   "spk": "D",
+   "start": 997.07,
+   "end": 998.34,
+   "text": "It's only for television now."
+  },
+  {
+   "spk": "B",
+   "start": 998.21,
+   "end": 1012.86,
+   "text": "So I I don't think so. Uh I just thought of another one. Most things in modern T_V_s are also on the menu. So you also need a menu button. And then uh navigation uh"
+  },
+  {
+   "spk": "D",
+   "start": 1000.19,
+   "end": 1000.48,
+   "text": "No."
+  },
+  {
+   "spk": "A",
+   "start": 1007.3,
+   "end": 1007.76,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1014.42,
+   "end": 1018.4,
+   "text": "But we can integrate that with volume and previous and next, so you have"
+  },
+  {
+   "spk": "C",
+   "start": 1014.77,
+   "end": 1015.45,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1019.59,
+   "end": 1037.02,
+   "text": "I I think you ha really have to divide between functions you often use, like um uh m maybe uh switch channels and uh volume and k that kind of things, and uh the menu button. Because you n almost never use menu button. So"
+  },
+  {
+   "spk": "B",
+   "start": 1020.51,
+   "end": 1021.14,
+   "text": "four arrows."
+  },
+  {
+   "spk": "B",
+   "start": 1036.29,
+   "end": 1038.4,
+   "text": "Yeah, okay, but um"
+  },
+  {
+   "spk": "A",
+   "start": 1038.01,
+   "end": 1043.77,
+   "text": "Maybe it's still still a good idea, I'm not sure. You'll also have to use a mute button to to"
+  },
+  {
+   "spk": "B",
+   "start": 1043.5,
+   "end": 1046.02,
+   "text": "Yeah, a mute button. Yes. Don't think so."
+  },
+  {
+   "spk": "A",
+   "start": 1045.26,
+   "end": 1048.2,
+   "text": "Maybe, not I don't know where where you have to put it."
+  },
+  {
+   "spk": "B",
+   "start": 1049.36,
+   "end": 1058.53,
+   "text": "Yeah well, that's that's I think that's the layers that produce. Now I have to figure out what's uh what to put on. What we're gonna use. And later we can d uh do the design."
+  },
+  {
+   "spk": "A",
+   "start": 1055.06,
+   "end": 1056.98,
+   "text": "Okay. Yeah. Yeah. That's right."
+  },
+  {
+   "spk": "C",
+   "start": 1056.0,
+   "end": 1056.58,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1059.63,
+   "end": 1070.67,
+   "text": "Okay, uh now my personal preferences. Uh using the standards, basic Um I think that we should stand out uh unique, being unique with the design."
+  },
+  {
+   "spk": "B",
+   "start": 1072.15,
+   "end": 1082.84,
+   "text": "So we have to, I dunno, uh make a different shape than usual. So when you are in the shop and you see our T_V_ controller hanging, that it stands out. Not just in in the row when you see"
+  },
+  {
+   "spk": "B",
+   "start": 1084.08,
+   "end": 1085.68,
+   "text": "all the same uh remote controls."
+  },
+  {
+   "spk": "A",
+   "start": 1085.72,
+   "end": 1089.96,
+   "text": "Yeah. Does it have to be Uh it has to be uh with different colours or"
+  },
+  {
+   "spk": "B",
+   "start": 1086.82,
+   "end": 1087.31,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 1090.86,
+   "end": 1093.28,
+   "text": "I dunno. Different colours um"
+  },
+  {
+   "spk": "D",
+   "start": 1093.11,
+   "end": 1097.35,
+   "text": "Maybe we can give it out in different colours. You can choose blue or yellow or"
+  },
+  {
+   "spk": "A",
+   "start": 1096.0,
+   "end": 1098.4,
+   "text": "It's like a iMac or something. Just to make it"
+  },
+  {
+   "spk": "C",
+   "start": 1097.99,
+   "end": 1098.5,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1098.61,
+   "end": 1100.66,
+   "text": "Yeah. Well why not? Or Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1100.21,
+   "end": 1102.76,
+   "text": "That's fa That's fancy. That's uh fashion."
+  },
+  {
+   "spk": "A",
+   "start": 1102.23,
+   "end": 1106.95,
+   "text": "But it looks cheap as well, because it's a small thing. It's only twenty five Euros. It looks very cheap if you make it"
+  },
+  {
+   "spk": "B",
+   "start": 1107.4,
+   "end": 1111.17,
+   "text": "Well, maybe you can look at uh mobile phones. Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1110.15,
+   "end": 1111.64,
+   "text": "Oh, you just I dunno what happened."
+  },
+  {
+   "spk": "B",
+   "start": 1112.9,
+   "end": 1113.2,
+   "text": "Who?"
+  },
+  {
+   "spk": "A",
+   "start": 1117.33,
+   "end": 1119.19,
+   "text": "Yeah, we have to look at mobile phones, that's right. Just"
+  },
+  {
+   "spk": "B",
+   "start": 1118.75,
+   "end": 1130.55,
+   "text": "They they're uh designed very well. And well basically are the same, just a bit smaller. You think you can't make a T_V_ controller too small, 'cause then you will always lo always lose it."
+  },
+  {
+   "spk": "A",
+   "start": 1121.54,
+   "end": 1121.77,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1130.85,
+   "end": 1131.02,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1132.01,
+   "end": 1134.39,
+   "text": "But uh well, I think that's a good example."
+  },
+  {
+   "spk": "D",
+   "start": 1135.09,
+   "end": 1135.95,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1135.49,
+   "end": 1139.68,
+   "text": "Okay, we hurry up a bit, because otherwise we won't make it. Is it fin Are you finished? Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1137.16,
+   "end": 1142.43,
+   "text": "Okay, sorry. Well uh Yeah, I I'm finished. I think we discussed everything."
+  },
+  {
+   "spk": "C",
+   "start": 1153.19,
+   "end": 1153.83,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1155.48,
+   "end": 1157.19,
+   "text": "Well, the working design."
+  },
+  {
+   "spk": "C",
+   "start": 1158.82,
+   "end": 1163.51,
+   "text": "The method I used is uh search the web. Just the web page provided."
+  },
+  {
+   "spk": "C",
+   "start": 1165.01,
+   "end": 1165.87,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 1167.41,
+   "end": 1198.16,
+   "text": "Basically I'm I'm not very technical uh uh educated, but uh I could figure it out. Um basically what happens is you press a button, uh then a circuit gets closed by pressing the button, uh like a switch. And by closing that certain circuit, the chip knows uh what bu button is pressed. So like you press a one, that circuit is closed and uh Then the chip produces a pattern."
+  },
+  {
+   "spk": "C",
+   "start": 1199.73,
+   "end": 1220.4,
+   "text": "Like a Morse code to uh And and sends that to the uh L_E_D_. That's the uh light emitting diode, I think. Um and the light emitting diode is uh producing infrared light. That's un uh invisible"
+  },
+  {
+   "spk": "C",
+   "start": 1221.6,
+   "end": 1226.26,
+   "text": "to the human eye. And uh transmit that uh to the T_V_."
+  },
+  {
+   "spk": "C",
+   "start": 1228.28,
+   "end": 1246.32,
+   "text": "However it has also an uh a visible uh diode that's uh blinking red if you look in it. And that's uh another diode, I believe. Because infrared is not visible. So that's er uh do two different things but"
+  },
+  {
+   "spk": "D",
+   "start": 1236.37,
+   "end": 1236.91,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1245.63,
+   "end": 1249.54,
+   "text": "So we we also have to have a LED li LED light on it?"
+  },
+  {
+   "spk": "C",
+   "start": 1247.92,
+   "end": 1252.0,
+   "text": "Yeah. I I think so. I I'm not sure if it's the same thing."
+  },
+  {
+   "spk": "B",
+   "start": 1250.05,
+   "end": 1254.51,
+   "text": "Uh j Is Ain't it just to to indicate that it's transmitting?"
+  },
+  {
+   "spk": "A",
+   "start": 1251.34,
+   "end": 1252.67,
+   "text": "Yeah, it's I think it's usable."
+  },
+  {
+   "spk": "D",
+   "start": 1253.65,
+   "end": 1254.58,
+   "text": "Yeah, that's active."
+  },
+  {
+   "spk": "A",
+   "start": 1254.96,
+   "end": 1260.1,
+   "text": "Yeah. Or just a green one, because it's If you use it, it's green or the red, it's r green."
+  },
+  {
+   "spk": "C",
+   "start": 1255.16,
+   "end": 1255.48,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1256.15,
+   "end": 1256.73,
+   "text": "So"
+  },
+  {
+   "spk": "B",
+   "start": 1260.4,
+   "end": 1261.56,
+   "text": "Yeah. Maybe uh"
+  },
+  {
+   "spk": "D",
+   "start": 1261.35,
+   "end": 1264.18,
+   "text": "I I think it's in the case that it's active. It's not uh"
+  },
+  {
+   "spk": "C",
+   "start": 1264.28,
+   "end": 1265.58,
+   "text": "Yeah, when you press it. So"
+  },
+  {
+   "spk": "A",
+   "start": 1264.54,
+   "end": 1265.29,
+   "text": "Yeah, that's right. But if you"
+  },
+  {
+   "spk": "D",
+   "start": 1265.23,
+   "end": 1267.68,
+   "text": "I it's it's just uh the the"
+  },
+  {
+   "spk": "C",
+   "start": 1267.41,
+   "end": 1267.66,
+   "text": "Two?"
+  },
+  {
+   "spk": "A",
+   "start": 1267.73,
+   "end": 1271.96,
+   "text": "Red's l shows up like something's wrong, and green is like it's okay, you press the button."
+  },
+  {
+   "spk": "D",
+   "start": 1271.62,
+   "end": 1272.11,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 1272.92,
+   "end": 1280.63,
+   "text": "Yeah, I dunno. Ma on on most on most uh uh remote controls it's red. So So I know."
+  },
+  {
+   "spk": "B",
+   "start": 1274.31,
+   "end": 1275.69,
+   "text": "Maybe depends on uh"
+  },
+  {
+   "spk": "A",
+   "start": 1278.51,
+   "end": 1280.19,
+   "text": "Yeah, I know. Okay, we make it red."
+  },
+  {
+   "spk": "B",
+   "start": 1278.68,
+   "end": 1278.98,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 1278.72,
+   "end": 1279.2,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1280.11,
+   "end": 1284.22,
+   "text": "But maybe Well we don't have to make it red. Maybe integrate it in the design as well."
+  },
+  {
+   "spk": "A",
+   "start": 1285.12,
+   "end": 1291.34,
+   "text": "You have to The whole the whole uh remote control becomes uh green if you press the buttons. Uh that's cool."
+  },
+  {
+   "spk": "B",
+   "start": 1291.49,
+   "end": 1295.68,
+   "text": "Uh Oh, maybe it's it is would an e No. Just uh"
+  },
+  {
+   "spk": "C",
+   "start": 1293.59,
+   "end": 1301.14,
+   "text": "I I think uh the batteries will be uh a little Yeah, okay. Uh maybe."
+  },
+  {
+   "spk": "A",
+   "start": 1297.09,
+   "end": 1299.19,
+   "text": "No, we have a recharger in it, so"
+  },
+  {
+   "spk": "D",
+   "start": 1298.49,
+   "end": 1299.05,
+   "text": "Empty."
+  },
+  {
+   "spk": "B",
+   "start": 1298.71,
+   "end": 1299.2,
+   "text": "Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1300.83,
+   "end": 1302.86,
+   "text": "If we can still make that then"
+  },
+  {
+   "spk": "B",
+   "start": 1302.61,
+   "end": 1306.15,
+   "text": "Yeah, but it doesn't have to be red. It's just to indicate something's on."
+  },
+  {
+   "spk": "D",
+   "start": 1305.77,
+   "end": 1306.12,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1306.74,
+   "end": 1309.59,
+   "text": "Yeah. That it's working. That it's not not the batteries are low."
+  },
+  {
+   "spk": "B",
+   "start": 1308.12,
+   "end": 1312.04,
+   "text": "Yeah. It's it's not very important, so yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1308.55,
+   "end": 1312.47,
+   "text": "But it's cool if it was green. Green or red or whatever, it is cool."
+  },
+  {
+   "spk": "C",
+   "start": 1311.39,
+   "end": 1313.67,
+   "text": "Yeah, I know. Just to indicate it's working."
+  },
+  {
+   "spk": "B",
+   "start": 1313.6,
+   "end": 1314.15,
+   "text": "So mm"
+  },
+  {
+   "spk": "C",
+   "start": 1315.01,
+   "end": 1332.89,
+   "text": "And uh the receptor in the T_V_ senses the pattern. So we have to understand what patterns are used to, you know, to make it universal. So that it can be used with all the T_V_s. We have to really understand what patterns are used, so we can uh o On the Otherwise it won't work."
+  },
+  {
+   "spk": "B",
+   "start": 1334.05,
+   "end": 1339.4,
+   "text": "So we have to uh make buttons for that as well, to make it uh"
+  },
+  {
+   "spk": "C",
+   "start": 1338.67,
+   "end": 1351.16,
+   "text": "No. I I uh The chip um uh is producing the pattern. So we have to make a chip that produces patterns to, y you know, to Yeah. That are working."
+  },
+  {
+   "spk": "B",
+   "start": 1347.9,
+   "end": 1348.41,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1349.68,
+   "end": 1354.21,
+   "text": "An automatically search function for each television, or something."
+  },
+  {
+   "spk": "C",
+   "start": 1353.4,
+   "end": 1357.84,
+   "text": "Yeah, or I dunno how it's uh exactly how it works. It wasn't explained there."
+  },
+  {
+   "spk": "B",
+   "start": 1357.78,
+   "end": 1371.69,
+   "text": "Well, I I use a universal uh remote control, and list of all the T_V_s you have, etcetera. And you have to put in a number, so it works on your T_V_."
+  },
+  {
+   "spk": "D",
+   "start": 1358.12,
+   "end": 1358.67,
+   "text": "Uh I kno"
+  },
+  {
+   "spk": "C",
+   "start": 1369.94,
+   "end": 1370.37,
+   "text": "Yeah?"
+  },
+  {
+   "spk": "C",
+   "start": 1372.12,
+   "end": 1372.64,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1372.64,
+   "end": 1395.95,
+   "text": "Oh, I have a modern one. And the modern one you you uh you type uh search, and the LED began to blink blink blink. And uh uh uh after uh a short time the television turns off. And then you know, oh it it's the right one. And you can stop it, and then it's okay. So you don't have to search for your television or your code. It uh search uh the pattern for itself."
+  },
+  {
+   "spk": "C",
+   "start": 1388.99,
+   "end": 1389.59,
+   "text": "Ah okay."
+  },
+  {
+   "spk": "C",
+   "start": 1392.39,
+   "end": 1393.07,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1396.16,
+   "end": 1404.32,
+   "text": "Okay, yeah. So it uh We have to make a a s a bit more intelligent chip than the standard one. Because you have to Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1396.19,
+   "end": 1397.59,
+   "text": "Okay, so we use that."
+  },
+  {
+   "spk": "D",
+   "start": 1402.11,
+   "end": 1402.66,
+   "text": "Yes."
+  },
+  {
+   "spk": "B",
+   "start": 1402.77,
+   "end": 1402.96,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 1404.57,
+   "end": 1409.22,
+   "text": "I just say Can you s just say it again, because I was just looking There's just a short"
+  },
+  {
+   "spk": "C",
+   "start": 1408.28,
+   "end": 1445.46,
+   "text": "Uh okay. Well uh y you have this chip. That's uh when the circuit is closed, it produces the pattern. But uh ma basically for uh brands of T_V_ these patterns are different. So like when you press a one on one T_V_ it go go to one. And on the other T_V_ it won't work, basically. So uh basically what you have to do is uh get these patterns right. And uh by d uh that can be done by uh just uh cha yeah, changing this pattern all the time. And um"
+  },
+  {
+   "spk": "A",
+   "start": 1411.37,
+   "end": 1411.61,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1413.75,
+   "end": 1413.98,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1434.25,
+   "end": 1434.5,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1440.54,
+   "end": 1441.7,
+   "text": "Changing the signal."
+  },
+  {
+   "spk": "C",
+   "start": 1446.57,
+   "end": 1463.96,
+   "text": "What he's doing when he's configuring this pattern, this chip, uh is trying to switch off the television. And when it's uh switched off, you can push a button as uh it's working now, so And then he saves that setting and then um it's working."
+  },
+  {
+   "spk": "A",
+   "start": 1461.43,
+   "end": 1462.15,
+   "text": "Okay. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1464.22,
+   "end": 1466.4,
+   "text": "Yeah, that's the right uh option."
+  },
+  {
+   "spk": "C",
+   "start": 1465.36,
+   "end": 1465.86,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1467.69,
+   "end": 1475.34,
+   "text": "Well uh the components. Yeah, that's a bit technical, and I hadn't I w I was a little short on time."
+  },
+  {
+   "spk": "C",
+   "start": 1476.51,
+   "end": 1488.94,
+   "text": "Um but I think I understand it. Um the energy source is uh the battery, basically. Um that's connecting to all the components."
+  },
+  {
+   "spk": "A",
+   "start": 1484.36,
+   "end": 1484.77,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1490.18,
+   "end": 1497.35,
+   "text": "Because it has to be fed with energy. Okay. Uh the subcomponent is uh w"
+  },
+  {
+   "spk": "C",
+   "start": 1498.57,
+   "end": 1505.5,
+   "text": "I I think it is uh the button pressed. So basically when you press a button, a switch get closed."
+  },
+  {
+   "spk": "C",
+   "start": 1506.64,
+   "end": 1511.81,
+   "text": "Um that's connecting to a chip. So the chip knows what button you pressed."
+  },
+  {
+   "spk": "C",
+   "start": 1513.28,
+   "end": 1524.81,
+   "text": "And the chip sends out uh the pattern to the infrared bulb. I didn didn't put the description by this one. Th this is a normal bulb. So the normal flashing light."
+  },
+  {
+   "spk": "A",
+   "start": 1524.7,
+   "end": 1527.55,
+   "text": "Okay. So that's the LED, L_E_D_."
+  },
+  {
+   "spk": "C",
+   "start": 1526.22,
+   "end": 1533.97,
+   "text": "Yeah. Yeah, and this is a LED too. But this one is producing infrared light that's invisible. And this one is producing normal light."
+  },
+  {
+   "spk": "A",
+   "start": 1530.75,
+   "end": 1531.36,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "A",
+   "start": 1533.86,
+   "end": 1538.12,
+   "text": "So we can make the normal one also a normal light. Not a LED light, but as a normal one."
+  },
+  {
+   "spk": "C",
+   "start": 1539.44,
+   "end": 1539.94,
+   "text": "Yeah"
+  },
+  {
+   "spk": "A",
+   "start": 1539.88,
+   "end": 1540.77,
+   "text": "To flash up your"
+  },
+  {
+   "spk": "D",
+   "start": 1541.47,
+   "end": 1547.89,
+   "text": "Uh if you if you use the buttons, uh both of them works. But one you can't see and one indicates that you use a button."
+  },
+  {
+   "spk": "A",
+   "start": 1548.07,
+   "end": 1548.32,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1548.47,
+   "end": 1559.82,
+   "text": "Yeah, presu Yeah yeah yeah. Because uh when you button press a button and it doesn't work, it can Basically if the battery is low, it won't work. So you have to indicate that it's"
+  },
+  {
+   "spk": "D",
+   "start": 1556.97,
+   "end": 1558.39,
+   "text": "Yeah. Yeah, and"
+  },
+  {
+   "spk": "A",
+   "start": 1559.98,
+   "end": 1566.16,
+   "text": "Maybe you have to uh put uh a small light around the button you push. So you see green if you push that button."
+  },
+  {
+   "spk": "C",
+   "start": 1566.92,
+   "end": 1568.91,
+   "text": "Huh, that's a good idea."
+  },
+  {
+   "spk": "D",
+   "start": 1567.11,
+   "end": 1570.43,
+   "text": "Mm I think it's unnecessary power uh you use then."
+  },
+  {
+   "spk": "A",
+   "start": 1570.3,
+   "end": 1576.52,
+   "text": "Yeah, but if you u if you do that, you know that you're uh sending a signal. And it's you also know which button you p"
+  },
+  {
+   "spk": "B",
+   "start": 1570.89,
+   "end": 1571.9,
+   "text": "No, y Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1573.58,
+   "end": 1579.19,
+   "text": "Okay. But then have to be on the in the all uh remote control have to be LEDs."
+  },
+  {
+   "spk": "A",
+   "start": 1579.41,
+   "end": 1586.65,
+   "text": "Yeah, that's right. But it But does it make any difference for the energy you use? You got still one LED."
+  },
+  {
+   "spk": "D",
+   "start": 1580.37,
+   "end": 1581.37,
+   "text": "Everywhere in the r"
+  },
+  {
+   "spk": "B",
+   "start": 1585.79,
+   "end": 1593.09,
+   "text": "No I don't think so, but Yeah, i it it will look different, and I think we need to find something else. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1591.91,
+   "end": 1593.02,
+   "text": "That looks different, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1593.54,
+   "end": 1593.76,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1594.11,
+   "end": 1598.66,
+   "text": "'Cause otherwise we will just make another standard, and our uh motto also is"
+  },
+  {
+   "spk": "D",
+   "start": 1598.74,
+   "end": 1600.58,
+   "text": "Is LEDs uh beneath the the buttons?"
+  },
+  {
+   "spk": "B",
+   "start": 1600.84,
+   "end": 1604.51,
+   "text": "Yeah, w around the buttons, or in the buttons even."
+  },
+  {
+   "spk": "D",
+   "start": 1605.63,
+   "end": 1606.43,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "C",
+   "start": 1607.3,
+   "end": 1620.09,
+   "text": "Yeah, but mm like when you push it n n Yeah. You have your finger over the button. So you can see Yeah. Or or m maybe on top of the A green light is flashing or"
+  },
+  {
+   "spk": "B",
+   "start": 1609.65,
+   "end": 1611.36,
+   "text": "Yeah, then then won't Then you won't see it."
+  },
+  {
+   "spk": "D",
+   "start": 1613.98,
+   "end": 1615.39,
+   "text": "It must be around it then."
+  },
+  {
+   "spk": "D",
+   "start": 1619.05,
+   "end": 1623.95,
+   "text": "Yeah, then Yeah. Not not not not here, but here."
+  },
+  {
+   "spk": "C",
+   "start": 1623.34,
+   "end": 1624.29,
+   "text": "Yeah. There. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1626.43,
+   "end": 1627.22,
+   "text": "Maybe uh"
+  },
+  {
+   "spk": "A",
+   "start": 1627.47,
+   "end": 1631.73,
+   "text": "The same as a telephone, or a mobile phone, or what do you mean? If you push"
+  },
+  {
+   "spk": "B",
+   "start": 1629.61,
+   "end": 1632.83,
+   "text": "Yeah, we're thinking about it. Uh on a mobile phone, in the dark uh"
+  },
+  {
+   "spk": "A",
+   "start": 1632.75,
+   "end": 1635.0,
+   "text": "It lights up. Everything lights up. That's a good idea."
+  },
+  {
+   "spk": "B",
+   "start": 1634.07,
+   "end": 1636.88,
+   "text": "everything lights up. Why ain't that on a remote control?"
+  },
+  {
+   "spk": "C",
+   "start": 1634.94,
+   "end": 1635.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1636.12,
+   "end": 1639.57,
+   "text": "It it only takes a l a little energy and it's not that much."
+  },
+  {
+   "spk": "B",
+   "start": 1638.37,
+   "end": 1640.69,
+   "text": "Yeah, if uh a mobile phone a phone can do it, it's"
+  },
+  {
+   "spk": "D",
+   "start": 1639.21,
+   "end": 1639.82,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1641.28,
+   "end": 1641.6,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1641.38,
+   "end": 1643.69,
+   "text": "It's f Yeah. Maybe that's a good idea for old people as well."
+  },
+  {
+   "spk": "B",
+   "start": 1643.97,
+   "end": 1646.62,
+   "text": "Yeah, i if you're in the dark, you can't see the remote."
+  },
+  {
+   "spk": "C",
+   "start": 1644.34,
+   "end": 1644.62,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1647.06,
+   "end": 1650.23,
+   "text": "It's only few LEDs. Only four or something. Four LED."
+  },
+  {
+   "spk": "C",
+   "start": 1647.23,
+   "end": 1647.43,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1650.88,
+   "end": 1655.7,
+   "text": "No, I dunno. But if we use a battery station, which I think we will use"
+  },
+  {
+   "spk": "D",
+   "start": 1656.02,
+   "end": 1657.07,
+   "text": "Yeah, I uh"
+  },
+  {
+   "spk": "A",
+   "start": 1656.79,
+   "end": 1658.34,
+   "text": "Yeah, that's a good idea, okay."
+  },
+  {
+   "spk": "C",
+   "start": 1657.8,
+   "end": 1659.84,
+   "text": "Yeah. We'll have enough power to"
+  },
+  {
+   "spk": "A",
+   "start": 1659.9,
+   "end": 1662.83,
+   "text": "Everything agre Everyone agrees with that, or Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1662.09,
+   "end": 1662.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1662.15,
+   "end": 1662.45,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1662.71,
+   "end": 1662.87,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 1664.01,
+   "end": 1671.72,
+   "text": "Maybe what Paul said, uh under the on the on the home station, uh a button to uh to call your uh remote control, that it beeps."
+  },
+  {
+   "spk": "A",
+   "start": 1665.89,
+   "end": 1666.46,
+   "text": "Yeah, and then you"
+  },
+  {
+   "spk": "A",
+   "start": 1671.0,
+   "end": 1674.95,
+   "text": "Okay, yeah. But you have to make a sound device in it then."
+  },
+  {
+   "spk": "B",
+   "start": 1672.39,
+   "end": 1673.27,
+   "text": "And also it's"
+  },
+  {
+   "spk": "D",
+   "start": 1674.86,
+   "end": 1676.17,
+   "text": "Yeah, there must be sound in it."
+  },
+  {
+   "spk": "C",
+   "start": 1676.69,
+   "end": 1676.96,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1676.85,
+   "end": 1677.41,
+   "text": "But Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1677.89,
+   "end": 1679.41,
+   "text": "Okay, it shouldn't take much"
+  },
+  {
+   "spk": "D",
+   "start": 1678.0,
+   "end": 1678.56,
+   "text": "I dunno."
+  },
+  {
+   "spk": "C",
+   "start": 1679.05,
+   "end": 1682.22,
+   "text": "Yeah. B maybe it's that that's a little too hard to make."
+  },
+  {
+   "spk": "C",
+   "start": 1683.62,
+   "end": 1690.03,
+   "text": "Especially for that kind of money. Because it's i it has to be Yeah. Production cost is uh t uh twelve and a half."
+  },
+  {
+   "spk": "D",
+   "start": 1685.44,
+   "end": 1688.6,
+   "text": "Mm uh, twenty five Euros, I think we can make it. Bec"
+  },
+  {
+   "spk": "B",
+   "start": 1687.32,
+   "end": 1687.79,
+   "text": "Uh I th"
+  },
+  {
+   "spk": "D",
+   "start": 1689.93,
+   "end": 1696.6,
+   "text": "Twelve and a half, okay. But but we only have to make it for television, and um we must have something special. So"
+  },
+  {
+   "spk": "C",
+   "start": 1693.49,
+   "end": 1694.0,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1694.02,
+   "end": 1706.97,
+   "text": "I think uh you also have uh remote controls with a lot of options. But we lose about ninety percent of those options. So I think you can uh"
+  },
+  {
+   "spk": "D",
+   "start": 1705.1,
+   "end": 1705.56,
+   "text": "Uh."
+  },
+  {
+   "spk": "D",
+   "start": 1706.94,
+   "end": 1709.22,
+   "text": "We have to give our customers some extras."
+  },
+  {
+   "spk": "B",
+   "start": 1709.46,
+   "end": 1711.88,
+   "text": "Yeah. I think we will save money with that."
+  },
+  {
+   "spk": "C",
+   "start": 1710.21,
+   "end": 1710.84,
+   "text": "Yeah, okay."
+  },
+  {
+   "spk": "A",
+   "start": 1712.76,
+   "end": 1715.13,
+   "text": "Okay. Are you almost finished or just"
+  },
+  {
+   "spk": "C",
+   "start": 1714.77,
+   "end": 1720.8,
+   "text": "Yeah, the the personal preference, I didn't fill it out. Because I was short on time. But um"
+  },
+  {
+   "spk": "A",
+   "start": 1717.93,
+   "end": 1719.96,
+   "text": "Okay. Okay. No worry."
+  },
+  {
+   "spk": "C",
+   "start": 1722.33,
+   "end": 1727.12,
+   "text": "Basically what we could do too is uh have a Bluetooth uh integration."
+  },
+  {
+   "spk": "A",
+   "start": 1727.72,
+   "end": 1731.21,
+   "text": "Yeah, I just want to talk some about some more. So maybe you have to Yeah? Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1730.19,
+   "end": 1730.94,
+   "text": "Yeah? Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1742.85,
+   "end": 1746.66,
+   "text": "So this Oh, sorry. Wh what's that?"
+  },
+  {
+   "spk": "A",
+   "start": 1752.42,
+   "end": 1761.05,
+   "text": "So uh Oh, sorry. We have some new uh project requirements. We have to have a look what they are. They're still in um"
+  },
+  {
+   "spk": "A",
+   "start": 1763.47,
+   "end": 1773.06,
+   "text": "Uh teletext has become outdated since the popularity of internet. So a teletext option, maybe we have to skip that one. I'm not sure. I don't think so, but"
+  },
+  {
+   "spk": "C",
+   "start": 1772.33,
+   "end": 1776.72,
+   "text": "No, and I I think a lot of people use uh teletext, still use."
+  },
+  {
+   "spk": "D",
+   "start": 1772.53,
+   "end": 1773.17,
+   "text": "No."
+  },
+  {
+   "spk": "A",
+   "start": 1774.59,
+   "end": 1782.03,
+   "text": "Yeah, and it's it's on your comp it's on your television. It's only one button. So I don't think it is We definitely should use it. Um"
+  },
+  {
+   "spk": "D",
+   "start": 1778.2,
+   "end": 1778.47,
+   "text": "Uh."
+  },
+  {
+   "spk": "B",
+   "start": 1778.42,
+   "end": 1779.01,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1779.06,
+   "end": 1779.41,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1783.17,
+   "end": 1787.59,
+   "text": "Yeah, that's uh what I told you. The remote control should only be used for a television. So that's maybe easier."
+  },
+  {
+   "spk": "A",
+   "start": 1789.0,
+   "end": 1792.97,
+   "text": "And um the the forty plus people, I already told you."
+  },
+  {
+   "spk": "A",
+   "start": 1796.83,
+   "end": 1811.55,
+   "text": "Oh no, sorry. Oh, this is a problem. Oh sorry about that. The new product should reach a new market with customers are the younger than forty. So it should be flashy or just more interesting. I'm sorry about that. I just I just didn't read it well."
+  },
+  {
+   "spk": "D",
+   "start": 1807.16,
+   "end": 1807.88,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1807.24,
+   "end": 1808.68,
+   "text": "Oh. Mm."
+  },
+  {
+   "spk": "B",
+   "start": 1808.28,
+   "end": 1809.98,
+   "text": "Okay, that's It changes things."
+  },
+  {
+   "spk": "A",
+   "start": 1812.88,
+   "end": 1816.35,
+   "text": "So does it make some decision about that?"
+  },
+  {
+   "spk": "D",
+   "start": 1814.82,
+   "end": 1815.38,
+   "text": "Changes."
+  },
+  {
+   "spk": "B",
+   "start": 1816.97,
+   "end": 1817.7,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 1817.2,
+   "end": 1820.1,
+   "text": "Yeah. That kinda changes the whole situation."
+  },
+  {
+   "spk": "D",
+   "start": 1818.42,
+   "end": 1818.64,
+   "text": "Uh"
+  },
+  {
+   "spk": "B",
+   "start": 1821.04,
+   "end": 1831.4,
+   "text": "Well yeah, then we have to make some nice features. I think uh the thing in the dark is a good way, to make it more like a mobile phone. More modern."
+  },
+  {
+   "spk": "A",
+   "start": 1828.49,
+   "end": 1829.46,
+   "text": "That still stays."
+  },
+  {
+   "spk": "A",
+   "start": 1830.5,
+   "end": 1830.93,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1831.71,
+   "end": 1832.02,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1832.94,
+   "end": 1834.75,
+   "text": "That's important I think and"
+  },
+  {
+   "spk": "D",
+   "start": 1834.67,
+   "end": 1837.76,
+   "text": "L_C_D_ doesn't work for uh twelve and a half Euros I think."
+  },
+  {
+   "spk": "B",
+   "start": 1838.09,
+   "end": 1844.07,
+   "text": "And I d I don't don't think it's very usable in a remote control, especially when you only have T_V_ functions on it."
+  },
+  {
+   "spk": "D",
+   "start": 1843.79,
+   "end": 1844.25,
+   "text": "Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1845.63,
+   "end": 1845.89,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1845.72,
+   "end": 1852.91,
+   "text": "Mm ah I I don't y you'll use it often, because you can see on the television wh what channel you"
+  },
+  {
+   "spk": "B",
+   "start": 1845.97,
+   "end": 1846.61,
+   "text": "So"
+  },
+  {
+   "spk": "D",
+   "start": 1851.81,
+   "end": 1856.8,
+   "text": "Oh, I'm watching uh the channel one. Okay. No, it's not"
+  },
+  {
+   "spk": "B",
+   "start": 1856.17,
+   "end": 1863.65,
+   "text": "Yeah, I tho I think that's not usable. So, but uh Yeah. What other features can we put in?"
+  },
+  {
+   "spk": "C",
+   "start": 1858.29,
+   "end": 1858.73,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 1864.23,
+   "end": 1880.47,
+   "text": "Yeah. I think you you have to make it a bit flashy and and popular. And uh then the usability is not that required, because the Like in the mobile phones, usability is not that good I think."
+  },
+  {
+   "spk": "D",
+   "start": 1879.53,
+   "end": 1895.34,
+   "text": "But uh some of you had uh something to read about um uh speech uh recognition. About you said one and the television turns on one. Is that reachable maybe? That's very That's fancy. That's cool. Twelve and you've got twelve."
+  },
+  {
+   "spk": "C",
+   "start": 1891.14,
+   "end": 1891.88,
+   "text": "I didn't read"
+  },
+  {
+   "spk": "B",
+   "start": 1892.82,
+   "end": 1894.33,
+   "text": "It's very fashion."
+  },
+  {
+   "spk": "C",
+   "start": 1893.32,
+   "end": 1895.9,
+   "text": "I didn't read any b Yeah. Yeah okay."
+  },
+  {
+   "spk": "B",
+   "start": 1896.8,
+   "end": 1897.59,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 1896.84,
+   "end": 1903.27,
+   "text": "Only the numbers, only numbers. Uh furthermore nothing. But only the numbers, one to twenty or something. That should be cool."
+  },
+  {
+   "spk": "C",
+   "start": 1897.06,
+   "end": 1897.63,
+   "text": "I I know."
+  },
+  {
+   "spk": "C",
+   "start": 1902.33,
+   "end": 1902.52,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1903.44,
+   "end": 1905.19,
+   "text": "Yeah, maybe we have to integrate that as well."
+  },
+  {
+   "spk": "A",
+   "start": 1906.37,
+   "end": 1907.96,
+   "text": "If it's possible. But"
+  },
+  {
+   "spk": "D",
+   "start": 1907.39,
+   "end": 1909.73,
+   "text": "If it's possible, I dunno. I didn't read it."
+  },
+  {
+   "spk": "C",
+   "start": 1908.29,
+   "end": 1909.11,
+   "text": "Yeah, I don't know."
+  },
+  {
+   "spk": "A",
+   "start": 1908.97,
+   "end": 1913.26,
+   "text": "I don't think it's very expensive actually. Why should it? You only have a microphone in it."
+  },
+  {
+   "spk": "B",
+   "start": 1909.61,
+   "end": 1909.69,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 1911.55,
+   "end": 1915.58,
+   "text": "Uh if i if i I didn't have information about that."
+  },
+  {
+   "spk": "B",
+   "start": 1911.59,
+   "end": 1913.07,
+   "text": "Yeah, I think it's"
+  },
+  {
+   "spk": "C",
+   "start": 1913.63,
+   "end": 1920.11,
+   "text": "Yeah. But it has to work. And and and does it have to work only in English, or in Dutch too or"
+  },
+  {
+   "spk": "A",
+   "start": 1919.54,
+   "end": 1920.21,
+   "text": "Nah, maybe"
+  },
+  {
+   "spk": "D",
+   "start": 1920.33,
+   "end": 1921.67,
+   "text": "Ah that's a problem, but"
+  },
+  {
+   "spk": "C",
+   "start": 1922.21,
+   "end": 1925.17,
+   "text": "And and uh w Yeah?"
+  },
+  {
+   "spk": "D",
+   "start": 1923.13,
+   "end": 1925.07,
+   "text": "Uh only in English. Only in English I think."
+  },
+  {
+   "spk": "B",
+   "start": 1924.1,
+   "end": 1931.8,
+   "text": "What But uh I dunno how that works then. Uh does your uh Does it lie in the centre of the room and can you scream from wherever"
+  },
+  {
+   "spk": "C",
+   "start": 1927.66,
+   "end": 1929.92,
+   "text": "Yeah, it's probably my job to figure that out, but"
+  },
+  {
+   "spk": "D",
+   "start": 1933.02,
+   "end": 1933.4,
+   "text": "No, that"
+  },
+  {
+   "spk": "B",
+   "start": 1933.04,
+   "end": 1935.19,
+   "text": "uh one to have in channel one?"
+  },
+  {
+   "spk": "D",
+   "start": 1934.66,
+   "end": 1939.89,
+   "text": "Yeah, then th we have to think about that. But do do we do it? It's more if we if we do it."
+  },
+  {
+   "spk": "B",
+   "start": 1938.11,
+   "end": 1942.18,
+   "text": "Yeah, I dunno. So, is it very usable? That's what I'm looking at."
+  },
+  {
+   "spk": "C",
+   "start": 1942.62,
+   "end": 1945.72,
+   "text": "And and do you have to speak in in like in a thing or"
+  },
+  {
+   "spk": "D",
+   "start": 1944.85,
+   "end": 1945.21,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1946.53,
+   "end": 1947.17,
+   "text": "Is"
+  },
+  {
+   "spk": "A",
+   "start": 1946.81,
+   "end": 1951.82,
+   "text": "Maybe maybe it's too hard to uh to realise that. It We have short time to to put it on the market, so that"
+  },
+  {
+   "spk": "C",
+   "start": 1949.4,
+   "end": 1950.13,
+   "text": "Yeah, I dunno."
+  },
+  {
+   "spk": "D",
+   "start": 1952.44,
+   "end": 1952.72,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1952.85,
+   "end": 1953.72,
+   "text": "Mm Yeah well"
+  },
+  {
+   "spk": "A",
+   "start": 1952.85,
+   "end": 1955.11,
+   "text": "We have to do a lot of testing before we can do that."
+  },
+  {
+   "spk": "C",
+   "start": 1955.78,
+   "end": 1956.99,
+   "text": "Yeah, I think so."
+  },
+  {
+   "spk": "A",
+   "start": 1956.95,
+   "end": 1960.15,
+   "text": "We make uh make uh, we can make th th the new remote control very flashy."
+  },
+  {
+   "spk": "D",
+   "start": 1956.97,
+   "end": 1957.62,
+   "text": "Yeah, and uh and uh"
+  },
+  {
+   "spk": "B",
+   "start": 1958.08,
+   "end": 1958.39,
+   "text": "It's"
+  },
+  {
+   "spk": "D",
+   "start": 1960.03,
+   "end": 1965.53,
+   "text": "In uh indeed uh the languages are a difficult thing. Uh because we we have a lot of languages."
+  },
+  {
+   "spk": "B",
+   "start": 1963.25,
+   "end": 1972.02,
+   "text": "I d Yeah. I don't think it's uh useful enough to take the effort to design something with uh speech recognition."
+  },
+  {
+   "spk": "A",
+   "start": 1963.34,
+   "end": 1963.49,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1964.92,
+   "end": 1965.51,
+   "text": "And and"
+  },
+  {
+   "spk": "C",
+   "start": 1972.48,
+   "end": 1979.05,
+   "text": "Yeah, and also if if you have a good speech uh speech recognition, you can just throw the uh"
+  },
+  {
+   "spk": "A",
+   "start": 1972.55,
+   "end": 1973.64,
+   "text": "Yeah. I think so."
+  },
+  {
+   "spk": "D",
+   "start": 1977.52,
+   "end": 1977.93,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1979.2,
+   "end": 1985.43,
+   "text": "A uh someone says that uh give me one Coke, and the T_V_ turns uh to one. Yeah, it's not uh"
+  },
+  {
+   "spk": "C",
+   "start": 1980.55,
+   "end": 1985.56,
+   "text": "the remote away. Mm. Hmm. Mm. Yeah, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1984.86,
+   "end": 1992.6,
+   "text": "Yeah. Well yeah, that's the right command. And then you have to say uh T_V_ channel one, or something. Not just one, but"
+  },
+  {
+   "spk": "C",
+   "start": 1986.61,
+   "end": 1986.84,
+   "text": "But"
+  },
+  {
+   "spk": "C",
+   "start": 1990.58,
+   "end": 1991.38,
+   "text": "Hmm yeah,"
+  },
+  {
+   "spk": "C",
+   "start": 1992.4,
+   "end": 1993.44,
+   "text": "T_V_ one."
+  },
+  {
+   "spk": "D",
+   "start": 1992.4,
+   "end": 1997.61,
+   "text": "Okay, but th that becomes your f Uh uh because that's very hard for uh speech recognition."
+  },
+  {
+   "spk": "B",
+   "start": 1998.45,
+   "end": 2002.17,
+   "text": "Well I dunno. But I don't think, it just ain't useful enough."
+  },
+  {
+   "spk": "C",
+   "start": 1998.61,
+   "end": 1999.16,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2002.7,
+   "end": 2003.04,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 2003.11,
+   "end": 2020.42,
+   "text": "So we have to make some decisions. So you can see on the uh So we have to know what we're going to put on. Do we, do we make uh a light under the under the n under the numbers and everything? Do If you press something, it lights up for a few seconds, so you can see what other but buttons there are, okay?"
+  },
+  {
+   "spk": "D",
+   "start": 2004.81,
+   "end": 2006.25,
+   "text": "Okay, no speech recognition."
+  },
+  {
+   "spk": "B",
+   "start": 2014.13,
+   "end": 2015.07,
+   "text": "Yeah, I think so."
+  },
+  {
+   "spk": "C",
+   "start": 2020.61,
+   "end": 2021.22,
+   "text": "Yeah, that's good."
+  },
+  {
+   "spk": "B",
+   "start": 2021.41,
+   "end": 2021.6,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 2021.55,
+   "end": 2024.83,
+   "text": "Okay, we just take that one. And what else, we have"
+  },
+  {
+   "spk": "B",
+   "start": 2024.76,
+   "end": 2026.95,
+   "text": "Also the one in the dark. So uh"
+  },
+  {
+   "spk": "B",
+   "start": 2028.11,
+   "end": 2030.23,
+   "text": "It lights up when it's dark? I didn't"
+  },
+  {
+   "spk": "A",
+   "start": 2029.61,
+   "end": 2034.61,
+   "text": "Yeah, but it's Oh th I thought would, that that would be the same. If you push something, it it all lights up."
+  },
+  {
+   "spk": "B",
+   "start": 2032.69,
+   "end": 2035.03,
+   "text": "Okay. Yeah, but um"
+  },
+  {
+   "spk": "D",
+   "start": 2033.13,
+   "end": 2046.36,
+   "text": "Yeah. Yeah yeah, it it mustn't work all the time. It uh uh it have to work only when you use it. So if you No, if you use one button, it must turn uh on for twenty seconds, and then it must turn off."
+  },
+  {
+   "spk": "B",
+   "start": 2036.4,
+   "end": 2037.41,
+   "text": "Yes, that's what I mean."
+  },
+  {
+   "spk": "A",
+   "start": 2039.26,
+   "end": 2040.77,
+   "text": "Or you can switch it on or something."
+  },
+  {
+   "spk": "B",
+   "start": 2041.08,
+   "end": 2042.33,
+   "text": "Or maybe when you yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2043.5,
+   "end": 2044.36,
+   "text": "It lights up all."
+  },
+  {
+   "spk": "A",
+   "start": 2044.56,
+   "end": 2048.88,
+   "text": "Yeah, that's right. You have to Yeah, that's right. That's what I said. It's the same as the telephone. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2046.82,
+   "end": 2048.95,
+   "text": "Okay yeah. D Yeah, alright. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2051.25,
+   "end": 2061.59,
+   "text": "And do we use a a Uh what's it called? Like a iMac, if you can look through it. Or just a normal remote control."
+  },
+  {
+   "spk": "B",
+   "start": 2060.52,
+   "end": 2067.08,
+   "text": "Maybe just as an option, w like we discussed, like iPod. Different colours, uh maybe use even different fonts."
+  },
+  {
+   "spk": "C",
+   "start": 2060.55,
+   "end": 2062.66,
+   "text": "Mm, maybe it's a good idea."
+  },
+  {
+   "spk": "A",
+   "start": 2067.72,
+   "end": 2067.93,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2067.74,
+   "end": 2068.43,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2068.2,
+   "end": 2069.1,
+   "text": "Like uh phones."
+  },
+  {
+   "spk": "A",
+   "start": 2069.54,
+   "end": 2073.35,
+   "text": "Different colours. Okay, so y you just make it th through You look through it? Okay."
+  },
+  {
+   "spk": "C",
+   "start": 2070.54,
+   "end": 2071.1,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 2070.86,
+   "end": 2073.3,
+   "text": "A see-through. Mm, that's cool."
+  },
+  {
+   "spk": "B",
+   "start": 2072.54,
+   "end": 2074.57,
+   "text": "Yeah. Uh as an option maybe."
+  },
+  {
+   "spk": "A",
+   "start": 2075.39,
+   "end": 2084.74,
+   "text": "And so the buttons we have, this is, yeah, this is normal. We put in the the simple buttons on the top, and probably the the the more complicated buttons down there."
+  },
+  {
+   "spk": "B",
+   "start": 2079.44,
+   "end": 2080.09,
+   "text": "It's the standard"
+  },
+  {
+   "spk": "B",
+   "start": 2081.64,
+   "end": 2087.87,
+   "text": "Yeah, uh Yeah, we but we don't We don't really have any complicated buttons."
+  },
+  {
+   "spk": "D",
+   "start": 2083.48,
+   "end": 2085.58,
+   "text": "But you have You had a lot of different buttons."
+  },
+  {
+   "spk": "C",
+   "start": 2086.05,
+   "end": 2086.39,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 2086.91,
+   "end": 2097.02,
+   "text": "Yeah, maybe you have you have to Uh when you use teletec teletext, you can press a green or a red button to go to the next one, or to go to the previous one."
+  },
+  {
+   "spk": "B",
+   "start": 2093.82,
+   "end": 2094.57,
+   "text": "Yeah okay, but"
+  },
+  {
+   "spk": "B",
+   "start": 2095.82,
+   "end": 2102.78,
+   "text": "Yeah, well w I think the buttons are very easy. With just uh standard buttons we just have so little"
+  },
+  {
+   "spk": "A",
+   "start": 2101.7,
+   "end": 2109.38,
+   "text": "O but maybe you can put um the g the options of teletext on the second level of the remote control. Because you ne almost never use it."
+  },
+  {
+   "spk": "B",
+   "start": 2107.5,
+   "end": 2112.84,
+   "text": "No, I don't need don't need Uh teletext options are only four buttons or something."
+  },
+  {
+   "spk": "C",
+   "start": 2113.67,
+   "end": 2123.17,
+   "text": "Yeah, but younger people I think um more often use the internet and elderly people often use teletext. So uh"
+  },
+  {
+   "spk": "A",
+   "start": 2122.71,
+   "end": 2123.51,
+   "text": "Yeah, that's right."
+  },
+  {
+   "spk": "B",
+   "start": 2122.9,
+   "end": 2124.03,
+   "text": "I use teletext as well."
+  },
+  {
+   "spk": "D",
+   "start": 2123.04,
+   "end": 2125.62,
+   "text": "No, I use te teletext every day, I think."
+  },
+  {
+   "spk": "C",
+   "start": 2125.72,
+   "end": 2126.74,
+   "text": "Hmm. Okay."
+  },
+  {
+   "spk": "A",
+   "start": 2126.44,
+   "end": 2130.84,
+   "text": "Yeah. For me too, it is. So we just keep it one level then? Okay."
+  },
+  {
+   "spk": "B",
+   "start": 2130.21,
+   "end": 2139.84,
+   "text": "Yeah yeah, one level. And I think, uh 'cause um we don't have that many buttons, I think the design is most important. You can d uh integrate the buttons in the design very much."
+  },
+  {
+   "spk": "D",
+   "start": 2130.85,
+   "end": 2130.99,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 2136.99,
+   "end": 2137.21,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2140.78,
+   "end": 2140.92,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2140.9,
+   "end": 2144.04,
+   "text": "'Cause simple buttons. If you put one above it, it's clear."
+  },
+  {
+   "spk": "A",
+   "start": 2142.47,
+   "end": 2142.78,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 2144.36,
+   "end": 2144.63,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 2146.77,
+   "end": 2154.59,
+   "text": "So that's it for toda for We're going to have a lunch lunch break. Um"
+  },
+  {
+   "spk": "B",
+   "start": 2156.67,
+   "end": 2157.69,
+   "text": "How long is lunch break?"
+  },
+  {
+   "spk": "A",
+   "start": 2159.86,
+   "end": 2162.34,
+   "text": "So yeah, you know what you have to do. This is uh this is it."
+  },
+  {
+   "spk": "A",
+   "start": 2163.58,
+   "end": 2165.39,
+   "text": "You get your meal and everything, so"
+  },
+  {
+   "spk": "D",
+   "start": 2165.32,
+   "end": 2168.3,
+   "text": "Trendwatching. Okay. That's fine."
+  },
+  {
+   "spk": "A",
+   "start": 2166.97,
+   "end": 2167.34,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2175.89,
+   "end": 2176.23,
+   "text": "Yo."
+  },
+  {
+   "spk": "A",
+   "start": 2179.9,
+   "end": 2183.2,
+   "text": "So, we're finished for t for this time. We're going to have some lunch."
+  },
+  {
+   "spk": "B",
+   "start": 2183.37,
+   "end": 2183.83,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 2193.37,
+   "end": 2193.7,
+   "text": "Bye."
+  },
+  {
+   "spk": "A",
+   "start": 2203.1,
+   "end": 2203.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2203.12,
+   "end": 2205.42,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2207.82,
+   "end": 2209.05,
+   "text": "Mm. Uh."
+  }
+ ],
+ "diarization": [
+  [
+   34.67,
+   40.03,
+   "A"
+  ],
+  [
+   40.34,
+   40.92,
+   "D"
+  ],
+  [
+   41.4,
+   41.81,
+   "A"
+  ],
+  [
+   42.24,
+   43.06,
+   "D"
+  ],
+  [
+   43.85,
+   44.83,
+   "A"
+  ],
+  [
+   45.83,
+   46.7,
+   "D"
+  ],
+  [
+   46.45,
+   46.72,
+   "A"
+  ],
+  [
+   48.32,
+   50.75,
+   "D"
+  ],
+  [
+   49.76,
+   50.04,
+   "A"
+  ],
+  [
+   51.38,
+   53.4,
+   "A"
+  ],
+  [
+   53.66,
+   54.33,
+   "D"
+  ],
+  [
+   56.72,
+   58.86,
+   "D"
+  ],
+  [
+   62.78,
+   64.31,
+   "A"
+  ],
+  [
+   62.88,
+   66.07,
+   "D"
+  ],
+  [
+   67.3,
+   67.69,
+   "A"
+  ],
+  [
+   69.33,
+   70.95,
+   "A"
+  ],
+  [
+   71.31,
+   73.16,
+   "B"
+  ],
+  [
+   75.26,
+   83.33,
+   "A"
+  ],
+  [
+   75.33,
+   79.47,
+   "B"
+  ],
+  [
+   80.87,
+   81.3,
+   "B"
+  ],
+  [
+   84.0,
+   84.73,
+   "C"
+  ],
+  [
+   85.28,
+   86.83,
+   "A"
+  ],
+  [
+   87.41,
+   87.73,
+   "C"
+  ],
+  [
+   87.86,
+   88.42,
+   "A"
+  ],
+  [
+   89.01,
+   92.88,
+   "C"
+  ],
+  [
+   92.84,
+   94.0,
+   "A"
+  ],
+  [
+   97.16,
+   99.35,
+   "C"
+  ],
+  [
+   97.23,
+   97.36,
+   "B"
+  ],
+  [
+   98.82,
+   104.49,
+   "A"
+  ],
+  [
+   99.89,
+   101.27,
+   "B"
+  ],
+  [
+   102.72,
+   104.03,
+   "D"
+  ],
+  [
+   106.89,
+   109.84,
+   "B"
+  ],
+  [
+   109.33,
+   114.17,
+   "A"
+  ],
+  [
+   119.34,
+   123.27,
+   "A"
+  ],
+  [
+   126.21,
+   135.57,
+   "A"
+  ],
+  [
+   131.16,
+   131.96,
+   "B"
+  ],
+  [
+   137.03,
+   145.73,
+   "A"
+  ],
+  [
+   147.78,
+   150.05,
+   "A"
+  ],
+  [
+   151.83,
+   152.72,
+   "A"
+  ],
+  [
+   153.95,
+   154.18,
+   "C"
+  ],
+  [
+   154.37,
+   156.71,
+   "A"
+  ],
+  [
+   157.69,
+   160.05,
+   "B"
+  ],
+  [
+   157.77,
+   158.4,
+   "C"
+  ],
+  [
+   159.02,
+   166.53,
+   "A"
+  ],
+  [
+   159.61,
+   160.18,
+   "C"
+  ],
+  [
+   167.75,
+   194.69,
+   "A"
+  ],
+  [
+   184.53,
+   185.06,
+   "B"
+  ],
+  [
+   184.67,
+   185.46,
+   "D"
+  ],
+  [
+   196.04,
+   197.23,
+   "A"
+  ],
+  [
+   198.55,
+   204.75,
+   "A"
+  ],
+  [
+   206.1,
+   219.34,
+   "A"
+  ],
+  [
+   219.65,
+   220.16,
+   "B"
+  ],
+  [
+   225.01,
+   225.58,
+   "A"
+  ],
+  [
+   229.75,
+   234.11,
+   "A"
+  ],
+  [
+   234.24,
+   235.17,
+   "B"
+  ],
+  [
+   235.03,
+   235.68,
+   "D"
+  ],
+  [
+   235.61,
+   237.16,
+   "A"
+  ],
+  [
+   237.45,
+   237.9,
+   "B"
+  ],
+  [
+   240.63,
+   241.19,
+   "D"
+  ],
+  [
+   249.67,
+   250.53,
+   "D"
+  ],
+  [
+   251.55,
+   252.75,
+   "B"
+  ],
+  [
+   260.2,
+   270.65,
+   "D"
+  ],
+  [
+   272.68,
+   282.96,
+   "D"
+  ],
+  [
+   283.68,
+   288.92,
+   "A"
+  ],
+  [
+   285.97,
+   286.65,
+   "D"
+  ],
+  [
+   286.93,
+   290.23,
+   "B"
+  ],
+  [
+   287.91,
+   308.23,
+   "D"
+  ],
+  [
+   289.65,
+   289.94,
+   "A"
+  ],
+  [
+   308.92,
+   324.42,
+   "D"
+  ],
+  [
+   325.12,
+   355.64,
+   "D"
+  ],
+  [
+   356.96,
+   370.28,
+   "D"
+  ],
+  [
+   369.77,
+   372.34,
+   "A"
+  ],
+  [
+   371.73,
+   382.87,
+   "D"
+  ],
+  [
+   375.68,
+   376.23,
+   "A"
+  ],
+  [
+   377.57,
+   377.77,
+   "A"
+  ],
+  [
+   384.34,
+   385.77,
+   "D"
+  ],
+  [
+   386.0,
+   389.04,
+   "A"
+  ],
+  [
+   386.87,
+   387.45,
+   "D"
+  ],
+  [
+   388.96,
+   416.44,
+   "D"
+  ],
+  [
+   389.83,
+   390.27,
+   "C"
+  ],
+  [
+   415.66,
+   416.17,
+   "B"
+  ],
+  [
+   416.77,
+   422.94,
+   "B"
+  ],
+  [
+   423.07,
+   450.65,
+   "D"
+  ],
+  [
+   452.34,
+   465.4,
+   "D"
+  ],
+  [
+   465.99,
+   481.97,
+   "D"
+  ],
+  [
+   482.59,
+   510.98,
+   "D"
+  ],
+  [
+   511.16,
+   514.96,
+   "A"
+  ],
+  [
+   513.61,
+   519.25,
+   "D"
+  ],
+  [
+   518.2,
+   523.23,
+   "A"
+  ],
+  [
+   521.42,
+   532.98,
+   "D"
+  ],
+  [
+   522.37,
+   522.71,
+   "B"
+  ],
+  [
+   526.89,
+   528.93,
+   "A"
+  ],
+  [
+   530.86,
+   531.14,
+   "C"
+  ],
+  [
+   534.25,
+   546.6,
+   "D"
+  ],
+  [
+   547.23,
+   560.13,
+   "D"
+  ],
+  [
+   560.2,
+   562.43,
+   "A"
+  ],
+  [
+   561.29,
+   573.86,
+   "D"
+  ],
+  [
+   573.89,
+   576.53,
+   "B"
+  ],
+  [
+   577.0,
+   602.8,
+   "D"
+  ],
+  [
+   604.39,
+   606.29,
+   "D"
+  ],
+  [
+   605.86,
+   609.3,
+   "A"
+  ],
+  [
+   608.0,
+   608.44,
+   "B"
+  ],
+  [
+   608.7,
+   612.25,
+   "D"
+  ],
+  [
+   612.09,
+   613.2,
+   "B"
+  ],
+  [
+   612.14,
+   612.39,
+   "A"
+  ],
+  [
+   613.32,
+   615.02,
+   "A"
+  ],
+  [
+   615.51,
+   616.61,
+   "B"
+  ],
+  [
+   616.38,
+   616.96,
+   "A"
+  ],
+  [
+   617.45,
+   625.62,
+   "C"
+  ],
+  [
+   617.52,
+   618.13,
+   "B"
+  ],
+  [
+   622.21,
+   622.45,
+   "B"
+  ],
+  [
+   623.22,
+   626.9,
+   "D"
+  ],
+  [
+   624.0,
+   624.81,
+   "A"
+  ],
+  [
+   625.15,
+   641.35,
+   "B"
+  ],
+  [
+   640.84,
+   642.24,
+   "A"
+  ],
+  [
+   643.07,
+   644.97,
+   "D"
+  ],
+  [
+   644.29,
+   644.64,
+   "A"
+  ],
+  [
+   645.72,
+   646.03,
+   "C"
+  ],
+  [
+   648.48,
+   651.52,
+   "D"
+  ],
+  [
+   649.13,
+   651.01,
+   "A"
+  ],
+  [
+   650.87,
+   652.95,
+   "B"
+  ],
+  [
+   654.98,
+   655.83,
+   "B"
+  ],
+  [
+   654.99,
+   659.07,
+   "A"
+  ],
+  [
+   657.61,
+   658.05,
+   "B"
+  ],
+  [
+   666.05,
+   668.43,
+   "B"
+  ],
+  [
+   670.23,
+   683.57,
+   "B"
+  ],
+  [
+   684.8,
+   696.37,
+   "B"
+  ],
+  [
+   697.08,
+   700.28,
+   "A"
+  ],
+  [
+   700.16,
+   726.27,
+   "B"
+  ],
+  [
+   701.88,
+   702.16,
+   "A"
+  ],
+  [
+   727.49,
+   735.44,
+   "B"
+  ],
+  [
+   736.75,
+   742.97,
+   "B"
+  ],
+  [
+   742.74,
+   743.07,
+   "A"
+  ],
+  [
+   744.32,
+   746.94,
+   "B"
+  ],
+  [
+   748.3,
+   754.84,
+   "B"
+  ],
+  [
+   756.13,
+   759.34,
+   "B"
+  ],
+  [
+   760.5,
+   778.54,
+   "B"
+  ],
+  [
+   773.36,
+   773.83,
+   "A"
+  ],
+  [
+   778.78,
+   785.41,
+   "C"
+  ],
+  [
+   786.66,
+   786.96,
+   "C"
+  ],
+  [
+   787.48,
+   787.95,
+   "B"
+  ],
+  [
+   787.56,
+   791.48,
+   "A"
+  ],
+  [
+   789.65,
+   797.26,
+   "B"
+  ],
+  [
+   797.8,
+   806.95,
+   "C"
+  ],
+  [
+   806.13,
+   828.08,
+   "B"
+  ],
+  [
+   807.45,
+   807.89,
+   "A"
+  ],
+  [
+   818.33,
+   818.56,
+   "C"
+  ],
+  [
+   826.65,
+   832.06,
+   "C"
+  ],
+  [
+   833.07,
+   834.39,
+   "B"
+  ],
+  [
+   834.71,
+   839.4,
+   "C"
+  ],
+  [
+   840.21,
+   846.22,
+   "A"
+  ],
+  [
+   840.27,
+   840.96,
+   "B"
+  ],
+  [
+   840.69,
+   842.68,
+   "C"
+  ],
+  [
+   845.29,
+   846.25,
+   "B"
+  ],
+  [
+   845.75,
+   846.68,
+   "C"
+  ],
+  [
+   846.89,
+   847.36,
+   "B"
+  ],
+  [
+   846.92,
+   848.26,
+   "A"
+  ],
+  [
+   848.24,
+   849.57,
+   "B"
+  ],
+  [
+   850.15,
+   853.5,
+   "A"
+  ],
+  [
+   853.77,
+   858.13,
+   "B"
+  ],
+  [
+   855.28,
+   856.13,
+   "C"
+  ],
+  [
+   858.3,
+   858.63,
+   "D"
+  ],
+  [
+   859.42,
+   863.67,
+   "B"
+  ],
+  [
+   862.83,
+   865.09,
+   "A"
+  ],
+  [
+   864.8,
+   871.22,
+   "B"
+  ],
+  [
+   873.09,
+   873.87,
+   "D"
+  ],
+  [
+   873.31,
+   876.3,
+   "B"
+  ],
+  [
+   876.49,
+   879.45,
+   "A"
+  ],
+  [
+   879.53,
+   879.9,
+   "B"
+  ],
+  [
+   879.64,
+   885.71,
+   "C"
+  ],
+  [
+   884.96,
+   888.31,
+   "B"
+  ],
+  [
+   887.73,
+   888.29,
+   "D"
+  ],
+  [
+   888.5,
+   897.5,
+   "C"
+  ],
+  [
+   889.01,
+   892.09,
+   "B"
+  ],
+  [
+   891.21,
+   892.16,
+   "A"
+  ],
+  [
+   898.66,
+   900.74,
+   "C"
+  ],
+  [
+   900.05,
+   903.31,
+   "B"
+  ],
+  [
+   902.06,
+   906.49,
+   "A"
+  ],
+  [
+   904.82,
+   906.52,
+   "D"
+  ],
+  [
+   905.22,
+   908.28,
+   "B"
+  ],
+  [
+   906.43,
+   907.21,
+   "C"
+  ],
+  [
+   909.49,
+   913.1,
+   "B"
+  ],
+  [
+   913.02,
+   920.62,
+   "A"
+  ],
+  [
+   913.11,
+   913.41,
+   "C"
+  ],
+  [
+   919.74,
+   926.3,
+   "B"
+  ],
+  [
+   927.55,
+   928.7,
+   "A"
+  ],
+  [
+   928.34,
+   933.23,
+   "B"
+  ],
+  [
+   933.27,
+   933.58,
+   "A"
+  ],
+  [
+   935.05,
+   937.68,
+   "B"
+  ],
+  [
+   938.0,
+   944.56,
+   "C"
+  ],
+  [
+   944.53,
+   953.71,
+   "B"
+  ],
+  [
+   945.52,
+   946.91,
+   "D"
+  ],
+  [
+   955.48,
+   962.03,
+   "B"
+  ],
+  [
+   955.65,
+   957.82,
+   "D"
+  ],
+  [
+   955.85,
+   957.56,
+   "C"
+  ],
+  [
+   959.47,
+   960.85,
+   "C"
+  ],
+  [
+   962.05,
+   976.18,
+   "D"
+  ],
+  [
+   972.34,
+   972.82,
+   "C"
+  ],
+  [
+   975.67,
+   992.28,
+   "B"
+  ],
+  [
+   976.47,
+   976.83,
+   "C"
+  ],
+  [
+   981.43,
+   981.79,
+   "C"
+  ],
+  [
+   986.84,
+   987.23,
+   "C"
+  ],
+  [
+   993.22,
+   999.94,
+   "A"
+  ],
+  [
+   997.07,
+   998.34,
+   "D"
+  ],
+  [
+   998.21,
+   1012.86,
+   "B"
+  ],
+  [
+   1000.19,
+   1000.48,
+   "D"
+  ],
+  [
+   1007.3,
+   1007.76,
+   "A"
+  ],
+  [
+   1014.42,
+   1018.4,
+   "B"
+  ],
+  [
+   1014.77,
+   1015.45,
+   "C"
+  ],
+  [
+   1019.59,
+   1037.02,
+   "C"
+  ],
+  [
+   1020.51,
+   1021.14,
+   "B"
+  ],
+  [
+   1036.29,
+   1038.4,
+   "B"
+  ],
+  [
+   1038.01,
+   1043.77,
+   "A"
+  ],
+  [
+   1043.5,
+   1046.02,
+   "B"
+  ],
+  [
+   1045.26,
+   1048.2,
+   "A"
+  ],
+  [
+   1049.36,
+   1058.53,
+   "B"
+  ],
+  [
+   1055.06,
+   1056.98,
+   "A"
+  ],
+  [
+   1056.0,
+   1056.58,
+   "C"
+  ],
+  [
+   1059.63,
+   1064.5,
+   "B"
+  ],
+  [
+   1065.46,
+   1070.67,
+   "B"
+  ],
+  [
+   1072.15,
+   1082.84,
+   "B"
+  ],
+  [
+   1084.08,
+   1085.68,
+   "B"
+  ],
+  [
+   1085.72,
+   1089.96,
+   "A"
+  ],
+  [
+   1086.82,
+   1087.31,
+   "B"
+  ],
+  [
+   1090.86,
+   1093.28,
+   "B"
+  ],
+  [
+   1093.11,
+   1097.35,
+   "D"
+  ],
+  [
+   1096.0,
+   1098.4,
+   "A"
+  ],
+  [
+   1097.99,
+   1098.5,
+   "C"
+  ],
+  [
+   1098.61,
+   1100.66,
+   "B"
+  ],
+  [
+   1100.21,
+   1102.76,
+   "D"
+  ],
+  [
+   1102.23,
+   1106.95,
+   "A"
+  ],
+  [
+   1107.4,
+   1111.17,
+   "B"
+  ],
+  [
+   1110.15,
+   1111.64,
+   "A"
+  ],
+  [
+   1112.9,
+   1113.2,
+   "B"
+  ],
+  [
+   1117.33,
+   1119.19,
+   "A"
+  ],
+  [
+   1118.75,
+   1130.55,
+   "B"
+  ],
+  [
+   1121.54,
+   1121.77,
+   "A"
+  ],
+  [
+   1130.85,
+   1131.02,
+   "A"
+  ],
+  [
+   1132.01,
+   1134.39,
+   "B"
+  ],
+  [
+   1135.09,
+   1135.95,
+   "D"
+  ],
+  [
+   1135.49,
+   1139.68,
+   "A"
+  ],
+  [
+   1137.16,
+   1142.43,
+   "B"
+  ],
+  [
+   1153.19,
+   1153.83,
+   "C"
+  ],
+  [
+   1155.48,
+   1157.19,
+   "C"
+  ],
+  [
+   1158.82,
+   1163.51,
+   "C"
+  ],
+  [
+   1165.01,
+   1165.87,
+   "C"
+  ],
+  [
+   1167.41,
+   1184.16,
+   "C"
+  ],
+  [
+   1184.66,
+   1198.16,
+   "C"
+  ],
+  [
+   1199.73,
+   1220.4,
+   "C"
+  ],
+  [
+   1221.6,
+   1226.26,
+   "C"
+  ],
+  [
+   1228.28,
+   1246.32,
+   "C"
+  ],
+  [
+   1236.37,
+   1236.91,
+   "D"
+  ],
+  [
+   1245.63,
+   1249.54,
+   "A"
+  ],
+  [
+   1247.92,
+   1252.0,
+   "C"
+  ],
+  [
+   1250.05,
+   1254.51,
+   "B"
+  ],
+  [
+   1251.34,
+   1252.67,
+   "A"
+  ],
+  [
+   1253.65,
+   1254.58,
+   "D"
+  ],
+  [
+   1254.96,
+   1260.1,
+   "A"
+  ],
+  [
+   1255.16,
+   1255.48,
+   "C"
+  ],
+  [
+   1256.15,
+   1256.73,
+   "B"
+  ],
+  [
+   1260.4,
+   1261.56,
+   "B"
+  ],
+  [
+   1261.35,
+   1264.18,
+   "D"
+  ],
+  [
+   1264.28,
+   1265.58,
+   "C"
+  ],
+  [
+   1264.54,
+   1265.29,
+   "A"
+  ],
+  [
+   1265.23,
+   1267.68,
+   "D"
+  ],
+  [
+   1267.41,
+   1267.66,
+   "C"
+  ],
+  [
+   1267.73,
+   1271.96,
+   "A"
+  ],
+  [
+   1271.62,
+   1272.11,
+   "D"
+  ],
+  [
+   1272.92,
+   1279.0,
+   "C"
+  ],
+  [
+   1274.31,
+   1275.69,
+   "B"
+  ],
+  [
+   1278.51,
+   1280.19,
+   "A"
+  ],
+  [
+   1278.68,
+   1278.98,
+   "B"
+  ],
+  [
+   1278.72,
+   1279.2,
+   "D"
+  ],
+  [
+   1279.99,
+   1280.63,
+   "C"
+  ],
+  [
+   1280.11,
+   1284.22,
+   "B"
+  ],
+  [
+   1285.12,
+   1291.34,
+   "A"
+  ],
+  [
+   1291.49,
+   1295.68,
+   "B"
+  ],
+  [
+   1293.59,
+   1301.14,
+   "C"
+  ],
+  [
+   1297.09,
+   1299.19,
+   "A"
+  ],
+  [
+   1298.49,
+   1299.05,
+   "D"
+  ],
+  [
+   1298.71,
+   1299.2,
+   "B"
+  ],
+  [
+   1300.83,
+   1302.86,
+   "A"
+  ],
+  [
+   1302.61,
+   1306.15,
+   "B"
+  ],
+  [
+   1305.77,
+   1306.12,
+   "D"
+  ],
+  [
+   1306.74,
+   1309.59,
+   "C"
+  ],
+  [
+   1308.12,
+   1312.04,
+   "B"
+  ],
+  [
+   1308.55,
+   1312.47,
+   "A"
+  ],
+  [
+   1311.39,
+   1313.67,
+   "C"
+  ],
+  [
+   1313.6,
+   1314.15,
+   "B"
+  ],
+  [
+   1315.01,
+   1332.89,
+   "C"
+  ],
+  [
+   1334.05,
+   1339.4,
+   "B"
+  ],
+  [
+   1338.67,
+   1351.16,
+   "C"
+  ],
+  [
+   1347.9,
+   1348.41,
+   "B"
+  ],
+  [
+   1349.68,
+   1354.21,
+   "D"
+  ],
+  [
+   1353.4,
+   1357.84,
+   "C"
+  ],
+  [
+   1357.78,
+   1371.69,
+   "B"
+  ],
+  [
+   1358.12,
+   1358.67,
+   "D"
+  ],
+  [
+   1369.94,
+   1370.37,
+   "C"
+  ],
+  [
+   1372.12,
+   1372.64,
+   "C"
+  ],
+  [
+   1372.64,
+   1395.95,
+   "D"
+  ],
+  [
+   1388.99,
+   1389.59,
+   "C"
+  ],
+  [
+   1392.39,
+   1393.07,
+   "C"
+  ],
+  [
+   1396.16,
+   1404.32,
+   "C"
+  ],
+  [
+   1396.19,
+   1397.59,
+   "B"
+  ],
+  [
+   1402.11,
+   1402.66,
+   "D"
+  ],
+  [
+   1402.77,
+   1402.96,
+   "B"
+  ],
+  [
+   1404.57,
+   1409.22,
+   "A"
+  ],
+  [
+   1408.28,
+   1445.46,
+   "C"
+  ],
+  [
+   1411.37,
+   1411.61,
+   "A"
+  ],
+  [
+   1413.75,
+   1413.98,
+   "A"
+  ],
+  [
+   1434.25,
+   1434.5,
+   "A"
+  ],
+  [
+   1440.54,
+   1441.7,
+   "D"
+  ],
+  [
+   1446.57,
+   1463.96,
+   "C"
+  ],
+  [
+   1461.43,
+   1462.15,
+   "A"
+  ],
+  [
+   1464.22,
+   1466.4,
+   "D"
+  ],
+  [
+   1465.36,
+   1465.86,
+   "C"
+  ],
+  [
+   1467.69,
+   1475.34,
+   "C"
+  ],
+  [
+   1476.51,
+   1488.94,
+   "C"
+  ],
+  [
+   1484.36,
+   1484.77,
+   "A"
+  ],
+  [
+   1490.18,
+   1497.35,
+   "C"
+  ],
+  [
+   1498.57,
+   1505.5,
+   "C"
+  ],
+  [
+   1506.64,
+   1511.81,
+   "C"
+  ],
+  [
+   1513.28,
+   1524.81,
+   "C"
+  ],
+  [
+   1524.7,
+   1527.55,
+   "A"
+  ],
+  [
+   1526.22,
+   1533.97,
+   "C"
+  ],
+  [
+   1530.75,
+   1531.36,
+   "A"
+  ],
+  [
+   1533.86,
+   1538.12,
+   "A"
+  ],
+  [
+   1539.44,
+   1539.94,
+   "C"
+  ],
+  [
+   1539.88,
+   1540.77,
+   "A"
+  ],
+  [
+   1541.47,
+   1547.89,
+   "D"
+  ],
+  [
+   1548.07,
+   1548.32,
+   "A"
+  ],
+  [
+   1548.47,
+   1559.82,
+   "C"
+  ],
+  [
+   1556.97,
+   1558.39,
+   "D"
+  ],
+  [
+   1559.98,
+   1566.16,
+   "A"
+  ],
+  [
+   1566.92,
+   1568.91,
+   "C"
+  ],
+  [
+   1567.11,
+   1570.43,
+   "D"
+  ],
+  [
+   1570.3,
+   1576.52,
+   "A"
+  ],
+  [
+   1570.89,
+   1571.9,
+   "B"
+  ],
+  [
+   1573.58,
+   1579.19,
+   "D"
+  ],
+  [
+   1579.41,
+   1580.65,
+   "A"
+  ],
+  [
+   1580.37,
+   1581.37,
+   "D"
+  ],
+  [
+   1581.62,
+   1586.65,
+   "A"
+  ],
+  [
+   1585.79,
+   1593.09,
+   "B"
+  ],
+  [
+   1591.91,
+   1593.02,
+   "A"
+  ],
+  [
+   1593.54,
+   1593.76,
+   "C"
+  ],
+  [
+   1594.11,
+   1598.66,
+   "B"
+  ],
+  [
+   1598.74,
+   1600.58,
+   "D"
+  ],
+  [
+   1600.84,
+   1604.51,
+   "B"
+  ],
+  [
+   1605.63,
+   1606.43,
+   "D"
+  ],
+  [
+   1607.3,
+   1620.09,
+   "C"
+  ],
+  [
+   1609.65,
+   1611.36,
+   "B"
+  ],
+  [
+   1613.98,
+   1615.39,
+   "D"
+  ],
+  [
+   1619.05,
+   1623.95,
+   "D"
+  ],
+  [
+   1623.34,
+   1624.29,
+   "C"
+  ],
+  [
+   1626.43,
+   1627.22,
+   "D"
+  ],
+  [
+   1627.47,
+   1631.73,
+   "A"
+  ],
+  [
+   1629.61,
+   1632.83,
+   "B"
+  ],
+  [
+   1632.75,
+   1635.0,
+   "A"
+  ],
+  [
+   1634.07,
+   1636.88,
+   "B"
+  ],
+  [
+   1634.94,
+   1635.41,
+   "C"
+  ],
+  [
+   1636.12,
+   1639.57,
+   "A"
+  ],
+  [
+   1638.37,
+   1640.69,
+   "B"
+  ],
+  [
+   1639.21,
+   1639.82,
+   "D"
+  ],
+  [
+   1641.28,
+   1641.6,
+   "C"
+  ],
+  [
+   1641.38,
+   1643.69,
+   "A"
+  ],
+  [
+   1643.97,
+   1646.62,
+   "B"
+  ],
+  [
+   1644.34,
+   1644.62,
+   "C"
+  ],
+  [
+   1647.06,
+   1650.23,
+   "A"
+  ],
+  [
+   1647.23,
+   1647.43,
+   "C"
+  ],
+  [
+   1650.88,
+   1655.7,
+   "B"
+  ],
+  [
+   1656.02,
+   1657.07,
+   "D"
+  ],
+  [
+   1656.79,
+   1658.34,
+   "A"
+  ],
+  [
+   1657.8,
+   1659.84,
+   "C"
+  ],
+  [
+   1659.9,
+   1662.83,
+   "A"
+  ],
+  [
+   1662.09,
+   1662.41,
+   "D"
+  ],
+  [
+   1662.15,
+   1662.45,
+   "C"
+  ],
+  [
+   1662.71,
+   1662.87,
+   "B"
+  ],
+  [
+   1664.01,
+   1671.72,
+   "D"
+  ],
+  [
+   1665.89,
+   1666.46,
+   "A"
+  ],
+  [
+   1671.0,
+   1671.91,
+   "A"
+  ],
+  [
+   1672.39,
+   1673.27,
+   "B"
+  ],
+  [
+   1672.68,
+   1674.95,
+   "A"
+  ],
+  [
+   1674.86,
+   1676.17,
+   "D"
+  ],
+  [
+   1676.69,
+   1676.96,
+   "C"
+  ],
+  [
+   1676.85,
+   1677.41,
+   "A"
+  ],
+  [
+   1677.89,
+   1679.41,
+   "B"
+  ],
+  [
+   1678.0,
+   1678.56,
+   "D"
+  ],
+  [
+   1679.05,
+   1682.22,
+   "C"
+  ],
+  [
+   1683.62,
+   1690.03,
+   "C"
+  ],
+  [
+   1685.44,
+   1688.6,
+   "D"
+  ],
+  [
+   1687.32,
+   1687.79,
+   "B"
+  ],
+  [
+   1689.93,
+   1696.6,
+   "D"
+  ],
+  [
+   1693.49,
+   1694.0,
+   "C"
+  ],
+  [
+   1694.02,
+   1706.97,
+   "B"
+  ],
+  [
+   1705.1,
+   1705.56,
+   "D"
+  ],
+  [
+   1706.94,
+   1709.22,
+   "D"
+  ],
+  [
+   1709.46,
+   1711.88,
+   "B"
+  ],
+  [
+   1710.21,
+   1710.84,
+   "C"
+  ],
+  [
+   1712.76,
+   1715.13,
+   "A"
+  ],
+  [
+   1714.77,
+   1720.8,
+   "C"
+  ],
+  [
+   1717.93,
+   1719.96,
+   "A"
+  ],
+  [
+   1722.33,
+   1727.12,
+   "C"
+  ],
+  [
+   1727.72,
+   1731.21,
+   "A"
+  ],
+  [
+   1730.19,
+   1730.94,
+   "C"
+  ],
+  [
+   1742.85,
+   1746.66,
+   "A"
+  ],
+  [
+   1752.42,
+   1761.05,
+   "A"
+  ],
+  [
+   1763.47,
+   1773.06,
+   "A"
+  ],
+  [
+   1772.33,
+   1776.72,
+   "C"
+  ],
+  [
+   1772.53,
+   1773.17,
+   "D"
+  ],
+  [
+   1774.59,
+   1782.03,
+   "A"
+  ],
+  [
+   1778.2,
+   1778.47,
+   "D"
+  ],
+  [
+   1778.42,
+   1779.01,
+   "B"
+  ],
+  [
+   1779.06,
+   1779.41,
+   "C"
+  ],
+  [
+   1783.17,
+   1787.59,
+   "A"
+  ],
+  [
+   1789.0,
+   1792.97,
+   "A"
+  ],
+  [
+   1796.83,
+   1811.55,
+   "A"
+  ],
+  [
+   1807.16,
+   1807.88,
+   "D"
+  ],
+  [
+   1807.24,
+   1808.68,
+   "C"
+  ],
+  [
+   1808.28,
+   1809.98,
+   "B"
+  ],
+  [
+   1812.88,
+   1816.35,
+   "A"
+  ],
+  [
+   1814.82,
+   1815.38,
+   "D"
+  ],
+  [
+   1816.97,
+   1817.7,
+   "B"
+  ],
+  [
+   1817.2,
+   1820.1,
+   "C"
+  ],
+  [
+   1818.42,
+   1818.64,
+   "D"
+  ],
+  [
+   1821.04,
+   1831.4,
+   "B"
+  ],
+  [
+   1828.49,
+   1829.46,
+   "A"
+  ],
+  [
+   1830.5,
+   1830.93,
+   "A"
+  ],
+  [
+   1831.71,
+   1832.02,
+   "C"
+  ],
+  [
+   1832.94,
+   1834.75,
+   "B"
+  ],
+  [
+   1834.67,
+   1837.76,
+   "D"
+  ],
+  [
+   1838.09,
+   1844.07,
+   "B"
+  ],
+  [
+   1843.79,
+   1844.25,
+   "D"
+  ],
+  [
+   1845.63,
+   1845.89,
+   "A"
+  ],
+  [
+   1845.72,
+   1852.91,
+   "C"
+  ],
+  [
+   1845.97,
+   1846.61,
+   "B"
+  ],
+  [
+   1851.81,
+   1856.8,
+   "D"
+  ],
+  [
+   1856.17,
+   1863.65,
+   "B"
+  ],
+  [
+   1858.29,
+   1858.73,
+   "C"
+  ],
+  [
+   1864.23,
+   1880.47,
+   "C"
+  ],
+  [
+   1879.53,
+   1895.34,
+   "D"
+  ],
+  [
+   1891.14,
+   1891.88,
+   "C"
+  ],
+  [
+   1892.82,
+   1894.33,
+   "B"
+  ],
+  [
+   1893.32,
+   1895.9,
+   "C"
+  ],
+  [
+   1896.8,
+   1897.59,
+   "B"
+  ],
+  [
+   1896.84,
+   1903.27,
+   "D"
+  ],
+  [
+   1897.06,
+   1897.63,
+   "C"
+  ],
+  [
+   1902.33,
+   1902.52,
+   "C"
+  ],
+  [
+   1903.44,
+   1905.19,
+   "A"
+  ],
+  [
+   1906.37,
+   1907.96,
+   "A"
+  ],
+  [
+   1907.39,
+   1909.73,
+   "D"
+  ],
+  [
+   1908.29,
+   1909.11,
+   "C"
+  ],
+  [
+   1908.97,
+   1913.26,
+   "A"
+  ],
+  [
+   1909.61,
+   1909.69,
+   "B"
+  ],
+  [
+   1911.55,
+   1915.58,
+   "D"
+  ],
+  [
+   1911.59,
+   1913.07,
+   "B"
+  ],
+  [
+   1913.63,
+   1920.11,
+   "C"
+  ],
+  [
+   1919.54,
+   1920.21,
+   "A"
+  ],
+  [
+   1920.33,
+   1921.67,
+   "D"
+  ],
+  [
+   1922.21,
+   1925.17,
+   "C"
+  ],
+  [
+   1923.13,
+   1925.07,
+   "D"
+  ],
+  [
+   1924.1,
+   1931.8,
+   "B"
+  ],
+  [
+   1927.66,
+   1929.92,
+   "C"
+  ],
+  [
+   1933.02,
+   1933.4,
+   "D"
+  ],
+  [
+   1933.04,
+   1935.19,
+   "B"
+  ],
+  [
+   1934.66,
+   1939.89,
+   "D"
+  ],
+  [
+   1938.11,
+   1942.18,
+   "B"
+  ],
+  [
+   1942.62,
+   1945.72,
+   "C"
+  ],
+  [
+   1944.85,
+   1945.21,
+   "D"
+  ],
+  [
+   1946.53,
+   1947.17,
+   "B"
+  ],
+  [
+   1946.81,
+   1951.82,
+   "A"
+  ],
+  [
+   1949.4,
+   1950.13,
+   "C"
+  ],
+  [
+   1952.44,
+   1952.72,
+   "D"
+  ],
+  [
+   1952.85,
+   1953.72,
+   "B"
+  ],
+  [
+   1952.85,
+   1955.11,
+   "A"
+  ],
+  [
+   1955.78,
+   1956.99,
+   "C"
+  ],
+  [
+   1956.95,
+   1960.15,
+   "A"
+  ],
+  [
+   1956.97,
+   1957.62,
+   "D"
+  ],
+  [
+   1958.08,
+   1958.39,
+   "B"
+  ],
+  [
+   1960.03,
+   1965.53,
+   "D"
+  ],
+  [
+   1963.25,
+   1972.02,
+   "B"
+  ],
+  [
+   1963.34,
+   1963.49,
+   "A"
+  ],
+  [
+   1964.92,
+   1965.51,
+   "C"
+  ],
+  [
+   1972.48,
+   1979.05,
+   "C"
+  ],
+  [
+   1972.55,
+   1973.64,
+   "A"
+  ],
+  [
+   1977.52,
+   1977.93,
+   "D"
+  ],
+  [
+   1979.2,
+   1985.43,
+   "D"
+  ],
+  [
+   1980.55,
+   1981.53,
+   "C"
+  ],
+  [
+   1982.52,
+   1985.56,
+   "C"
+  ],
+  [
+   1984.86,
+   1992.6,
+   "B"
+  ],
+  [
+   1986.61,
+   1986.84,
+   "C"
+  ],
+  [
+   1990.58,
+   1991.38,
+   "C"
+  ],
+  [
+   1992.4,
+   1993.44,
+   "C"
+  ],
+  [
+   1992.4,
+   1997.61,
+   "D"
+  ],
+  [
+   1998.45,
+   2002.17,
+   "B"
+  ],
+  [
+   1998.61,
+   1999.16,
+   "C"
+  ],
+  [
+   2002.7,
+   2003.04,
+   "D"
+  ],
+  [
+   2003.11,
+   2020.42,
+   "A"
+  ],
+  [
+   2004.81,
+   2006.25,
+   "D"
+  ],
+  [
+   2014.13,
+   2015.07,
+   "B"
+  ],
+  [
+   2020.61,
+   2021.22,
+   "C"
+  ],
+  [
+   2021.41,
+   2021.6,
+   "B"
+  ],
+  [
+   2021.55,
+   2024.83,
+   "A"
+  ],
+  [
+   2024.76,
+   2026.95,
+   "B"
+  ],
+  [
+   2028.11,
+   2030.23,
+   "B"
+  ],
+  [
+   2029.61,
+   2034.61,
+   "A"
+  ],
+  [
+   2032.69,
+   2033.16,
+   "B"
+  ],
+  [
+   2033.13,
+   2046.36,
+   "D"
+  ],
+  [
+   2033.91,
+   2035.03,
+   "B"
+  ],
+  [
+   2036.4,
+   2037.41,
+   "B"
+  ],
+  [
+   2039.26,
+   2040.77,
+   "A"
+  ],
+  [
+   2041.08,
+   2042.33,
+   "B"
+  ],
+  [
+   2043.5,
+   2044.36,
+   "B"
+  ],
+  [
+   2044.56,
+   2048.88,
+   "A"
+  ],
+  [
+   2046.82,
+   2048.95,
+   "B"
+  ],
+  [
+   2051.25,
+   2061.59,
+   "A"
+  ],
+  [
+   2060.52,
+   2067.08,
+   "B"
+  ],
+  [
+   2060.55,
+   2062.66,
+   "C"
+  ],
+  [
+   2067.72,
+   2067.93,
+   "A"
+  ],
+  [
+   2067.74,
+   2068.43,
+   "D"
+  ],
+  [
+   2068.2,
+   2069.1,
+   "B"
+  ],
+  [
+   2069.54,
+   2073.35,
+   "A"
+  ],
+  [
+   2070.54,
+   2071.1,
+   "C"
+  ],
+  [
+   2070.86,
+   2073.3,
+   "D"
+  ],
+  [
+   2072.54,
+   2074.57,
+   "B"
+  ],
+  [
+   2075.39,
+   2084.74,
+   "A"
+  ],
+  [
+   2079.44,
+   2080.09,
+   "B"
+  ],
+  [
+   2081.64,
+   2083.1,
+   "B"
+  ],
+  [
+   2083.48,
+   2085.58,
+   "D"
+  ],
+  [
+   2083.88,
+   2087.87,
+   "B"
+  ],
+  [
+   2086.05,
+   2086.39,
+   "C"
+  ],
+  [
+   2086.91,
+   2097.02,
+   "A"
+  ],
+  [
+   2093.82,
+   2094.57,
+   "B"
+  ],
+  [
+   2095.82,
+   2102.78,
+   "B"
+  ],
+  [
+   2101.7,
+   2109.38,
+   "A"
+  ],
+  [
+   2107.5,
+   2112.84,
+   "B"
+  ],
+  [
+   2113.67,
+   2123.17,
+   "C"
+  ],
+  [
+   2122.71,
+   2123.51,
+   "A"
+  ],
+  [
+   2122.9,
+   2124.03,
+   "B"
+  ],
+  [
+   2123.04,
+   2125.62,
+   "D"
+  ],
+  [
+   2125.72,
+   2126.74,
+   "C"
+  ],
+  [
+   2126.44,
+   2130.84,
+   "A"
+  ],
+  [
+   2130.21,
+   2139.84,
+   "B"
+  ],
+  [
+   2130.85,
+   2130.99,
+   "D"
+  ],
+  [
+   2136.99,
+   2137.21,
+   "C"
+  ],
+  [
+   2140.78,
+   2140.92,
+   "A"
+  ],
+  [
+   2140.9,
+   2144.04,
+   "B"
+  ],
+  [
+   2142.47,
+   2142.78,
+   "A"
+  ],
+  [
+   2144.36,
+   2144.63,
+   "A"
+  ],
+  [
+   2146.77,
+   2154.59,
+   "A"
+  ],
+  [
+   2156.67,
+   2157.69,
+   "B"
+  ],
+  [
+   2159.86,
+   2162.34,
+   "A"
+  ],
+  [
+   2163.58,
+   2165.39,
+   "A"
+  ],
+  [
+   2165.32,
+   2168.3,
+   "D"
+  ],
+  [
+   2166.97,
+   2167.34,
+   "A"
+  ],
+  [
+   2175.89,
+   2176.23,
+   "D"
+  ],
+  [
+   2179.9,
+   2183.2,
+   "A"
+  ],
+  [
+   2183.37,
+   2183.83,
+   "B"
+  ],
+  [
+   2193.37,
+   2193.7,
+   "B"
+  ],
+  [
+   2203.1,
+   2203.27,
+   "A"
+  ],
+  [
+   2203.12,
+   2205.42,
+   "C"
+  ],
+  [
+   2207.82,
+   2209.05,
+   "D"
+  ]
+ ],
+ "summary": {
+  "abstract": [
+   "The Project Manager announced that the remote should only control television, and that the marketing should be targeted towards ages 40 and above.",
+   "The Marketing Expert presented the results of a lab study on users of remote controls, and showed that users want a fancier, less complicated remote that does not get lost easily.",
+   "The group decided not to use speech recognition or an LCD screen to target the older demographic.",
+   "The User Interface Designer discussed the button functions and how to make channel-changing easier.",
+   "The group decided not to include programmable \"favorites\" buttons.",
+   "The Industrial Designer presented the internal components of the device.",
+   "The group discussed having the remote light up when used.",
+   "He also stressed that the remote must be compatible with all television brands.",
+   "The Project Manager corrected his target group announcement and announced that the target age group was actually ages 40 and below.",
+   "The group again discussed the possibility of adding speech recognition and LCD screens to the design but decided that it was not feasible.",
+   "The group decided to have the remote light up when used and is including teletext.",
+   "The Marketing Expert was instructed to report on trendwatching."
+  ],
+  "decisions": [
+   "The remote will not feature speech recognition or an LCD screen.",
+   "The remote will light up when a button is pressed, much like a mobile phone.",
+   "Complicated features will be hidden from the more simple functions on the main interface.",
+   "The remote will feature teletext capabilities, and the teletext buttons will be included on the main interface."
+  ],
+  "actions": [
+   "The Marketing Expert will prepare a report on trendwatching."
+  ],
+  "problems": [
+   "There was a misunderstanding about the target user group that forced the group to reevaluate their decisions on several components once they received the correct information.",
+   "The new requirement that the remote was only to control television forced the group to change some of their initial design ideas.",
+   "The group did not reach a decision on how to ensure that the remote would recognize all brands of televisions."
+  ]
+ }
+}

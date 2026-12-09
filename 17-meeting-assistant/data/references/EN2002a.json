@@ -1,0 +1,8198 @@
+{
+ "meeting": "EN2002a",
+ "roles": {
+  "B": "",
+  "D": "",
+  "C": "",
+  "A": ""
+ },
+ "text": "Funky sh Wonder stuff how much like of the that meetings is talking about the stuff at the meetings Yeah Yeah exactly yeah yeah Yeah yeah Look at all this stuff man Yeah Okay Okay Right So what Should do we need we to talk about Has anybody Well should we just go around and everyone says what they d what they've been doing Has anybody how far done they've anything got Not a lot No Well I hope so Hmm Yeah Okay Sounds like you've done some stuff So You better start Okay Uh Well I've got a browser now which Yeah 'Kay Whoops Already gone Good start Mm-hmm Oh I don't mind as well Good at this This Yeah wasn't a good start Okay Okay Sorry Yeah So yeah We've go a browser we've um which comes up automatically with a transcription box and the topics And then when you go on the menu you can select a summarisation box which pops up and an audio player Right Um and a s I think the search works as well so you could pop up a search And it loads up um just the background window is empty and um so when you start you have to either open open a particular observation or do a search and open it through that Does that make sense Um the transcription box has got a summarise but button which doesn't do anything yet Um now I wonder wh how we wanna do you know we want a pop-up window with the speaker characterisation Um D yeah Hmm either we could do that you know when does the pop-up come Either we can when you click on the the I_D_ any sort of I_D_ in the transcription box or we can put an extra button extra few buttons next to the summarise button so that you actually in the transcription box but so like you click on a button and then that opens whatever that speaker characterisation is The problem is the r the left-click is already used because it highlights that um that part of speech or whatever that what he's The been l saying you the know left-click the or the right-click the left-click Yeah highlights it Right Can So you use that double-click you can or I don't know what happens when you double-click actually but that'd be a bit annoying if you have left-click for one thing and double-click for something else Yeah I don't know Um I think so yeah when you left-click it you can for example set set the marker there so that the mm the audio goes from there I think Um so we can't put it on left-click We could put it on a right-click We could for example have a little menu that pops up Yeah it might be quite good I suppose So Yeah right-click on at menu you know and you can click on speaker characterisation up pops the window What else could we have in the menu That's a good point I don't know Okay Nothing So Hmm otherwise else you just Everything have a right-click or do you have Yeah Yeah have yeah Hmm but Yeah um a I don't know about you but uh usually in Windows right-click doesn't Is a window do anything does it It opens a menu A menu yeah Yeah yeah And then so Yeah it's why And yeah so it Yeah might be So a bit but weird that'd be the fir yeah to just start Yeah If bringing you up just stuff and yeah then it Yeah To just have the sort of main same sort of idiom throughout kinda Yeah So Yeah Hmm Um or just you know or just the button Yeah I guess a button button makes a bit more sense 'cause otherwise you don't really know that oh what if I right-click now what happens then It's like Well Hmm no no more you if Yeah still it's have visual the menu Yeah Yeah the menu It's pop more up that Well oh yeah It's more obvious isn't Do you it It's see my w more idiot what you can proof do isn't it It's got a Yeah button Yeah that's Yeah right Yeah That's true yeah Yeah it's more intuitive But then really it's isn't not it as extensible But well we we Like can if have we wanna both add more but things whatever in the future then we have to well new buttons Add I don't more know Whereas buttons a menu Maybe type thing is maybe more flexible that way But We're Yeah probably not Well gonna be adding in too uh many I things guess in in In meeting browser one point one Okay exactly you can have a I menu know instead I know of a button True true but Yes this why I don't think In the beta version it Um Yeah but actually what we could do is on in that menu as well we could have an option that pops up a window with all the all the meetings that that user has been in Hmm Like a search for that user Yep Is that gonna be useful or too much Or I guess so So what did you part of the m the menu that comes down it says give me all your meetings or something Yeah so y when you right-click on it one one option will be give me all your meetings characterise the speaker Yep Or is that too much I mean Yeah um I don't I guess so It's I an mean idea it w it's Get more to use my pen like part of the browsing sort of thingy More than the speaker characterisation as m Yeah Steve mentioned Yeah Um that's I don't true really yeah know Hmm how to Yeah Yeah involve the speaker characterisation Yeah that's Actually true into It'd the nice browsing to have it inconnec interconnected Yeah like but maybe tie that in with dialogue acts or something as well I mean speaker characterisation tied into I don't know Di Just some way to sort of leverage that information Like we have it we're doing it but what how does it help the browsing Or what can it give us in Or the you browsing mean the the speaker characterisation Yeah Oh well yeah Yeah I mean I don't know about that I mean it's the speaker characterisation is a bit like you said I mean it's like Hmm a nice thing We don't we're not actually sure what the user wants with it but it's interesting so why not give it to him Yeah yeah Right Yeah well I I think we should do it I mean Yeah I mean I guess maybe we could have that as another thing of like well if you get the speaker characterisation that someone s talks a lot in uh a certain topic and then if you I don't know click on that topic you get everything that's in that topic or whatever Yeah I And mean in that's that way that's still but I another don't know level further I mean we're not even there yet You know it No doesn't no no even doesn't Yeah Oh yeah even pop up the speaker characterisation yet Y we have to first define what what happens when you click on a user We have to have a speaker characterisation first before we cross Yeah any of the Yeah other bridges Yes So yeah True there you yeah So should we try go try to do a right-click when you then Yeah Alright Why not Yeah Is that just from the main main Sorry window Even if only Is that one is thing that comes from any up particular window like if we wanna sorta get like if we were on the users versus like topic or something have a right-click Yeah from for these various things Yes to Wait yeah Yeah there's a second thing about the topics the topic window We wanna somehow click be able to click on a topic and it pops up with all the meetings that contain that Right yeah Yeah Yeah Yep So we could do Okay that in a similar way do it right-click So and as well Okay And yeah so this to lot have is a different for menu Now for um it's our consistent throughout So Yeah yeah On the t speaker So And yeah then this lot is So on we th have basically two options of of browsing the meetings is by either um searching and opening individual observations And when then we have the interlinking by right-click basically Right Actually yeah like um another common thing like if we have it so it's set up that um if you double-click and it goes to a default thing on the menu I mean that's kind of a typical kinda action Double-click that would happen If you double-click on a particular topic or something then it goes to sort of a like a default Oh view so it'll be like all the um cases of that topic either whatever we decide the default to be whether it's in all meetings or just in one meeting and just show up the the particular instances of that topic in a meeting Hmm Like I'm just thinking to have the default there so if somebody knows exactly what they wanna do and we know that that's the most common thing that's gonna happen so the Yeah double-click will do that and so save them the trouble of right-clicking and choosing the item on the menu I don't Yeah see there's anything obvious that was that would be able Well you know that would it be might come to us as we start playing with it Yeah What was that I didn't quite understand Do you mean Um like Uh we have just the let the th right-click menu You'll Yeah have the menu right-click it but instead of like have a default double-click so Oh if there's so a Yep de and so it it'll be a choice figures from the out menu what's but the most common yeah exactly Yeah use to double-click Yeah Oh Okay Like I don't know show the speaker characterisation Yeah for Yeah instance Yeah but then Or just then I don't there's know the problem with a lot of windows popping up again And they pop up without you even Hmm being quite sure what it is you know what I mean Yeah But if you do double-click Yeah on something don't you expect something to happen Hmm then Yeah maybe Mm Sort of Hmm well Sometimes I don't you do it know by accident though You oh go away Yeah exactly Stop coming up Well then they close it Yeah You Yeah Yeah know it's not it's not the end of the world No Especially if you have a touch-pad It Yeah yeah oh just yeah goes T oh Yeah throw Yeah stuff Well throwing I'll I'll out check the window what it does on on um double-click at the moment Yeah Okay 'Cause I think it might Yeah do something But uh that was but good start yeah mm but Yep I don't I don't I d really don't see anything obvious that that would I mean if you can think of something that I don't know Sorry I guess it depends on the Yeah what you're clicking on Obviously Sorry Um Hmm yeah another thing Single audio files Do we wanna use them or not We don't know yet do we I don't think Do you mean the single channel Yeah Single single channel channel Mm that's single channel files Do we want them I mean Probably not but we might need No them for disfluencies if we try Yeah Well do okay it in audio yeah yeah yeah I mean But we might use them at the while moment no wo But to work with them but do we yeah wanna integrate them in so that when you browse you can We here's might want to be able to say oh just give me what that person's saying Do you though I No mean it's not gonna make much sense if you don't listen to it on its own d do you Unless Does it um you can't hear it properly or something Somebody's talking over somebody else or something Well p W we just say no for now and put it in later No or something hmm Yeah yeah Yeah Yeah Yeah 'cause otherwise it will the it will increase the amount of data we need by a lot won't Yeah it Therefore print will be bigger Mm-hmm Um Yeah wh what do people think in general about the windows cluttering that he's mentioned Do you think do you I think think it's really we probably that bad need that though to have the f the full flexibility we need to have that That's there what I feel but as um well I mean yeah I'm I'm very much I w I wanna have everything customisable Mm-hmm Um Although the thing is typically though is someone gonna have five windows open at the same time probably not Probably Probably just not two or no two Yeah or three of whatever Two or whatever three maybe they're looking but at like dialogue acts yeah to whatever But yeah characterisations it depends I mean I I really wanna put the summary in somewhere you know And the Hmm summary for example is typical You open the window you read through it you might click on you know close it again straight-away Yeah But Yeah it'd be good Yeah to true No have I it think there it's I think it's fine But Yeah I uh think well what we're couldn't doing is fine we I mean you probably I don't know if you wanna have like the the full transcription and the summary at the same time So maybe you can just like choose the s same window for transcription Hmm and summary So like have a tab there For something I was like just that Yeah thinking choose of tab on choose one Yeah Tabs are nice Yeah tabs I Yeah like are good tabs Mozilla That style true Yeah Yea Yeah yeah yeah yeah That's right I'm not sure yeah I don't know Does how anybody easy know how it to is do But that Or can No you I do that in Java I don't dunno think Java I knows but don't Oh how know to Do you do should that be really able to you reckon Maybe yeah you probably can Yeah But I'm sure Yeah but Yeah I'm sure you could do anything If Yeah Yeah you really knew what you're doing But I don't know It's a bit of a cripple with Java's windowing tool-kit The eight is sometimes it's Hmm a bit of a cripple Yeah I can have a look Yeah Yeah Or just I don't know But yeah Yeah that uh that might be change an idea yeah the contents of the same window like Yeah from yeah transcription to summary Yeah Probably yeah Hmm Yeah or even just have buttons on it toggle buttons or something on the tool-bar for that window Hmm Just something Yeah A lot of different yeah ways we That can could do probably it it doesn't doesn't have to be a tab or whatever Just No gonna be no it yeah could be like Yeah transcription summary Yeah like Exactly two buttons and you just Yeah press on which Or ever check-marks you want Even have Yeah two of 'em that will checked reduce and the Yeah send number of um windows Yeah we Yeah needed wouldn't it Which is quite good 'Cause otherwise Photoshop has a lot of windows if you ever use Photoshop it's got loads and you're always g forever going no get Yeah out of the way There's Yeah always exactly stuff in the way isn't Yeah there So Yeah I don't like pop-ups But I mean people get used Yeah to it I mean when you use a Windows or Linux for that matter you have a lot of windows open You Mm-hmm do And you manage yeah them Yeah Yeah True Yeah Unless can I guess you that I don't suppose yeah you can minimise them and stuff like that Yeah you can minimise Can you 'em can you do that Yeah Oh yeah yeah Okay Okay well it's alright then Yeah Of course you can Yeah actually yeah it's Yeah got Yeah like everything a lot of these can be like once we get the disfluencies out then we can you know have transcript without the disfluency transcript with the disfluent disfluency Yeah that's true Have all these they're you know they're have all definitely these sort of using the same window and so we Yeah can they're put definitely a lot gonna of be in the same window and probably yeah mutually um whate He's close distinct Exclusive yeah Exclusive yeah Yeah that that was the plan for the disfluencies anyway Yeah So d Yeah do you wanna do that with summaries in Put the summaries in in the same window Mutually exclusive Yeah um with well could uh I don't know Would transcripts uh b Hmm sounds reasonable to have like transcripts like maybe three alternatives then Like Right full meeting meeting without disfluencies and Summary summarise Yeah Yeah you wanna do that that kinda makes sense Yeah Yeah Yeah sounds good Um yeah And finally the prototype he spoke about What kind of prototype could we produce By the end of February Because I'm I'm just you know I go into the lab and I say right what am I gonna change today You know Okay right And it kind of just it just develops I'm not aiming for anything Do we wanna aim for something Um I'm I'm pretty much getting there anyway to be honest It's not Yeah it's not gonna be a lot more work I guess it is I mean just to try it and I mean for us to to be able to do something that we can include with your thing Yeah so Yeah so that's eas what Mm-hmm we need yeah yeah Yeah Yeah Oh Something just slightly more than just that on its Hmm Yeah own Yeah so we can plug it in and Yep Yeah Just so see the integration works sort of between the different compo Mm true Yep definitely Um Hmm So I guess that's what we need to aim for I think that's kinda as well isn't it really Yeah Seeing it seeing it sort of start to do stuff rather than just be Oh right I see Hmm Mm-hmm a prototype with a GUI Yeah Well if I guess I mean that was probably our intention but we might not have written it down So Yeah I yeah Yeah guess Hmm I know Yeah Actually is the code accessible like the the GUI stuff that you've done yeah Like can we just like copy like the latest stuff out of your directory somewhere Or Um Like if we're gonna just probably try and not like take a look or something I don't know can try you and access just plug other some people's stuff You can I think make you can it if you if make it world readable then anybody can Well access if you it just tell us the directory and just make the file readable then we Yeah c know the directory to get in then and just Yeah sure That might be might I be don't an idea know if it's readable at the moment but you can sure have Yeah a d No have a I look think by uh default i i it they are no Yeah I think they're not world-readable It really not the Or default Alright they're only default then only you Yeah can read them by Alright default Okay You can see them but you can't read them 'Kay Okay alright Right well I'll make that readable then Okay Yeah Um so the directory is my number Or you could just email to us Okay yeah yeah okay Well this right is not difficult Yeah right okay What's your number Okay It's in all the emails Yeah Not O_ Okay your Yes number four O_ Okay four five five five six O_ Say that again O_ four O_ four five five five six O_ And then it's And then um there's a folder um N_L_S_S_D_ N_L_S_S_D_ and it's called the M_ browser The M_ browser Yes for Lower meeting case M_ for meeting Hope you hope you never have Yeah to look in my directory It's just pure chaos S Really No I'm I'm extremely organised you see I've got folders for everything I love folders Oh yeah Mine is serious chaos Files everywhere Mm Hmm Okay Yep so that's me done Someone else wanna talk about their stuff Don't all jump at once I could tell you what I done in S_P_ two Yeah Right Oh um I don't know I basi I s started like browsing a bit just like trying to see if there's anything out there to use s sort Mm-hmm of um just W what where you doing again Um yeah searching all the searching stuff yeah well Like yeah the The search the in okay Yeah We're inverted doing what was file on the it stuff Yeah and um yeah the next search So it query just and all that Okay Hmm found a tutorial but i inverted search Yeah in indexing but I haven't So you could read probably it just yet use Indexing that code But like that was behind the question she asked him earlier Yeah Just You Oh know the Yeah re-using code and stuff was just Oh like okay right Yeah good Oh Oh you that's found pretty some much code there for is it it For Yeah Um the inde well apparently I don't know if it's usable I uh can have a look Yeah th at Alright it But Yeah but I found some code for Yeah like Of from making a tutorial about i Alright indexing Oh Uh Cool great whatever Yeah cool Yeah So even if it doesn't work you can jiggery pokery around and make Yeah it work probably Yeah Y yeah yeah We'll probably still have to do some other file manage while I don't know creation Yeah Messing yeah around still All sorts of though nonsense But Yeah yeah By Yeah the basics is uh oh okay that's good Yeah Yeah Yeah that's handy Yeah Um Um yeah I guess that's So you it think it shouldn't be too difficult I don't know Uh I'm I was a bit worried about when well when he talked about this with the mm file messing around with files I mean uh how much do we actually need to do Like extracting things from the X_M_L_ files and stuff Hmm to be able to do the indexing Oh I see Yeah Yeah You have to convert it to some sort of format I suppose Yeah I've been trying to g write something to read the X_M_L_ and get rid of it And I can get rid of it but I'm having trouble putting it anywhere else So it Huh will come up on the screen Okay Right Okay For the moment I haven't managed to put it into a vector or whatever in Java Okay to play with it But Okay I What guess are it's not you very writing difficult in Java or Yeah in yeah Java okay yeah Right Yeah Yeah you I know mean you a should bunch look at about look file have things a look at the the browser code then because um you know they already extract for example transcripts Yeah yeah I'm Put sure it into they a do window at least Yeah Yeah it's good idea Yeah Oh yeah I will I'm sure it's nothing difficult I'm sure I'm making a meal of it at the moment actually Um yeah I guess I mean it was a good point you had that like collaborating with the file Yeah things I mean if you already started on on doing Yeah yeah your stuff I guess Absolutely yeah we can Should share as much as possible Yeah Mm-hmm libraries Yeah Yeah Hmm Should we I don't know meet up and see what we could do I mean I don't know see what you've done and see what we need Yep Right when we know more of what we need maybe Next Yeah Or what week do we need sometime Yeah yeah Yeah Yeah I exactly exactly Yeah So you're still actually working haven't done anything I see this week 'cause this week's been manic But Yes Yep exactly same Yeah What Yeah do you mean I mean This betwe week's only two days old um well I whatever sup it was last Well week Oh then yeah The Yeah the the week as it as is rather than the proper week do you know what I mean Do you know that Right it's been all a bit manic the last m Well the last yeah well you're in S_P_N_L_P_ and S_P_ two right Yeah that's So right yeah Yep yeah Yeah that's where I'm And at then we had to do an I_R_P_ whatever it was last week as well Which Hmm is only a page long but it's quite difficult to write a page Yeah Yeah Yeah oh yeah Oh that's More complete diffi rubbish anyway it was Never it mind wasn't marked but it was Just so I stupid had to sit there and think about it for a bit which is a bit irritating Yeah but S_P_N_L_P_ Yeah that's fun Yeah Oh yeah Oh Okay Um So Yeah I was thinking that we can probably Yeah get we're uh start gonna meet attacking up this Yep seriously and then just um yeah hopefully have something by next week that we can sorta try integrating into the GUI Mm-hmm Okay Yeah Think Well that 'Cause should it's be possible ye now the browser as I use it now or as uh you know it was there when I took it um uses the um the N_X_T_ search to get Okay the data out of the Why out the files which I think is odd but I'm not quite sure how it works yet I don't quite understand it So when it when it To get the data i for example to get the summarisation data you have to search for I think the I_D_s or something Yeah That's pretty bizarre isn't it Yeah Well I guess that's how it works They've got d That is pretty bizarre So they don't you know they don't say look in that and that folder but Yeah they yeah say search everything That is pretty bizarre Hmm Well they did say it wasn't Okay the most efficient Oh it does Very load clearly up quite quickly yeah So you know it's not too Yeah bad Okay But you know But it what you could what have is a look it at like them a window where you have to wr write the search query Or is it just what's behind it So or No how this does it is work not then the actual search D This is Okay just when you open what you know to load the transcript for example Yeah to find the transcript for a Yeah certain meeting it does does an N_X_T_ search for the string I don't know transcript or Wh text Okay or whatever Four and it w it li it just has an open variable transparent s list Yeah whatever find everything that's got that and Yeah then load so I don't know if you've looked at the search query s language but it's like a dollar A_ Yeah Yeah Yeah text say Yeah yeah 'cause that's the uh the declares a variable doesn't Yeah it and then they keep Okay And then yeah Because every every of all of these um these files have got um tha an I_D_ And all the transcript files have got the string I don't know what it is words or text or something in it so it just searches for those files Okay Right Vaguely When So you like you is there a open thingy or Open Like well what did you two do to like how did you figure out that this uses N_X_T_ search like Um is it um well it's in the code Just Okay that it you know it yeah you define a search object and then you Okay search on that string I had to figure out how to how to do the same thing for the summary That's how I I had Oh to see I obvious had to understand how to do the transcript how they did the transcript to do the summary myself So did you have to write it in the way that they wrote it is that what you did Yeah just search for a specific string Right Okeydoke So you could just you know you could use that when you if you wanna um take the data out and Fish put the it somewhere data I was Yeah just thinking that yeah Yeah If you have Mm-hmm a a question about w what the p the code means or where to find the code that you wanna you know whatever you wanna do then just send me an email Mm I can explain it Yeah Have you annotated your code nicely Oh yeah Not yet Okay Actually in the moment it's got a load of rubbish because the the um the browser that I used from this from you know that they gave us had a lot of extra stuff in and I haven't dared throwing out to through out all the functions I haven't you know Just that I in Hmm don't case right need right Yeah just in case mission Exactly critical Yes So they're Yeah all in there ye still A lot of rubbish but they will be get will be chucked out right at the end I think Commen commenting it out one bit at a time and running it Yes does it work Exactly yeah Yeah M yeah Okay yes get rid of that Yeah next Yeah Precisely Oh yeah Good fun Yeah aye Oh no Hmm Yeah So basically we go and go and do some work really I Yeah think that's the seriously um the on the weekend um The the answer to that isn't it The long and the short of it weekend Yeah The Well weekend's f still four days off Uh Um Yeah Yeah Proba Yeah I'm How still at the bottom of the mountain Oh many hours is this I don't Yeah actually have Hmm that much to do at the moment Well should you find you want to Well explore any other Yeah Oh Yeah seriously dear perhaps Well you as your um uh quantify raising Hmm Yeah Yeah That's what I gotta work on I can't remember what I'm supposed to do by the way Am I supposed to do the summarisation thingibob Mm Mm I No don't know Who was doing that You do Oh really Oh You Damn saw it yeah Well Yeah I'll do yeah that then These can be changed Oh as well Okay yeah Shall I do that then I Um mean I don't know it doesn't matter Or you know If if you want to I mean it's just you know play around with some extra stuff You have some time why not It shouldn't be to difficult I mean Yeah So what courses should I pick to be not doing any work at Yeah the moment Well I'm doing communications That's which nice we had one exercise and I've done that like two weeks ago Hmm And that's in in two weeks Was that in informatics course Or Yeah Yeah Oh it's a Oh it like nine digital nine course as well okay or ten or something Okay Yeah Oh so it's uh yeah And then then Yeah I'm doing parallel programming languages and systems Hmm which we had one exercise as well and that's in like Friday Well I'm not doing any background reading so you know Alright Yeah Being Sorry lazy I'm just Fine being yeah Hmm Hmm Yeah I'll be happy when this week is over Yeah me Oh too Have we these courses that we're okay Yeah Yeah Well I don't know is that about it then or No anything else we need to discuss I don Did we wanna meet before we talk to Steve next week Well I dunno We'll probably get some work done over the weekend so I dunno if Yeah after D_N_L_G_ or something maybe just have a little quick little update and just Yeah if you like Yeah I Yeah don't We know. Well can we always can decide decide then I mean Yeah exactly yeah True Yeah Yeah Yeah Um so what what are you planning to do over the weekend then Search And You're gonna do the search well You're gonna implement the sure search why Yeah not Everything Couldn't be that hard Yeah Well it'll be you know still limited version of you know the next query search But no no Won't be the whole thing then No Um like we can just decide sort of things that we do wanna do Hmm yeah Well Mm-hmm actually most are just dialogue acts And what else was there summary topic Mm Yeah It's just I that don't I know think we need to set ourselves some milestones because Yeah otherwise You know Yeah it'll get Weeks will behind go by schedule and yeah pretty quick Like you're saying yeah Well actually do we wanna set a date for interim prototype Specifically a date Mine was Well you decide I'm not doing much for that prototype So Um The progress report is due on twenty third February Of February Oh So so what's that two weeks basically Um yeah Well how about we get it done by then I mean Ish yeah Then we can write about it in the in the interim report Yeah Yeah and s you know and then we've got Okay something to show Yeah Just looking at my own deadlines See Yeah that would be Um fine oh and the the search interface Maybe you should decide pretty pretty early what kind of things you wanna be able to search for Yeah And then if you want you can give that to me and I'll I'll build a u nice you know a few tick-boxes and drop-down menus Wasn't like what you had now wasn't that pretty much what we No agreed on Or was it just Oh that's that's like that one that doesn't exist Tha that's completely cut and pasted Okay Okay That does not exist Nicely done though isn't it This Yeah that's it's quite impressive actually Is Yeah it semblance of It's reality actually all these Yeah all is these um illusion things are are or whatever nicked from um you know all these drop-down menus and tick-boxes are nicked from Google online I see A screen-shot of Google Oh mm Nice thought I'm impressed That's It's quite just Maybe slow so much you should really fun make it exist then Yeah It's gonna be a little difficult more difficult Yeah I mean I was going to but you know the whole drop-down menus and stuff what we wanna search for is not quite agreed on We never agreed on what we wanna be able to search for No Right it's not true is it Yeah So Mm decide on that on over the weekend Yeah do you wanna you know just Yeah get together and think about the different types of search we could possibly do and then Yeah then we could discuss it next meeting which options we really wanna include Right That would probably involve researching the query language a bit as well to Yeah see what totally that can do Yeah It would be nice to I don't know meet up and uh you can sort of show us a bit what you know already so we don't sort of have to do all the work again of just like figuring out stuff Oh just Know like the basic So like Know no already what Sorry Just like accessing the corpus and stuff Oh Yeah Just like all the and seeing the code and just sort of how just see the basics of what you've done Like just get a a quick look over and just Can take the basics Yeah us for a tutorial sometime Yeah Yeah Or like like you know the class paths all that sort of thing Like just just say okay well here's you Yeah know everything's basic Yeah in I set-up can do that and then just Yeah yeah just Show you jump what right bits in the code Yeah Yeah Next Yeah week sometime That's cool Yeah In the morning Ah yeah Well this time I'm dictating Yeah the time 'cause Yeah I if I'm not there you Yeah can't do I know anything Well thing is you know if yeah something like that could happen anytime 'cause uh yeah like my schedule's like a class break class break class you know Yeah that sort of ah thing it's So not gonna take an so hour yeah to I explain know exactly it you Yeah exactly know yeah yeah that's what I'm thinking So I something mean like that and then if I have a class I can run off and do whatever Yeah Pick a time Yeah I Okay I Um you know yeah Actually let me Monday know whenever Monday might be good d um Yeah What Monday Yeah What did you Next say yeah yeah this Monday Just Anytime um Mm not Monday at afternoon n not at noon or two or four No in between those is you know like one or three or Uh Three o'clock Sure Actually th yeah Possibly Three is alright It was what time's Yeah D_N_L_G_ Four isn't it It's full yeah Unless Yeah you wanna do it after the um after Yeah that's D_ an option too Yeah D_ after and A_ Sure Three's That's Yeah good fine though I'll but we have s whatever What's Yeah you what would you prefer Or three thirty No just yeah Well That'd it doesn't be That's necessarily matter for gonna me be tight I mean We necessarily could three short three thirty three in the or after in the computer what room in here and Actually then we we can just can't go stra get in there though if you can't can you get in the Maybe front we door ca Oh you haven't got a key do you W Can none of you get in there we well we Yeah can get it in what through front the door through the The k the the f In card there's four computer Buccleuch the card rooms door in here the M_S_C_ Yeah computer I've lab not found and that yet uh is in How about here if we take uh Well a if tour you find me I'll show you where I'll I'll let us all We can in Yeah there go and we can all look right go in there we can look at now afterwards Yeah Yeah yeah yeah exactly Yeah You do need to have a key for it Like that's the thing It's Okay got Okay a lock door button Just sort bang on it Yeah somebody will Actually answer I was it asking Steve about that whether we can get in there Whether he was gonna get us access into the Into what the computer room Okay uh Yeah it's only got it's crap it's only got about four or five computers in But Yeah it print would do quite good for our job 'cause it Okay has not very uh p not many people in it very often Yeah Right Is there a printer in there too Yeah there's fridge there And there's a photo-copier with the code Really on it yeah yeah A nice okay It's Really cool yeah That would come in handy yeah Ah Oh Well Hey is we that could I'm the just photo-copier we could photo-copy I heard our I heard um about assignment Yeah if we wanted to I've got it in my Yeah computer Yeah Whatever Well Yeah the is comments in my computer I'm thinking So what time do we say I Um just think it's better to do it afterwards Then we have all the time we need Yeah that's true Oh right So Rather Yeah than after have D_N_L_G_ half yeah an hour and then we'll Yeah Yeah Yeah yeah surely run out yeah yeah Okay Hmm As long as D_N_L_G_ doesn't go late Oh Hopefully it's not that man so it won't matter Actually it's not even confirmed yet What What was Oh She doesn't even know what she's talking about yet I think It's Maybe So it doesn't true happen at all Yeah I don't Sounds know like me It's reading week next It should be it shouldn't Is it be really any Are you well Next it's week supposed to Or be the week next How week It's week six Really next week Oh I don't think we have a reading week though The the I don't know We have one class Yeah at least when we like That's cancelled speech perception we don't have any lectures Oh really But I think we're having like all other classes So Yeah Hmm I don't uh think there's there is an not official point in I having don't think there was an official one last semester I think it was just a bank holiday wasn't it Um something like that No I I think think one it or w couple classes Some were cancelled classes did and some classes didn't Yeah Yeah Exact It's all which a bit are a bizarre bit crap really They Yeah didn't yeah really know what was going I I think th the under-graduates on No had Yeah uh all were off totally I think it was up to the professor whether they did it or not Well I don't feel like teaching Yeah okay Nah make I think 'em work yeah I think D_I_L_ will probably have one to make up for missing classes What D_I_L_ will probably Yeah th we have will classes probably have it yeah yeah yeah last week Okay Yep Let's Yeah meet Monday Done Yeah um I guess Hmm that's it Was there anything else Do anyone know you wanna like take care of this or should I take care of it You can Oh have it we trust you Yeah Yeah I don't know if there was something Oh I think he basically said um the same things as in the comments if I could read it Can Huh you read that Which one the top one Um Do you really want multiple windows from a Yeah single lap From a single But most application will probably want to go with defaults Yeah Yeah Well uh that was Yeah I Yeah guess I think the You'd comments be s are basically the same as what you said So Yeah it's Oh exactly and just the other comment about whether you wanna do both speaker characterisation and topic segmentation No Yeah yeah that's about it Nothing Oh yeah terribly exciting Yeah Okay And now we have seven percent of the Yeah course already done Alright Yeah Is quite good Okay Right So So I think if we need to y tick the okay box right If you're okay Ooh with uh having Oof Exciting Bu buzzes Yeah Oh Okay Signing Who off innit Yeah Log off Yeah Okay Should we turn these off then or what We're done now I uh Is she still here Yes you are Yeah",
+ "turns": [
+  {
+   "spk": "D",
+   "start": 0.37,
+   "end": 1.74,
+   "text": "Funky sh stuff like that."
+  },
+  {
+   "spk": "A",
+   "start": 0.96,
+   "end": 6.85,
+   "text": "Wonder how much of the meetings is talking about the stuff at the meetings. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 3.58,
+   "end": 5.38,
+   "text": "Yeah, exactly, yeah yeah yeah."
+  },
+  {
+   "spk": "D",
+   "start": 3.75,
+   "end": 12.13,
+   "text": "Yeah. Yeah. Look at all this stuff man. Okay. Right."
+  },
+  {
+   "spk": "B",
+   "start": 8.6,
+   "end": 8.95,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 12.32,
+   "end": 15.22,
+   "text": "So what do we need to talk about?"
+  },
+  {
+   "spk": "C",
+   "start": 13.2,
+   "end": 13.66,
+   "text": "Should we"
+  },
+  {
+   "spk": "D",
+   "start": 14.98,
+   "end": 15.48,
+   "text": "Has anybody"
+  },
+  {
+   "spk": "C",
+   "start": 15.21,
+   "end": 25.22,
+   "text": "Well should we just go around and everyone says what they d what they've been doing, how far they've got. Well I hope so."
+  },
+  {
+   "spk": "D",
+   "start": 19.08,
+   "end": 23.69,
+   "text": "Has anybody done anything?"
+  },
+  {
+   "spk": "A",
+   "start": 21.47,
+   "end": 23.29,
+   "text": "Not a lot. No."
+  },
+  {
+   "spk": "A",
+   "start": 25.5,
+   "end": 29.77,
+   "text": "Hmm. Okay. Sounds like you've done some stuff. So"
+  },
+  {
+   "spk": "B",
+   "start": 25.76,
+   "end": 26.15,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 28.43,
+   "end": 29.9,
+   "text": "You better start."
+  },
+  {
+   "spk": "C",
+   "start": 29.84,
+   "end": 34.41,
+   "text": "Okay. Well I've got a browser now, which Whoops. Already gone."
+  },
+  {
+   "spk": "B",
+   "start": 30.51,
+   "end": 30.65,
+   "text": "Uh"
+  },
+  {
+   "spk": "B",
+   "start": 32.53,
+   "end": 32.71,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 32.58,
+   "end": 32.71,
+   "text": "'Kay."
+  },
+  {
+   "spk": "B",
+   "start": 35.49,
+   "end": 45.5,
+   "text": "Good start. Oh, I don't mind as well. This wasn't a good start."
+  },
+  {
+   "spk": "C",
+   "start": 36.34,
+   "end": 36.6,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 41.78,
+   "end": 43.42,
+   "text": "Good at this."
+  },
+  {
+   "spk": "C",
+   "start": 43.96,
+   "end": 44.13,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 48.29,
+   "end": 50.06,
+   "text": "Okay. Sorry. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 48.72,
+   "end": 49.02,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 50.38,
+   "end": 66.81,
+   "text": "So yeah. We've go a browser we've um which comes up automatically with a transcription box and the topics. And then when you go on the menu, you can select a summarisation box, which pops up, and an audio player."
+  },
+  {
+   "spk": "D",
+   "start": 68.23,
+   "end": 68.55,
+   "text": "Right."
+  },
+  {
+   "spk": "C",
+   "start": 68.79,
+   "end": 84.75,
+   "text": "Um and a s I think the search works as well, so you could pop up a search. And it loads up um just the background window is empty and um so when you start, you have to either open open a particular observation or do a search and open it through that."
+  },
+  {
+   "spk": "C",
+   "start": 86.48,
+   "end": 87.07,
+   "text": "Does that make sense?"
+  },
+  {
+   "spk": "C",
+   "start": 88.61,
+   "end": 103.91,
+   "text": "Um the transcription box has got a summarise but button, which doesn't do anything yet. Um now I wonder wh how we wanna do, you know, we want a pop-up window with the speaker characterisation."
+  },
+  {
+   "spk": "C",
+   "start": 106.2,
+   "end": 134.81,
+   "text": "Um either we could do that you know, when does the pop-up come? Either we can when you click on the the I_D_, any sort of I_D_ in the transcription box, or we can put an extra button extra few buttons next to the summarise button so that you actually in the transcription box, but so like you click on a button and then that opens whatever that speaker characterisation is. The problem is the r the left-click is already used because it highlights that um"
+  },
+  {
+   "spk": "D",
+   "start": 106.38,
+   "end": 106.62,
+   "text": "D yeah."
+  },
+  {
+   "spk": "A",
+   "start": 106.69,
+   "end": 106.87,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 136.62,
+   "end": 160.74,
+   "text": "that part of speech or whatever that what he's been saying, you know, the the left-click highlights it. So that you can I don't know what happens when you double-click actually, but that'd be a bit annoying if you have left-click for one thing and double-click for something else. Um I think so yeah, when you left-click it, you can for example set set the marker there so that the mm the audio goes from there, I think."
+  },
+  {
+   "spk": "D",
+   "start": 138.78,
+   "end": 140.55,
+   "text": "The l the left-click or the right-click."
+  },
+  {
+   "spk": "B",
+   "start": 140.88,
+   "end": 141.12,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 142.17,
+   "end": 142.51,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 142.58,
+   "end": 144.01,
+   "text": "Can you use double-click or"
+  },
+  {
+   "spk": "B",
+   "start": 152.4,
+   "end": 152.8,
+   "text": "Yeah, I don't know."
+  },
+  {
+   "spk": "C",
+   "start": 162.68,
+   "end": 168.75,
+   "text": "Um so we can't put it on left-click. We could put it on a right-click. We could for example have a little menu that pops up."
+  },
+  {
+   "spk": "D",
+   "start": 169.45,
+   "end": 170.93,
+   "text": "Yeah, it might be quite good, I suppose. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 170.64,
+   "end": 176.69,
+   "text": "So right-click on at menu, you know, and you can click on speaker characterisation, up pops the window."
+  },
+  {
+   "spk": "D",
+   "start": 176.92,
+   "end": 179.68,
+   "text": "What else could we have in the menu?"
+  },
+  {
+   "spk": "C",
+   "start": 180.37,
+   "end": 183.64,
+   "text": "That's a good point. I don't know. Nothing else."
+  },
+  {
+   "spk": "D",
+   "start": 182.43,
+   "end": 186.96,
+   "text": "Okay. So otherwise you just have a right-click or do you have have a"
+  },
+  {
+   "spk": "A",
+   "start": 183.16,
+   "end": 185.98,
+   "text": "Hmm. Everything. Yeah. Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 185.12,
+   "end": 197.89,
+   "text": "Yeah, yeah, but um I don't know about you, but uh usually in Windows right-click doesn't do anything, does it? It opens a menu. Yeah, so yeah. So but that'd be yeah. If you just yeah."
+  },
+  {
+   "spk": "B",
+   "start": 186.03,
+   "end": 186.42,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 190.08,
+   "end": 190.65,
+   "text": "Is a window."
+  },
+  {
+   "spk": "D",
+   "start": 192.31,
+   "end": 198.04,
+   "text": "A menu, yeah yeah. Yeah, it's why. And so it might be a bit weird the fir to just start bringing up stuff and then it"
+  },
+  {
+   "spk": "B",
+   "start": 192.99,
+   "end": 193.35,
+   "text": "And then"
+  },
+  {
+   "spk": "A",
+   "start": 194.85,
+   "end": 202.61,
+   "text": "Yeah. Yeah. Yeah. To just have the sort of main same sort of idiom throughout kinda. So"
+  },
+  {
+   "spk": "C",
+   "start": 202.12,
+   "end": 202.49,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 203.25,
+   "end": 203.55,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 203.92,
+   "end": 204.27,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 204.64,
+   "end": 206.61,
+   "text": "Um or just, you know, or just the button."
+  },
+  {
+   "spk": "A",
+   "start": 207.6,
+   "end": 207.8,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 207.74,
+   "end": 220.56,
+   "text": "I guess a button button makes a bit more sense, 'cause otherwise you don't really know that, oh, what if I right-click now, what happens then? It's like more if it's visual. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 218.28,
+   "end": 221.54,
+   "text": "Well no no, you still have the menu the menu pop up that"
+  },
+  {
+   "spk": "A",
+   "start": 218.41,
+   "end": 218.7,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 218.99,
+   "end": 221.3,
+   "text": "Yeah. Yeah. It's more"
+  },
+  {
+   "spk": "C",
+   "start": 223.03,
+   "end": 231.24,
+   "text": "Well oh, yeah. It's more obvious, isn't it, w what you can do. Yeah. Yeah, that's right. That's true, yeah, it's more intuitive really, isn't it?"
+  },
+  {
+   "spk": "B",
+   "start": 224.94,
+   "end": 225.51,
+   "text": "Do you see my"
+  },
+  {
+   "spk": "D",
+   "start": 225.08,
+   "end": 232.04,
+   "text": "It's more idiot proof, isn't it. It's got a button."
+  },
+  {
+   "spk": "B",
+   "start": 228.18,
+   "end": 228.9,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 228.66,
+   "end": 240.42,
+   "text": "Yeah. Yeah. But then it's not as extensible. Like if we wanna add more things in the future, then we have to well, new buttons. I don't know. Whereas a menu type thing is more flexible that way. But We're probably not gonna be adding too many things."
+  },
+  {
+   "spk": "B",
+   "start": 231.19,
+   "end": 233.09,
+   "text": "But well, we we can have both, but whatever."
+  },
+  {
+   "spk": "D",
+   "start": 234.62,
+   "end": 235.39,
+   "text": "Add more buttons."
+  },
+  {
+   "spk": "C",
+   "start": 235.54,
+   "end": 236.76,
+   "text": "Maybe, maybe."
+  },
+  {
+   "spk": "D",
+   "start": 238.9,
+   "end": 251.95,
+   "text": "Yeah. Well in uh I guess in in In meeting browser one point one, you can have a menu instead of a button but this why I don't think it Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 243.02,
+   "end": 249.04,
+   "text": "Okay, exactly. I know, I know. True, true. Yes."
+  },
+  {
+   "spk": "C",
+   "start": 248.74,
+   "end": 260.07,
+   "text": "In the beta version. Um but actually what we could do is on in that menu as well we could have an option that pops up a window with all the all the meetings that that user has been in."
+  },
+  {
+   "spk": "A",
+   "start": 261.15,
+   "end": 261.44,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 261.35,
+   "end": 266.65,
+   "text": "Like a search for that user. Is that gonna be useful or too much? Or"
+  },
+  {
+   "spk": "D",
+   "start": 263.41,
+   "end": 263.8,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 267.62,
+   "end": 272.9,
+   "text": "I guess so. So what did you part of the m the menu that comes down, it says give me all your meetings or something."
+  },
+  {
+   "spk": "C",
+   "start": 272.71,
+   "end": 279.09,
+   "text": "Yeah, so y when you right-click on it, one one option will be give me all your meetings, characterise the speaker"
+  },
+  {
+   "spk": "D",
+   "start": 280.12,
+   "end": 280.54,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 284.08,
+   "end": 285.28,
+   "text": "Or is that too much I mean?"
+  },
+  {
+   "spk": "B",
+   "start": 285.11,
+   "end": 290.29,
+   "text": "Yeah, um I don't I mean it w it's more like part of the"
+  },
+  {
+   "spk": "D",
+   "start": 286.06,
+   "end": 288.85,
+   "text": "I guess so. It's an idea. Get to use my pen."
+  },
+  {
+   "spk": "B",
+   "start": 291.76,
+   "end": 302.42,
+   "text": "browsing sort of thingy. More than the speaker characterisation, as m Steve mentioned. Um, I don't really know how to involve the speaker characterisation into the browsing."
+  },
+  {
+   "spk": "C",
+   "start": 296.86,
+   "end": 299.48,
+   "text": "Yeah. Yeah, that's true, yeah. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 298.67,
+   "end": 299.81,
+   "text": "Hmm. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 301.01,
+   "end": 303.65,
+   "text": "Yeah, that's true. It'd nice to have it inconnec interconnected like"
+  },
+  {
+   "spk": "A",
+   "start": 301.45,
+   "end": 302.3,
+   "text": "Actually,"
+  },
+  {
+   "spk": "A",
+   "start": 303.36,
+   "end": 319.49,
+   "text": "Yeah, but maybe tie that in with dialogue acts or something as well. I mean speaker characterisation tied into I don't know. Di Just some way to sort of leverage that information. Like we have it, we're doing it, but what how does it help the browsing? Or what can it give us in the browsing? Yeah. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 316.61,
+   "end": 319.76,
+   "text": "Or you mean the the speaker characterisation? Oh well, yeah, I mean,"
+  },
+  {
+   "spk": "C",
+   "start": 321.38,
+   "end": 332.37,
+   "text": "I don't know about that. I mean it's the speaker characterisation is a bit like you said. I mean it's like a nice thing. We don't we're not actually sure what the user wants with it, but it's interesting, so why not give it to him."
+  },
+  {
+   "spk": "A",
+   "start": 325.97,
+   "end": 326.17,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 332.74,
+   "end": 333.21,
+   "text": "Yeah yeah."
+  },
+  {
+   "spk": "A",
+   "start": 333.3,
+   "end": 333.54,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 333.87,
+   "end": 334.13,
+   "text": "Yeah, well"
+  },
+  {
+   "spk": "C",
+   "start": 334.08,
+   "end": 335.52,
+   "text": "I I think we should do it. I mean"
+  },
+  {
+   "spk": "B",
+   "start": 335.38,
+   "end": 356.33,
+   "text": "Yeah. I mean I guess maybe we could have that as another thing of like, well if you get the speaker characterisation that someone s talks a lot in uh a certain topic, and then if you, I don't know, click on that topic, you get everything that's in that topic or whatever. And in that way but I don't know."
+  },
+  {
+   "spk": "C",
+   "start": 354.75,
+   "end": 364.19,
+   "text": "Yeah, I mean that's that's still another level further. I mean we're not even there yet. You know, it doesn't even doesn't even pop up the speaker characterisation yet. Y we have to first define what what happens when you click on a user."
+  },
+  {
+   "spk": "B",
+   "start": 358.85,
+   "end": 359.83,
+   "text": "No no no. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 359.54,
+   "end": 359.86,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "D",
+   "start": 364.43,
+   "end": 370.31,
+   "text": "We have to have a speaker characterisation first before we cross any of the other bridges. So yeah, there you go."
+  },
+  {
+   "spk": "C",
+   "start": 366.96,
+   "end": 371.93,
+   "text": "Yeah. Yes. So should we try try to do a right-click when you then"
+  },
+  {
+   "spk": "A",
+   "start": 367.39,
+   "end": 369.14,
+   "text": "Yeah. True, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 374.72,
+   "end": 376.28,
+   "text": "Yeah. Alright. Why not."
+  },
+  {
+   "spk": "B",
+   "start": 376.27,
+   "end": 376.43,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 376.29,
+   "end": 387.86,
+   "text": "Is that just from the main main window? Is that is that from any particular window, like if we wanna sorta get like if we were on the users versus like topic or something, have a right-click from for these various things to yeah."
+  },
+  {
+   "spk": "C",
+   "start": 377.93,
+   "end": 378.14,
+   "text": "Sorry?"
+  },
+  {
+   "spk": "D",
+   "start": 378.12,
+   "end": 379.41,
+   "text": "Even if only one thing comes up."
+  },
+  {
+   "spk": "C",
+   "start": 385.7,
+   "end": 404.89,
+   "text": "Yeah. Yes. Wait. Yeah, there's a second thing about the topics, the topic window. We wanna somehow click be able to click on a topic and it pops up with all the meetings that contain that. Yeah? So we could do that in a similar way, do it right-click as well. And to have a different menu for our"
+  },
+  {
+   "spk": "A",
+   "start": 397.67,
+   "end": 399.22,
+   "text": "Right, yeah. Yep."
+  },
+  {
+   "spk": "B",
+   "start": 398.18,
+   "end": 398.42,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 400.01,
+   "end": 404.88,
+   "text": "Okay. So and so this lot is for um"
+  },
+  {
+   "spk": "A",
+   "start": 402.28,
+   "end": 403.05,
+   "text": "Okay, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 404.26,
+   "end": 406.71,
+   "text": "Now it's consistent throughout. So, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 406.15,
+   "end": 406.49,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 406.91,
+   "end": 408.09,
+   "text": "On the t speaker."
+  },
+  {
+   "spk": "C",
+   "start": 409.63,
+   "end": 424.13,
+   "text": "So yeah. So we have basically two options of of browsing the meetings is by either um searching and opening individual observations. And when then we have the interlinking by right-click basically."
+  },
+  {
+   "spk": "D",
+   "start": 410.33,
+   "end": 411.81,
+   "text": "And then this lot is on th"
+  },
+  {
+   "spk": "A",
+   "start": 424.58,
+   "end": 424.81,
+   "text": "Right."
+  },
+  {
+   "spk": "A",
+   "start": 426.11,
+   "end": 462.71,
+   "text": "Actually yeah, like um another common thing, like if we have it so it's set up that um if you double-click and it goes to a default thing on the menu, I mean that's kind of a typical kinda action that would happen. If you double-click on a particular topic or something, then it goes to sort of a like a default view, so it'll be like all the um cases of that topic, either whatever we decide the default to be, whether it's in all meetings or just in one meeting, and just show up the the particular instances of that topic in a meeting. Like I'm just thinking to have the default there, so if somebody knows exactly what they wanna do and we know that that's the most common thing that's gonna happen, so the double-click will do that and so save them the trouble of right-clicking and choosing the item on the menu."
+  },
+  {
+   "spk": "C",
+   "start": 435.4,
+   "end": 435.97,
+   "text": "Double-click"
+  },
+  {
+   "spk": "C",
+   "start": 440.7,
+   "end": 441.11,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 452.56,
+   "end": 454.66,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 459.07,
+   "end": 459.91,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 462.79,
+   "end": 466.94,
+   "text": "I don't see there's anything obvious that was that would be able, you know, that would be"
+  },
+  {
+   "spk": "B",
+   "start": 462.9,
+   "end": 463.26,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 466.05,
+   "end": 469.33,
+   "text": "Well, it might come to us as we start playing with it."
+  },
+  {
+   "spk": "B",
+   "start": 469.41,
+   "end": 469.71,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 469.52,
+   "end": 471.59,
+   "text": "What was that? I didn't quite understand. Do you mean"
+  },
+  {
+   "spk": "A",
+   "start": 471.44,
+   "end": 482.75,
+   "text": "Um like we have the the right-click menu. You'll have the menu, right-click it, but instead of like have a default double-click, so if there's a de so it'll be a choice from the menu but yeah, exactly. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 471.86,
+   "end": 472.57,
+   "text": "Uh just let th"
+  },
+  {
+   "spk": "D",
+   "start": 473.68,
+   "end": 474.12,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 478.21,
+   "end": 484.06,
+   "text": "Oh, so and it figures out what's the most common use to double-click. Oh. Okay."
+  },
+  {
+   "spk": "B",
+   "start": 478.66,
+   "end": 478.94,
+   "text": "Yep."
+  },
+  {
+   "spk": "B",
+   "start": 481.62,
+   "end": 481.86,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 483.7,
+   "end": 487.84,
+   "text": "Like, I don't know, show the speaker characterisation for instance. Or just I don't know."
+  },
+  {
+   "spk": "A",
+   "start": 486.08,
+   "end": 486.38,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 486.35,
+   "end": 493.85,
+   "text": "Yeah, but then then there's the problem with a lot of windows popping up again. And they pop up without you even being quite sure what it is, you know what I mean?"
+  },
+  {
+   "spk": "D",
+   "start": 486.57,
+   "end": 486.93,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 491.57,
+   "end": 491.97,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 494.7,
+   "end": 497.2,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 496.26,
+   "end": 502.03,
+   "text": "But if you do double-click on something, don't you expect something to happen then?"
+  },
+  {
+   "spk": "A",
+   "start": 501.72,
+   "end": 501.99,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 502.78,
+   "end": 504.5,
+   "text": "Yeah, maybe. Mm. Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 503.47,
+   "end": 505.18,
+   "text": "Sort of well, I don't know."
+  },
+  {
+   "spk": "D",
+   "start": 504.56,
+   "end": 518.63,
+   "text": "Sometimes you do it by accident though. You, oh go away. Stop coming up. Yeah. No. Yeah, yeah, oh yeah. T throw stuff throwing out the window."
+  },
+  {
+   "spk": "A",
+   "start": 506.86,
+   "end": 512.45,
+   "text": "Yeah, exactly. Well then they close it. Yeah. You know, it's not it's not the end of the world."
+  },
+  {
+   "spk": "B",
+   "start": 509.48,
+   "end": 510.22,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 511.77,
+   "end": 530.56,
+   "text": "Especially if you have a touch-pad. It just goes oh. Well I'll I'll check what it does on on um double-click at the moment. 'Cause I think it might do something. But but yeah, mm but I don't I don't I d really don't see anything obvious that that would"
+  },
+  {
+   "spk": "A",
+   "start": 515.6,
+   "end": 517.8,
+   "text": "Yeah,. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 521.62,
+   "end": 526.54,
+   "text": "Yeah. Yeah, uh that was good start."
+  },
+  {
+   "spk": "A",
+   "start": 521.78,
+   "end": 522.08,
+   "text": "Okay.."
+  },
+  {
+   "spk": "D",
+   "start": 526.91,
+   "end": 527.2,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 532.32,
+   "end": 533.62,
+   "text": "I mean if you can think of something that"
+  },
+  {
+   "spk": "B",
+   "start": 537.17,
+   "end": 537.59,
+   "text": "I don't know."
+  },
+  {
+   "spk": "C",
+   "start": 538.68,
+   "end": 539.14,
+   "text": "Sorry."
+  },
+  {
+   "spk": "B",
+   "start": 542.34,
+   "end": 544.52,
+   "text": "I guess it depends on the"
+  },
+  {
+   "spk": "B",
+   "start": 546.29,
+   "end": 548.83,
+   "text": "Yeah, what you're clicking on. Obviously."
+  },
+  {
+   "spk": "C",
+   "start": 548.61,
+   "end": 556.57,
+   "text": "Sorry. Um yeah, another thing. Single audio files. Do we wanna use them or not?"
+  },
+  {
+   "spk": "A",
+   "start": 549.83,
+   "end": 550.0,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 558.63,
+   "end": 561.57,
+   "text": "We don't know yet do we, I don't think. Do you mean the single channel?"
+  },
+  {
+   "spk": "C",
+   "start": 561.75,
+   "end": 565.24,
+   "text": "Yeah, single channel that's single channel files. Do we want them? I mean"
+  },
+  {
+   "spk": "B",
+   "start": 561.93,
+   "end": 562.52,
+   "text": "Single channel."
+  },
+  {
+   "spk": "A",
+   "start": 562.59,
+   "end": 562.97,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 565.81,
+   "end": 575.0,
+   "text": "Probably not, but we might need them for disfluencies, if we try do it in audio. But at the moment, no. But yeah."
+  },
+  {
+   "spk": "B",
+   "start": 567.01,
+   "end": 567.33,
+   "text": "No."
+  },
+  {
+   "spk": "A",
+   "start": 569.35,
+   "end": 571.22,
+   "text": "Well, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 569.35,
+   "end": 578.33,
+   "text": "Yeah, okay, yeah, yeah. I mean we might use them while wo to work with them, but do we wanna integrate them in so that when you browse you can here's"
+  },
+  {
+   "spk": "D",
+   "start": 577.91,
+   "end": 580.99,
+   "text": "We might want to be able to say oh, just give me what that person's saying."
+  },
+  {
+   "spk": "C",
+   "start": 581.38,
+   "end": 585.66,
+   "text": "Do you though? I mean it's not gonna make much sense if you don't listen to it on its own d do you? Does it?"
+  },
+  {
+   "spk": "B",
+   "start": 581.94,
+   "end": 582.6,
+   "text": "No."
+  },
+  {
+   "spk": "D",
+   "start": 585.06,
+   "end": 589.8,
+   "text": "Unless um you can't hear it properly or something. Somebody's talking over somebody else or something. Well p"
+  },
+  {
+   "spk": "D",
+   "start": 590.95,
+   "end": 593.98,
+   "text": "W we just say no for now and put it in later or something. Yeah, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 592.9,
+   "end": 594.65,
+   "text": "No, hmm. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 595.97,
+   "end": 596.28,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 596.8,
+   "end": 603.31,
+   "text": "Yeah, 'cause otherwise it will the it will increase the amount of data we need by a lot, won't it? Therefore print will be bigger."
+  },
+  {
+   "spk": "C",
+   "start": 601.54,
+   "end": 601.88,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 604.34,
+   "end": 604.66,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 606.79,
+   "end": 607.33,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 610.05,
+   "end": 616.22,
+   "text": "Yeah, wh what do people think in general about the windows cluttering that he's mentioned? Do you think do you think it's really that bad?"
+  },
+  {
+   "spk": "A",
+   "start": 615.39,
+   "end": 620.63,
+   "text": "I think we probably need that, though to have the f the full flexibility, we need to have that there, but um yeah."
+  },
+  {
+   "spk": "C",
+   "start": 619.07,
+   "end": 626.12,
+   "text": "That's what I feel as well. I mean I'm I'm very much I w I wanna have everything customisable. Um"
+  },
+  {
+   "spk": "A",
+   "start": 625.1,
+   "end": 625.31,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 626.35,
+   "end": 636.5,
+   "text": "Although the thing is typically though, is someone gonna have five windows open at the same time, probably not. Probably just two or two or three of whatever whatever they're looking at, like dialogue acts, to whatever, characterisations."
+  },
+  {
+   "spk": "C",
+   "start": 631.0,
+   "end": 647.83,
+   "text": "Probably not, no. Yeah. Two or three maybe, but yeah. But yeah, it depends, I mean I I really wanna put the summary in somewhere, you know. And the summary for example is typical. You open the window, you read through it, you might click on you know, close it again straight-away. But it'd be good to have it there."
+  },
+  {
+   "spk": "A",
+   "start": 639.89,
+   "end": 640.05,
+   "text": "Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 646.21,
+   "end": 649.69,
+   "text": "Yeah. No, I think it's I think it's fine. Yeah. I think what we're doing is fine."
+  },
+  {
+   "spk": "A",
+   "start": 646.58,
+   "end": 647.27,
+   "text": "Yeah, true."
+  },
+  {
+   "spk": "B",
+   "start": 646.99,
+   "end": 647.28,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 648.34,
+   "end": 656.36,
+   "text": "But uh well, couldn't we I mean you probably I don't know if you wanna have like the the full transcription and the summary at the same time."
+  },
+  {
+   "spk": "B",
+   "start": 657.56,
+   "end": 663.43,
+   "text": "So maybe you can just like choose the s same window for transcription and summary."
+  },
+  {
+   "spk": "A",
+   "start": 661.99,
+   "end": 662.36,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 663.63,
+   "end": 666.6,
+   "text": "So like have a tab there? For something like that choose on choose one."
+  },
+  {
+   "spk": "C",
+   "start": 665.01,
+   "end": 667.07,
+   "text": "I was just thinking of tab."
+  },
+  {
+   "spk": "B",
+   "start": 665.32,
+   "end": 673.46,
+   "text": "Yeah. Yeah. Tabs are nice. I like tabs. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 669.14,
+   "end": 671.31,
+   "text": "Yeah, tabs are good. Mozilla style. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 669.47,
+   "end": 669.58,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 670.15,
+   "end": 675.09,
+   "text": "That true. Yea yeah yeah yeah. That's right. I'm not sure yeah."
+  },
+  {
+   "spk": "B",
+   "start": 674.88,
+   "end": 678.05,
+   "text": "I don't know how easy it is. But I dunno, but"
+  },
+  {
+   "spk": "D",
+   "start": 675.17,
+   "end": 681.61,
+   "text": "Does anybody know how to do that? Or can you do that in Java? I don't think Java knows how to do that really. Maybe yeah, you probably can. But but"
+  },
+  {
+   "spk": "C",
+   "start": 676.27,
+   "end": 682.59,
+   "text": "No. I don't know. Do you reckon? I'm sure. I'm sure you could do anything."
+  },
+  {
+   "spk": "A",
+   "start": 677.98,
+   "end": 683.21,
+   "text": "Oh you should be able to. Yeah. Yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 680.74,
+   "end": 681.2,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 682.94,
+   "end": 690.57,
+   "text": "If you really knew what you're doing. But I don't know. It's a bit of a cripple with Java's windowing tool-kit. The eight is sometimes it's a bit of a cripple."
+  },
+  {
+   "spk": "B",
+   "start": 682.95,
+   "end": 683.42,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 689.73,
+   "end": 690.28,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 690.97,
+   "end": 691.3,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 691.93,
+   "end": 692.8,
+   "text": "I can have a look."
+  },
+  {
+   "spk": "D",
+   "start": 694.14,
+   "end": 694.45,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 694.84,
+   "end": 703.29,
+   "text": "Yeah. Or just, I don't know. Yeah, uh change the contents of the same window, like from transcription to summary."
+  },
+  {
+   "spk": "C",
+   "start": 696.94,
+   "end": 698.76,
+   "text": "But yeah, that that might be an idea, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 701.78,
+   "end": 702.44,
+   "text": "Yeah yeah."
+  },
+  {
+   "spk": "D",
+   "start": 704.35,
+   "end": 704.66,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 704.53,
+   "end": 704.96,
+   "text": "Probably yeah."
+  },
+  {
+   "spk": "B",
+   "start": 706.29,
+   "end": 706.51,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 707.76,
+   "end": 712.51,
+   "text": "Yeah, or even just have buttons on it, toggle buttons or something on the tool-bar for that window."
+  },
+  {
+   "spk": "C",
+   "start": 713.14,
+   "end": 713.48,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 714.44,
+   "end": 714.96,
+   "text": "Just something."
+  },
+  {
+   "spk": "B",
+   "start": 715.98,
+   "end": 717.2,
+   "text": "Yeah, yeah. That could probably"
+  },
+  {
+   "spk": "A",
+   "start": 716.04,
+   "end": 720.74,
+   "text": "A lot of different ways we can do it, it doesn't doesn't have to be a tab or whatever. Just gonna be yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 719.03,
+   "end": 725.56,
+   "text": "No, no, it could be like transcription summary, like two buttons and you just press on which ever you want."
+  },
+  {
+   "spk": "A",
+   "start": 721.89,
+   "end": 722.84,
+   "text": "Yeah. Exactly."
+  },
+  {
+   "spk": "D",
+   "start": 723.91,
+   "end": 724.2,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 725.07,
+   "end": 729.57,
+   "text": "Or check-marks. Even have two of 'em checked and send Yeah. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 726.15,
+   "end": 738.32,
+   "text": "Yeah, that will reduce the number of um windows we needed, wouldn't it? Which is quite good. 'Cause otherwise Photoshop has a lot of windows, if you ever use Photoshop it's got loads, and you're always g forever going no, get out of the way. There's always stuff in the way, isn't there. So"
+  },
+  {
+   "spk": "B",
+   "start": 727.19,
+   "end": 727.46,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 736.17,
+   "end": 738.01,
+   "text": "Yeah. Yeah, exactly. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 739.06,
+   "end": 740.82,
+   "text": "Yeah. I don't like pop-ups."
+  },
+  {
+   "spk": "C",
+   "start": 740.42,
+   "end": 748.7,
+   "text": "But I mean people get used to it, I mean when you use a Windows or Linux for that matter, you have a lot of windows open. And you manage them."
+  },
+  {
+   "spk": "D",
+   "start": 741.39,
+   "end": 741.58,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 747.77,
+   "end": 749.67,
+   "text": "You do, yeah? Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 747.85,
+   "end": 748.15,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 749.45,
+   "end": 749.7,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 751.8,
+   "end": 752.06,
+   "text": "True."
+  },
+  {
+   "spk": "D",
+   "start": 752.05,
+   "end": 762.84,
+   "text": "Yeah. Unless, can you I don't suppose you can minimise them and stuff like that Can you can you do that? Okay, well it's alright then. Yeah. Of course you can actually, yeah, it's got everything."
+  },
+  {
+   "spk": "B",
+   "start": 753.87,
+   "end": 754.84,
+   "text": "I guess that yeah."
+  },
+  {
+   "spk": "C",
+   "start": 756.37,
+   "end": 758.25,
+   "text": "Yeah, you can minimise 'em. Yeah, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 757.87,
+   "end": 758.68,
+   "text": "Oh yeah? Okay."
+  },
+  {
+   "spk": "A",
+   "start": 761.36,
+   "end": 779.47,
+   "text": "Yeah. Yeah, like a lot of these can be, like once we get the disfluencies out, then we can you know, have transcript without the disfluency, transcript with the disfluent disfluency. Have all these, you know, have all these sort of using the same window and so we can put a lot of and probably mutually um whate distinct, yeah. Exclusive, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 762.35,
+   "end": 762.63,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 769.72,
+   "end": 771.72,
+   "text": "Yeah, that's true, they're they're definitely"
+  },
+  {
+   "spk": "C",
+   "start": 773.12,
+   "end": 775.25,
+   "text": "Yeah, they're definitely gonna be in the same window, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 777.78,
+   "end": 778.21,
+   "text": "He's close."
+  },
+  {
+   "spk": "C",
+   "start": 778.22,
+   "end": 782.73,
+   "text": "Exclusive. Yeah, that that was the plan for the disfluencies anyway. So d"
+  },
+  {
+   "spk": "A",
+   "start": 781.91,
+   "end": 782.14,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 784.05,
+   "end": 789.14,
+   "text": "Yeah, do you wanna do that with summaries in? Put the summaries in in the same window."
+  },
+  {
+   "spk": "C",
+   "start": 790.24,
+   "end": 791.4,
+   "text": "Mutually exclusive with"
+  },
+  {
+   "spk": "B",
+   "start": 790.78,
+   "end": 803.87,
+   "text": "Yeah, um well could uh I don't know. Would transcripts uh b sounds reasonable to have like transcripts like maybe three alternatives then. Like full meeting, meeting without disfluencies, and summarise."
+  },
+  {
+   "spk": "A",
+   "start": 795.73,
+   "end": 796.03,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 800.36,
+   "end": 800.68,
+   "text": "Right."
+  },
+  {
+   "spk": "C",
+   "start": 803.21,
+   "end": 806.63,
+   "text": "Summary. Yeah, you wanna do that? Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 804.47,
+   "end": 805.87,
+   "text": "Yeah, that kinda makes sense."
+  },
+  {
+   "spk": "B",
+   "start": 805.91,
+   "end": 806.13,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 806.87,
+   "end": 807.93,
+   "text": "Yeah, sounds good."
+  },
+  {
+   "spk": "B",
+   "start": 810.37,
+   "end": 811.43,
+   "text": "Um yeah."
+  },
+  {
+   "spk": "C",
+   "start": 816.58,
+   "end": 822.38,
+   "text": "And finally the prototype he spoke about. What kind of prototype could we produce?"
+  },
+  {
+   "spk": "A",
+   "start": 823.08,
+   "end": 823.95,
+   "text": "By the end of February."
+  },
+  {
+   "spk": "C",
+   "start": 824.27,
+   "end": 836.48,
+   "text": "Because I'm I'm just, you know, I go into the lab and I say right, what am I gonna change today. You know? And it kind of just it just develops, I'm not aiming for anything. Do we wanna aim for something?"
+  },
+  {
+   "spk": "A",
+   "start": 829.31,
+   "end": 830.07,
+   "text": "Okay, right."
+  },
+  {
+   "spk": "D",
+   "start": 837.78,
+   "end": 838.85,
+   "text": "Um"
+  },
+  {
+   "spk": "C",
+   "start": 841.51,
+   "end": 846.76,
+   "text": "I'm I'm pretty much getting there anyway, to be honest. It's not it's not gonna be a lot more work."
+  },
+  {
+   "spk": "A",
+   "start": 844.91,
+   "end": 845.07,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 846.63,
+   "end": 856.32,
+   "text": "I guess it is. I mean just to try it and I mean for us to to be able to do something that we can include with your thing so so eas yeah. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 854.58,
+   "end": 856.08,
+   "text": "Yeah. Mm-hmm. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 854.7,
+   "end": 860.17,
+   "text": "Yeah, that's what we need, yeah. Something just slightly more than just that on its own. Yep."
+  },
+  {
+   "spk": "C",
+   "start": 856.5,
+   "end": 856.82,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 858.47,
+   "end": 858.85,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 858.54,
+   "end": 859.85,
+   "text": "Yeah, so we can plug it in and"
+  },
+  {
+   "spk": "B",
+   "start": 858.82,
+   "end": 864.73,
+   "text": "Yeah. Yeah. Just so see the integration works sort of between the different compo"
+  },
+  {
+   "spk": "C",
+   "start": 865.12,
+   "end": 865.75,
+   "text": "Mm true."
+  },
+  {
+   "spk": "D",
+   "start": 865.36,
+   "end": 866.42,
+   "text": "Yep, definitely."
+  },
+  {
+   "spk": "B",
+   "start": 866.84,
+   "end": 867.46,
+   "text": "Um"
+  },
+  {
+   "spk": "A",
+   "start": 868.45,
+   "end": 868.89,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 868.88,
+   "end": 871.01,
+   "text": "So I guess that's what we need to aim for."
+  },
+  {
+   "spk": "D",
+   "start": 870.94,
+   "end": 876.15,
+   "text": "I think that's kinda as well, isn't it really? Seeing it seeing it sort of start to do stuff rather than just be"
+  },
+  {
+   "spk": "B",
+   "start": 872.78,
+   "end": 873.07,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 876.35,
+   "end": 877.47,
+   "text": "Oh right, I see. Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 877.67,
+   "end": 877.97,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 878.02,
+   "end": 879.21,
+   "text": "a prototype with a GUI."
+  },
+  {
+   "spk": "B",
+   "start": 879.32,
+   "end": 888.67,
+   "text": "Yeah. Well if I guess I mean that was probably our intention, but we might not have written it down. So I guess I know."
+  },
+  {
+   "spk": "D",
+   "start": 886.42,
+   "end": 889.76,
+   "text": "Yeah, yeah. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 887.36,
+   "end": 887.45,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 890.84,
+   "end": 891.2,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 891.97,
+   "end": 905.98,
+   "text": "Actually is the code accessible, like the the GUI stuff that you've done, yeah. Like can we just like copy like the latest stuff out of your directory, somewhere? Or Like if we're gonna just try and like take a look or something, try and just plug some stuff I think you can if"
+  },
+  {
+   "spk": "C",
+   "start": 900.41,
+   "end": 905.23,
+   "text": "Um probably not. I don't know, can you access other people's"
+  },
+  {
+   "spk": "D",
+   "start": 905.04,
+   "end": 907.85,
+   "text": "You can make it if you make it world readable, then anybody can access it."
+  },
+  {
+   "spk": "A",
+   "start": 907.32,
+   "end": 915.06,
+   "text": "Well, if you just tell us the directory and just make the file readable, then we c know the directory to get in then and just That might be might be an idea."
+  },
+  {
+   "spk": "D",
+   "start": 910.51,
+   "end": 910.82,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 912.45,
+   "end": 917.35,
+   "text": "Yeah, sure. I don't know if it's readable at the moment, but you can sure have a d have a look."
+  },
+  {
+   "spk": "A",
+   "start": 916.51,
+   "end": 920.15,
+   "text": "Yeah. I think by default they are I think really? Or"
+  },
+  {
+   "spk": "D",
+   "start": 916.83,
+   "end": 925.44,
+   "text": "No, uh i i it no, they're not world-readable. It not the default they're only default then only you can read them by default. You can see them but you can't read them."
+  },
+  {
+   "spk": "B",
+   "start": 918.33,
+   "end": 918.63,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 920.16,
+   "end": 920.5,
+   "text": "Alright."
+  },
+  {
+   "spk": "A",
+   "start": 922.51,
+   "end": 924.21,
+   "text": "Yeah. Okay."
+  },
+  {
+   "spk": "C",
+   "start": 923.63,
+   "end": 924.22,
+   "text": "Alright."
+  },
+  {
+   "spk": "C",
+   "start": 925.57,
+   "end": 932.42,
+   "text": "'Kay. Right, well I'll make that readable then. Um so the directory is my number"
+  },
+  {
+   "spk": "A",
+   "start": 925.65,
+   "end": 926.53,
+   "text": "Okay, alright."
+  },
+  {
+   "spk": "A",
+   "start": 927.86,
+   "end": 928.13,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 927.99,
+   "end": 928.35,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 932.61,
+   "end": 936.27,
+   "text": "Or you could just email to us. Okay, yeah, yeah, okay, right. Yeah, right, okay."
+  },
+  {
+   "spk": "C",
+   "start": 934.69,
+   "end": 946.77,
+   "text": "Well, this is not difficult. It's in all the emails. Not O_ four. O_ four, five five five,"
+  },
+  {
+   "spk": "D",
+   "start": 936.42,
+   "end": 937.61,
+   "text": "What's your number?"
+  },
+  {
+   "spk": "A",
+   "start": 937.35,
+   "end": 937.79,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 939.19,
+   "end": 943.74,
+   "text": "Yeah. Yes."
+  },
+  {
+   "spk": "D",
+   "start": 940.0,
+   "end": 941.35,
+   "text": "Okay, your number."
+  },
+  {
+   "spk": "D",
+   "start": 943.95,
+   "end": 944.34,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 948.52,
+   "end": 949.06,
+   "text": "six O_."
+  },
+  {
+   "spk": "B",
+   "start": 949.81,
+   "end": 950.82,
+   "text": "Say that again, O_ four."
+  },
+  {
+   "spk": "C",
+   "start": 950.76,
+   "end": 952.54,
+   "text": "O_ four five five five six O_."
+  },
+  {
+   "spk": "D",
+   "start": 952.96,
+   "end": 953.82,
+   "text": "And then it's"
+  },
+  {
+   "spk": "C",
+   "start": 954.93,
+   "end": 958.32,
+   "text": "And then um there's a folder um N_L_S_S_D_,"
+  },
+  {
+   "spk": "D",
+   "start": 958.83,
+   "end": 959.4,
+   "text": "N_L_S_S_D_."
+  },
+  {
+   "spk": "C",
+   "start": 959.54,
+   "end": 961.82,
+   "text": "and it's called the M_ browser."
+  },
+  {
+   "spk": "D",
+   "start": 962.53,
+   "end": 964.76,
+   "text": "The M_ browser, for meeting."
+  },
+  {
+   "spk": "C",
+   "start": 963.72,
+   "end": 966.33,
+   "text": "Yes, M_ for meeting."
+  },
+  {
+   "spk": "A",
+   "start": 964.04,
+   "end": 966.06,
+   "text": "Lower case."
+  },
+  {
+   "spk": "D",
+   "start": 966.06,
+   "end": 982.36,
+   "text": "Hope you hope you never have to look in my directory. It's just pure chaos. S Mine is serious chaos. Files everywhere."
+  },
+  {
+   "spk": "A",
+   "start": 967.58,
+   "end": 967.73,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 970.01,
+   "end": 975.86,
+   "text": "Really. No, I'm I'm extremely organised, you see. I've got folders for everything. I love folders."
+  },
+  {
+   "spk": "B",
+   "start": 975.61,
+   "end": 976.13,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "B",
+   "start": 981.48,
+   "end": 981.91,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 984.87,
+   "end": 985.0,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 986.33,
+   "end": 986.73,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 986.53,
+   "end": 989.29,
+   "text": "Yep, so that's me done. Someone else wanna talk about their stuff?"
+  },
+  {
+   "spk": "D",
+   "start": 991.94,
+   "end": 994.73,
+   "text": "Don't all jump at once."
+  },
+  {
+   "spk": "B",
+   "start": 994.49,
+   "end": 996.97,
+   "text": "I could tell you what I done in S_P_ two."
+  },
+  {
+   "spk": "D",
+   "start": 996.87,
+   "end": 998.78,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 997.53,
+   "end": 999.13,
+   "text": "Right."
+  },
+  {
+   "spk": "B",
+   "start": 999.98,
+   "end": 1011.6,
+   "text": "Oh um I don't know. I basi I s started like browsing a bit, just like trying to see if there's anything out there to use s sort of um just"
+  },
+  {
+   "spk": "C",
+   "start": 1009.94,
+   "end": 1010.18,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1011.41,
+   "end": 1012.94,
+   "text": "W what where you doing again?"
+  },
+  {
+   "spk": "A",
+   "start": 1012.9,
+   "end": 1019.63,
+   "text": "Um all the searching stuff. Like the the in inverted file stuff and um the next search query and all that. Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1013.08,
+   "end": 1024.75,
+   "text": "yeah, searching, yeah well yeah. We're doing the. Yeah, yeah. So it just found a tutorial but i inverted search in indexing, but I haven't read it yet. But"
+  },
+  {
+   "spk": "C",
+   "start": 1015.18,
+   "end": 1016.03,
+   "text": "The search, okay."
+  },
+  {
+   "spk": "D",
+   "start": 1015.8,
+   "end": 1017.31,
+   "text": "Yeah, what was on it."
+  },
+  {
+   "spk": "C",
+   "start": 1018.98,
+   "end": 1019.31,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1022.55,
+   "end": 1031.49,
+   "text": "Yeah. So you could probably just use that code, like that was behind the question she asked him earlier. Just You know, the re-using code and stuff was just like okay, good."
+  },
+  {
+   "spk": "C",
+   "start": 1024.28,
+   "end": 1024.76,
+   "text": "Indexing."
+  },
+  {
+   "spk": "B",
+   "start": 1027.14,
+   "end": 1029.01,
+   "text": "Yeah. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1028.17,
+   "end": 1028.75,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 1030.11,
+   "end": 1032.39,
+   "text": "Oh right. Oh that's pretty much there, is it?"
+  },
+  {
+   "spk": "B",
+   "start": 1030.96,
+   "end": 1031.12,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1031.0,
+   "end": 1033.43,
+   "text": "Oh you found some code for it. For the inde"
+  },
+  {
+   "spk": "B",
+   "start": 1032.81,
+   "end": 1041.49,
+   "text": "Yeah, well I don't know if it's usable. I uh can have a look th at it. But but I found some code for like from a tutorial about i indexing. Uh whatever. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1032.87,
+   "end": 1033.7,
+   "text": "Um apparently"
+  },
+  {
+   "spk": "A",
+   "start": 1035.59,
+   "end": 1037.87,
+   "text": "Yeah. Yeah. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1035.83,
+   "end": 1036.22,
+   "text": "Alright."
+  },
+  {
+   "spk": "C",
+   "start": 1037.96,
+   "end": 1038.82,
+   "text": "Of making"
+  },
+  {
+   "spk": "D",
+   "start": 1039.77,
+   "end": 1045.02,
+   "text": "Alright. Cool, cool. So even if it doesn't work, you can jiggery pokery around and make it work. Y yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1040.71,
+   "end": 1041.39,
+   "text": "Oh great."
+  },
+  {
+   "spk": "A",
+   "start": 1041.03,
+   "end": 1041.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1044.22,
+   "end": 1050.19,
+   "text": "Yeah, probably. We'll probably still have to do some other file manage while, I don't know, creation. Messing around still, though. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1044.58,
+   "end": 1045.29,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1048.33,
+   "end": 1052.19,
+   "text": "Yeah yeah. All sorts of nonsense. But yeah. By the basics is uh oh okay, that's good."
+  },
+  {
+   "spk": "B",
+   "start": 1050.61,
+   "end": 1050.92,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1052.0,
+   "end": 1052.44,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1052.11,
+   "end": 1052.37,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1053.14,
+   "end": 1053.91,
+   "text": "Yeah, that's handy."
+  },
+  {
+   "spk": "A",
+   "start": 1054.09,
+   "end": 1055.49,
+   "text": "Yeah. Um"
+  },
+  {
+   "spk": "B",
+   "start": 1054.67,
+   "end": 1056.81,
+   "text": "Um yeah, I guess that's it."
+  },
+  {
+   "spk": "C",
+   "start": 1056.47,
+   "end": 1058.01,
+   "text": "So you think it shouldn't be too difficult?"
+  },
+  {
+   "spk": "B",
+   "start": 1060.17,
+   "end": 1077.71,
+   "text": "I don't know. Uh I'm I was a bit worried about when well when he talked about this with the mm file messing around with files. I mean uh how much do we actually need to do. Like extracting things from the X_M_L_ files and stuff to be able to do the indexing?"
+  },
+  {
+   "spk": "A",
+   "start": 1076.05,
+   "end": 1076.35,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1077.96,
+   "end": 1082.54,
+   "text": "Oh, I see. Yeah. You have to convert it to some sort of format, I suppose."
+  },
+  {
+   "spk": "D",
+   "start": 1079.62,
+   "end": 1080.05,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1082.64,
+   "end": 1082.85,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1083.43,
+   "end": 1103.62,
+   "text": "I've been trying to g write something to read the X_M_L_ and get rid of it. And I can get rid of it, but I'm having trouble putting it anywhere else. So it will come up on the screen For the moment I haven't managed to put it into a vector or whatever in Java to play with it. But I guess it's not very difficult. Yeah, in Java, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1092.52,
+   "end": 1095.9,
+   "text": "Huh? Okay. Right."
+  },
+  {
+   "spk": "B",
+   "start": 1095.61,
+   "end": 1096.13,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1099.62,
+   "end": 1104.98,
+   "text": "Okay. What are you writing in Java or yeah, okay. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1101.18,
+   "end": 1101.5,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 1103.91,
+   "end": 1104.13,
+   "text": "Right."
+  },
+  {
+   "spk": "D",
+   "start": 1104.75,
+   "end": 1105.06,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1106.43,
+   "end": 1108.41,
+   "text": "you know a bunch about file things."
+  },
+  {
+   "spk": "C",
+   "start": 1106.73,
+   "end": 1116.38,
+   "text": "I mean you should look at look have a look at the the browser code then, because um, you know, they already extract for example transcripts. Put it into a window at least."
+  },
+  {
+   "spk": "D",
+   "start": 1114.4,
+   "end": 1117.5,
+   "text": "Yeah yeah, I'm sure they do. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1118.4,
+   "end": 1119.0,
+   "text": "Yeah, it's good idea."
+  },
+  {
+   "spk": "D",
+   "start": 1119.4,
+   "end": 1130.49,
+   "text": "Yeah. Oh yeah, I will. I'm sure it's nothing difficult. I'm sure I'm making a meal of it at the moment actually."
+  },
+  {
+   "spk": "B",
+   "start": 1133.94,
+   "end": 1148.41,
+   "text": "Um yeah, I guess I mean it was a good point you had that like collaborating with the file things. I mean if you already started on on doing your stuff, I guess we can"
+  },
+  {
+   "spk": "A",
+   "start": 1142.23,
+   "end": 1142.56,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1145.72,
+   "end": 1147.52,
+   "text": "Yeah, yeah. Absolutely, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1148.9,
+   "end": 1150.25,
+   "text": "Should share as much as possible."
+  },
+  {
+   "spk": "B",
+   "start": 1150.22,
+   "end": 1150.72,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1150.78,
+   "end": 1152.04,
+   "text": "Mm-hmm, libraries."
+  },
+  {
+   "spk": "D",
+   "start": 1152.75,
+   "end": 1153.12,
+   "text": "Yeah"
+  },
+  {
+   "spk": "B",
+   "start": 1153.38,
+   "end": 1156.37,
+   "text": "Yeah. Should we, I don't know,"
+  },
+  {
+   "spk": "A",
+   "start": 1153.54,
+   "end": 1153.71,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1158.29,
+   "end": 1169.72,
+   "text": "meet up and see what we could do? I mean, I don't know, see what you've done and see what we need when we know more of what we need maybe? Or what do we need. Yeah. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1164.63,
+   "end": 1165.03,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 1164.72,
+   "end": 1171.96,
+   "text": "Right. Yeah. Yeah. Yeah, exactly, exactly. So you're still working? I see."
+  },
+  {
+   "spk": "D",
+   "start": 1167.29,
+   "end": 1186.69,
+   "text": "Next week sometime, yeah. I actually haven't done anything this week 'cause this week's been manic. But well, whatever it was, last week then. The the the week as it as is rather than the proper week, do you know what I mean. Do you know that, it's been all a bit manic, the last m the last yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1173.63,
+   "end": 1180.48,
+   "text": "Yes, exactly, same. Yeah, I mean betwe um I sup yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1173.93,
+   "end": 1175.6,
+   "text": "Yep. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1175.26,
+   "end": 1177.71,
+   "text": "What do you mean? This week's only two days old."
+  },
+  {
+   "spk": "B",
+   "start": 1178.64,
+   "end": 1180.4,
+   "text": "Well"
+  },
+  {
+   "spk": "C",
+   "start": 1178.93,
+   "end": 1180.16,
+   "text": "Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1184.15,
+   "end": 1184.29,
+   "text": "Right."
+  },
+  {
+   "spk": "A",
+   "start": 1185.78,
+   "end": 1189.87,
+   "text": "Well well you're in S_P_N_L_P_ and S_P_ two, right? So yeah. Yeah, that's where I'm at."
+  },
+  {
+   "spk": "D",
+   "start": 1188.21,
+   "end": 1196.03,
+   "text": "Yeah, that's right, yeah. And then we had to do an I_R_P_, whatever it was last week as well. Which is only a page long, but it's quite difficult to write a page."
+  },
+  {
+   "spk": "B",
+   "start": 1188.62,
+   "end": 1188.85,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 1193.94,
+   "end": 1194.08,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1196.51,
+   "end": 1197.72,
+   "text": "Yeah. Yeah, oh yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1196.9,
+   "end": 1201.85,
+   "text": "Yeah. Oh that's complete rubbish anyway. Never mind. Just so stupid."
+  },
+  {
+   "spk": "D",
+   "start": 1197.96,
+   "end": 1210.27,
+   "text": "More diffi it was, it wasn't marked, but it was I had to sit there and think about it for a bit, which is a bit irritating. Yeah, but S_P_N_L_P_. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1205.86,
+   "end": 1207.01,
+   "text": "Yeah, that's fun."
+  },
+  {
+   "spk": "A",
+   "start": 1209.32,
+   "end": 1209.56,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1209.97,
+   "end": 1210.28,
+   "text": "Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1211.16,
+   "end": 1226.04,
+   "text": "Okay. So. Yeah, I was thinking that we can probably get uh start attacking this seriously and then just um, yeah, hopefully have something by next week that we can sorta try integrating into the GUI. Okay. Think that should be possible."
+  },
+  {
+   "spk": "B",
+   "start": 1211.82,
+   "end": 1212.32,
+   "text": "Um"
+  },
+  {
+   "spk": "B",
+   "start": 1214.16,
+   "end": 1215.35,
+   "text": "Yeah, we're gonna meet up."
+  },
+  {
+   "spk": "D",
+   "start": 1216.04,
+   "end": 1216.26,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 1223.09,
+   "end": 1223.45,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1223.91,
+   "end": 1224.18,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1225.1,
+   "end": 1243.71,
+   "text": "Well ye the browser as I use it now or as uh, you know, it was there when I took it um uses the um the N_X_T_ search to get the data out of the out the files, which I think is odd, but I'm not quite sure how it works yet. I don't quite understand it."
+  },
+  {
+   "spk": "B",
+   "start": 1225.21,
+   "end": 1225.98,
+   "text": "'Cause it's now"
+  },
+  {
+   "spk": "A",
+   "start": 1236.97,
+   "end": 1238.07,
+   "text": "Okay. Why?"
+  },
+  {
+   "spk": "D",
+   "start": 1244.84,
+   "end": 1246.34,
+   "text": "So when it when it"
+  },
+  {
+   "spk": "C",
+   "start": 1247.37,
+   "end": 1255.73,
+   "text": "To get the data i for example to get the summarisation data, you have to search for I think the I_D_s or something. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1256.45,
+   "end": 1259.51,
+   "text": "That's pretty bizarre, isn't it? Well I guess that's how it works. They've got d"
+  },
+  {
+   "spk": "C",
+   "start": 1257.54,
+   "end": 1258.08,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1261.62,
+   "end": 1262.73,
+   "text": "That is pretty bizarre."
+  },
+  {
+   "spk": "C",
+   "start": 1263.72,
+   "end": 1269.07,
+   "text": "So they don't, you know, they don't say look in that and that folder, but they say search everything."
+  },
+  {
+   "spk": "D",
+   "start": 1267.18,
+   "end": 1268.28,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1270.51,
+   "end": 1271.29,
+   "text": "That is pretty bizarre."
+  },
+  {
+   "spk": "A",
+   "start": 1272.77,
+   "end": 1281.25,
+   "text": "Hmm. Well they did say it wasn't the most efficient. Very clearly, yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1274.48,
+   "end": 1279.16,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1277.55,
+   "end": 1283.0,
+   "text": "Oh it does load up quite quickly. So you know, it's not too bad. But you know, you could have a look at them."
+  },
+  {
+   "spk": "B",
+   "start": 1280.41,
+   "end": 1291.51,
+   "text": "Okay. But it what what is it like a window where you have to wr write the search query? Or is it just what's behind it? So or how does it work then? D Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1289.16,
+   "end": 1306.68,
+   "text": "No, this is not the actual search. This is just when you open what you know, to load the transcript for example, to find the transcript for a certain meeting, it does does an N_X_T_ search for the string, I don't know, transcript or text or whatever."
+  },
+  {
+   "spk": "B",
+   "start": 1295.18,
+   "end": 1295.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1296.98,
+   "end": 1297.18,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1305.67,
+   "end": 1305.87,
+   "text": "Wh"
+  },
+  {
+   "spk": "B",
+   "start": 1306.05,
+   "end": 1306.34,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1306.98,
+   "end": 1313.68,
+   "text": "Four, and it w it li it just has an open variable transparent s list, whatever, find everything that's got that and then load"
+  },
+  {
+   "spk": "C",
+   "start": 1310.69,
+   "end": 1310.93,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1313.25,
+   "end": 1320.73,
+   "text": "Yeah, so I don't know if you've looked at the search query s language, but it's like a dollar A_ text say."
+  },
+  {
+   "spk": "D",
+   "start": 1319.51,
+   "end": 1326.83,
+   "text": "Yeah. Yeah, yeah, 'cause that's the uh the declares a variable, doesn't it, and then they keep Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1319.66,
+   "end": 1319.87,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1319.85,
+   "end": 1320.12,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1323.9,
+   "end": 1330.08,
+   "text": "Yeah. And then yeah. Because every every of all of these um"
+  },
+  {
+   "spk": "C",
+   "start": 1331.46,
+   "end": 1341.61,
+   "text": "these files have got um tha an I_D_. And all the transcript files have got the string, I don't know what it is, words or text or something in it, so it just searches for those files."
+  },
+  {
+   "spk": "B",
+   "start": 1342.37,
+   "end": 1342.77,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1342.98,
+   "end": 1343.4,
+   "text": "Right."
+  },
+  {
+   "spk": "C",
+   "start": 1343.23,
+   "end": 1343.67,
+   "text": "Vaguely."
+  },
+  {
+   "spk": "B",
+   "start": 1345.6,
+   "end": 1358.2,
+   "text": "When you like you is there a open thingy or Like well what did you two do to like how did you figure out that this uses N_X_T_ search like is it"
+  },
+  {
+   "spk": "C",
+   "start": 1345.68,
+   "end": 1345.97,
+   "text": "So"
+  },
+  {
+   "spk": "C",
+   "start": 1350.04,
+   "end": 1350.28,
+   "text": "Open."
+  },
+  {
+   "spk": "C",
+   "start": 1357.49,
+   "end": 1370.45,
+   "text": "Um um well, it's in the code. Just that it, you know, it yeah, you define a search object, and then you search on that string. I had to figure out how to how to do the same thing for the summary. That's how I"
+  },
+  {
+   "spk": "B",
+   "start": 1361.22,
+   "end": 1361.55,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1364.93,
+   "end": 1365.22,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1371.99,
+   "end": 1376.56,
+   "text": "I had to I had to understand how to do the transcript how they did the transcript to do the summary myself."
+  },
+  {
+   "spk": "D",
+   "start": 1372.1,
+   "end": 1373.19,
+   "text": "Oh see, obvious"
+  },
+  {
+   "spk": "D",
+   "start": 1376.64,
+   "end": 1379.28,
+   "text": "So did you have to write it in the way that they wrote it, is that what you did?"
+  },
+  {
+   "spk": "C",
+   "start": 1379.32,
+   "end": 1383.02,
+   "text": "Yeah, just search for a specific string."
+  },
+  {
+   "spk": "D",
+   "start": 1383.46,
+   "end": 1383.79,
+   "text": "Right."
+  },
+  {
+   "spk": "D",
+   "start": 1385.36,
+   "end": 1385.8,
+   "text": "Okeydoke."
+  },
+  {
+   "spk": "C",
+   "start": 1385.39,
+   "end": 1392.37,
+   "text": "So you could just, you know, you could use that when you if you wanna um take the data out and put it somewhere. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1391.33,
+   "end": 1393.28,
+   "text": "Fish the data, I was just thinking that, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1393.11,
+   "end": 1393.46,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1396.68,
+   "end": 1405.57,
+   "text": "If you have a a question about w what the p the code means or where to find the code that you wanna, you know, whatever you wanna do, then just send me an email."
+  },
+  {
+   "spk": "B",
+   "start": 1397.0,
+   "end": 1397.36,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1405.73,
+   "end": 1405.97,
+   "text": "Mm."
+  },
+  {
+   "spk": "C",
+   "start": 1406.84,
+   "end": 1407.67,
+   "text": "I can explain it."
+  },
+  {
+   "spk": "B",
+   "start": 1408.29,
+   "end": 1408.52,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1408.85,
+   "end": 1413.47,
+   "text": "Have you annotated your code nicely? Not yet."
+  },
+  {
+   "spk": "C",
+   "start": 1410.71,
+   "end": 1435.97,
+   "text": "Oh yeah. Actually, in the moment it's got a load of rubbish because the the um the browser that I used from this from you know, that they gave us, had a lot of extra stuff in, and I haven't dared throwing out to through out all the functions I haven't you know, that I don't need. Yeah, just in case. Exactly. Yes. So they're all in there ye still. A lot of rubbish, but they will be get will be chucked out right at the end, I think."
+  },
+  {
+   "spk": "A",
+   "start": 1411.67,
+   "end": 1412.77,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1424.82,
+   "end": 1429.57,
+   "text": "Just in case. mission critical. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1425.05,
+   "end": 1426.23,
+   "text": "Hmm, right, right."
+  },
+  {
+   "spk": "D",
+   "start": 1436.89,
+   "end": 1447.09,
+   "text": "Commen commenting it out one bit at a time and running it, does it work, yeah. Okay, get rid of that, next. Good fun, aye."
+  },
+  {
+   "spk": "C",
+   "start": 1439.28,
+   "end": 1443.33,
+   "text": "Yes. Exactly, yes. Yeah. Precisely."
+  },
+  {
+   "spk": "A",
+   "start": 1439.78,
+   "end": 1441.33,
+   "text": "Yeah. M yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1444.48,
+   "end": 1444.93,
+   "text": "Oh yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1446.67,
+   "end": 1446.93,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1448.67,
+   "end": 1448.99,
+   "text": "Oh no."
+  },
+  {
+   "spk": "A",
+   "start": 1448.83,
+   "end": 1449.15,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1452.0,
+   "end": 1452.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1452.09,
+   "end": 1458.06,
+   "text": "So basically we go and go and do some work really, I think that's the um the um the answer to that, isn't it. The long and the short of it."
+  },
+  {
+   "spk": "A",
+   "start": 1454.16,
+   "end": 1455.76,
+   "text": "Yeah, seriously, on the weekend."
+  },
+  {
+   "spk": "C",
+   "start": 1455.45,
+   "end": 1460.61,
+   "text": "The weekend? The weekend's still four days off."
+  },
+  {
+   "spk": "A",
+   "start": 1458.22,
+   "end": 1458.86,
+   "text": "Yeah. Well f"
+  },
+  {
+   "spk": "A",
+   "start": 1460.04,
+   "end": 1468.38,
+   "text": "Uh Um Yeah. Yeah. How many hours is this? Hmm."
+  },
+  {
+   "spk": "D",
+   "start": 1461.23,
+   "end": 1465.99,
+   "text": "Yeah. Proba I'm still at the bottom of the mountain."
+  },
+  {
+   "spk": "C",
+   "start": 1465.05,
+   "end": 1465.7,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 1467.51,
+   "end": 1469.53,
+   "text": "I don't actually have that much to do at the moment."
+  },
+  {
+   "spk": "D",
+   "start": 1467.61,
+   "end": 1468.3,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1469.91,
+   "end": 1484.09,
+   "text": "Well, should you find you want to explore any other perhaps you as your um uh quantify raising."
+  },
+  {
+   "spk": "C",
+   "start": 1471.25,
+   "end": 1476.04,
+   "text": "Well Oh dear. Well"
+  },
+  {
+   "spk": "B",
+   "start": 1472.51,
+   "end": 1475.68,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1473.74,
+   "end": 1474.59,
+   "text": "Yeah, seriously."
+  },
+  {
+   "spk": "A",
+   "start": 1480.13,
+   "end": 1482.93,
+   "text": "Hmm. Yeah. Yeah. That's what I gotta work on."
+  },
+  {
+   "spk": "C",
+   "start": 1483.08,
+   "end": 1487.52,
+   "text": "I can't remember what I'm supposed to do, by the way. Am I supposed to do the summarisation thingibob?"
+  },
+  {
+   "spk": "A",
+   "start": 1488.73,
+   "end": 1489.24,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 1493.19,
+   "end": 1494.37,
+   "text": "Mm. I don't know."
+  },
+  {
+   "spk": "C",
+   "start": 1494.01,
+   "end": 1494.36,
+   "text": "No."
+  },
+  {
+   "spk": "A",
+   "start": 1495.54,
+   "end": 1496.14,
+   "text": "Who was doing that?"
+  },
+  {
+   "spk": "C",
+   "start": 1499.32,
+   "end": 1503.0,
+   "text": "You do. Well, I'll do that then."
+  },
+  {
+   "spk": "A",
+   "start": 1499.74,
+   "end": 1501.0,
+   "text": "Oh really? Damn."
+  },
+  {
+   "spk": "B",
+   "start": 1500.6,
+   "end": 1504.82,
+   "text": "Oh. Oh."
+  },
+  {
+   "spk": "D",
+   "start": 1500.71,
+   "end": 1501.92,
+   "text": "You saw it, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1502.13,
+   "end": 1512.2,
+   "text": "Yeah, yeah. These can be changed as well. Okay, yeah. Um I don't know, it doesn't matter. If if you want to. I mean it's just, you know, play around with some extra stuff. You have some time, why not."
+  },
+  {
+   "spk": "C",
+   "start": 1504.4,
+   "end": 1505.81,
+   "text": "Shall I do that then? I mean"
+  },
+  {
+   "spk": "C",
+   "start": 1507.01,
+   "end": 1507.72,
+   "text": "Or you know"
+  },
+  {
+   "spk": "C",
+   "start": 1512.37,
+   "end": 1513.56,
+   "text": "It shouldn't be to difficult. I mean"
+  },
+  {
+   "spk": "B",
+   "start": 1516.15,
+   "end": 1516.42,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1516.9,
+   "end": 1521.41,
+   "text": "So what courses should I pick to be not doing any work at the moment?"
+  },
+  {
+   "spk": "B",
+   "start": 1519.14,
+   "end": 1524.1,
+   "text": "Yeah. That's nice."
+  },
+  {
+   "spk": "C",
+   "start": 1521.13,
+   "end": 1530.29,
+   "text": "Well I'm doing communications, which we had one exercise and I've done that like two weeks ago. And that's in in two weeks."
+  },
+  {
+   "spk": "A",
+   "start": 1527.69,
+   "end": 1527.84,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1530.25,
+   "end": 1537.71,
+   "text": "Was that in informatics course? Or Oh. Oh, it like digital, okay. Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1532.88,
+   "end": 1537.62,
+   "text": "Yeah, it's a nine nine course as well or ten or something. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1533.19,
+   "end": 1533.46,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1537.84,
+   "end": 1539.0,
+   "text": "Oh, so it's uh, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1539.01,
+   "end": 1547.81,
+   "text": "And then then I'm doing parallel programming languages and systems, which we had one exercise as well, and that's in like Friday."
+  },
+  {
+   "spk": "A",
+   "start": 1539.77,
+   "end": 1539.92,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1544.23,
+   "end": 1544.43,
+   "text": "Hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1551.52,
+   "end": 1557.63,
+   "text": "Well I'm not doing any background reading, so you know. Being lazy."
+  },
+  {
+   "spk": "A",
+   "start": 1553.64,
+   "end": 1556.6,
+   "text": "Alright. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1557.23,
+   "end": 1561.91,
+   "text": "Sorry. I'm just being yeah. Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1558.28,
+   "end": 1559.9,
+   "text": "Fine. Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1561.64,
+   "end": 1565.62,
+   "text": "Yeah. I'll be happy when this week is over."
+  },
+  {
+   "spk": "D",
+   "start": 1564.33,
+   "end": 1565.28,
+   "text": "Yeah, me too."
+  },
+  {
+   "spk": "C",
+   "start": 1564.67,
+   "end": 1565.12,
+   "text": "Oh."
+  },
+  {
+   "spk": "B",
+   "start": 1565.13,
+   "end": 1570.64,
+   "text": "Have we these courses that we're okay. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1567.12,
+   "end": 1574.69,
+   "text": "Yeah. Well I don't know, is that about it then or anything else we need to discuss?"
+  },
+  {
+   "spk": "B",
+   "start": 1571.85,
+   "end": 1572.08,
+   "text": "No."
+  },
+  {
+   "spk": "B",
+   "start": 1574.37,
+   "end": 1574.93,
+   "text": "I don"
+  },
+  {
+   "spk": "A",
+   "start": 1576.52,
+   "end": 1580.52,
+   "text": "Did we wanna meet before we talk to Steve next week."
+  },
+  {
+   "spk": "A",
+   "start": 1582.98,
+   "end": 1590.99,
+   "text": "Well, I dunno. We'll probably get some work done over the weekend, so I dunno if after D_N_L_G_ or something, maybe just have a little quick little update and just"
+  },
+  {
+   "spk": "B",
+   "start": 1586.73,
+   "end": 1587.07,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1592.33,
+   "end": 1599.94,
+   "text": "Yeah, if you like. We can always decide then, I mean yeah. Yeah. Um so what what are you planning to do over the weekend then?"
+  },
+  {
+   "spk": "B",
+   "start": 1593.44,
+   "end": 1594.39,
+   "text": "Yeah, I don't know.."
+  },
+  {
+   "spk": "A",
+   "start": 1593.85,
+   "end": 1596.27,
+   "text": "Yeah. Well we can decide. Yeah, exactly. True. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1595.68,
+   "end": 1595.97,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1600.37,
+   "end": 1623.86,
+   "text": "Search. And well sure, why not. Couldn't be that hard. Well, it'll be, you know, still limited version of, you know, the next query search. But, no no. Won't be the whole thing then. Um like we can just decide sort of things that we do wanna do. Hmm. yeah. Well, actually most are just dialogue acts. And what else was there.."
+  },
+  {
+   "spk": "C",
+   "start": 1602.05,
+   "end": 1605.77,
+   "text": "You're gonna do the search. You're gonna implement the search. Everything?"
+  },
+  {
+   "spk": "B",
+   "start": 1604.95,
+   "end": 1605.88,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1607.62,
+   "end": 1608.0,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1616.41,
+   "end": 1616.76,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 1620.66,
+   "end": 1620.95,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1631.08,
+   "end": 1633.46,
+   "text": "summary topic"
+  },
+  {
+   "spk": "B",
+   "start": 1633.31,
+   "end": 1633.94,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 1638.28,
+   "end": 1638.56,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1638.91,
+   "end": 1642.94,
+   "text": "It's just that I think we need to set ourselves some milestones, because otherwise"
+  },
+  {
+   "spk": "B",
+   "start": 1639.14,
+   "end": 1639.54,
+   "text": "I don't know."
+  },
+  {
+   "spk": "A",
+   "start": 1642.0,
+   "end": 1642.25,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1644.85,
+   "end": 1645.32,
+   "text": "You know"
+  },
+  {
+   "spk": "A",
+   "start": 1647.31,
+   "end": 1655.81,
+   "text": "Yeah, it'll get behind schedule, yeah, pretty quick. Like you're saying, yeah. Well actually, do we wanna set a date for interim prototype?"
+  },
+  {
+   "spk": "C",
+   "start": 1647.82,
+   "end": 1649.0,
+   "text": "Weeks will go by and"
+  },
+  {
+   "spk": "A",
+   "start": 1657.01,
+   "end": 1658.2,
+   "text": "Specifically a date?"
+  },
+  {
+   "spk": "B",
+   "start": 1660.8,
+   "end": 1661.43,
+   "text": "Mine was"
+  },
+  {
+   "spk": "C",
+   "start": 1661.46,
+   "end": 1664.2,
+   "text": "Well you decide, I'm not doing much for that prototype. So"
+  },
+  {
+   "spk": "D",
+   "start": 1664.65,
+   "end": 1665.59,
+   "text": "Um."
+  },
+  {
+   "spk": "B",
+   "start": 1667.78,
+   "end": 1674.3,
+   "text": "The progress report is due on twenty third February. February."
+  },
+  {
+   "spk": "C",
+   "start": 1672.95,
+   "end": 1673.39,
+   "text": "Of"
+  },
+  {
+   "spk": "C",
+   "start": 1674.71,
+   "end": 1675.02,
+   "text": "Oh."
+  },
+  {
+   "spk": "D",
+   "start": 1675.35,
+   "end": 1677.57,
+   "text": "So so what's that, two weeks basically."
+  },
+  {
+   "spk": "B",
+   "start": 1677.3,
+   "end": 1678.88,
+   "text": "Um yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1678.93,
+   "end": 1681.83,
+   "text": "Well, how about we get it done by then? I mean"
+  },
+  {
+   "spk": "D",
+   "start": 1682.79,
+   "end": 1684.01,
+   "text": "Ish yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1684.44,
+   "end": 1689.72,
+   "text": "Then we can write about it in the in the interim report, and s you know, and then we've got something to show."
+  },
+  {
+   "spk": "B",
+   "start": 1687.8,
+   "end": 1688.18,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1687.94,
+   "end": 1690.56,
+   "text": "Yeah. Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1697.01,
+   "end": 1697.42,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1699.2,
+   "end": 1705.94,
+   "text": "Just looking at my own deadlines. See. Yeah, that would be fine.."
+  },
+  {
+   "spk": "C",
+   "start": 1705.37,
+   "end": 1708.24,
+   "text": "Um oh and the the search interface."
+  },
+  {
+   "spk": "C",
+   "start": 1710.85,
+   "end": 1723.95,
+   "text": "Maybe you should decide pretty pretty early what kind of things you wanna be able to search for. And then if you want, you can give that to me and I'll I'll build a u nice, you know, a few tick-boxes and drop-down menus."
+  },
+  {
+   "spk": "A",
+   "start": 1717.2,
+   "end": 1717.38,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1724.94,
+   "end": 1731.84,
+   "text": "Wasn't like what you had now, wasn't that pretty much what we agreed on? Or was it just like that one."
+  },
+  {
+   "spk": "C",
+   "start": 1728.51,
+   "end": 1728.94,
+   "text": "No."
+  },
+  {
+   "spk": "C",
+   "start": 1730.31,
+   "end": 1754.87,
+   "text": "Oh that's that's that doesn't exist. Tha that's completely cut and pasted. That does not exist. Nicely done though, isn't it? It's actually all these all these um things are are nicked from um you know, all these drop-down menus and tick-boxes are nicked from Google online. A screen-shot of Google."
+  },
+  {
+   "spk": "A",
+   "start": 1736.03,
+   "end": 1736.25,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1736.16,
+   "end": 1737.63,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1740.33,
+   "end": 1746.2,
+   "text": "This is illusion or whatever."
+  },
+  {
+   "spk": "D",
+   "start": 1740.55,
+   "end": 1743.63,
+   "text": "Yeah, that's it's quite impressive actually. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1742.46,
+   "end": 1744.16,
+   "text": "Is it semblance of reality. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1752.74,
+   "end": 1753.08,
+   "text": "I see."
+  },
+  {
+   "spk": "B",
+   "start": 1755.09,
+   "end": 1755.87,
+   "text": "Oh mm."
+  },
+  {
+   "spk": "B",
+   "start": 1756.91,
+   "end": 1762.66,
+   "text": "Nice thought. I'm impressed. Maybe you should make it exist then."
+  },
+  {
+   "spk": "D",
+   "start": 1759.63,
+   "end": 1763.14,
+   "text": "That's quite slow really. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1759.75,
+   "end": 1776.53,
+   "text": "It's just so much fun. It's gonna be a little difficult more difficult. Yeah, I mean I was going to, but you know, the whole drop-down menus and stuff, what we wanna search for is not quite agreed on. We never agreed on what we wanna be able to search for."
+  },
+  {
+   "spk": "D",
+   "start": 1776.6,
+   "end": 1777.65,
+   "text": "No, it's not, is it? Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1776.66,
+   "end": 1779.62,
+   "text": "Right, true. Mm decide on that on over the weekend."
+  },
+  {
+   "spk": "C",
+   "start": 1777.79,
+   "end": 1778.21,
+   "text": "So"
+  },
+  {
+   "spk": "C",
+   "start": 1779.8,
+   "end": 1789.29,
+   "text": "Yeah, do you wanna, you know, just get together and think about the different types of search we could possibly do, and then then we could discuss it next meeting which options we really wanna include?"
+  },
+  {
+   "spk": "A",
+   "start": 1781.11,
+   "end": 1781.3,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1785.21,
+   "end": 1785.36,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1791.17,
+   "end": 1791.41,
+   "text": "Right."
+  },
+  {
+   "spk": "C",
+   "start": 1791.35,
+   "end": 1796.03,
+   "text": "That would probably involve researching the query language a bit as well to see what that can do."
+  },
+  {
+   "spk": "A",
+   "start": 1794.95,
+   "end": 1795.61,
+   "text": "Yeah, totally."
+  },
+  {
+   "spk": "B",
+   "start": 1796.46,
+   "end": 1796.74,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1798.71,
+   "end": 1809.87,
+   "text": "It would be nice to, I don't know, meet up and uh you can sort of show us a bit what you know already, so we don't sort of have to do all the work again of just like figuring out stuff."
+  },
+  {
+   "spk": "A",
+   "start": 1810.28,
+   "end": 1813.77,
+   "text": "Oh, just like the basic. So like no. Sorry?"
+  },
+  {
+   "spk": "C",
+   "start": 1810.62,
+   "end": 1811.03,
+   "text": "Know"
+  },
+  {
+   "spk": "C",
+   "start": 1812.11,
+   "end": 1813.06,
+   "text": "Know already what?"
+  },
+  {
+   "spk": "B",
+   "start": 1813.91,
+   "end": 1816.84,
+   "text": "Just like accessing the corpus and stuff."
+  },
+  {
+   "spk": "C",
+   "start": 1816.28,
+   "end": 1816.74,
+   "text": "Oh."
+  },
+  {
+   "spk": "A",
+   "start": 1816.85,
+   "end": 1833.32,
+   "text": "Yeah. Just like all the and seeing the code, and just sort of how just see the basics of what you've done. Like just get a a quick look over and just the basics. Yeah. Or like like, you know, the class paths all that sort of thing. Like just just say okay, well here's you know, everything's basic in set-up and then just yeah, just jump right in."
+  },
+  {
+   "spk": "D",
+   "start": 1823.06,
+   "end": 1828.2,
+   "text": "Can take us for a tutorial sometime."
+  },
+  {
+   "spk": "C",
+   "start": 1823.51,
+   "end": 1823.7,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1824.67,
+   "end": 1827.8,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1829.7,
+   "end": 1831.3,
+   "text": "Yeah. Yeah, I can do that."
+  },
+  {
+   "spk": "B",
+   "start": 1831.52,
+   "end": 1831.8,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1832.47,
+   "end": 1834.33,
+   "text": "Show you what bits the code"
+  },
+  {
+   "spk": "A",
+   "start": 1834.42,
+   "end": 1834.66,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1835.77,
+   "end": 1842.92,
+   "text": "Yeah. That's cool. Yeah. In the morning."
+  },
+  {
+   "spk": "D",
+   "start": 1835.94,
+   "end": 1838.65,
+   "text": "Next week sometime."
+  },
+  {
+   "spk": "C",
+   "start": 1836.03,
+   "end": 1836.22,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1841.01,
+   "end": 1848.85,
+   "text": "Ah, yeah. Well this time I'm dictating the time, 'cause I if I'm not there you can't do anything."
+  },
+  {
+   "spk": "A",
+   "start": 1845.02,
+   "end": 1864.81,
+   "text": "Yeah. Yeah. Yeah, I know. Well thing is, you know, if yeah, something like that could happen anytime 'cause uh yeah, like my schedule's like a class, break, class, break, class, you know, that sort of thing. So so yeah, I know, exactly, exactly, that's what I'm thinking. So something like that and then if I have a class I can run off and do whatever. Yeah. Okay."
+  },
+  {
+   "spk": "C",
+   "start": 1856.31,
+   "end": 1858.65,
+   "text": "Yeah, ah it's not gonna take an hour to explain it, you know."
+  },
+  {
+   "spk": "B",
+   "start": 1858.51,
+   "end": 1859.28,
+   "text": "Yeah, yeah yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1859.87,
+   "end": 1860.36,
+   "text": "I mean"
+  },
+  {
+   "spk": "B",
+   "start": 1862.6,
+   "end": 1862.92,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1862.74,
+   "end": 1867.06,
+   "text": "Pick a time. I I you know, let me know, whenever."
+  },
+  {
+   "spk": "B",
+   "start": 1865.13,
+   "end": 1866.3,
+   "text": "Um yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1866.12,
+   "end": 1868.22,
+   "text": "Actually Monday, Monday might be good d um."
+  },
+  {
+   "spk": "B",
+   "start": 1868.15,
+   "end": 1868.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1868.66,
+   "end": 1870.79,
+   "text": "What Monday. What did you say?"
+  },
+  {
+   "spk": "A",
+   "start": 1870.25,
+   "end": 1871.1,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1870.51,
+   "end": 1872.11,
+   "text": "Next yeah, this Monday. Just"
+  },
+  {
+   "spk": "A",
+   "start": 1872.37,
+   "end": 1880.54,
+   "text": "Anytime um, not at n not at noon or two or four. No, in between those is you know, like one or three or"
+  },
+  {
+   "spk": "D",
+   "start": 1873.12,
+   "end": 1874.86,
+   "text": "Mm Monday afternoon."
+  },
+  {
+   "spk": "D",
+   "start": 1880.93,
+   "end": 1882.14,
+   "text": "Uh"
+  },
+  {
+   "spk": "C",
+   "start": 1880.99,
+   "end": 1883.16,
+   "text": "Three o'clock. Actually th yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1881.96,
+   "end": 1882.12,
+   "text": "Sure."
+  },
+  {
+   "spk": "A",
+   "start": 1884.28,
+   "end": 1884.72,
+   "text": "Possibly."
+  },
+  {
+   "spk": "D",
+   "start": 1885.36,
+   "end": 1888.25,
+   "text": "Three is alright. It was what time's D_N_L_G_? Four, isn't it?"
+  },
+  {
+   "spk": "B",
+   "start": 1886.9,
+   "end": 1887.09,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1888.34,
+   "end": 1889.02,
+   "text": "It's full, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1888.86,
+   "end": 1892.2,
+   "text": "Unless you wanna do it after the um after D_"
+  },
+  {
+   "spk": "A",
+   "start": 1889.11,
+   "end": 1889.41,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1891.57,
+   "end": 1893.83,
+   "text": "Yeah, that's an option too. Yeah, after."
+  },
+  {
+   "spk": "C",
+   "start": 1893.27,
+   "end": 1893.68,
+   "text": "D_ and A_."
+  },
+  {
+   "spk": "A",
+   "start": 1895.31,
+   "end": 1896.53,
+   "text": "Sure. That's fine."
+  },
+  {
+   "spk": "D",
+   "start": 1895.92,
+   "end": 1900.11,
+   "text": "Three's good though. I'll but we have s whatever. What's you what would you prefer?"
+  },
+  {
+   "spk": "B",
+   "start": 1896.08,
+   "end": 1896.29,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1899.14,
+   "end": 1905.49,
+   "text": "Yeah. Or three thirty. No, just yeah. That'd be necessarily necessarily short."
+  },
+  {
+   "spk": "B",
+   "start": 1903.41,
+   "end": 1906.58,
+   "text": "Well, it doesn't matter for me. I mean three three or after what?"
+  },
+  {
+   "spk": "C",
+   "start": 1903.75,
+   "end": 1904.67,
+   "text": "That's gonna be tight."
+  },
+  {
+   "spk": "D",
+   "start": 1904.69,
+   "end": 1913.74,
+   "text": "We could three thirty in the in the computer room in here, and then we can just go stra if you can't can you get in the front door? Oh, you haven't got a key, do you? Can none of you get in there?"
+  },
+  {
+   "spk": "A",
+   "start": 1907.27,
+   "end": 1908.76,
+   "text": "Actually we can't get in there though."
+  },
+  {
+   "spk": "B",
+   "start": 1910.51,
+   "end": 1911.05,
+   "text": "Maybe we ca"
+  },
+  {
+   "spk": "A",
+   "start": 1912.6,
+   "end": 1918.1,
+   "text": "W we well we can get in through the through the the card the card door. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1913.93,
+   "end": 1915.13,
+   "text": "Yeah, it what front door?"
+  },
+  {
+   "spk": "D",
+   "start": 1915.8,
+   "end": 1930.82,
+   "text": "The k the f there's computer rooms in here, the M_S_C_ computer lab and uh is in here. Well if you find me, I'll show you where I'll I'll let us all in there, and we can all go in there. Yeah, yeah. You do need to have a key for it. Like that's the thing. It's got a lock door button."
+  },
+  {
+   "spk": "B",
+   "start": 1916.3,
+   "end": 1917.08,
+   "text": "In four Buccleuch."
+  },
+  {
+   "spk": "C",
+   "start": 1918.62,
+   "end": 1919.8,
+   "text": "I've not found that yet."
+  },
+  {
+   "spk": "A",
+   "start": 1920.04,
+   "end": 1927.81,
+   "text": "How about if we take uh a tour? Yeah, right. Yeah, yeah, exactly."
+  },
+  {
+   "spk": "B",
+   "start": 1923.42,
+   "end": 1928.09,
+   "text": "We can go look we can look at now, afterwards. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1929.75,
+   "end": 1937.57,
+   "text": "Okay. Just sort bang on it. Actually I was asking Steve about that, whether we can get in there. Whether he was gonna get us access into the"
+  },
+  {
+   "spk": "B",
+   "start": 1929.86,
+   "end": 1930.2,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1932.21,
+   "end": 1933.26,
+   "text": "Yeah, somebody will answer it."
+  },
+  {
+   "spk": "B",
+   "start": 1938.05,
+   "end": 1940.28,
+   "text": "Into what? Okay uh."
+  },
+  {
+   "spk": "A",
+   "start": 1938.69,
+   "end": 1939.22,
+   "text": "the computer room."
+  },
+  {
+   "spk": "D",
+   "start": 1940.37,
+   "end": 1947.96,
+   "text": "Yeah, it's only got it's crap, it's only got about four or five computers in But it would do quite good for our job, 'cause it has not very uh p not many people in it very often."
+  },
+  {
+   "spk": "A",
+   "start": 1942.95,
+   "end": 1943.5,
+   "text": "Yeah, print"
+  },
+  {
+   "spk": "A",
+   "start": 1945.11,
+   "end": 1945.38,
+   "text": "Okay."
+  },
+  {
+   "spk": "B",
+   "start": 1947.76,
+   "end": 1948.2,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1947.93,
+   "end": 1949.61,
+   "text": "Right. Is there a printer in there too?"
+  },
+  {
+   "spk": "D",
+   "start": 1949.76,
+   "end": 1958.77,
+   "text": "Yeah, there's fridge there. And there's a photo-copier with the code on it, yeah yeah. It's cool, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1952.68,
+   "end": 1953.07,
+   "text": "Really?"
+  },
+  {
+   "spk": "A",
+   "start": 1953.94,
+   "end": 1956.72,
+   "text": "A nice okay. That would come in handy, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1954.72,
+   "end": 1955.18,
+   "text": "Really?"
+  },
+  {
+   "spk": "C",
+   "start": 1956.78,
+   "end": 1958.45,
+   "text": "Ah. Well, I'm just"
+  },
+  {
+   "spk": "B",
+   "start": 1957.65,
+   "end": 1960.89,
+   "text": "Oh, is that the photo-copier I heard I heard about? Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1957.74,
+   "end": 1965.75,
+   "text": "Hey, we could we could photo-copy our um assignment if we wanted to. Yeah. Well the comments I'm thinking."
+  },
+  {
+   "spk": "C",
+   "start": 1961.76,
+   "end": 1965.24,
+   "text": "I've got it in my computer. Whatever is in my computer."
+  },
+  {
+   "spk": "B",
+   "start": 1963.02,
+   "end": 1963.24,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1964.31,
+   "end": 1964.64,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1965.89,
+   "end": 1967.65,
+   "text": "So what time do we say?"
+  },
+  {
+   "spk": "C",
+   "start": 1968.07,
+   "end": 1974.13,
+   "text": "I just think it's better to do it afterwards. Then we have all the time we need. Rather than have half an hour and then we'll surely run out."
+  },
+  {
+   "spk": "A",
+   "start": 1968.08,
+   "end": 1968.35,
+   "text": "Um"
+  },
+  {
+   "spk": "A",
+   "start": 1970.63,
+   "end": 1973.51,
+   "text": "Yeah, that's true. So after D_N_L_G_. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1971.01,
+   "end": 1971.32,
+   "text": "Oh right."
+  },
+  {
+   "spk": "B",
+   "start": 1971.37,
+   "end": 1972.2,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1973.16,
+   "end": 1973.67,
+   "text": "Yeah, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1973.31,
+   "end": 1979.06,
+   "text": "Yeah, yeah, yeah. Okay. Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1978.79,
+   "end": 1980.35,
+   "text": "As long as D_N_L_G_ doesn't go late."
+  },
+  {
+   "spk": "C",
+   "start": 1981.37,
+   "end": 1981.65,
+   "text": "Oh."
+  },
+  {
+   "spk": "D",
+   "start": 1981.76,
+   "end": 1984.7,
+   "text": "Hopefully it's not that man, so it won't matter."
+  },
+  {
+   "spk": "C",
+   "start": 1986.23,
+   "end": 1994.52,
+   "text": "Actually it's not even confirmed yet. What was She doesn't even know what she's talking about yet, I think. Maybe it doesn't happen at all."
+  },
+  {
+   "spk": "B",
+   "start": 1988.65,
+   "end": 1988.85,
+   "text": "What?"
+  },
+  {
+   "spk": "A",
+   "start": 1989.0,
+   "end": 1989.27,
+   "text": "Oh."
+  },
+  {
+   "spk": "B",
+   "start": 1991.31,
+   "end": 1993.48,
+   "text": "It's true."
+  },
+  {
+   "spk": "A",
+   "start": 1992.86,
+   "end": 1993.06,
+   "text": "So"
+  },
+  {
+   "spk": "B",
+   "start": 1994.74,
+   "end": 2003.08,
+   "text": "Yeah, I don't know. It's reading week next. It should be it shouldn't be any well, it's supposed to be next week. It's week six next week."
+  },
+  {
+   "spk": "A",
+   "start": 1995.14,
+   "end": 1996.66,
+   "text": "Sounds like me."
+  },
+  {
+   "spk": "C",
+   "start": 1997.58,
+   "end": 1998.15,
+   "text": "Is it really?"
+  },
+  {
+   "spk": "A",
+   "start": 1998.4,
+   "end": 2001.73,
+   "text": "Are you? Next week? Or the week? How?"
+  },
+  {
+   "spk": "C",
+   "start": 2002.32,
+   "end": 2002.88,
+   "text": "Really?"
+  },
+  {
+   "spk": "A",
+   "start": 2003.83,
+   "end": 2004.1,
+   "text": "Oh."
+  },
+  {
+   "spk": "C",
+   "start": 2004.09,
+   "end": 2005.95,
+   "text": "I don't think we have a reading week though. The the"
+  },
+  {
+   "spk": "B",
+   "start": 2005.54,
+   "end": 2015.16,
+   "text": "I don't know. We have one class at least when we like speech perception, we don't have any lectures. But I think we're having like all other classes. So uh there's not point in having"
+  },
+  {
+   "spk": "A",
+   "start": 2006.94,
+   "end": 2008.43,
+   "text": "Yeah. That's cancelled?"
+  },
+  {
+   "spk": "A",
+   "start": 2009.79,
+   "end": 2010.27,
+   "text": "Oh really?"
+  },
+  {
+   "spk": "C",
+   "start": 2012.8,
+   "end": 2018.7,
+   "text": "Yeah, I don't think there is an official I don't think there was an official one last semester. I think it was just a bank holiday, wasn't it?"
+  },
+  {
+   "spk": "A",
+   "start": 2013.0,
+   "end": 2013.1,
+   "text": "Hmm."
+  },
+  {
+   "spk": "A",
+   "start": 2019.01,
+   "end": 2021.88,
+   "text": "Um something like that. I think one or couple classes were cancelled."
+  },
+  {
+   "spk": "B",
+   "start": 2020.17,
+   "end": 2020.78,
+   "text": "No, I think it w"
+  },
+  {
+   "spk": "D",
+   "start": 2021.17,
+   "end": 2026.7,
+   "text": "Some classes did and some classes didn't. It's all a bit bizarre really. They didn't really know what was going on."
+  },
+  {
+   "spk": "A",
+   "start": 2023.28,
+   "end": 2026.5,
+   "text": "Yeah. Exact Yeah. I th"
+  },
+  {
+   "spk": "B",
+   "start": 2023.48,
+   "end": 2030.04,
+   "text": "Yeah, which are a bit crap, yeah. I think the under-graduates had uh all were off totally."
+  },
+  {
+   "spk": "C",
+   "start": 2026.63,
+   "end": 2027.17,
+   "text": "No,"
+  },
+  {
+   "spk": "A",
+   "start": 2028.12,
+   "end": 2028.36,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2029.62,
+   "end": 2044.31,
+   "text": "I think it was up to the professor whether they did it or not. Well, I don't feel like teaching. Yeah, okay. I think yeah. I think D_I_L_ will probably have one to make up for missing classes. D_I_L_ will probably have classes, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2034.37,
+   "end": 2035.91,
+   "text": "Nah, make 'em work."
+  },
+  {
+   "spk": "B",
+   "start": 2040.58,
+   "end": 2040.82,
+   "text": "What?"
+  },
+  {
+   "spk": "B",
+   "start": 2042.24,
+   "end": 2048.94,
+   "text": "Yeah, th we will probably have it, yeah yeah. last week. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2047.21,
+   "end": 2049.37,
+   "text": "Okay. Let's meet Monday."
+  },
+  {
+   "spk": "A",
+   "start": 2048.07,
+   "end": 2048.21,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 2050.35,
+   "end": 2051.14,
+   "text": "Done."
+  },
+  {
+   "spk": "B",
+   "start": 2050.48,
+   "end": 2060.49,
+   "text": "Yeah, um I guess that's it. Was there anything else? Do anyone know you wanna like take care of this or should I take care of it?"
+  },
+  {
+   "spk": "C",
+   "start": 2053.7,
+   "end": 2053.86,
+   "text": "Hmm?"
+  },
+  {
+   "spk": "A",
+   "start": 2060.79,
+   "end": 2062.48,
+   "text": "You can have it. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2060.96,
+   "end": 2061.71,
+   "text": "Oh, we trust you."
+  },
+  {
+   "spk": "B",
+   "start": 2062.28,
+   "end": 2067.31,
+   "text": "Yeah. I don't know if there was something. Oh I think he basically said"
+  },
+  {
+   "spk": "B",
+   "start": 2069.59,
+   "end": 2074.89,
+   "text": "um the same things as in the comments, if I could read it."
+  },
+  {
+   "spk": "B",
+   "start": 2078.04,
+   "end": 2080.75,
+   "text": "Can you read that?"
+  },
+  {
+   "spk": "A",
+   "start": 2078.18,
+   "end": 2081.92,
+   "text": "Huh? Which one, the top one? Um"
+  },
+  {
+   "spk": "A",
+   "start": 2084.36,
+   "end": 2087.31,
+   "text": "Do you really want multiple windows from a single lap?"
+  },
+  {
+   "spk": "B",
+   "start": 2086.54,
+   "end": 2086.72,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 2088.8,
+   "end": 2090.47,
+   "text": "From a single application"
+  },
+  {
+   "spk": "A",
+   "start": 2089.6,
+   "end": 2092.41,
+   "text": "But most will probably want to go with defaults."
+  },
+  {
+   "spk": "B",
+   "start": 2094.39,
+   "end": 2096.9,
+   "text": "Yeah. Well, uh that was, I guess."
+  },
+  {
+   "spk": "A",
+   "start": 2094.68,
+   "end": 2097.18,
+   "text": "Yeah. Yeah. You'd be s"
+  },
+  {
+   "spk": "D",
+   "start": 2096.45,
+   "end": 2098.97,
+   "text": "Yeah, I think the comments are basically the same as what you said. So it's"
+  },
+  {
+   "spk": "A",
+   "start": 2098.74,
+   "end": 2104.9,
+   "text": "Yeah, exactly, and just the other comment about whether you wanna do both speaker characterisation and topic segmentation."
+  },
+  {
+   "spk": "B",
+   "start": 2098.91,
+   "end": 2099.15,
+   "text": "Oh."
+  },
+  {
+   "spk": "B",
+   "start": 2105.6,
+   "end": 2105.87,
+   "text": "No."
+  },
+  {
+   "spk": "A",
+   "start": 2106.21,
+   "end": 2108.58,
+   "text": "Yeah, yeah that's about it. Nothing terribly exciting."
+  },
+  {
+   "spk": "B",
+   "start": 2107.83,
+   "end": 2117.86,
+   "text": "Oh yeah. Yeah? And now we have seven percent of the course already done? Is quite good. So if y"
+  },
+  {
+   "spk": "A",
+   "start": 2109.84,
+   "end": 2110.26,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 2112.13,
+   "end": 2117.26,
+   "text": "Yeah. Alright. Okay. So"
+  },
+  {
+   "spk": "D",
+   "start": 2114.65,
+   "end": 2116.79,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 2116.83,
+   "end": 2118.98,
+   "text": "Right. I think we need to tick the okay box, right?"
+  },
+  {
+   "spk": "B",
+   "start": 2119.14,
+   "end": 2123.91,
+   "text": "If you're okay with uh having Oh."
+  },
+  {
+   "spk": "C",
+   "start": 2120.07,
+   "end": 2125.02,
+   "text": "Ooh. Exciting."
+  },
+  {
+   "spk": "D",
+   "start": 2121.21,
+   "end": 2122.94,
+   "text": "Oof. Bu buzzes. Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 2125.92,
+   "end": 2127.67,
+   "text": "Okay. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 2126.0,
+   "end": 2127.67,
+   "text": "Signing off, innit? Log off."
+  },
+  {
+   "spk": "B",
+   "start": 2126.26,
+   "end": 2129.89,
+   "text": "Who? Yeah.."
+  },
+  {
+   "spk": "A",
+   "start": 2129.89,
+   "end": 2130.23,
+   "text": "Okay."
+  },
+  {
+   "spk": "C",
+   "start": 2131.48,
+   "end": 2132.62,
+   "text": "Should we turn these off then or what?"
+  },
+  {
+   "spk": "B",
+   "start": 2133.91,
+   "end": 2137.42,
+   "text": "We're done now. I uh"
+  },
+  {
+   "spk": "B",
+   "start": 2139.28,
+   "end": 2142.37,
+   "text": "Is she still here? Yes, you are. Yeah."
+  }
+ ],
+ "diarization": [
+  [
+   0.37,
+   1.74,
+   "D"
+  ],
+  [
+   0.96,
+   6.85,
+   "A"
+  ],
+  [
+   3.58,
+   5.38,
+   "C"
+  ],
+  [
+   3.75,
+   12.13,
+   "D"
+  ],
+  [
+   8.6,
+   8.95,
+   "B"
+  ],
+  [
+   12.32,
+   15.22,
+   "B"
+  ],
+  [
+   13.2,
+   13.66,
+   "C"
+  ],
+  [
+   14.98,
+   15.48,
+   "D"
+  ],
+  [
+   15.21,
+   25.22,
+   "C"
+  ],
+  [
+   19.08,
+   23.69,
+   "D"
+  ],
+  [
+   21.47,
+   23.29,
+   "A"
+  ],
+  [
+   25.5,
+   29.77,
+   "A"
+  ],
+  [
+   25.76,
+   26.15,
+   "B"
+  ],
+  [
+   28.43,
+   29.9,
+   "D"
+  ],
+  [
+   29.84,
+   34.41,
+   "C"
+  ],
+  [
+   30.51,
+   30.65,
+   "B"
+  ],
+  [
+   32.53,
+   32.71,
+   "B"
+  ],
+  [
+   32.58,
+   32.71,
+   "A"
+  ],
+  [
+   35.49,
+   45.5,
+   "B"
+  ],
+  [
+   36.34,
+   36.6,
+   "C"
+  ],
+  [
+   41.78,
+   43.42,
+   "D"
+  ],
+  [
+   43.96,
+   44.13,
+   "C"
+  ],
+  [
+   48.29,
+   50.06,
+   "B"
+  ],
+  [
+   48.72,
+   49.02,
+   "C"
+  ],
+  [
+   50.38,
+   66.81,
+   "C"
+  ],
+  [
+   68.23,
+   68.55,
+   "D"
+  ],
+  [
+   68.79,
+   84.75,
+   "C"
+  ],
+  [
+   86.48,
+   87.07,
+   "C"
+  ],
+  [
+   88.61,
+   103.91,
+   "C"
+  ],
+  [
+   106.2,
+   134.81,
+   "C"
+  ],
+  [
+   106.38,
+   106.62,
+   "D"
+  ],
+  [
+   106.69,
+   106.87,
+   "A"
+  ],
+  [
+   136.62,
+   160.74,
+   "C"
+  ],
+  [
+   138.78,
+   140.55,
+   "D"
+  ],
+  [
+   140.88,
+   141.12,
+   "B"
+  ],
+  [
+   142.17,
+   142.51,
+   "D"
+  ],
+  [
+   142.58,
+   144.01,
+   "B"
+  ],
+  [
+   152.4,
+   152.8,
+   "B"
+  ],
+  [
+   162.68,
+   168.75,
+   "C"
+  ],
+  [
+   169.45,
+   170.93,
+   "D"
+  ],
+  [
+   170.64,
+   176.69,
+   "C"
+  ],
+  [
+   176.92,
+   179.68,
+   "D"
+  ],
+  [
+   180.37,
+   183.64,
+   "C"
+  ],
+  [
+   182.43,
+   186.96,
+   "D"
+  ],
+  [
+   183.16,
+   185.98,
+   "A"
+  ],
+  [
+   185.12,
+   197.89,
+   "C"
+  ],
+  [
+   186.03,
+   186.42,
+   "B"
+  ],
+  [
+   190.08,
+   190.65,
+   "D"
+  ],
+  [
+   192.31,
+   198.04,
+   "D"
+  ],
+  [
+   192.99,
+   193.35,
+   "B"
+  ],
+  [
+   194.85,
+   202.61,
+   "A"
+  ],
+  [
+   202.12,
+   202.49,
+   "C"
+  ],
+  [
+   203.25,
+   203.55,
+   "D"
+  ],
+  [
+   203.92,
+   204.27,
+   "A"
+  ],
+  [
+   204.64,
+   206.61,
+   "C"
+  ],
+  [
+   207.6,
+   207.8,
+   "A"
+  ],
+  [
+   207.74,
+   220.56,
+   "B"
+  ],
+  [
+   218.28,
+   221.54,
+   "C"
+  ],
+  [
+   218.41,
+   218.7,
+   "A"
+  ],
+  [
+   218.99,
+   221.3,
+   "D"
+  ],
+  [
+   223.03,
+   231.24,
+   "C"
+  ],
+  [
+   224.94,
+   225.51,
+   "B"
+  ],
+  [
+   225.08,
+   232.04,
+   "D"
+  ],
+  [
+   228.18,
+   228.9,
+   "B"
+  ],
+  [
+   228.66,
+   240.42,
+   "A"
+  ],
+  [
+   231.19,
+   233.09,
+   "B"
+  ],
+  [
+   234.62,
+   235.39,
+   "D"
+  ],
+  [
+   235.54,
+   236.76,
+   "C"
+  ],
+  [
+   238.9,
+   251.95,
+   "D"
+  ],
+  [
+   243.02,
+   249.04,
+   "A"
+  ],
+  [
+   248.74,
+   260.07,
+   "C"
+  ],
+  [
+   261.15,
+   261.44,
+   "A"
+  ],
+  [
+   261.35,
+   266.65,
+   "C"
+  ],
+  [
+   263.41,
+   263.8,
+   "D"
+  ],
+  [
+   267.62,
+   272.9,
+   "D"
+  ],
+  [
+   272.71,
+   279.09,
+   "C"
+  ],
+  [
+   280.12,
+   280.54,
+   "D"
+  ],
+  [
+   284.08,
+   285.28,
+   "C"
+  ],
+  [
+   285.11,
+   290.29,
+   "B"
+  ],
+  [
+   286.06,
+   288.85,
+   "D"
+  ],
+  [
+   291.76,
+   302.42,
+   "B"
+  ],
+  [
+   296.86,
+   299.48,
+   "C"
+  ],
+  [
+   298.67,
+   299.81,
+   "A"
+  ],
+  [
+   301.01,
+   303.65,
+   "C"
+  ],
+  [
+   301.45,
+   302.3,
+   "A"
+  ],
+  [
+   303.36,
+   319.49,
+   "A"
+  ],
+  [
+   316.61,
+   319.76,
+   "C"
+  ],
+  [
+   321.38,
+   332.37,
+   "C"
+  ],
+  [
+   325.97,
+   326.17,
+   "A"
+  ],
+  [
+   332.74,
+   333.21,
+   "D"
+  ],
+  [
+   333.3,
+   333.54,
+   "A"
+  ],
+  [
+   333.87,
+   334.13,
+   "B"
+  ],
+  [
+   334.08,
+   335.52,
+   "C"
+  ],
+  [
+   335.38,
+   356.33,
+   "B"
+  ],
+  [
+   354.75,
+   364.19,
+   "C"
+  ],
+  [
+   358.85,
+   359.83,
+   "B"
+  ],
+  [
+   359.54,
+   359.86,
+   "D"
+  ],
+  [
+   364.43,
+   370.31,
+   "D"
+  ],
+  [
+   366.96,
+   371.93,
+   "C"
+  ],
+  [
+   367.39,
+   369.14,
+   "A"
+  ],
+  [
+   374.72,
+   376.28,
+   "D"
+  ],
+  [
+   376.27,
+   376.43,
+   "B"
+  ],
+  [
+   376.29,
+   387.86,
+   "A"
+  ],
+  [
+   377.93,
+   378.14,
+   "C"
+  ],
+  [
+   378.12,
+   379.41,
+   "D"
+  ],
+  [
+   385.7,
+   404.89,
+   "C"
+  ],
+  [
+   397.67,
+   399.22,
+   "A"
+  ],
+  [
+   398.18,
+   398.42,
+   "B"
+  ],
+  [
+   400.01,
+   404.88,
+   "D"
+  ],
+  [
+   402.28,
+   403.05,
+   "A"
+  ],
+  [
+   404.26,
+   406.71,
+   "A"
+  ],
+  [
+   406.15,
+   406.49,
+   "C"
+  ],
+  [
+   406.91,
+   408.09,
+   "D"
+  ],
+  [
+   409.63,
+   424.13,
+   "C"
+  ],
+  [
+   410.33,
+   411.81,
+   "D"
+  ],
+  [
+   424.58,
+   424.81,
+   "A"
+  ],
+  [
+   426.11,
+   462.71,
+   "A"
+  ],
+  [
+   435.4,
+   435.97,
+   "C"
+  ],
+  [
+   440.7,
+   441.11,
+   "C"
+  ],
+  [
+   452.56,
+   454.66,
+   "C"
+  ],
+  [
+   459.07,
+   459.91,
+   "C"
+  ],
+  [
+   462.79,
+   466.94,
+   "C"
+  ],
+  [
+   462.9,
+   463.26,
+   "B"
+  ],
+  [
+   466.05,
+   469.33,
+   "A"
+  ],
+  [
+   469.41,
+   469.71,
+   "B"
+  ],
+  [
+   469.52,
+   471.59,
+   "D"
+  ],
+  [
+   471.44,
+   482.75,
+   "A"
+  ],
+  [
+   471.86,
+   472.57,
+   "B"
+  ],
+  [
+   473.68,
+   474.12,
+   "D"
+  ],
+  [
+   478.21,
+   484.06,
+   "D"
+  ],
+  [
+   478.66,
+   478.94,
+   "B"
+  ],
+  [
+   481.62,
+   481.86,
+   "B"
+  ],
+  [
+   483.7,
+   487.84,
+   "B"
+  ],
+  [
+   486.08,
+   486.38,
+   "A"
+  ],
+  [
+   486.35,
+   493.85,
+   "C"
+  ],
+  [
+   486.57,
+   486.93,
+   "D"
+  ],
+  [
+   491.57,
+   491.97,
+   "A"
+  ],
+  [
+   494.7,
+   497.2,
+   "A"
+  ],
+  [
+   496.26,
+   502.03,
+   "B"
+  ],
+  [
+   501.72,
+   501.99,
+   "A"
+  ],
+  [
+   502.78,
+   504.5,
+   "C"
+  ],
+  [
+   503.47,
+   505.18,
+   "B"
+  ],
+  [
+   504.56,
+   518.63,
+   "D"
+  ],
+  [
+   506.86,
+   512.45,
+   "A"
+  ],
+  [
+   509.48,
+   510.22,
+   "B"
+  ],
+  [
+   511.77,
+   530.56,
+   "C"
+  ],
+  [
+   515.6,
+   517.8,
+   "A"
+  ],
+  [
+   521.62,
+   526.54,
+   "B"
+  ],
+  [
+   521.78,
+   522.08,
+   "A"
+  ],
+  [
+   526.91,
+   527.2,
+   "D"
+  ],
+  [
+   532.32,
+   533.62,
+   "C"
+  ],
+  [
+   537.17,
+   537.59,
+   "B"
+  ],
+  [
+   538.68,
+   539.14,
+   "C"
+  ],
+  [
+   542.34,
+   544.52,
+   "B"
+  ],
+  [
+   546.29,
+   548.83,
+   "B"
+  ],
+  [
+   548.61,
+   556.57,
+   "C"
+  ],
+  [
+   549.83,
+   550.0,
+   "A"
+  ],
+  [
+   558.63,
+   561.57,
+   "D"
+  ],
+  [
+   561.75,
+   565.24,
+   "C"
+  ],
+  [
+   561.93,
+   562.52,
+   "B"
+  ],
+  [
+   562.59,
+   562.97,
+   "A"
+  ],
+  [
+   565.81,
+   575.0,
+   "D"
+  ],
+  [
+   567.01,
+   567.33,
+   "B"
+  ],
+  [
+   569.35,
+   571.22,
+   "A"
+  ],
+  [
+   569.35,
+   578.33,
+   "C"
+  ],
+  [
+   577.91,
+   580.99,
+   "D"
+  ],
+  [
+   581.38,
+   585.66,
+   "C"
+  ],
+  [
+   581.94,
+   582.6,
+   "B"
+  ],
+  [
+   585.06,
+   589.8,
+   "D"
+  ],
+  [
+   590.95,
+   593.98,
+   "D"
+  ],
+  [
+   592.9,
+   594.65,
+   "C"
+  ],
+  [
+   595.97,
+   596.28,
+   "C"
+  ],
+  [
+   596.8,
+   603.31,
+   "D"
+  ],
+  [
+   601.54,
+   601.88,
+   "C"
+  ],
+  [
+   604.34,
+   604.66,
+   "A"
+  ],
+  [
+   606.79,
+   607.33,
+   "C"
+  ],
+  [
+   610.05,
+   616.22,
+   "C"
+  ],
+  [
+   615.39,
+   620.63,
+   "A"
+  ],
+  [
+   619.07,
+   626.12,
+   "C"
+  ],
+  [
+   625.1,
+   625.31,
+   "A"
+  ],
+  [
+   626.35,
+   636.5,
+   "A"
+  ],
+  [
+   631.0,
+   647.83,
+   "C"
+  ],
+  [
+   639.89,
+   640.05,
+   "A"
+  ],
+  [
+   646.21,
+   649.69,
+   "D"
+  ],
+  [
+   646.58,
+   647.27,
+   "A"
+  ],
+  [
+   646.99,
+   647.28,
+   "B"
+  ],
+  [
+   648.34,
+   656.36,
+   "B"
+  ],
+  [
+   657.56,
+   663.43,
+   "B"
+  ],
+  [
+   661.99,
+   662.36,
+   "A"
+  ],
+  [
+   663.63,
+   666.6,
+   "A"
+  ],
+  [
+   665.01,
+   667.07,
+   "C"
+  ],
+  [
+   665.32,
+   673.46,
+   "B"
+  ],
+  [
+   669.14,
+   671.31,
+   "D"
+  ],
+  [
+   669.47,
+   669.58,
+   "A"
+  ],
+  [
+   670.15,
+   675.09,
+   "C"
+  ],
+  [
+   674.88,
+   678.05,
+   "B"
+  ],
+  [
+   675.17,
+   681.61,
+   "D"
+  ],
+  [
+   676.27,
+   682.59,
+   "C"
+  ],
+  [
+   677.98,
+   683.21,
+   "A"
+  ],
+  [
+   680.74,
+   681.2,
+   "B"
+  ],
+  [
+   682.94,
+   690.57,
+   "D"
+  ],
+  [
+   682.95,
+   683.42,
+   "B"
+  ],
+  [
+   689.73,
+   690.28,
+   "C"
+  ],
+  [
+   690.97,
+   691.3,
+   "B"
+  ],
+  [
+   691.93,
+   692.8,
+   "C"
+  ],
+  [
+   694.14,
+   694.45,
+   "D"
+  ],
+  [
+   694.84,
+   703.29,
+   "B"
+  ],
+  [
+   696.94,
+   698.76,
+   "C"
+  ],
+  [
+   701.78,
+   702.44,
+   "D"
+  ],
+  [
+   704.35,
+   704.66,
+   "D"
+  ],
+  [
+   704.53,
+   704.96,
+   "B"
+  ],
+  [
+   706.29,
+   706.51,
+   "B"
+  ],
+  [
+   707.76,
+   712.51,
+   "A"
+  ],
+  [
+   713.14,
+   713.48,
+   "C"
+  ],
+  [
+   714.44,
+   714.96,
+   "A"
+  ],
+  [
+   715.98,
+   717.2,
+   "B"
+  ],
+  [
+   716.04,
+   720.74,
+   "A"
+  ],
+  [
+   719.03,
+   725.56,
+   "B"
+  ],
+  [
+   721.89,
+   722.84,
+   "A"
+  ],
+  [
+   723.91,
+   724.2,
+   "D"
+  ],
+  [
+   725.07,
+   729.57,
+   "A"
+  ],
+  [
+   726.15,
+   738.32,
+   "D"
+  ],
+  [
+   727.19,
+   727.46,
+   "B"
+  ],
+  [
+   736.17,
+   738.01,
+   "A"
+  ],
+  [
+   739.06,
+   740.82,
+   "B"
+  ],
+  [
+   740.42,
+   748.7,
+   "C"
+  ],
+  [
+   741.39,
+   741.58,
+   "D"
+  ],
+  [
+   747.77,
+   749.67,
+   "D"
+  ],
+  [
+   747.85,
+   748.15,
+   "A"
+  ],
+  [
+   749.45,
+   749.7,
+   "A"
+  ],
+  [
+   751.8,
+   752.06,
+   "A"
+  ],
+  [
+   752.05,
+   762.84,
+   "D"
+  ],
+  [
+   753.87,
+   754.84,
+   "B"
+  ],
+  [
+   756.37,
+   758.25,
+   "C"
+  ],
+  [
+   757.87,
+   758.68,
+   "A"
+  ],
+  [
+   761.36,
+   779.47,
+   "A"
+  ],
+  [
+   762.35,
+   762.63,
+   "B"
+  ],
+  [
+   769.72,
+   771.72,
+   "C"
+  ],
+  [
+   773.12,
+   775.25,
+   "C"
+  ],
+  [
+   777.78,
+   778.21,
+   "B"
+  ],
+  [
+   778.22,
+   782.73,
+   "C"
+  ],
+  [
+   781.91,
+   782.14,
+   "A"
+  ],
+  [
+   784.05,
+   789.14,
+   "C"
+  ],
+  [
+   790.24,
+   791.4,
+   "C"
+  ],
+  [
+   790.78,
+   803.87,
+   "B"
+  ],
+  [
+   795.73,
+   796.03,
+   "A"
+  ],
+  [
+   800.36,
+   800.68,
+   "A"
+  ],
+  [
+   803.21,
+   806.63,
+   "C"
+  ],
+  [
+   804.47,
+   805.87,
+   "A"
+  ],
+  [
+   805.91,
+   806.13,
+   "B"
+  ],
+  [
+   806.87,
+   807.93,
+   "D"
+  ],
+  [
+   810.37,
+   811.43,
+   "B"
+  ],
+  [
+   816.58,
+   822.38,
+   "C"
+  ],
+  [
+   823.08,
+   823.95,
+   "A"
+  ],
+  [
+   824.27,
+   836.48,
+   "C"
+  ],
+  [
+   829.31,
+   830.07,
+   "A"
+  ],
+  [
+   837.78,
+   838.85,
+   "D"
+  ],
+  [
+   841.51,
+   846.76,
+   "C"
+  ],
+  [
+   844.91,
+   845.07,
+   "A"
+  ],
+  [
+   846.63,
+   856.32,
+   "B"
+  ],
+  [
+   854.58,
+   856.08,
+   "A"
+  ],
+  [
+   854.7,
+   860.17,
+   "D"
+  ],
+  [
+   856.5,
+   856.82,
+   "C"
+  ],
+  [
+   858.47,
+   858.85,
+   "C"
+  ],
+  [
+   858.54,
+   859.85,
+   "A"
+  ],
+  [
+   858.82,
+   864.73,
+   "B"
+  ],
+  [
+   865.12,
+   865.75,
+   "C"
+  ],
+  [
+   865.36,
+   866.42,
+   "D"
+  ],
+  [
+   866.84,
+   867.46,
+   "B"
+  ],
+  [
+   868.45,
+   868.89,
+   "A"
+  ],
+  [
+   868.88,
+   871.01,
+   "B"
+  ],
+  [
+   870.94,
+   876.15,
+   "D"
+  ],
+  [
+   872.78,
+   873.07,
+   "B"
+  ],
+  [
+   876.35,
+   877.47,
+   "C"
+  ],
+  [
+   877.67,
+   877.97,
+   "A"
+  ],
+  [
+   878.02,
+   879.21,
+   "D"
+  ],
+  [
+   879.32,
+   888.67,
+   "B"
+  ],
+  [
+   886.42,
+   889.76,
+   "D"
+  ],
+  [
+   887.36,
+   887.45,
+   "A"
+  ],
+  [
+   890.84,
+   891.2,
+   "B"
+  ],
+  [
+   891.97,
+   905.98,
+   "A"
+  ],
+  [
+   900.41,
+   905.23,
+   "C"
+  ],
+  [
+   905.04,
+   907.85,
+   "D"
+  ],
+  [
+   907.32,
+   912.64,
+   "A"
+  ],
+  [
+   910.51,
+   910.82,
+   "D"
+  ],
+  [
+   912.45,
+   917.35,
+   "C"
+  ],
+  [
+   913.62,
+   915.06,
+   "A"
+  ],
+  [
+   916.51,
+   920.15,
+   "A"
+  ],
+  [
+   916.83,
+   925.44,
+   "D"
+  ],
+  [
+   918.33,
+   918.63,
+   "B"
+  ],
+  [
+   920.16,
+   920.5,
+   "B"
+  ],
+  [
+   922.51,
+   924.21,
+   "A"
+  ],
+  [
+   923.63,
+   924.22,
+   "C"
+  ],
+  [
+   925.57,
+   932.42,
+   "C"
+  ],
+  [
+   925.65,
+   926.53,
+   "A"
+  ],
+  [
+   927.86,
+   928.13,
+   "A"
+  ],
+  [
+   927.99,
+   928.35,
+   "D"
+  ],
+  [
+   932.61,
+   936.27,
+   "A"
+  ],
+  [
+   934.69,
+   946.77,
+   "C"
+  ],
+  [
+   936.42,
+   937.61,
+   "D"
+  ],
+  [
+   937.35,
+   937.79,
+   "A"
+  ],
+  [
+   939.19,
+   943.74,
+   "A"
+  ],
+  [
+   940.0,
+   941.35,
+   "D"
+  ],
+  [
+   943.95,
+   944.34,
+   "D"
+  ],
+  [
+   948.52,
+   949.06,
+   "C"
+  ],
+  [
+   949.81,
+   950.82,
+   "B"
+  ],
+  [
+   950.76,
+   952.54,
+   "C"
+  ],
+  [
+   952.96,
+   953.82,
+   "D"
+  ],
+  [
+   954.93,
+   958.32,
+   "C"
+  ],
+  [
+   958.83,
+   959.4,
+   "D"
+  ],
+  [
+   959.54,
+   961.82,
+   "C"
+  ],
+  [
+   962.53,
+   964.76,
+   "D"
+  ],
+  [
+   963.72,
+   966.33,
+   "C"
+  ],
+  [
+   964.04,
+   966.06,
+   "A"
+  ],
+  [
+   966.06,
+   982.36,
+   "D"
+  ],
+  [
+   967.58,
+   967.73,
+   "A"
+  ],
+  [
+   970.01,
+   975.86,
+   "C"
+  ],
+  [
+   975.61,
+   976.13,
+   "B"
+  ],
+  [
+   981.48,
+   981.91,
+   "B"
+  ],
+  [
+   984.87,
+   985.0,
+   "A"
+  ],
+  [
+   986.33,
+   986.73,
+   "B"
+  ],
+  [
+   986.53,
+   989.29,
+   "C"
+  ],
+  [
+   991.94,
+   994.73,
+   "D"
+  ],
+  [
+   994.49,
+   996.97,
+   "B"
+  ],
+  [
+   996.87,
+   998.78,
+   "D"
+  ],
+  [
+   997.53,
+   999.13,
+   "A"
+  ],
+  [
+   999.98,
+   1011.6,
+   "B"
+  ],
+  [
+   1009.94,
+   1010.18,
+   "C"
+  ],
+  [
+   1011.41,
+   1012.94,
+   "C"
+  ],
+  [
+   1012.9,
+   1019.63,
+   "A"
+  ],
+  [
+   1013.08,
+   1024.75,
+   "B"
+  ],
+  [
+   1015.18,
+   1016.03,
+   "C"
+  ],
+  [
+   1015.8,
+   1017.31,
+   "D"
+  ],
+  [
+   1018.98,
+   1019.31,
+   "C"
+  ],
+  [
+   1022.55,
+   1031.49,
+   "A"
+  ],
+  [
+   1024.28,
+   1024.76,
+   "C"
+  ],
+  [
+   1027.14,
+   1029.01,
+   "B"
+  ],
+  [
+   1028.17,
+   1028.75,
+   "C"
+  ],
+  [
+   1030.11,
+   1032.39,
+   "C"
+  ],
+  [
+   1030.96,
+   1031.12,
+   "B"
+  ],
+  [
+   1031.0,
+   1033.43,
+   "D"
+  ],
+  [
+   1032.81,
+   1041.49,
+   "B"
+  ],
+  [
+   1032.87,
+   1033.7,
+   "A"
+  ],
+  [
+   1035.59,
+   1037.87,
+   "A"
+  ],
+  [
+   1035.83,
+   1036.22,
+   "D"
+  ],
+  [
+   1037.96,
+   1038.82,
+   "C"
+  ],
+  [
+   1039.77,
+   1045.02,
+   "D"
+  ],
+  [
+   1040.71,
+   1041.39,
+   "C"
+  ],
+  [
+   1041.03,
+   1041.27,
+   "A"
+  ],
+  [
+   1044.22,
+   1050.19,
+   "A"
+  ],
+  [
+   1044.58,
+   1045.29,
+   "B"
+  ],
+  [
+   1048.33,
+   1052.19,
+   "D"
+  ],
+  [
+   1050.61,
+   1050.92,
+   "B"
+  ],
+  [
+   1052.0,
+   1052.44,
+   "B"
+  ],
+  [
+   1052.11,
+   1052.37,
+   "A"
+  ],
+  [
+   1053.14,
+   1053.91,
+   "C"
+  ],
+  [
+   1054.09,
+   1055.49,
+   "A"
+  ],
+  [
+   1054.67,
+   1056.81,
+   "B"
+  ],
+  [
+   1056.47,
+   1058.01,
+   "C"
+  ],
+  [
+   1060.17,
+   1077.71,
+   "B"
+  ],
+  [
+   1076.05,
+   1076.35,
+   "A"
+  ],
+  [
+   1077.96,
+   1082.54,
+   "C"
+  ],
+  [
+   1079.62,
+   1080.05,
+   "D"
+  ],
+  [
+   1082.64,
+   1082.85,
+   "A"
+  ],
+  [
+   1083.43,
+   1103.62,
+   "D"
+  ],
+  [
+   1092.52,
+   1095.9,
+   "A"
+  ],
+  [
+   1095.61,
+   1096.13,
+   "B"
+  ],
+  [
+   1099.62,
+   1104.98,
+   "B"
+  ],
+  [
+   1101.18,
+   1101.5,
+   "A"
+  ],
+  [
+   1103.91,
+   1104.13,
+   "A"
+  ],
+  [
+   1104.75,
+   1105.06,
+   "D"
+  ],
+  [
+   1106.43,
+   1108.41,
+   "B"
+  ],
+  [
+   1106.73,
+   1116.38,
+   "C"
+  ],
+  [
+   1114.4,
+   1117.5,
+   "D"
+  ],
+  [
+   1118.4,
+   1119.0,
+   "A"
+  ],
+  [
+   1119.4,
+   1130.49,
+   "D"
+  ],
+  [
+   1133.94,
+   1148.41,
+   "B"
+  ],
+  [
+   1142.23,
+   1142.56,
+   "A"
+  ],
+  [
+   1145.72,
+   1147.52,
+   "D"
+  ],
+  [
+   1148.9,
+   1150.25,
+   "D"
+  ],
+  [
+   1150.22,
+   1150.72,
+   "B"
+  ],
+  [
+   1150.78,
+   1152.04,
+   "A"
+  ],
+  [
+   1152.75,
+   1153.12,
+   "D"
+  ],
+  [
+   1153.38,
+   1156.37,
+   "B"
+  ],
+  [
+   1153.54,
+   1153.71,
+   "A"
+  ],
+  [
+   1158.29,
+   1169.72,
+   "B"
+  ],
+  [
+   1164.63,
+   1165.03,
+   "D"
+  ],
+  [
+   1164.72,
+   1171.96,
+   "A"
+  ],
+  [
+   1167.29,
+   1186.69,
+   "D"
+  ],
+  [
+   1173.63,
+   1180.48,
+   "A"
+  ],
+  [
+   1173.93,
+   1175.6,
+   "B"
+  ],
+  [
+   1175.26,
+   1177.71,
+   "C"
+  ],
+  [
+   1178.64,
+   1180.4,
+   "B"
+  ],
+  [
+   1178.93,
+   1180.16,
+   "C"
+  ],
+  [
+   1184.15,
+   1184.29,
+   "A"
+  ],
+  [
+   1185.78,
+   1189.87,
+   "A"
+  ],
+  [
+   1188.21,
+   1196.03,
+   "D"
+  ],
+  [
+   1188.62,
+   1188.85,
+   "B"
+  ],
+  [
+   1193.94,
+   1194.08,
+   "A"
+  ],
+  [
+   1196.51,
+   1197.72,
+   "A"
+  ],
+  [
+   1196.9,
+   1201.85,
+   "C"
+  ],
+  [
+   1197.96,
+   1210.27,
+   "D"
+  ],
+  [
+   1205.86,
+   1207.01,
+   "A"
+  ],
+  [
+   1209.32,
+   1209.56,
+   "A"
+  ],
+  [
+   1209.97,
+   1210.28,
+   "B"
+  ],
+  [
+   1211.16,
+   1226.04,
+   "A"
+  ],
+  [
+   1211.82,
+   1212.32,
+   "B"
+  ],
+  [
+   1214.16,
+   1215.35,
+   "B"
+  ],
+  [
+   1216.04,
+   1216.26,
+   "D"
+  ],
+  [
+   1223.09,
+   1223.45,
+   "C"
+  ],
+  [
+   1223.91,
+   1224.18,
+   "B"
+  ],
+  [
+   1225.1,
+   1243.71,
+   "C"
+  ],
+  [
+   1225.21,
+   1225.98,
+   "B"
+  ],
+  [
+   1236.97,
+   1238.07,
+   "A"
+  ],
+  [
+   1244.84,
+   1246.34,
+   "D"
+  ],
+  [
+   1247.37,
+   1255.73,
+   "C"
+  ],
+  [
+   1256.45,
+   1259.51,
+   "D"
+  ],
+  [
+   1257.54,
+   1258.08,
+   "C"
+  ],
+  [
+   1261.62,
+   1262.73,
+   "D"
+  ],
+  [
+   1263.72,
+   1269.07,
+   "C"
+  ],
+  [
+   1267.18,
+   1268.28,
+   "D"
+  ],
+  [
+   1270.51,
+   1271.29,
+   "D"
+  ],
+  [
+   1272.77,
+   1281.25,
+   "A"
+  ],
+  [
+   1274.48,
+   1279.16,
+   "B"
+  ],
+  [
+   1277.55,
+   1283.0,
+   "C"
+  ],
+  [
+   1280.41,
+   1291.51,
+   "B"
+  ],
+  [
+   1289.16,
+   1306.68,
+   "C"
+  ],
+  [
+   1295.18,
+   1295.41,
+   "B"
+  ],
+  [
+   1296.98,
+   1297.18,
+   "B"
+  ],
+  [
+   1305.67,
+   1305.87,
+   "D"
+  ],
+  [
+   1306.05,
+   1306.34,
+   "B"
+  ],
+  [
+   1306.98,
+   1313.68,
+   "D"
+  ],
+  [
+   1310.69,
+   1310.93,
+   "C"
+  ],
+  [
+   1313.25,
+   1320.73,
+   "C"
+  ],
+  [
+   1319.51,
+   1326.83,
+   "D"
+  ],
+  [
+   1319.66,
+   1319.87,
+   "B"
+  ],
+  [
+   1319.85,
+   1320.12,
+   "A"
+  ],
+  [
+   1323.9,
+   1330.08,
+   "C"
+  ],
+  [
+   1331.46,
+   1341.61,
+   "C"
+  ],
+  [
+   1342.37,
+   1342.77,
+   "B"
+  ],
+  [
+   1342.98,
+   1343.4,
+   "D"
+  ],
+  [
+   1343.23,
+   1343.67,
+   "C"
+  ],
+  [
+   1345.6,
+   1358.2,
+   "B"
+  ],
+  [
+   1345.68,
+   1345.97,
+   "C"
+  ],
+  [
+   1350.04,
+   1350.28,
+   "C"
+  ],
+  [
+   1357.49,
+   1370.45,
+   "C"
+  ],
+  [
+   1361.22,
+   1361.55,
+   "B"
+  ],
+  [
+   1364.93,
+   1365.22,
+   "B"
+  ],
+  [
+   1371.99,
+   1376.56,
+   "C"
+  ],
+  [
+   1372.1,
+   1373.19,
+   "D"
+  ],
+  [
+   1376.64,
+   1379.28,
+   "D"
+  ],
+  [
+   1379.32,
+   1383.02,
+   "C"
+  ],
+  [
+   1383.46,
+   1383.79,
+   "D"
+  ],
+  [
+   1385.36,
+   1385.8,
+   "D"
+  ],
+  [
+   1385.39,
+   1392.37,
+   "C"
+  ],
+  [
+   1391.33,
+   1393.28,
+   "D"
+  ],
+  [
+   1393.11,
+   1393.46,
+   "B"
+  ],
+  [
+   1396.68,
+   1405.57,
+   "C"
+  ],
+  [
+   1397.0,
+   1397.36,
+   "B"
+  ],
+  [
+   1405.73,
+   1405.97,
+   "D"
+  ],
+  [
+   1406.84,
+   1407.67,
+   "C"
+  ],
+  [
+   1408.29,
+   1408.52,
+   "B"
+  ],
+  [
+   1408.85,
+   1413.47,
+   "D"
+  ],
+  [
+   1410.71,
+   1435.97,
+   "C"
+  ],
+  [
+   1411.67,
+   1412.77,
+   "A"
+  ],
+  [
+   1424.82,
+   1429.57,
+   "D"
+  ],
+  [
+   1425.05,
+   1426.23,
+   "A"
+  ],
+  [
+   1436.89,
+   1447.09,
+   "D"
+  ],
+  [
+   1439.28,
+   1443.33,
+   "C"
+  ],
+  [
+   1439.78,
+   1441.33,
+   "A"
+  ],
+  [
+   1444.48,
+   1444.93,
+   "B"
+  ],
+  [
+   1446.67,
+   1446.93,
+   "B"
+  ],
+  [
+   1448.67,
+   1448.99,
+   "B"
+  ],
+  [
+   1448.83,
+   1449.15,
+   "A"
+  ],
+  [
+   1452.0,
+   1452.27,
+   "B"
+  ],
+  [
+   1452.09,
+   1458.06,
+   "D"
+  ],
+  [
+   1454.16,
+   1455.76,
+   "A"
+  ],
+  [
+   1455.45,
+   1460.61,
+   "C"
+  ],
+  [
+   1458.22,
+   1458.86,
+   "A"
+  ],
+  [
+   1460.04,
+   1468.38,
+   "A"
+  ],
+  [
+   1461.23,
+   1465.99,
+   "D"
+  ],
+  [
+   1465.05,
+   1465.7,
+   "C"
+  ],
+  [
+   1467.51,
+   1469.53,
+   "C"
+  ],
+  [
+   1467.61,
+   1468.3,
+   "D"
+  ],
+  [
+   1469.91,
+   1484.09,
+   "D"
+  ],
+  [
+   1471.25,
+   1476.04,
+   "C"
+  ],
+  [
+   1472.51,
+   1475.68,
+   "B"
+  ],
+  [
+   1473.74,
+   1474.59,
+   "A"
+  ],
+  [
+   1480.13,
+   1482.93,
+   "A"
+  ],
+  [
+   1483.08,
+   1487.52,
+   "C"
+  ],
+  [
+   1488.73,
+   1489.24,
+   "A"
+  ],
+  [
+   1493.19,
+   1494.37,
+   "B"
+  ],
+  [
+   1494.01,
+   1494.36,
+   "C"
+  ],
+  [
+   1495.54,
+   1496.14,
+   "A"
+  ],
+  [
+   1499.32,
+   1503.0,
+   "C"
+  ],
+  [
+   1499.74,
+   1500.07,
+   "A"
+  ],
+  [
+   1500.6,
+   1504.82,
+   "B"
+  ],
+  [
+   1500.71,
+   1501.92,
+   "D"
+  ],
+  [
+   1500.91,
+   1501.0,
+   "A"
+  ],
+  [
+   1502.13,
+   1512.2,
+   "A"
+  ],
+  [
+   1504.4,
+   1505.81,
+   "C"
+  ],
+  [
+   1507.01,
+   1507.72,
+   "C"
+  ],
+  [
+   1512.37,
+   1513.56,
+   "C"
+  ],
+  [
+   1516.15,
+   1516.42,
+   "B"
+  ],
+  [
+   1516.9,
+   1521.41,
+   "D"
+  ],
+  [
+   1519.14,
+   1524.1,
+   "B"
+  ],
+  [
+   1521.13,
+   1530.29,
+   "C"
+  ],
+  [
+   1527.69,
+   1527.84,
+   "A"
+  ],
+  [
+   1530.25,
+   1537.71,
+   "A"
+  ],
+  [
+   1532.88,
+   1537.62,
+   "C"
+  ],
+  [
+   1533.19,
+   1533.46,
+   "D"
+  ],
+  [
+   1537.84,
+   1539.0,
+   "D"
+  ],
+  [
+   1539.01,
+   1547.81,
+   "C"
+  ],
+  [
+   1539.77,
+   1539.92,
+   "A"
+  ],
+  [
+   1544.23,
+   1544.43,
+   "A"
+  ],
+  [
+   1551.52,
+   1557.63,
+   "C"
+  ],
+  [
+   1553.64,
+   1556.6,
+   "A"
+  ],
+  [
+   1557.23,
+   1561.91,
+   "B"
+  ],
+  [
+   1558.28,
+   1559.9,
+   "A"
+  ],
+  [
+   1561.64,
+   1565.62,
+   "A"
+  ],
+  [
+   1564.33,
+   1565.28,
+   "D"
+  ],
+  [
+   1564.67,
+   1565.12,
+   "C"
+  ],
+  [
+   1565.13,
+   1570.64,
+   "B"
+  ],
+  [
+   1567.12,
+   1574.69,
+   "A"
+  ],
+  [
+   1571.85,
+   1572.08,
+   "B"
+  ],
+  [
+   1574.37,
+   1574.93,
+   "B"
+  ],
+  [
+   1576.52,
+   1580.52,
+   "A"
+  ],
+  [
+   1582.98,
+   1590.99,
+   "A"
+  ],
+  [
+   1586.73,
+   1587.07,
+   "B"
+  ],
+  [
+   1592.33,
+   1599.94,
+   "C"
+  ],
+  [
+   1593.44,
+   1594.39,
+   "B"
+  ],
+  [
+   1593.85,
+   1596.27,
+   "A"
+  ],
+  [
+   1595.68,
+   1595.97,
+   "B"
+  ],
+  [
+   1600.37,
+   1623.86,
+   "A"
+  ],
+  [
+   1602.05,
+   1605.77,
+   "C"
+  ],
+  [
+   1604.95,
+   1605.88,
+   "B"
+  ],
+  [
+   1607.62,
+   1608.0,
+   "B"
+  ],
+  [
+   1616.41,
+   1616.76,
+   "B"
+  ],
+  [
+   1620.66,
+   1620.95,
+   "C"
+  ],
+  [
+   1631.08,
+   1633.46,
+   "A"
+  ],
+  [
+   1633.31,
+   1633.94,
+   "B"
+  ],
+  [
+   1638.28,
+   1638.56,
+   "A"
+  ],
+  [
+   1638.91,
+   1642.94,
+   "C"
+  ],
+  [
+   1639.14,
+   1639.54,
+   "B"
+  ],
+  [
+   1642.0,
+   1642.25,
+   "A"
+  ],
+  [
+   1644.85,
+   1645.32,
+   "C"
+  ],
+  [
+   1647.31,
+   1655.81,
+   "A"
+  ],
+  [
+   1647.82,
+   1649.0,
+   "C"
+  ],
+  [
+   1657.01,
+   1658.2,
+   "A"
+  ],
+  [
+   1660.8,
+   1661.43,
+   "B"
+  ],
+  [
+   1661.46,
+   1664.2,
+   "C"
+  ],
+  [
+   1664.65,
+   1665.59,
+   "D"
+  ],
+  [
+   1667.78,
+   1674.3,
+   "B"
+  ],
+  [
+   1672.95,
+   1673.39,
+   "C"
+  ],
+  [
+   1674.71,
+   1675.02,
+   "C"
+  ],
+  [
+   1675.35,
+   1677.57,
+   "D"
+  ],
+  [
+   1677.3,
+   1678.88,
+   "B"
+  ],
+  [
+   1678.93,
+   1681.83,
+   "C"
+  ],
+  [
+   1682.79,
+   1684.01,
+   "D"
+  ],
+  [
+   1684.44,
+   1689.72,
+   "C"
+  ],
+  [
+   1687.8,
+   1688.18,
+   "B"
+  ],
+  [
+   1687.94,
+   1690.56,
+   "D"
+  ],
+  [
+   1697.01,
+   1697.42,
+   "B"
+  ],
+  [
+   1699.2,
+   1705.94,
+   "B"
+  ],
+  [
+   1705.37,
+   1708.24,
+   "C"
+  ],
+  [
+   1710.85,
+   1723.95,
+   "C"
+  ],
+  [
+   1717.2,
+   1717.38,
+   "A"
+  ],
+  [
+   1724.94,
+   1731.84,
+   "B"
+  ],
+  [
+   1728.51,
+   1728.94,
+   "C"
+  ],
+  [
+   1730.31,
+   1754.87,
+   "C"
+  ],
+  [
+   1736.03,
+   1736.25,
+   "A"
+  ],
+  [
+   1736.16,
+   1737.63,
+   "B"
+  ],
+  [
+   1740.33,
+   1746.2,
+   "B"
+  ],
+  [
+   1740.55,
+   1743.63,
+   "D"
+  ],
+  [
+   1742.46,
+   1744.16,
+   "A"
+  ],
+  [
+   1752.74,
+   1753.08,
+   "A"
+  ],
+  [
+   1755.09,
+   1755.87,
+   "B"
+  ],
+  [
+   1756.91,
+   1762.66,
+   "B"
+  ],
+  [
+   1759.63,
+   1763.14,
+   "D"
+  ],
+  [
+   1759.75,
+   1776.53,
+   "C"
+  ],
+  [
+   1776.6,
+   1777.65,
+   "D"
+  ],
+  [
+   1776.66,
+   1779.62,
+   "A"
+  ],
+  [
+   1777.79,
+   1778.21,
+   "C"
+  ],
+  [
+   1779.8,
+   1789.29,
+   "C"
+  ],
+  [
+   1781.11,
+   1781.3,
+   "A"
+  ],
+  [
+   1785.21,
+   1785.36,
+   "B"
+  ],
+  [
+   1791.17,
+   1791.41,
+   "A"
+  ],
+  [
+   1791.35,
+   1796.03,
+   "C"
+  ],
+  [
+   1794.95,
+   1795.61,
+   "A"
+  ],
+  [
+   1796.46,
+   1796.74,
+   "B"
+  ],
+  [
+   1798.71,
+   1809.87,
+   "B"
+  ],
+  [
+   1810.28,
+   1813.77,
+   "A"
+  ],
+  [
+   1810.62,
+   1811.03,
+   "C"
+  ],
+  [
+   1812.11,
+   1813.06,
+   "C"
+  ],
+  [
+   1813.91,
+   1816.84,
+   "B"
+  ],
+  [
+   1816.28,
+   1816.74,
+   "C"
+  ],
+  [
+   1816.85,
+   1833.32,
+   "A"
+  ],
+  [
+   1823.06,
+   1828.2,
+   "D"
+  ],
+  [
+   1823.51,
+   1823.7,
+   "C"
+  ],
+  [
+   1824.67,
+   1827.8,
+   "B"
+  ],
+  [
+   1829.7,
+   1831.3,
+   "C"
+  ],
+  [
+   1831.52,
+   1831.8,
+   "B"
+  ],
+  [
+   1832.47,
+   1834.33,
+   "C"
+  ],
+  [
+   1834.42,
+   1834.66,
+   "A"
+  ],
+  [
+   1835.77,
+   1842.92,
+   "A"
+  ],
+  [
+   1835.94,
+   1838.65,
+   "D"
+  ],
+  [
+   1836.03,
+   1836.22,
+   "C"
+  ],
+  [
+   1841.01,
+   1848.85,
+   "C"
+  ],
+  [
+   1845.02,
+   1864.81,
+   "A"
+  ],
+  [
+   1856.31,
+   1858.65,
+   "C"
+  ],
+  [
+   1858.51,
+   1859.28,
+   "B"
+  ],
+  [
+   1859.87,
+   1860.36,
+   "C"
+  ],
+  [
+   1862.6,
+   1862.92,
+   "B"
+  ],
+  [
+   1862.74,
+   1867.06,
+   "C"
+  ],
+  [
+   1865.13,
+   1866.3,
+   "B"
+  ],
+  [
+   1866.12,
+   1868.22,
+   "A"
+  ],
+  [
+   1868.15,
+   1868.41,
+   "B"
+  ],
+  [
+   1868.66,
+   1870.79,
+   "C"
+  ],
+  [
+   1870.25,
+   1871.1,
+   "A"
+  ],
+  [
+   1870.51,
+   1872.11,
+   "B"
+  ],
+  [
+   1872.37,
+   1880.54,
+   "A"
+  ],
+  [
+   1873.12,
+   1874.86,
+   "D"
+  ],
+  [
+   1880.93,
+   1882.14,
+   "D"
+  ],
+  [
+   1880.99,
+   1883.16,
+   "C"
+  ],
+  [
+   1881.96,
+   1882.12,
+   "A"
+  ],
+  [
+   1884.28,
+   1884.72,
+   "A"
+  ],
+  [
+   1885.36,
+   1888.25,
+   "D"
+  ],
+  [
+   1886.9,
+   1887.09,
+   "B"
+  ],
+  [
+   1888.34,
+   1889.02,
+   "B"
+  ],
+  [
+   1888.86,
+   1892.2,
+   "C"
+  ],
+  [
+   1889.11,
+   1889.41,
+   "A"
+  ],
+  [
+   1891.57,
+   1893.83,
+   "A"
+  ],
+  [
+   1893.27,
+   1893.68,
+   "C"
+  ],
+  [
+   1895.31,
+   1896.53,
+   "A"
+  ],
+  [
+   1895.92,
+   1900.11,
+   "D"
+  ],
+  [
+   1896.08,
+   1896.29,
+   "B"
+  ],
+  [
+   1899.14,
+   1905.49,
+   "A"
+  ],
+  [
+   1903.41,
+   1906.58,
+   "B"
+  ],
+  [
+   1903.75,
+   1904.67,
+   "C"
+  ],
+  [
+   1904.69,
+   1913.74,
+   "D"
+  ],
+  [
+   1907.27,
+   1908.76,
+   "A"
+  ],
+  [
+   1910.51,
+   1911.05,
+   "B"
+  ],
+  [
+   1912.6,
+   1918.1,
+   "A"
+  ],
+  [
+   1913.93,
+   1915.13,
+   "C"
+  ],
+  [
+   1915.8,
+   1930.82,
+   "D"
+  ],
+  [
+   1916.3,
+   1917.08,
+   "B"
+  ],
+  [
+   1918.62,
+   1919.8,
+   "C"
+  ],
+  [
+   1920.04,
+   1927.81,
+   "A"
+  ],
+  [
+   1923.42,
+   1928.09,
+   "B"
+  ],
+  [
+   1929.75,
+   1937.57,
+   "A"
+  ],
+  [
+   1929.86,
+   1930.2,
+   "B"
+  ],
+  [
+   1932.21,
+   1933.26,
+   "D"
+  ],
+  [
+   1938.05,
+   1940.28,
+   "B"
+  ],
+  [
+   1938.69,
+   1939.22,
+   "A"
+  ],
+  [
+   1940.37,
+   1947.96,
+   "D"
+  ],
+  [
+   1942.95,
+   1943.5,
+   "A"
+  ],
+  [
+   1945.11,
+   1945.38,
+   "A"
+  ],
+  [
+   1947.76,
+   1948.2,
+   "B"
+  ],
+  [
+   1947.93,
+   1949.61,
+   "A"
+  ],
+  [
+   1949.76,
+   1958.77,
+   "D"
+  ],
+  [
+   1952.68,
+   1953.07,
+   "C"
+  ],
+  [
+   1953.94,
+   1956.72,
+   "A"
+  ],
+  [
+   1954.72,
+   1955.18,
+   "C"
+  ],
+  [
+   1956.78,
+   1958.45,
+   "C"
+  ],
+  [
+   1957.65,
+   1960.89,
+   "B"
+  ],
+  [
+   1957.74,
+   1965.75,
+   "A"
+  ],
+  [
+   1961.76,
+   1965.24,
+   "C"
+  ],
+  [
+   1963.02,
+   1963.24,
+   "B"
+  ],
+  [
+   1964.31,
+   1964.64,
+   "B"
+  ],
+  [
+   1965.89,
+   1967.65,
+   "B"
+  ],
+  [
+   1968.07,
+   1974.13,
+   "C"
+  ],
+  [
+   1968.08,
+   1968.35,
+   "A"
+  ],
+  [
+   1970.63,
+   1973.51,
+   "A"
+  ],
+  [
+   1971.01,
+   1971.32,
+   "D"
+  ],
+  [
+   1971.37,
+   1972.2,
+   "B"
+  ],
+  [
+   1973.16,
+   1973.67,
+   "D"
+  ],
+  [
+   1973.31,
+   1979.06,
+   "B"
+  ],
+  [
+   1978.79,
+   1980.35,
+   "A"
+  ],
+  [
+   1981.37,
+   1981.65,
+   "C"
+  ],
+  [
+   1981.76,
+   1984.7,
+   "D"
+  ],
+  [
+   1986.23,
+   1994.52,
+   "C"
+  ],
+  [
+   1988.65,
+   1988.85,
+   "B"
+  ],
+  [
+   1989.0,
+   1989.27,
+   "A"
+  ],
+  [
+   1991.31,
+   1993.48,
+   "B"
+  ],
+  [
+   1992.86,
+   1993.06,
+   "A"
+  ],
+  [
+   1994.74,
+   2003.08,
+   "B"
+  ],
+  [
+   1995.14,
+   1996.66,
+   "A"
+  ],
+  [
+   1997.58,
+   1998.15,
+   "C"
+  ],
+  [
+   1998.4,
+   2001.73,
+   "A"
+  ],
+  [
+   2002.32,
+   2002.88,
+   "C"
+  ],
+  [
+   2003.83,
+   2004.1,
+   "A"
+  ],
+  [
+   2004.09,
+   2005.95,
+   "C"
+  ],
+  [
+   2005.54,
+   2015.16,
+   "B"
+  ],
+  [
+   2006.94,
+   2008.43,
+   "A"
+  ],
+  [
+   2009.79,
+   2010.27,
+   "A"
+  ],
+  [
+   2012.8,
+   2018.7,
+   "C"
+  ],
+  [
+   2013.0,
+   2013.1,
+   "A"
+  ],
+  [
+   2019.01,
+   2021.88,
+   "A"
+  ],
+  [
+   2020.17,
+   2020.78,
+   "B"
+  ],
+  [
+   2021.17,
+   2026.7,
+   "D"
+  ],
+  [
+   2023.28,
+   2026.5,
+   "A"
+  ],
+  [
+   2023.48,
+   2030.04,
+   "B"
+  ],
+  [
+   2026.63,
+   2027.17,
+   "C"
+  ],
+  [
+   2028.12,
+   2028.36,
+   "A"
+  ],
+  [
+   2029.62,
+   2044.31,
+   "A"
+  ],
+  [
+   2034.37,
+   2035.91,
+   "D"
+  ],
+  [
+   2040.58,
+   2040.82,
+   "B"
+  ],
+  [
+   2042.24,
+   2048.94,
+   "B"
+  ],
+  [
+   2047.21,
+   2049.37,
+   "C"
+  ],
+  [
+   2048.07,
+   2048.21,
+   "A"
+  ],
+  [
+   2050.35,
+   2051.14,
+   "D"
+  ],
+  [
+   2050.48,
+   2060.49,
+   "B"
+  ],
+  [
+   2053.7,
+   2053.86,
+   "C"
+  ],
+  [
+   2060.79,
+   2062.48,
+   "A"
+  ],
+  [
+   2060.96,
+   2061.71,
+   "D"
+  ],
+  [
+   2062.28,
+   2067.31,
+   "B"
+  ],
+  [
+   2069.59,
+   2074.89,
+   "B"
+  ],
+  [
+   2078.04,
+   2080.75,
+   "B"
+  ],
+  [
+   2078.18,
+   2081.92,
+   "A"
+  ],
+  [
+   2084.36,
+   2087.31,
+   "A"
+  ],
+  [
+   2086.54,
+   2086.72,
+   "B"
+  ],
+  [
+   2088.8,
+   2090.47,
+   "B"
+  ],
+  [
+   2089.6,
+   2092.41,
+   "A"
+  ],
+  [
+   2094.39,
+   2096.9,
+   "B"
+  ],
+  [
+   2094.68,
+   2097.18,
+   "A"
+  ],
+  [
+   2096.45,
+   2098.97,
+   "D"
+  ],
+  [
+   2098.74,
+   2104.9,
+   "A"
+  ],
+  [
+   2098.91,
+   2099.15,
+   "B"
+  ],
+  [
+   2105.6,
+   2105.87,
+   "B"
+  ],
+  [
+   2106.21,
+   2108.58,
+   "A"
+  ],
+  [
+   2107.83,
+   2117.86,
+   "B"
+  ],
+  [
+   2109.84,
+   2110.26,
+   "A"
+  ],
+  [
+   2112.13,
+   2117.26,
+   "A"
+  ],
+  [
+   2114.65,
+   2116.79,
+   "D"
+  ],
+  [
+   2116.83,
+   2118.98,
+   "C"
+  ],
+  [
+   2119.14,
+   2123.91,
+   "B"
+  ],
+  [
+   2120.07,
+   2125.02,
+   "C"
+  ],
+  [
+   2121.21,
+   2122.94,
+   "D"
+  ],
+  [
+   2125.92,
+   2127.67,
+   "A"
+  ],
+  [
+   2126.0,
+   2127.67,
+   "D"
+  ],
+  [
+   2126.26,
+   2129.89,
+   "B"
+  ],
+  [
+   2129.89,
+   2130.23,
+   "A"
+  ],
+  [
+   2131.48,
+   2132.62,
+   "C"
+  ],
+  [
+   2133.91,
+   2137.42,
+   "B"
+  ],
+  [
+   2139.28,
+   2142.37,
+   "B"
+  ]
+ ],
+ "summary": null
+}

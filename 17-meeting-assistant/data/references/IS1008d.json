@@ -1,0 +1,3608 @@
+{
+ "meeting": "IS1008d",
+ "roles": {
+  "D": "ME",
+  "B": "ID",
+  "A": "PM",
+  "C": "UI"
+ },
+ "text": "I'm Welcome sorry back to be late Welcome back everybody Yeah Thanks So this meeting agenda will be the detailed design meeting And uh opening and uh P_M_s of the meet minutes uh prototype presentation from uh Christine and uh Agnes Agnes yes Yes and uh evaluation criteria The finance it's uh from my side from the management and uh production evaluation Then uh closing So we have forty minutes to discuss and uh finalise and close the product and project and to move further okay so Okay let's talk about uh maybe first uh for the prototype Mm okay So I handle to I've done a presentation but it pretty much covers work that we've both done so if I'm missing anything Christine So can shall just I go to Uh thank correct you sorry me so you did a Yep PowerPoint S presentation good for you Okay let's go to A_M_I_ It's not the biggest PowerPoint presentation in the world but So in two or three or Three Um No Probably it's think it's the last Technical one pa I would think No then this is the la yeah that Ha one final design Yeah It is named appropriately you just couldn't see the name Um okay can I have the mouse Yes Thanks Alright so from when we were discussing specifying the case in the last meeting we decided that we wanted an ergonomic shape the material that we chose was wood and uh the colour would be customisable 'cause you can stain the wood whatever colour Um so in terms of function you have to be able to turn the T_V_ on and off volume and channel control menu control voice recognition control and we've incorporated the L_C_D_ screen on the flip panel as part of the design if we figure out it's too expensive well then you just take it off Um so to unveil our lovely product This is our remote control with the flip panel as you can see So if you lift up the panel you can see the lovely yellow L_C_D_ display Um this is actually hard to do The yellow button you have is the on off button so it's really big hard to miss You have the the red um triangles are the toggles for changing the volume So up volume up down volume down The green are the channel changing S And it's one of those very light very touchable displays And then you have the numeric pad in the dark blue at the bottom and on the right-hand side you have the access to the menu on the T_V_ and on the left-hand side you have the the the ability to turn off the voice recognition So this is pretty much what we had on the white board the last time Mm-hmm So Um and uh Oh I yes could Yeah the Additional d feature on the back is that you can have your own customised backing and I suppose you could do the same thing on the flip case on the front So that you can really make this a highly highly customisable remote control We haven't um uh specified where the speaker or the microphone will be placed That depends on the uh s design of the circuit board inside and uh what room is left um Yeah I think the microphone is on on the top uh Yes on the middle okay the under the flip Uh-huh So that will be the safe so p any the chip it's not on the chip because you need to have microphone to No I mean it depends on the design of the circuit board Yes But it shouldn't be under the flip either because you can have the remote control closed but you still might want to Uh it's activate it's it by voice Yeah but uh uh my opinion I think it's better under the flip because whenever you want to uh the talk okay so then you can speak then you can close it But if you put it on the on the flip okay then uh technical I don't think it's uh feasible 'cause most of the time you speak then it will be recognised But if you've already got the remote control in your hand you need to open the flip to use the voice why use the voice why not just use your hand I mean the whole point of the voice is that if the remote control is sitting there and I'm too lazy to reach over and pick it up I can just use my voice Maybe I've got my hand in the popcorn bowl and I'm holding my cup of Coca-Cola in the other hand Yeah And you I don't don't wanna let wanna go say of either one Louder Yeah I mean it doesn't have to be on the flip it can be on the side Can somewhere also be on the side Yeah the sides maybe Yeah is good So That's good idea Mm-hmm So I mean I can pass this around if Yes anyone So it's wants maybe good to idea Yeah y better you pass it around with a napkin No because y you can easily put a microphone on the side that would have Yeah no problem Yes would haven't been not be damaged or anything and it'd Yeah be accessible all the time to voice Yeah exactly Yeah So it's maybe good idea S s It's um Compliments to the artist It's um You need to work on the weight a little bit Yes Uh Okay S I'm And maybe fine the shape I'm satisfi of the buttons the little I'm satisfied egg shapes aren't the most economical We're glad Of course you're it's satisfied but it's it's looks more heo heavy but I think when it's completely maybe it's a less weight Yeah I mean this is plasticene There's Yes only so much you can do We could have possibly made it a lot thinner as well But And part of the thing is m a lot of people say that they don't like something that's too light because they don't feel like they have enough control over it Mm-hmm So I mean maybe this is excessively heavy but I think it needs to have some weight it needs Yep to feel like you're still holding something So that's pretty much it for our presentation actually That's your uh prototype model Yeah Okay that's good thank you very much So any comments or uh Well the prototype is is very well within the design and ideas that we've we've talked about on the previous meetings Okay Now it goes into this next phase as the financial Yes that uh marketing uh uh So I'll come back to the So evaluation criteria I think uh that will be good so then let's come to the finance uh I have some uh calculations which I made uh as for uh the budget So here you can uh look like uh the energy and uh dynamo and uh kinetic and solar cells Uh it's optional somewhat optional and Ed wants the chip on print that's what uh we were talking about that So then we have sample sensor and sample speaker then uh we have the wood material then special colour and push button So it's uh actually our budget was uh twelve point five Euro but uh it's coming to nine point nine five Euro so we are under uh below the budget okay so still we are saving some money I think it's a good figure Yes great I I'm surprised Congratulations Than thank you Well we haven't come to mine yet so Oh okay we're gonna It's have a gonna bit cost of a difference long of opinion way yes to c you know cost a lot of money to market it is it So maybe it's for some money we can utilise for our uh marketing for the sales okay and uh Well it just depends on if we're gonna add a o on this pr provisionary cost analysis we do not have a L_C_ display L_C_ display is gonna be very expensive No it's gonna we do be but it's not filled in It's It's It's not number it doesn't thirty Thirty say not We don't Yeah have the price Oh up yeah there Yeah yeah you're Yeah okay right sorry Yeah Yeah yes so if we add approximately two to three Euro per remote now we're up around about twelve twelve and a half as to what uh the company had initially uh requested So that Um means we can put the uh Display the L_C_D_ in in yeah But as far as production um I'm putting up a question because we're talking about profit also and in mine you'll see uh the problem with uh our survey the p the possibility that how many units can be sold what percentage of the market etcetera etcetera because that has to be taken in into consideration Uh this is just production cost it is not uh advertising cost it's not transportation cost uh Yes so still uh we have twelve point five And Euro that will inflate Yes quite a bit the cost of the uh Yeah the but cost of the unit Yes for the company Yep Um-hmm So to come up with what the company wants is a fifty million Pound profit we're gonna have to go a long ways Yes This we are talking about one unit okay so Yes when it go into the quantity okay and the cost will come down Slightly Although customisation because this is being done you know the on on-order basis Yeah It's it gonna might be very be hard uh to the the quantity Yes reduce won't m won't uh the circuit board will b you're right would be in producing quantity but the cost of the case would uh be fixed at the Uh you got some pretty cheap labour that can do this case for one Euro That's That's not bad really that's the cost of the material Yep and lab wow that's Yeah really outstanding But anyhow still we are under control okay so what uh I will do is I will try to negotiate with the vendors okay to get uh the production cost less okay so then we can save some money okay to put into th our marketing or uh you know the promotions whatever okay so that uh I will look after I will speak to the management and how to get uh you know some more uh cost down If we can go to to my display And we'll come back to yours Yes just to give everybody an idea of the market So now I'm gonna scare everybody out of this project If I'm still here You're in four Yep The four gives me it's gotta be uh TrendWatch TrendWatch Is this the same one you did before No Okay It shouldn't be if That's it's not it's not the right one no No I think no it's the we same g one no that's the same one You have to go back and find another one Whatever name it popped up under Uh Functional functional try functional it might not be it either but we'll see It looks like it there's Yep that's S it Yeah So we'll go screen by screen Okay Although since uh we need to have some type of idea on a market uh we had independent study that says it this this market has an availability to absorb eight mi eight million units per year Okay Our internal company evaluation puts it between eight to nine million which is approximately the same as the independent study Yep So if we continue we'll look at the findings Next screen Which means that uh if we have a target of two million would the company has to take twenty five percent of the market in the first year Mm-hmm which is actually a tremendous amount Yeah no kidding No kidding yeah Mayb maybe they already expected So something if we put an inflated price of fifty Euro at a production cost that cannot exceed twenty-five Euro okay we're already in that that price Yes okay with transport promotion labour because we hav gi included the promotion in the cost Um-hmm transport for the material to the stores or whatever how however we're gonna break this down between our our retailers Twenty-five percent of the market to get to two million units At two million units we have to have a profit of twenty-five Euro per unit to get to the fifty million unit Eu Mm-hmm Euro profit Yep Okay So obviously we w w I just did a run down the evaluation of the form the fan uh the fancy stylishness of the of the unit the ease of use speech recognition cost we've gone through these Now the company must evaluate the feasibility of being able to take enough of the market to justify in production Or we project this over two years but being that the market changes very very quickly maybe Yes there's no more interest in buying this thing in eighteen months from now Yep So Of Mm course now we have to come up with a decision Can the company sell two million units Yep Can it sell it for Could fifty Euros Yep could I go to findings Uh uh um I would uh like to explore the possibility of using um alternative um delivery and sales channel which would be um to use the internet I Yes was thinking the same for thing promotion yeah and ordering and then to drop-ship the p product to the customer's Directly residence That way you have no storage you have no um you do have transportation Um-hmm still have the labour cost but you don't have the transport to the uh point of sale Yes Yeah The point of sale is To the online agents Yeah You can do a shipping centre somewhere or strategically place shipping centres Right to minimise like Amazon distance In fact costs we Yes should sell through Amazon don't you Or think eBay or Or eBay yeah Yes Yeah There's an idea Going Yeah that's a good with idea um To impro more profit S and Upscale uh technology Yeah yes Ah we we're do you know selling a Well unique product uh That actually makes more sense if we're gonna make it so highly customisable 'cause on the web people can look at the different options they have see maybe what other people have done what Mm the range of possibility There are several as companies whereas that if have gone you're that in a store way Mm you can't unless you're a highly imaginative person you may not really know what it is you want whereas on the web if you have a bunch of Mm-hmm pictures it can sort of trigger ideas and And you can even have an a movie that you can rotate the object and look at the Yeah di the only thing that you're missing really is the The weight weight Weight and feel the feel of the Mm product Yeah but We're getting used to that It's not quite like trying on a shoe but people Yeah are getting used to buying things online that they can't touch Yeah before There are several buying that have gone through with the watches too You can customise a watch you can see how it is at the f Mm-hmm at the end of the production Uh-huh you can change it uh There's a lot of online that's that is doing Yes this now And when you're rotating you'll look behind and look this way uh it's possible to do with this maybe there's a possibility of selling more than two million units in one year which Yeah could you know feasibili feasibility uh lower the price of the unit Mm-hmm We can Great I don't think that's uh not possible it's uh okay then l uh let's wait for the production okay then uh you can evaluate the product so how it looks like technically and uh how it look like uh the real What turnaround time do we have T 'Cause I mean production evaluation can Oh be but very very quick or very very Yes long it's it's very quick of course It will uh come back in two weeks okay it will be ready in two weeks Works for me For evaluation okay Prototypes you mean Yes the In prototype um uh prototype product evaluation We probably should do some market tests Yes uh once we have the prototypes Well obviously Yes and do some orders Yeah and things like Yes that and test-market it Mm that'd Yeah have to be thrown out on the market for people to get an idea to So see you can take get a Mm-hmm minimum two get weeks their to a maximum four weeks Think minimum two Yeah weeks if we're gonna develop prototypes and then try to take them to different places and see how people use it's not a trivial task Yeah because we we are not going to do it in uh our factory okay so we can No give it no a product We evalua definitely shouldn't do it Yes in our factory yes So we'll do it in the other place and I don't think it's take more than four weeks time Or uh Okay so then the real production we will start once we product evaluation okay then uh it's approve from uh the technical team and uh your team okay uh from the management then we can launch in the market Hm Any outstanding S Any any other uh questions or uh comments to be discuss No What ab I'm I think we go pretty ahead much covered everything Okay so then Did you uh have something Well I was just wondering about if we're gonna do a product evaluation then what about time for redesign if the users come back and tell us no this is bad this is bad we want this done differently Okay uh let's take like this Let's proceed with this model okay for the for the marketing direction okay So no more changes will be made okay in this the basic design Okay So we will introduce m this model and uh let's introduce in the market and let's take the feedback from the customers then we can uh go for the Second generation second generation Okay There's no end there's not limit The problem is there Every might not every be a second custom generation if the first generation Well then it flops may not be for some silly reason Okay Well every that customer we haven't thought okay Like of people they have don't their like own wood ideas they have their own test okay so there's no end there's no limit No but there's a difference between releasing a product that has been minimally tested and fine-tuned to suit a general range of requirements versus releasing a product that we think will work but we don't really have anything to back very it specific up Yeah so that's the reason you are here for uh the design okay I hope you made a Yes good design but I'm not everybody I mean the whole point of user evaluation is to see what real people need We have our own motivations in mind we have our own ideas in mind but that doesn't mean that that's what's gonna sell Yeah but uh see we ought to take a few considerations okay one is the price consideration one is future consideration okay like uh you can eat uh you can all eat more chi I can eat more chilli okay so i it's a depends on the individual taste you know so we have we have to balance somewhere Yeah of course I'm just trying to point out that I think that your evaluation and redesign turnaround time is too short well you have no redesign not you personally but Yes in the project Our we project have no Yeah doesn't redesign time um and Ed d do you know what season of the year or time of the year is the most important for T_V_ remote control sales Hmm Would it be the Christmas season by any chance The sports time Sports season Right before Which the Eur sport the season World Cup Football World So Yeah soccer so World Cup soccer they need those things Football that they have maybe their hands what g occupied and they need to be able to talk to the con remote control So I think what we need to do is perhaps to synchronise the final the the launch of a user-tested Yes device with some special event Yes Yeah that's And a good idea and then um so that gives us a little more time perhaps then we anticipated because I don't know when the World Cup is but I'm sure there's gonna be Or one any major sports Or another m major sports event Probably not the um the football games coming up the end of January I think that might be a little too aggressive Yes Yeah um but so I'm just ig uh pointing out a uh a strategy to uh do some additional user testing Research Mm-hmm pri and then to launch um at a a major sports event or Yep uh perhaps to uh That's also actually good place to advertise it too And to work with Yeah motion pictures There might be some motion pictures that are coming out um that are coming out on D_V_D_ that uh they need to have a m special remote control to work with it so we could maybe work out a campaign with uh with Sony Pictures Yes for example Maybe Mm-hmm some management has got uh relationships there we can leverage Yes the that of course uh I will convince the management to do that okay That's great It's just something to to keep in mind 'cause it's really really important Sure sure A lot of products have yes gone out there without being properly user-tested and completely flopped when in fact it gets re-released a few years down the line with proper testing and it takes off like crazy Disposable diapers is an example of that in fact Really Yes That I didn't it is one of know the first consumer products that was launched about thirty years that was a disposable consumer product and uh people the market hadn't really gotten on to the concept that you could use something and then throw it away Mm-hmm 'cause it wasn't uh but then when they re-launched them thirty years later they were virtually the same design but people had gotten the throw-away you know paper cups and napki y all kinds of things that they hadn't um so Yeah you're right timing is very important Yeah but I think we've got a good product Yeah That's the reason Ed is here I That's think he right can promote the the brand value and the product value It's gonna be very important to the Yes company We are behind the scene and he is the front screen so Yep Yeah I'm the one He's who takes on the the heat big screen Exactly Good luck Ed If it's a flop it's the marketer You look very relaxed Yes considering h you know the Yes uh Stress the weight on your shoulders yeah Okay so then uh let's come to the closing and Celebration uh are the costs within the budget and uh is the product evaluated okay so that will uh come soon Okay for uh but our time being so thanks for all your efforts and great work and uh great design and uh let's leave it to the Ed for later for once production is over and the meantime let's celebrate So let's meet up uh this evening to hang up for some party Sounds good 'S good Okay Thank you Very good Nice working with you Thank you very much Thank you Thanks Thank you again for all And Bye-bye see you in the evening for drinks Yep okay see Bye you later on",
+ "turns": [
+  {
+   "spk": "B",
+   "start": 30.61,
+   "end": 31.95,
+   "text": "I'm sorry to be late."
+  },
+  {
+   "spk": "A",
+   "start": 30.73,
+   "end": 35.2,
+   "text": "Welcome back. Welcome back everybody."
+  },
+  {
+   "spk": "C",
+   "start": 36.86,
+   "end": 37.03,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 38.19,
+   "end": 39.28,
+   "text": "Thanks."
+  },
+  {
+   "spk": "A",
+   "start": 41.51,
+   "end": 46.05,
+   "text": "So this meeting agenda will be the detailed design meeting."
+  },
+  {
+   "spk": "A",
+   "start": 48.0,
+   "end": 48.81,
+   "text": "And uh"
+  },
+  {
+   "spk": "A",
+   "start": 50.79,
+   "end": 59.87,
+   "text": "opening and uh P_M_s of the meet minutes, uh prototype presentation from uh Christine and uh Agnes."
+  },
+  {
+   "spk": "B",
+   "start": 60.46,
+   "end": 61.95,
+   "text": "Agnes, yes."
+  },
+  {
+   "spk": "A",
+   "start": 61.56,
+   "end": 63.58,
+   "text": "Yes and uh evaluation criteria."
+  },
+  {
+   "spk": "A",
+   "start": 65.09,
+   "end": 84.27,
+   "text": "The finance, it's uh from my side, from the management, and uh production evaluation. Then uh closing. So we have forty minutes to discuss and uh finalise and close the product and project and to move further, okay, so"
+  },
+  {
+   "spk": "A",
+   "start": 88.92,
+   "end": 94.12,
+   "text": "Okay, let's talk about uh maybe first uh for the prototype."
+  },
+  {
+   "spk": "C",
+   "start": 95.81,
+   "end": 96.57,
+   "text": "Mm, okay."
+  },
+  {
+   "spk": "A",
+   "start": 96.69,
+   "end": 97.56,
+   "text": "So I handle to"
+  },
+  {
+   "spk": "C",
+   "start": 99.25,
+   "end": 106.57,
+   "text": "I've done a presentation, but it pretty much covers work that we've both done, so if I'm missing anything, Christine can just correct me."
+  },
+  {
+   "spk": "A",
+   "start": 105.0,
+   "end": 111.91,
+   "text": "So shall I go to sorry. Yep. S Okay, let's go to A_M_I_."
+  },
+  {
+   "spk": "B",
+   "start": 105.78,
+   "end": 109.71,
+   "text": "Uh thank you, so you did a PowerPoint presentation, good for you."
+  },
+  {
+   "spk": "C",
+   "start": 113.89,
+   "end": 116.84,
+   "text": "It's not the biggest PowerPoint presentation in the world, but"
+  },
+  {
+   "spk": "A",
+   "start": 118.53,
+   "end": 119.89,
+   "text": "So in two or three or"
+  },
+  {
+   "spk": "C",
+   "start": 119.88,
+   "end": 120.06,
+   "text": "Three."
+  },
+  {
+   "spk": "C",
+   "start": 126.15,
+   "end": 127.18,
+   "text": "Um."
+  },
+  {
+   "spk": "C",
+   "start": 128.67,
+   "end": 131.09,
+   "text": "No it's think it's the last one."
+  },
+  {
+   "spk": "D",
+   "start": 128.69,
+   "end": 129.09,
+   "text": "Probably."
+  },
+  {
+   "spk": "D",
+   "start": 130.71,
+   "end": 133.05,
+   "text": "Technical pa I would think."
+  },
+  {
+   "spk": "C",
+   "start": 132.7,
+   "end": 143.28,
+   "text": "No, then this is the la yeah, that one, final design. It is named appropriately, you just couldn't see the name. Um okay, can I have the mouse?"
+  },
+  {
+   "spk": "D",
+   "start": 134.7,
+   "end": 134.92,
+   "text": "Ha."
+  },
+  {
+   "spk": "A",
+   "start": 136.76,
+   "end": 136.9,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 142.79,
+   "end": 143.1,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 145.22,
+   "end": 145.66,
+   "text": "Thanks."
+  },
+  {
+   "spk": "C",
+   "start": 147.84,
+   "end": 149.02,
+   "text": "Alright, so"
+  },
+  {
+   "spk": "C",
+   "start": 151.38,
+   "end": 164.8,
+   "text": "from when we were discussing specifying the case in the last meeting, we decided that we wanted an ergonomic shape, the material that we chose was wood, and uh the colour would be customisable, 'cause you can stain the wood whatever colour."
+  },
+  {
+   "spk": "C",
+   "start": 165.9,
+   "end": 183.41,
+   "text": "Um, so in terms of function, you have to be able to turn the T_V_ on and off, volume and channel control, menu control, voice recognition control, and we've incorporated the L_C_D_ screen on the flip panel as part of the design, if we figure out it's too expensive, well then you just take it off. Um, so"
+  },
+  {
+   "spk": "C",
+   "start": 184.71,
+   "end": 186.96,
+   "text": "to unveil our lovely product."
+  },
+  {
+   "spk": "C",
+   "start": 190.07,
+   "end": 245.65,
+   "text": "This is our remote control, with the flip panel as you can see. So if you lift up the panel, you can see the lovely yellow L_C_D_ display. Um, this is actually hard to do. The yellow button you have is the on off button, so it's really big, hard to miss. You have the the red um triangles are the toggles for changing the volume. So up volume up, down volume down. The green are the channel changing. S And it's one of those very light, very touchable displays. And then you have the numeric pad in the dark blue at the bottom, and on the right-hand side you have the access to the menu on the T_V_, and on the left-hand side you have the the the ability to turn off the voice recognition. So this is pretty much what we had on the white board the last time."
+  },
+  {
+   "spk": "A",
+   "start": 247.02,
+   "end": 247.11,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 249.77,
+   "end": 249.93,
+   "text": "So."
+  },
+  {
+   "spk": "B",
+   "start": 250.42,
+   "end": 253.48,
+   "text": "Um and uh I could Yeah the d"
+  },
+  {
+   "spk": "C",
+   "start": 251.8,
+   "end": 265.34,
+   "text": "Oh yes. Additional feature on the back is that you can have your own customised backing and I suppose you could do the same thing on the flip case on the front. So that you can really make this a highly highly customisable remote control."
+  },
+  {
+   "spk": "B",
+   "start": 266.28,
+   "end": 280.08,
+   "text": "We haven't um uh specified where the speaker or the microphone will be placed. That depends on the uh s design of the circuit board inside and uh what room is left um"
+  },
+  {
+   "spk": "C",
+   "start": 279.99,
+   "end": 280.24,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 281.35,
+   "end": 286.27,
+   "text": "I think the microphone is on on the top, uh on the middle, the under the flip."
+  },
+  {
+   "spk": "B",
+   "start": 283.97,
+   "end": 284.84,
+   "text": "Yes, okay."
+  },
+  {
+   "spk": "B",
+   "start": 286.72,
+   "end": 287.01,
+   "text": "Uh-huh."
+  },
+  {
+   "spk": "A",
+   "start": 288.04,
+   "end": 294.93,
+   "text": "So that will be the safe, so p any the chip it's not on the chip because you need to have microphone to"
+  },
+  {
+   "spk": "B",
+   "start": 294.87,
+   "end": 297.15,
+   "text": "No, I mean it depends on the design of the circuit board."
+  },
+  {
+   "spk": "A",
+   "start": 297.35,
+   "end": 297.69,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 298.02,
+   "end": 305.82,
+   "text": "But it shouldn't be under the flip either, because you can have the remote control closed, but you still might want to activate it by voice."
+  },
+  {
+   "spk": "A",
+   "start": 304.11,
+   "end": 324.85,
+   "text": "Uh it's it's Yeah, but uh uh my opinion I think it's better under the flip because whenever you want to uh the talk, okay, so then you can speak then you can close it. But if you put it on the on the flip, okay, then uh technical I don't think it's uh feasible, 'cause most of the time you speak then it will be recognised."
+  },
+  {
+   "spk": "C",
+   "start": 324.72,
+   "end": 338.66,
+   "text": "But if you've already got the remote control in your hand you need to open the flip to use the voice, why use the voice, why not just use your hand? I mean the whole point of the voice is that if the remote control is sitting there and I'm too lazy to reach over and pick it up, I can just use my voice."
+  },
+  {
+   "spk": "B",
+   "start": 338.28,
+   "end": 343.93,
+   "text": "Maybe I've got my hand in the popcorn bowl and I'm holding my cup of Coca-Cola in the other hand."
+  },
+  {
+   "spk": "C",
+   "start": 344.6,
+   "end": 348.38,
+   "text": "Yeah. And you don't wanna let go of either one."
+  },
+  {
+   "spk": "D",
+   "start": 345.49,
+   "end": 350.14,
+   "text": "I don't wanna say. Louder. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 350.13,
+   "end": 353.9,
+   "text": "I mean it doesn't have to be on the flip, it can be on the side somewhere. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 352.21,
+   "end": 353.25,
+   "text": "Can also be on the side."
+  },
+  {
+   "spk": "A",
+   "start": 352.87,
+   "end": 355.35,
+   "text": "Yeah, the sides maybe is good. So That's good idea."
+  },
+  {
+   "spk": "B",
+   "start": 354.97,
+   "end": 355.41,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 355.22,
+   "end": 358.64,
+   "text": "So, I mean I can pass this around if anyone wants to"
+  },
+  {
+   "spk": "A",
+   "start": 357.08,
+   "end": 358.8,
+   "text": "Yes. So it's maybe good idea."
+  },
+  {
+   "spk": "B",
+   "start": 359.32,
+   "end": 362.48,
+   "text": "Yeah, y better you pass it around with a napkin."
+  },
+  {
+   "spk": "D",
+   "start": 364.85,
+   "end": 372.25,
+   "text": "No, because y you can easily put a microphone on the side that would have no problem would haven't been not be damaged or anything, and it'd be accessible all the time to voice."
+  },
+  {
+   "spk": "C",
+   "start": 367.46,
+   "end": 367.79,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 367.78,
+   "end": 368.18,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 370.33,
+   "end": 370.89,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 372.45,
+   "end": 373.45,
+   "text": "Yeah, exactly."
+  },
+  {
+   "spk": "D",
+   "start": 375.9,
+   "end": 376.01,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 376.54,
+   "end": 377.93,
+   "text": "So it's maybe good idea. S s"
+  },
+  {
+   "spk": "B",
+   "start": 378.42,
+   "end": 379.21,
+   "text": "It's um"
+  },
+  {
+   "spk": "D",
+   "start": 379.99,
+   "end": 381.15,
+   "text": "Compliments to the artist."
+  },
+  {
+   "spk": "B",
+   "start": 381.28,
+   "end": 382.13,
+   "text": "It's um"
+  },
+  {
+   "spk": "B",
+   "start": 383.19,
+   "end": 386.09,
+   "text": "You need to work on the weight a little bit."
+  },
+  {
+   "spk": "C",
+   "start": 385.74,
+   "end": 394.26,
+   "text": "Yes. And maybe the shape of the buttons, the little egg shapes aren't the most economical, but"
+  },
+  {
+   "spk": "D",
+   "start": 385.82,
+   "end": 386.81,
+   "text": "Uh."
+  },
+  {
+   "spk": "A",
+   "start": 386.9,
+   "end": 391.09,
+   "text": "Okay. S I'm fine, I'm satisfi I'm satisfied."
+  },
+  {
+   "spk": "B",
+   "start": 392.94,
+   "end": 394.27,
+   "text": "We're glad you're satisfied."
+  },
+  {
+   "spk": "A",
+   "start": 393.11,
+   "end": 398.58,
+   "text": "Of course it's it's it's looks more heo heavy, but I think when it's completely maybe it's a less weight."
+  },
+  {
+   "spk": "C",
+   "start": 398.9,
+   "end": 404.69,
+   "text": "Yeah. I mean this is plasticene. There's only so much you can do. We could have possibly made it a lot thinner as well."
+  },
+  {
+   "spk": "A",
+   "start": 401.06,
+   "end": 401.43,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 405.88,
+   "end": 406.21,
+   "text": "But"
+  },
+  {
+   "spk": "C",
+   "start": 407.55,
+   "end": 420.08,
+   "text": "And part of the thing is m a lot of people say that they don't like something that's too light, because they don't feel like they have enough control over it. So I mean maybe this is excessively heavy, but I think it needs to have some weight, it needs to feel like you're still holding something."
+  },
+  {
+   "spk": "B",
+   "start": 413.84,
+   "end": 414.22,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 418.09,
+   "end": 418.24,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 422.96,
+   "end": 426.89,
+   "text": "So that's pretty much it for our presentation actually."
+  },
+  {
+   "spk": "A",
+   "start": 426.64,
+   "end": 432.83,
+   "text": "That's your uh prototype model? Okay, that's good, thank you very much. So any comments or uh"
+  },
+  {
+   "spk": "C",
+   "start": 428.08,
+   "end": 428.22,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 433.93,
+   "end": 446.64,
+   "text": "Well, the prototype is is very well within the design and ideas that we've we've talked about on the previous meetings. Now it goes into this next phase as the financial uh marketing uh"
+  },
+  {
+   "spk": "A",
+   "start": 440.9,
+   "end": 440.99,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 444.84,
+   "end": 445.68,
+   "text": "Yes, that uh"
+  },
+  {
+   "spk": "A",
+   "start": 447.2,
+   "end": 448.73,
+   "text": "So I'll come back to the"
+  },
+  {
+   "spk": "A",
+   "start": 463.71,
+   "end": 474.7,
+   "text": "So evaluation criteria, I think uh that will be good, so then let's come to the finance uh, I have some uh calculations which I made uh as for uh the budget."
+  },
+  {
+   "spk": "A",
+   "start": 476.39,
+   "end": 483.57,
+   "text": "So here you can uh look like uh the energy and uh dynamo and uh kinetic and solar cells."
+  },
+  {
+   "spk": "A",
+   "start": 484.79,
+   "end": 491.23,
+   "text": "Uh it's optional, somewhat optional and Ed wants the chip on print, that's what uh we were talking about that."
+  },
+  {
+   "spk": "A",
+   "start": 492.57,
+   "end": 501.76,
+   "text": "So then we have sample sensor and sample speaker, then uh we have the wood material, then special colour and push button."
+  },
+  {
+   "spk": "A",
+   "start": 502.87,
+   "end": 513.53,
+   "text": "So it's uh actually, our budget was uh twelve point five Euro, but uh it's coming to nine point nine five Euro, so we are under uh below the budget, okay, so still we are saving some money."
+  },
+  {
+   "spk": "A",
+   "start": 516.31,
+   "end": 517.65,
+   "text": "I think it's a good figure."
+  },
+  {
+   "spk": "B",
+   "start": 517.81,
+   "end": 522.94,
+   "text": "Yes, great I I'm surprised. Congratulations."
+  },
+  {
+   "spk": "A",
+   "start": 521.99,
+   "end": 522.86,
+   "text": "Than thank you."
+  },
+  {
+   "spk": "D",
+   "start": 522.93,
+   "end": 527.44,
+   "text": "Well we haven't come to mine yet, so we're gonna have a bit of difference of opinion, yes."
+  },
+  {
+   "spk": "B",
+   "start": 524.61,
+   "end": 529.21,
+   "text": "Oh, okay. It's gonna cost a long way to c you know, cost a lot of money to market it, is it?"
+  },
+  {
+   "spk": "A",
+   "start": 530.37,
+   "end": 536.52,
+   "text": "So maybe it's for some money we can utilise for our uh marketing, for the sales, okay, and uh"
+  },
+  {
+   "spk": "D",
+   "start": 539.85,
+   "end": 545.86,
+   "text": "Well, it just depends on if we're gonna add a o on this pr"
+  },
+  {
+   "spk": "D",
+   "start": 547.56,
+   "end": 554.54,
+   "text": "provisionary cost analysis, we do not have a L_C_ display. L_C_ display is gonna be very expensive, it's gonna be"
+  },
+  {
+   "spk": "C",
+   "start": 554.13,
+   "end": 559.65,
+   "text": "No we do, but it's not filled in. It's number thirty. Oh, yeah, yeah, you're right, sorry, yes."
+  },
+  {
+   "spk": "D",
+   "start": 556.01,
+   "end": 563.1,
+   "text": "It's not it doesn't say. We don't have the price up there, okay, so if we add approximately two to three Euro per"
+  },
+  {
+   "spk": "A",
+   "start": 556.08,
+   "end": 559.41,
+   "text": "It's not. Yeah. Yeah. Yeah. Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 556.45,
+   "end": 556.93,
+   "text": "Thirty."
+  },
+  {
+   "spk": "B",
+   "start": 558.87,
+   "end": 558.96,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 564.99,
+   "end": 574.83,
+   "text": "remote, now we're up around about twelve, twelve and a half as to what uh the company had initially uh requested. Um"
+  },
+  {
+   "spk": "B",
+   "start": 574.4,
+   "end": 578.11,
+   "text": "So that means we can put the uh the L_C_D_ in, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 576.32,
+   "end": 585.75,
+   "text": "Display in. But as far as production um I'm putting up a question because we're talking about profit also, and in mine you'll see uh"
+  },
+  {
+   "spk": "D",
+   "start": 586.9,
+   "end": 596.58,
+   "text": "the problem with uh our survey, the p the possibility that how many units can be sold, what percentage of the market, etcetera etcetera because that has to be taken in into consideration."
+  },
+  {
+   "spk": "D",
+   "start": 597.71,
+   "end": 604.22,
+   "text": "Uh this is just production cost, it is not uh advertising cost, it's not transportation cost uh"
+  },
+  {
+   "spk": "A",
+   "start": 605.67,
+   "end": 607.96,
+   "text": "Yes, so still uh we have twelve point five Euro."
+  },
+  {
+   "spk": "D",
+   "start": 607.49,
+   "end": 621.16,
+   "text": "And that will inflate quite a bit the cost of the uh the cost of the unit for the company. So to come up with what the company wants is a fifty million Pound profit, we're gonna have to go a long ways."
+  },
+  {
+   "spk": "A",
+   "start": 609.4,
+   "end": 609.95,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 611.73,
+   "end": 614.12,
+   "text": "Yeah, but Yes. Yep."
+  },
+  {
+   "spk": "C",
+   "start": 614.14,
+   "end": 614.41,
+   "text": "Um-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 621.0,
+   "end": 628.0,
+   "text": "Yes. This we are talking about one unit, okay, so when it go into the quantity, okay, and the cost will come down."
+  },
+  {
+   "spk": "D",
+   "start": 623.59,
+   "end": 623.94,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 629.9,
+   "end": 630.41,
+   "text": "Slightly."
+  },
+  {
+   "spk": "B",
+   "start": 630.22,
+   "end": 647.19,
+   "text": "Although customisation, because this is being done, you know, the on on-order basis, it might be uh the the quantity won't m won't uh the circuit board will b you're right, would be in producing quantity, but the cost of the case would uh be fixed at the"
+  },
+  {
+   "spk": "A",
+   "start": 636.08,
+   "end": 636.25,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 636.45,
+   "end": 638.78,
+   "text": "It's gonna be very hard to reduce."
+  },
+  {
+   "spk": "C",
+   "start": 637.98,
+   "end": 638.75,
+   "text": "Yes."
+  },
+  {
+   "spk": "B",
+   "start": 648.52,
+   "end": 657.29,
+   "text": "Uh you got some pretty cheap labour that can do this case for one Euro. That's really that's the cost of the material and lab wow, that's really outstanding."
+  },
+  {
+   "spk": "D",
+   "start": 652.31,
+   "end": 654.9,
+   "text": "That's not bad."
+  },
+  {
+   "spk": "A",
+   "start": 654.57,
+   "end": 654.71,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 655.73,
+   "end": 655.91,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 660.19,
+   "end": 684.73,
+   "text": "But anyhow, still we are under control, okay, so what uh I will do is I will try to negotiate with the vendors, okay, to get uh the production cost less, okay, so then we can save some money, okay, to put into th our marketing or uh you know the promotions, whatever, okay, so that uh I will look after. I will speak to the management and how to get uh you know some more uh cost down."
+  },
+  {
+   "spk": "D",
+   "start": 690.04,
+   "end": 692.41,
+   "text": "If we can go to to my display."
+  },
+  {
+   "spk": "D",
+   "start": 693.58,
+   "end": 697.9,
+   "text": "And we'll come back to yours just to give everybody an idea of the market."
+  },
+  {
+   "spk": "A",
+   "start": 695.13,
+   "end": 695.42,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 701.51,
+   "end": 705.38,
+   "text": "So now I'm gonna scare everybody out of this project."
+  },
+  {
+   "spk": "D",
+   "start": 708.44,
+   "end": 712.08,
+   "text": "If I'm still here. Yep."
+  },
+  {
+   "spk": "A",
+   "start": 710.92,
+   "end": 711.68,
+   "text": "You're in four?"
+  },
+  {
+   "spk": "D",
+   "start": 713.49,
+   "end": 717.3,
+   "text": "The four gives me it's gotta be uh TrendWatch."
+  },
+  {
+   "spk": "A",
+   "start": 715.83,
+   "end": 716.56,
+   "text": "TrendWatch."
+  },
+  {
+   "spk": "B",
+   "start": 717.46,
+   "end": 719.1,
+   "text": "Is this the same one you did before?"
+  },
+  {
+   "spk": "D",
+   "start": 719.92,
+   "end": 720.11,
+   "text": "No."
+  },
+  {
+   "spk": "B",
+   "start": 721.09,
+   "end": 721.49,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 722.59,
+   "end": 728.09,
+   "text": "It shouldn't be if it's not it's not the right one. No, no we g no, that's the same one. You have to go back and find another one."
+  },
+  {
+   "spk": "C",
+   "start": 723.21,
+   "end": 726.28,
+   "text": "That's no, I think it's the same one."
+  },
+  {
+   "spk": "D",
+   "start": 733.83,
+   "end": 735.33,
+   "text": "Whatever name it popped up under."
+  },
+  {
+   "spk": "D",
+   "start": 736.95,
+   "end": 741.15,
+   "text": "Uh functional, try functional, it might not be it either, but we'll see."
+  },
+  {
+   "spk": "C",
+   "start": 737.08,
+   "end": 737.97,
+   "text": "Functional."
+  },
+  {
+   "spk": "C",
+   "start": 742.47,
+   "end": 743.69,
+   "text": "It looks like it, there's"
+  },
+  {
+   "spk": "D",
+   "start": 744.55,
+   "end": 764.97,
+   "text": "Yep, that's it. So we'll go screen by screen. Although since uh we need to have some type of idea on a market uh we had independent study that says it this this market has an availability to absorb eight mi eight million units per year. Okay? Our internal company evaluation puts it between eight to nine million which is approximately the same as the independent study."
+  },
+  {
+   "spk": "C",
+   "start": 745.03,
+   "end": 745.37,
+   "text": "S Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 746.49,
+   "end": 746.76,
+   "text": "Okay."
+  },
+  {
+   "spk": "A",
+   "start": 765.48,
+   "end": 766.27,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 766.11,
+   "end": 770.43,
+   "text": "So if we continue, we'll look at the findings. Next screen."
+  },
+  {
+   "spk": "D",
+   "start": 773.69,
+   "end": 781.44,
+   "text": "Which means that uh if we have a target of two million would the company has to take twenty five percent of the market in the first year, which is actually a tremendous amount."
+  },
+  {
+   "spk": "A",
+   "start": 779.68,
+   "end": 779.96,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 781.46,
+   "end": 782.74,
+   "text": "Yeah, no kidding."
+  },
+  {
+   "spk": "D",
+   "start": 783.0,
+   "end": 783.83,
+   "text": "No kidding, yeah."
+  },
+  {
+   "spk": "B",
+   "start": 784.11,
+   "end": 786.12,
+   "text": "Mayb maybe they already expected something."
+  },
+  {
+   "spk": "D",
+   "start": 785.64,
+   "end": 819.6,
+   "text": "So, if we put an inflated price of fifty Euro at a production cost that cannot exceed twenty-five Euro, okay, we're already in that that price, okay, with transport, promotion, labour, because we hav gi included the promotion in the cost, transport for the material to the stores or whatever how however we're gonna break this down between our our retailers. Twenty-five percent of the market to get to two million units. At two million units, we have to have a profit of twenty-five Euro per unit to get to the fifty million unit Eu Euro profit. Okay?"
+  },
+  {
+   "spk": "A",
+   "start": 794.95,
+   "end": 795.42,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 801.46,
+   "end": 801.68,
+   "text": "Um-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 817.0,
+   "end": 817.47,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 818.65,
+   "end": 818.82,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 821.08,
+   "end": 839.47,
+   "text": "So, obviously we w w I just did a run down the evaluation of the form, the fan uh the fancy stylishness of the of the unit, the ease of use, speech recognition, cost, we've gone through these. Now, the company must evaluate the feasibility of being able to take enough of the market to justify in production."
+  },
+  {
+   "spk": "D",
+   "start": 840.59,
+   "end": 856.22,
+   "text": "Or we project this over two years, but being that the market changes very very quickly, maybe there's no more interest in buying this thing in eighteen months from now. So, now we have to come up with a decision. Can the company sell two million units? Can it sell it for fifty Euros?"
+  },
+  {
+   "spk": "A",
+   "start": 845.45,
+   "end": 845.79,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 848.33,
+   "end": 850.21,
+   "text": "Yep. Of course."
+  },
+  {
+   "spk": "C",
+   "start": 849.59,
+   "end": 849.84,
+   "text": "Mm."
+  },
+  {
+   "spk": "A",
+   "start": 853.4,
+   "end": 853.55,
+   "text": "Yep."
+  },
+  {
+   "spk": "B",
+   "start": 855.18,
+   "end": 893.22,
+   "text": "Could could I go to findings? Uh uh um I would uh like to explore the possibility of using um alternative um delivery and sales channel which would be um to use the internet for promotion and ordering and then to drop-ship the p product to the customer's residence. That way you have no storage, you have no um you do have transportation, still have the labour cost, but you don't have the transport to the uh point of sale. The point of sale is online."
+  },
+  {
+   "spk": "A",
+   "start": 855.81,
+   "end": 856.14,
+   "text": "Yep."
+  },
+  {
+   "spk": "A",
+   "start": 872.86,
+   "end": 873.29,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 872.86,
+   "end": 874.55,
+   "text": "I was thinking the same thing, yeah."
+  },
+  {
+   "spk": "C",
+   "start": 878.72,
+   "end": 879.41,
+   "text": "Directly."
+  },
+  {
+   "spk": "C",
+   "start": 884.57,
+   "end": 884.88,
+   "text": "Um-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 890.85,
+   "end": 891.27,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 891.14,
+   "end": 891.44,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 892.39,
+   "end": 893.27,
+   "text": "To the agents."
+  },
+  {
+   "spk": "C",
+   "start": 894.08,
+   "end": 901.12,
+   "text": "Yeah. You can do a shipping centre somewhere, or strategically place shipping centres to minimise distance costs."
+  },
+  {
+   "spk": "B",
+   "start": 898.53,
+   "end": 904.12,
+   "text": "Right, like Amazon. In fact, we should sell through Amazon, don't you think? Or eBay, yeah."
+  },
+  {
+   "spk": "A",
+   "start": 900.73,
+   "end": 901.09,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 902.19,
+   "end": 904.34,
+   "text": "Or eBay, or Yes."
+  },
+  {
+   "spk": "C",
+   "start": 904.18,
+   "end": 904.46,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 906.38,
+   "end": 909.84,
+   "text": "There's an idea. Going with um"
+  },
+  {
+   "spk": "A",
+   "start": 907.28,
+   "end": 908.19,
+   "text": "Yeah, that's a good idea."
+  },
+  {
+   "spk": "A",
+   "start": 909.54,
+   "end": 912.5,
+   "text": "To impro more profit and uh Yeah, yes."
+  },
+  {
+   "spk": "D",
+   "start": 910.53,
+   "end": 914.7,
+   "text": "S Upscale technology. Well."
+  },
+  {
+   "spk": "B",
+   "start": 912.58,
+   "end": 917.31,
+   "text": "Ah, we we're do you know, selling a unique product uh."
+  },
+  {
+   "spk": "C",
+   "start": 918.6,
+   "end": 940.4,
+   "text": "That actually makes more sense if we're gonna make it so highly customisable, 'cause on the web people can look at the different options they have, see maybe what other people have done, what the range of possibility as, whereas if you're in a store, you can't unless you're a highly imaginative person, you may not really know what it is you want, whereas on the web, if you have a bunch of pictures, it can sort of trigger ideas and"
+  },
+  {
+   "spk": "B",
+   "start": 927.6,
+   "end": 928.29,
+   "text": "Mm."
+  },
+  {
+   "spk": "D",
+   "start": 928.5,
+   "end": 930.25,
+   "text": "There are several companies that have gone that way."
+  },
+  {
+   "spk": "B",
+   "start": 931.1,
+   "end": 931.44,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 938.3,
+   "end": 938.59,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 940.81,
+   "end": 948.94,
+   "text": "And you can even have an a movie that you can rotate the object and look at the di the only thing that you're missing really is the weight."
+  },
+  {
+   "spk": "C",
+   "start": 945.94,
+   "end": 946.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 948.25,
+   "end": 950.47,
+   "text": "The weight and feel. Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 948.66,
+   "end": 951.04,
+   "text": "Weight, the feel of the product, but"
+  },
+  {
+   "spk": "B",
+   "start": 950.11,
+   "end": 950.36,
+   "text": "Mm."
+  },
+  {
+   "spk": "B",
+   "start": 951.59,
+   "end": 954.93,
+   "text": "We're getting used to that. It's not quite like trying on a shoe, but"
+  },
+  {
+   "spk": "B",
+   "start": 956.6,
+   "end": 960.96,
+   "text": "people are getting used to buying things online that they can't touch before buying."
+  },
+  {
+   "spk": "C",
+   "start": 956.77,
+   "end": 957.11,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 960.04,
+   "end": 960.27,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 960.34,
+   "end": 985.45,
+   "text": "There are several that have gone through with the watches, too. You can customise a watch, you can see how it is at the f at the end of the production, you can change it uh There's a lot of online that's that is doing this now. And when you're rotating, you'll look behind and look this way uh it's possible to do with this, maybe there's a possibility of selling more than two million units in one year, which could you know, feasibili feasibility uh lower the price of the unit."
+  },
+  {
+   "spk": "C",
+   "start": 965.48,
+   "end": 966.03,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "B",
+   "start": 966.15,
+   "end": 967.43,
+   "text": "Uh-huh."
+  },
+  {
+   "spk": "C",
+   "start": 970.19,
+   "end": 970.62,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 979.29,
+   "end": 979.49,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 985.3,
+   "end": 985.56,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 987.8,
+   "end": 988.24,
+   "text": "We can."
+  },
+  {
+   "spk": "B",
+   "start": 988.58,
+   "end": 988.89,
+   "text": "Great."
+  },
+  {
+   "spk": "A",
+   "start": 989.94,
+   "end": 1001.92,
+   "text": "I don't think that's uh not possible, it's uh okay then, l uh let's wait for the production, okay, then uh you can evaluate the product, so how it looks like technically and uh how it look like uh the real."
+  },
+  {
+   "spk": "C",
+   "start": 1002.72,
+   "end": 1004.43,
+   "text": "What turnaround time do we have?"
+  },
+  {
+   "spk": "A",
+   "start": 1004.81,
+   "end": 1004.95,
+   "text": "T"
+  },
+  {
+   "spk": "C",
+   "start": 1006.13,
+   "end": 1010.26,
+   "text": "'Cause I mean production evaluation can be very very quick or very very long."
+  },
+  {
+   "spk": "A",
+   "start": 1007.88,
+   "end": 1008.24,
+   "text": "Oh but"
+  },
+  {
+   "spk": "A",
+   "start": 1009.91,
+   "end": 1018.0,
+   "text": "Yes it's it's very quick, of course. It will uh come back in two weeks, okay, it will be ready in two weeks. For evaluation, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1016.25,
+   "end": 1016.96,
+   "text": "Works for me."
+  },
+  {
+   "spk": "B",
+   "start": 1019.96,
+   "end": 1022.79,
+   "text": "Prototypes, you mean. In um"
+  },
+  {
+   "spk": "A",
+   "start": 1021.51,
+   "end": 1024.02,
+   "text": "Yes, the prototype uh prototype product evaluation."
+  },
+  {
+   "spk": "B",
+   "start": 1024.1,
+   "end": 1031.5,
+   "text": "We probably should do some market tests uh once we have the prototypes and do some orders and things like that and test-market it."
+  },
+  {
+   "spk": "A",
+   "start": 1026.07,
+   "end": 1026.61,
+   "text": "Yes."
+  },
+  {
+   "spk": "D",
+   "start": 1027.49,
+   "end": 1028.38,
+   "text": "Well, obviously."
+  },
+  {
+   "spk": "A",
+   "start": 1027.88,
+   "end": 1029.96,
+   "text": "Yes. Yes."
+  },
+  {
+   "spk": "C",
+   "start": 1028.66,
+   "end": 1028.94,
+   "text": "Yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1031.58,
+   "end": 1036.09,
+   "text": "Mm that'd have to be thrown out on the market for people to get an idea, to see get get their"
+  },
+  {
+   "spk": "A",
+   "start": 1031.79,
+   "end": 1031.88,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1034.39,
+   "end": 1038.28,
+   "text": "So you can take a minimum two weeks to a maximum four weeks. Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1035.09,
+   "end": 1035.48,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1037.25,
+   "end": 1046.72,
+   "text": "Think minimum two weeks if we're gonna develop prototypes and then try to take them to different places and see how people use it's not a trivial task."
+  },
+  {
+   "spk": "A",
+   "start": 1046.44,
+   "end": 1058.88,
+   "text": "Yeah, because we we are not going to do it in uh our factory, okay, so we can give it a product evalua Yes, yes. So we'll do it in the other place, and I don't think it's take more than four weeks time."
+  },
+  {
+   "spk": "C",
+   "start": 1049.92,
+   "end": 1053.04,
+   "text": "No no. We definitely shouldn't do it in our factory."
+  },
+  {
+   "spk": "A",
+   "start": 1061.53,
+   "end": 1061.99,
+   "text": "Or uh"
+  },
+  {
+   "spk": "A",
+   "start": 1064.03,
+   "end": 1079.32,
+   "text": "Okay, so then the real production we will start once we product evaluation, okay, then uh it's approve from uh the technical team and uh your team, okay, uh from the management, then we can launch in the market."
+  },
+  {
+   "spk": "A",
+   "start": 1081.75,
+   "end": 1081.9,
+   "text": "Hm?"
+  },
+  {
+   "spk": "B",
+   "start": 1082.2,
+   "end": 1083.4,
+   "text": "Any outstanding?"
+  },
+  {
+   "spk": "A",
+   "start": 1083.73,
+   "end": 1088.95,
+   "text": "S Any any other uh questions or uh comments to be discuss?"
+  },
+  {
+   "spk": "B",
+   "start": 1091.53,
+   "end": 1093.06,
+   "text": "No, I'm go ahead."
+  },
+  {
+   "spk": "C",
+   "start": 1091.58,
+   "end": 1092.06,
+   "text": "What ab"
+  },
+  {
+   "spk": "D",
+   "start": 1092.25,
+   "end": 1093.87,
+   "text": "I think we pretty much covered everything."
+  },
+  {
+   "spk": "A",
+   "start": 1094.08,
+   "end": 1095.41,
+   "text": "Okay, so then uh"
+  },
+  {
+   "spk": "B",
+   "start": 1094.96,
+   "end": 1095.89,
+   "text": "Did you have something?"
+  },
+  {
+   "spk": "C",
+   "start": 1095.59,
+   "end": 1106.91,
+   "text": "Well I was just wondering about if we're gonna do a product evaluation then what about time for redesign if the users come back and tell us no this is bad, this is bad, we want this done differently."
+  },
+  {
+   "spk": "A",
+   "start": 1109.0,
+   "end": 1121.4,
+   "text": "Okay uh, let's take like this. Let's proceed with this model, okay, for the for the marketing direction, okay. So no more changes will be made, okay, in this the basic design."
+  },
+  {
+   "spk": "A",
+   "start": 1122.55,
+   "end": 1131.57,
+   "text": "Okay? So we will introduce m this model and uh let's introduce in the market and let's take the feedback from the customers, then we can uh go for the"
+  },
+  {
+   "spk": "B",
+   "start": 1132.24,
+   "end": 1133.27,
+   "text": "Second generation."
+  },
+  {
+   "spk": "A",
+   "start": 1132.77,
+   "end": 1133.8,
+   "text": "second generation."
+  },
+  {
+   "spk": "A",
+   "start": 1134.89,
+   "end": 1139.47,
+   "text": "Okay. There's no end, there's not limit. Every every custom"
+  },
+  {
+   "spk": "C",
+   "start": 1137.72,
+   "end": 1144.62,
+   "text": "The problem is there might not be a second generation if the first generation flops for some silly reason that we haven't thought of."
+  },
+  {
+   "spk": "D",
+   "start": 1140.52,
+   "end": 1141.37,
+   "text": "Well, then it may not be."
+  },
+  {
+   "spk": "A",
+   "start": 1142.71,
+   "end": 1150.65,
+   "text": "Okay. Well, every customer, okay, they have their own ideas, they have their own test, okay, so there's no end, there's no limit."
+  },
+  {
+   "spk": "D",
+   "start": 1144.27,
+   "end": 1147.14,
+   "text": "Like people don't like wood."
+  },
+  {
+   "spk": "C",
+   "start": 1152.82,
+   "end": 1165.53,
+   "text": "No, but there's a difference between releasing a product that has been minimally tested and fine-tuned to suit a general range of requirements versus releasing a product that we think will work but we don't really have anything to back it up."
+  },
+  {
+   "spk": "D",
+   "start": 1164.72,
+   "end": 1165.71,
+   "text": "very specific."
+  },
+  {
+   "spk": "A",
+   "start": 1165.88,
+   "end": 1170.54,
+   "text": "Yeah, so that's the reason you are here for uh the design, okay, I hope you made a good design."
+  },
+  {
+   "spk": "C",
+   "start": 1169.62,
+   "end": 1181.56,
+   "text": "Yes, but I'm not everybody. I mean the whole point of user evaluation is to see what real people need. We have our own motivations in mind, we have our own ideas in mind, but that doesn't mean that that's what's gonna sell."
+  },
+  {
+   "spk": "A",
+   "start": 1181.79,
+   "end": 1197.97,
+   "text": "Yeah, but uh see, we ought to take a few considerations, okay, one is the price consideration, one is future consideration, okay, like uh you can eat uh you can all eat more chi I can eat more chilli, okay, so i it's a depends on the individual taste, you know, so we have we have to balance somewhere."
+  },
+  {
+   "spk": "C",
+   "start": 1198.93,
+   "end": 1213.39,
+   "text": "Yeah, of course. I'm just trying to point out that I think that your evaluation and redesign turnaround time is too short well you have no redesign not you personally, but in the project we have no redesign time and"
+  },
+  {
+   "spk": "A",
+   "start": 1209.68,
+   "end": 1209.95,
+   "text": "Yes."
+  },
+  {
+   "spk": "B",
+   "start": 1210.32,
+   "end": 1213.05,
+   "text": "Our project doesn't um"
+  },
+  {
+   "spk": "A",
+   "start": 1211.01,
+   "end": 1211.1,
+   "text": "Yeah."
+  },
+  {
+   "spk": "B",
+   "start": 1214.34,
+   "end": 1221.04,
+   "text": "Ed, d do you know what season of the year or time of the year is the most important for T_V_ remote control sales?"
+  },
+  {
+   "spk": "D",
+   "start": 1221.0,
+   "end": 1221.22,
+   "text": "Hmm."
+  },
+  {
+   "spk": "B",
+   "start": 1222.58,
+   "end": 1227.18,
+   "text": "Would it be the Christmas season by any chance? Sports season."
+  },
+  {
+   "spk": "A",
+   "start": 1224.69,
+   "end": 1225.63,
+   "text": "The sports time."
+  },
+  {
+   "spk": "D",
+   "start": 1228.03,
+   "end": 1238.38,
+   "text": "Right before the Eur the World Cup. World soccer. World Cup soccer, they need those things that they have their hands g occupied and they need to be able to talk to the con remote control."
+  },
+  {
+   "spk": "B",
+   "start": 1228.46,
+   "end": 1229.61,
+   "text": "Which sport season?"
+  },
+  {
+   "spk": "A",
+   "start": 1230.27,
+   "end": 1230.88,
+   "text": "Football."
+  },
+  {
+   "spk": "B",
+   "start": 1230.84,
+   "end": 1232.43,
+   "text": "So so"
+  },
+  {
+   "spk": "C",
+   "start": 1230.92,
+   "end": 1231.66,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1233.7,
+   "end": 1234.39,
+   "text": "Football."
+  },
+  {
+   "spk": "B",
+   "start": 1234.47,
+   "end": 1235.66,
+   "text": "maybe what"
+  },
+  {
+   "spk": "B",
+   "start": 1238.62,
+   "end": 1257.77,
+   "text": "So I think what we need to do is perhaps to synchronise the final the the launch of a user-tested device with some special event. And and then um so that gives us a little more time perhaps then we anticipated, because I don't know when the World Cup is, but I'm sure there's gonna be one."
+  },
+  {
+   "spk": "A",
+   "start": 1244.74,
+   "end": 1245.07,
+   "text": "Yes."
+  },
+  {
+   "spk": "A",
+   "start": 1247.31,
+   "end": 1247.6,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 1247.43,
+   "end": 1248.53,
+   "text": "Yeah, that's a good idea."
+  },
+  {
+   "spk": "D",
+   "start": 1257.33,
+   "end": 1258.99,
+   "text": "Or any major sports."
+  },
+  {
+   "spk": "B",
+   "start": 1259.29,
+   "end": 1284.86,
+   "text": "Or another m major sports event. Probably not the um the football games coming up the end of January. I think that might be a little too aggressive um, but, so, I'm just ig uh pointing out a uh a strategy to uh do some additional user testing pri and then to launch um at a a major sports event or uh perhaps to uh also"
+  },
+  {
+   "spk": "A",
+   "start": 1267.12,
+   "end": 1267.36,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 1267.3,
+   "end": 1267.52,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1277.09,
+   "end": 1277.6,
+   "text": "Research."
+  },
+  {
+   "spk": "C",
+   "start": 1277.25,
+   "end": 1277.5,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1282.2,
+   "end": 1282.47,
+   "text": "Yep."
+  },
+  {
+   "spk": "C",
+   "start": 1284.3,
+   "end": 1286.17,
+   "text": "That's actually good place to advertise it too."
+  },
+  {
+   "spk": "B",
+   "start": 1286.56,
+   "end": 1308.22,
+   "text": "And to work with motion pictures. There might be some motion pictures that are coming out um that are coming out on D_V_D_ that uh they need to have a m special remote control to work with it, so we could maybe work out a campaign with uh with Sony Pictures for example. Maybe some management has got uh relationships there we can leverage."
+  },
+  {
+   "spk": "C",
+   "start": 1287.43,
+   "end": 1287.74,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1303.16,
+   "end": 1303.58,
+   "text": "Yes."
+  },
+  {
+   "spk": "C",
+   "start": 1304.18,
+   "end": 1304.45,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "A",
+   "start": 1308.23,
+   "end": 1312.38,
+   "text": "Yes, the that of course uh I will convince the management to do that, okay."
+  },
+  {
+   "spk": "B",
+   "start": 1314.4,
+   "end": 1315.55,
+   "text": "That's great."
+  },
+  {
+   "spk": "C",
+   "start": 1316.81,
+   "end": 1330.33,
+   "text": "It's just something to to keep in mind, 'cause it's really really important. A lot of products have gone out there without being properly user-tested and completely flopped, when in fact it gets re-released a few years down the line with proper testing and it takes off like crazy."
+  },
+  {
+   "spk": "A",
+   "start": 1319.68,
+   "end": 1321.07,
+   "text": "Sure, sure, yes.."
+  },
+  {
+   "spk": "B",
+   "start": 1330.84,
+   "end": 1367.17,
+   "text": "Disposable diapers is an example of that in fact. Yes, it is one of the first consumer products that was launched about thirty years that was a disposable consumer product, and uh people the market hadn't really gotten on to the concept that you could use something and then throw it away, 'cause it wasn't uh but then when they re-launched them thirty years later, they were virtually the same design, but people had gotten the throw-away, you know, paper cups and napki y all kinds of things that they hadn't um so, you're right, timing is very important, but I think we've got a good product."
+  },
+  {
+   "spk": "C",
+   "start": 1333.62,
+   "end": 1335.81,
+   "text": "Really? That I didn't know."
+  },
+  {
+   "spk": "C",
+   "start": 1349.82,
+   "end": 1350.14,
+   "text": "Mm-hmm."
+  },
+  {
+   "spk": "C",
+   "start": 1363.27,
+   "end": 1363.57,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1365.43,
+   "end": 1365.58,
+   "text": "Yeah."
+  },
+  {
+   "spk": "C",
+   "start": 1367.54,
+   "end": 1367.67,
+   "text": "Yeah."
+  },
+  {
+   "spk": "A",
+   "start": 1367.66,
+   "end": 1374.73,
+   "text": "That's the reason Ed is here. I think he can promote the the brand value and the product value. Yes."
+  },
+  {
+   "spk": "B",
+   "start": 1369.09,
+   "end": 1369.69,
+   "text": "That's right."
+  },
+  {
+   "spk": "B",
+   "start": 1373.23,
+   "end": 1376.12,
+   "text": "It's gonna be very important to the company."
+  },
+  {
+   "spk": "A",
+   "start": 1377.59,
+   "end": 1380.4,
+   "text": "We are behind the scene and he is the front screen, so."
+  },
+  {
+   "spk": "C",
+   "start": 1380.53,
+   "end": 1380.67,
+   "text": "Yep."
+  },
+  {
+   "spk": "D",
+   "start": 1381.69,
+   "end": 1387.69,
+   "text": "Yeah, I'm the one who takes the heat. If it's a flop, it's the marketer."
+  },
+  {
+   "spk": "A",
+   "start": 1382.15,
+   "end": 1383.12,
+   "text": "He's on the big screen."
+  },
+  {
+   "spk": "C",
+   "start": 1383.53,
+   "end": 1384.77,
+   "text": "Exactly."
+  },
+  {
+   "spk": "B",
+   "start": 1385.16,
+   "end": 1385.89,
+   "text": "Good luck, Ed."
+  },
+  {
+   "spk": "B",
+   "start": 1389.2,
+   "end": 1394.93,
+   "text": "You look very relaxed, considering h you know, the uh the weight on your shoulders, yeah."
+  },
+  {
+   "spk": "D",
+   "start": 1390.49,
+   "end": 1394.95,
+   "text": "Yes. Yes. Stress."
+  },
+  {
+   "spk": "A",
+   "start": 1396.42,
+   "end": 1426.37,
+   "text": "Okay, so then uh let's come to the closing and uh are the costs within the budget and uh is the product evaluated, okay, so that will uh come soon. Okay for uh but our time being, so thanks for all your efforts and great work and uh great design and uh let's leave it to the Ed for later for once production is over and the meantime let's celebrate. So let's meet up uh this evening to hang up for some party."
+  },
+  {
+   "spk": "D",
+   "start": 1399.85,
+   "end": 1400.78,
+   "text": "Celebration."
+  },
+  {
+   "spk": "B",
+   "start": 1429.08,
+   "end": 1431.89,
+   "text": "Sounds good. Thank you. Nice working with you."
+  },
+  {
+   "spk": "A",
+   "start": 1429.92,
+   "end": 1430.18,
+   "text": "'S good."
+  },
+  {
+   "spk": "C",
+   "start": 1430.02,
+   "end": 1430.33,
+   "text": "Okay."
+  },
+  {
+   "spk": "D",
+   "start": 1430.48,
+   "end": 1430.9,
+   "text": "Very good."
+  },
+  {
+   "spk": "D",
+   "start": 1431.99,
+   "end": 1440.42,
+   "text": "Thank you very much. Bye-bye. Yep, okay, see you later on."
+  },
+  {
+   "spk": "A",
+   "start": 1433.0,
+   "end": 1435.16,
+   "text": "Thank you. Thank you again for all."
+  },
+  {
+   "spk": "C",
+   "start": 1434.11,
+   "end": 1434.43,
+   "text": "Thanks."
+  },
+  {
+   "spk": "A",
+   "start": 1436.39,
+   "end": 1437.72,
+   "text": "And see you in the evening for drinks."
+  },
+  {
+   "spk": "C",
+   "start": 1438.38,
+   "end": 1438.57,
+   "text": "Bye."
+  }
+ ],
+ "diarization": [
+  [
+   30.61,
+   31.95,
+   "B"
+  ],
+  [
+   30.73,
+   35.2,
+   "A"
+  ],
+  [
+   36.86,
+   37.03,
+   "C"
+  ],
+  [
+   38.19,
+   39.28,
+   "C"
+  ],
+  [
+   41.51,
+   46.05,
+   "A"
+  ],
+  [
+   48.0,
+   48.81,
+   "A"
+  ],
+  [
+   50.79,
+   59.87,
+   "A"
+  ],
+  [
+   60.46,
+   61.95,
+   "B"
+  ],
+  [
+   61.56,
+   63.58,
+   "A"
+  ],
+  [
+   65.09,
+   84.27,
+   "A"
+  ],
+  [
+   88.92,
+   94.12,
+   "A"
+  ],
+  [
+   95.81,
+   96.57,
+   "C"
+  ],
+  [
+   96.69,
+   97.56,
+   "A"
+  ],
+  [
+   99.25,
+   106.57,
+   "C"
+  ],
+  [
+   105.0,
+   106.56,
+   "A"
+  ],
+  [
+   105.78,
+   109.71,
+   "B"
+  ],
+  [
+   107.43,
+   107.6,
+   "A"
+  ],
+  [
+   108.15,
+   108.49,
+   "A"
+  ],
+  [
+   109.31,
+   111.91,
+   "A"
+  ],
+  [
+   113.89,
+   116.84,
+   "C"
+  ],
+  [
+   118.53,
+   119.89,
+   "A"
+  ],
+  [
+   119.88,
+   120.06,
+   "C"
+  ],
+  [
+   126.15,
+   127.18,
+   "C"
+  ],
+  [
+   128.67,
+   131.09,
+   "C"
+  ],
+  [
+   128.69,
+   129.09,
+   "D"
+  ],
+  [
+   130.71,
+   133.05,
+   "D"
+  ],
+  [
+   132.7,
+   143.28,
+   "C"
+  ],
+  [
+   134.7,
+   134.92,
+   "D"
+  ],
+  [
+   136.76,
+   136.9,
+   "A"
+  ],
+  [
+   142.79,
+   143.1,
+   "A"
+  ],
+  [
+   145.22,
+   145.66,
+   "C"
+  ],
+  [
+   147.84,
+   149.02,
+   "C"
+  ],
+  [
+   151.38,
+   164.8,
+   "C"
+  ],
+  [
+   165.9,
+   183.41,
+   "C"
+  ],
+  [
+   184.71,
+   186.96,
+   "C"
+  ],
+  [
+   190.07,
+   194.88,
+   "C"
+  ],
+  [
+   195.54,
+   220.36,
+   "C"
+  ],
+  [
+   221.06,
+   223.87,
+   "C"
+  ],
+  [
+   224.43,
+   245.65,
+   "C"
+  ],
+  [
+   247.02,
+   247.11,
+   "A"
+  ],
+  [
+   249.77,
+   249.93,
+   "C"
+  ],
+  [
+   250.42,
+   252.32,
+   "B"
+  ],
+  [
+   251.8,
+   265.34,
+   "C"
+  ],
+  [
+   253.01,
+   253.48,
+   "B"
+  ],
+  [
+   266.28,
+   280.08,
+   "B"
+  ],
+  [
+   279.99,
+   280.24,
+   "C"
+  ],
+  [
+   281.35,
+   286.27,
+   "A"
+  ],
+  [
+   283.97,
+   284.84,
+   "B"
+  ],
+  [
+   286.72,
+   287.01,
+   "B"
+  ],
+  [
+   288.04,
+   294.93,
+   "A"
+  ],
+  [
+   294.87,
+   297.15,
+   "B"
+  ],
+  [
+   297.35,
+   297.69,
+   "A"
+  ],
+  [
+   298.02,
+   305.82,
+   "C"
+  ],
+  [
+   304.11,
+   305.05,
+   "A"
+  ],
+  [
+   305.91,
+   324.85,
+   "A"
+  ],
+  [
+   324.72,
+   338.66,
+   "C"
+  ],
+  [
+   338.28,
+   343.93,
+   "B"
+  ],
+  [
+   344.6,
+   348.38,
+   "C"
+  ],
+  [
+   345.49,
+   350.14,
+   "D"
+  ],
+  [
+   350.13,
+   352.93,
+   "C"
+  ],
+  [
+   352.21,
+   353.25,
+   "D"
+  ],
+  [
+   352.87,
+   355.35,
+   "A"
+  ],
+  [
+   353.49,
+   353.9,
+   "C"
+  ],
+  [
+   354.97,
+   355.41,
+   "B"
+  ],
+  [
+   355.22,
+   358.64,
+   "C"
+  ],
+  [
+   357.08,
+   358.8,
+   "A"
+  ],
+  [
+   359.32,
+   362.48,
+   "B"
+  ],
+  [
+   364.85,
+   372.25,
+   "D"
+  ],
+  [
+   367.46,
+   367.79,
+   "C"
+  ],
+  [
+   367.78,
+   368.18,
+   "A"
+  ],
+  [
+   370.33,
+   370.89,
+   "A"
+  ],
+  [
+   372.45,
+   373.45,
+   "C"
+  ],
+  [
+   375.9,
+   376.01,
+   "D"
+  ],
+  [
+   376.54,
+   377.93,
+   "A"
+  ],
+  [
+   378.42,
+   379.21,
+   "B"
+  ],
+  [
+   379.99,
+   381.15,
+   "D"
+  ],
+  [
+   381.28,
+   382.13,
+   "B"
+  ],
+  [
+   383.19,
+   386.09,
+   "B"
+  ],
+  [
+   385.74,
+   394.26,
+   "C"
+  ],
+  [
+   385.82,
+   386.81,
+   "D"
+  ],
+  [
+   386.9,
+   391.09,
+   "A"
+  ],
+  [
+   392.94,
+   394.27,
+   "B"
+  ],
+  [
+   393.11,
+   398.58,
+   "A"
+  ],
+  [
+   398.9,
+   404.69,
+   "C"
+  ],
+  [
+   401.06,
+   401.43,
+   "A"
+  ],
+  [
+   405.88,
+   406.21,
+   "C"
+  ],
+  [
+   407.55,
+   420.08,
+   "C"
+  ],
+  [
+   413.84,
+   414.22,
+   "B"
+  ],
+  [
+   418.09,
+   418.24,
+   "A"
+  ],
+  [
+   422.96,
+   426.89,
+   "C"
+  ],
+  [
+   426.64,
+   432.83,
+   "A"
+  ],
+  [
+   428.08,
+   428.22,
+   "C"
+  ],
+  [
+   433.93,
+   446.64,
+   "D"
+  ],
+  [
+   440.9,
+   440.99,
+   "A"
+  ],
+  [
+   444.84,
+   445.68,
+   "A"
+  ],
+  [
+   447.2,
+   448.73,
+   "A"
+  ],
+  [
+   463.71,
+   474.7,
+   "A"
+  ],
+  [
+   476.39,
+   483.57,
+   "A"
+  ],
+  [
+   484.79,
+   491.23,
+   "A"
+  ],
+  [
+   492.57,
+   501.76,
+   "A"
+  ],
+  [
+   502.87,
+   513.53,
+   "A"
+  ],
+  [
+   516.31,
+   517.65,
+   "A"
+  ],
+  [
+   517.81,
+   522.94,
+   "B"
+  ],
+  [
+   521.99,
+   522.86,
+   "A"
+  ],
+  [
+   522.93,
+   527.44,
+   "D"
+  ],
+  [
+   524.61,
+   529.21,
+   "B"
+  ],
+  [
+   530.37,
+   536.52,
+   "A"
+  ],
+  [
+   539.85,
+   545.86,
+   "D"
+  ],
+  [
+   547.56,
+   554.54,
+   "D"
+  ],
+  [
+   554.13,
+   559.65,
+   "C"
+  ],
+  [
+   556.01,
+   563.1,
+   "D"
+  ],
+  [
+   556.08,
+   559.41,
+   "A"
+  ],
+  [
+   556.45,
+   556.93,
+   "B"
+  ],
+  [
+   558.87,
+   558.96,
+   "B"
+  ],
+  [
+   564.99,
+   574.83,
+   "D"
+  ],
+  [
+   574.4,
+   576.08,
+   "B"
+  ],
+  [
+   576.32,
+   585.75,
+   "D"
+  ],
+  [
+   576.82,
+   578.11,
+   "B"
+  ],
+  [
+   586.9,
+   596.58,
+   "D"
+  ],
+  [
+   597.71,
+   604.22,
+   "D"
+  ],
+  [
+   605.67,
+   607.96,
+   "A"
+  ],
+  [
+   607.49,
+   621.16,
+   "D"
+  ],
+  [
+   609.4,
+   609.95,
+   "A"
+  ],
+  [
+   611.73,
+   612.05,
+   "A"
+  ],
+  [
+   613.04,
+   614.12,
+   "A"
+  ],
+  [
+   614.14,
+   614.41,
+   "C"
+  ],
+  [
+   621.0,
+   628.0,
+   "A"
+  ],
+  [
+   623.59,
+   623.94,
+   "D"
+  ],
+  [
+   629.9,
+   630.41,
+   "D"
+  ],
+  [
+   630.22,
+   647.19,
+   "B"
+  ],
+  [
+   636.08,
+   636.25,
+   "A"
+  ],
+  [
+   636.45,
+   638.78,
+   "D"
+  ],
+  [
+   637.98,
+   638.75,
+   "C"
+  ],
+  [
+   648.52,
+   657.29,
+   "B"
+  ],
+  [
+   652.31,
+   654.9,
+   "D"
+  ],
+  [
+   654.57,
+   654.71,
+   "A"
+  ],
+  [
+   655.73,
+   655.91,
+   "A"
+  ],
+  [
+   660.19,
+   684.73,
+   "A"
+  ],
+  [
+   690.04,
+   692.41,
+   "D"
+  ],
+  [
+   693.58,
+   697.9,
+   "D"
+  ],
+  [
+   695.13,
+   695.42,
+   "A"
+  ],
+  [
+   701.51,
+   705.38,
+   "D"
+  ],
+  [
+   708.44,
+   712.08,
+   "D"
+  ],
+  [
+   710.92,
+   711.68,
+   "A"
+  ],
+  [
+   713.49,
+   717.3,
+   "D"
+  ],
+  [
+   715.83,
+   716.56,
+   "A"
+  ],
+  [
+   717.46,
+   719.1,
+   "B"
+  ],
+  [
+   719.92,
+   720.11,
+   "D"
+  ],
+  [
+   721.09,
+   721.49,
+   "B"
+  ],
+  [
+   722.59,
+   728.09,
+   "D"
+  ],
+  [
+   723.21,
+   726.28,
+   "C"
+  ],
+  [
+   733.83,
+   735.33,
+   "D"
+  ],
+  [
+   736.95,
+   741.15,
+   "D"
+  ],
+  [
+   737.08,
+   737.97,
+   "C"
+  ],
+  [
+   742.47,
+   743.69,
+   "C"
+  ],
+  [
+   744.55,
+   764.97,
+   "D"
+  ],
+  [
+   745.03,
+   745.37,
+   "C"
+  ],
+  [
+   746.49,
+   746.76,
+   "A"
+  ],
+  [
+   765.48,
+   766.27,
+   "A"
+  ],
+  [
+   766.11,
+   770.43,
+   "D"
+  ],
+  [
+   773.69,
+   781.44,
+   "D"
+  ],
+  [
+   779.68,
+   779.96,
+   "A"
+  ],
+  [
+   781.46,
+   782.74,
+   "B"
+  ],
+  [
+   783.0,
+   783.83,
+   "D"
+  ],
+  [
+   784.11,
+   786.12,
+   "B"
+  ],
+  [
+   785.64,
+   808.17,
+   "D"
+  ],
+  [
+   794.95,
+   795.42,
+   "A"
+  ],
+  [
+   801.46,
+   801.68,
+   "C"
+  ],
+  [
+   808.96,
+   819.6,
+   "D"
+  ],
+  [
+   817.0,
+   817.47,
+   "A"
+  ],
+  [
+   818.65,
+   818.82,
+   "A"
+  ],
+  [
+   821.08,
+   839.47,
+   "D"
+  ],
+  [
+   840.59,
+   856.22,
+   "D"
+  ],
+  [
+   845.45,
+   845.79,
+   "A"
+  ],
+  [
+   848.33,
+   848.49,
+   "A"
+  ],
+  [
+   849.42,
+   850.21,
+   "A"
+  ],
+  [
+   849.59,
+   849.84,
+   "C"
+  ],
+  [
+   853.4,
+   853.55,
+   "A"
+  ],
+  [
+   855.18,
+   893.22,
+   "B"
+  ],
+  [
+   855.81,
+   856.14,
+   "A"
+  ],
+  [
+   872.86,
+   873.29,
+   "A"
+  ],
+  [
+   872.86,
+   874.55,
+   "C"
+  ],
+  [
+   878.72,
+   879.41,
+   "C"
+  ],
+  [
+   884.57,
+   884.88,
+   "C"
+  ],
+  [
+   890.85,
+   891.27,
+   "A"
+  ],
+  [
+   891.14,
+   891.44,
+   "C"
+  ],
+  [
+   892.39,
+   893.27,
+   "A"
+  ],
+  [
+   894.08,
+   901.12,
+   "C"
+  ],
+  [
+   898.53,
+   904.12,
+   "B"
+  ],
+  [
+   900.73,
+   901.09,
+   "A"
+  ],
+  [
+   902.19,
+   903.02,
+   "A"
+  ],
+  [
+   903.82,
+   904.34,
+   "A"
+  ],
+  [
+   904.18,
+   904.46,
+   "C"
+  ],
+  [
+   906.38,
+   909.84,
+   "B"
+  ],
+  [
+   907.28,
+   908.19,
+   "A"
+  ],
+  [
+   909.54,
+   911.13,
+   "A"
+  ],
+  [
+   910.53,
+   914.7,
+   "D"
+  ],
+  [
+   911.68,
+   912.5,
+   "A"
+  ],
+  [
+   912.58,
+   917.31,
+   "B"
+  ],
+  [
+   918.6,
+   940.4,
+   "C"
+  ],
+  [
+   927.6,
+   928.29,
+   "B"
+  ],
+  [
+   928.5,
+   930.25,
+   "D"
+  ],
+  [
+   931.1,
+   931.44,
+   "B"
+  ],
+  [
+   938.3,
+   938.59,
+   "B"
+  ],
+  [
+   940.81,
+   948.94,
+   "B"
+  ],
+  [
+   945.94,
+   946.27,
+   "C"
+  ],
+  [
+   948.25,
+   949.4,
+   "C"
+  ],
+  [
+   948.66,
+   951.04,
+   "D"
+  ],
+  [
+   950.11,
+   950.36,
+   "B"
+  ],
+  [
+   950.24,
+   950.47,
+   "C"
+  ],
+  [
+   951.59,
+   954.93,
+   "B"
+  ],
+  [
+   956.6,
+   960.96,
+   "B"
+  ],
+  [
+   956.77,
+   957.11,
+   "C"
+  ],
+  [
+   960.04,
+   960.27,
+   "C"
+  ],
+  [
+   960.34,
+   968.23,
+   "D"
+  ],
+  [
+   965.48,
+   966.03,
+   "C"
+  ],
+  [
+   966.15,
+   967.43,
+   "B"
+  ],
+  [
+   968.73,
+   985.45,
+   "D"
+  ],
+  [
+   970.19,
+   970.62,
+   "C"
+  ],
+  [
+   979.29,
+   979.49,
+   "A"
+  ],
+  [
+   985.3,
+   985.56,
+   "C"
+  ],
+  [
+   987.8,
+   988.24,
+   "A"
+  ],
+  [
+   988.58,
+   988.89,
+   "B"
+  ],
+  [
+   989.94,
+   1001.92,
+   "A"
+  ],
+  [
+   1002.72,
+   1004.43,
+   "C"
+  ],
+  [
+   1004.81,
+   1004.95,
+   "A"
+  ],
+  [
+   1006.13,
+   1010.26,
+   "C"
+  ],
+  [
+   1007.88,
+   1008.24,
+   "A"
+  ],
+  [
+   1009.91,
+   1018.0,
+   "A"
+  ],
+  [
+   1016.25,
+   1016.96,
+   "B"
+  ],
+  [
+   1019.96,
+   1022.79,
+   "B"
+  ],
+  [
+   1021.51,
+   1024.02,
+   "A"
+  ],
+  [
+   1024.1,
+   1031.5,
+   "B"
+  ],
+  [
+   1026.07,
+   1026.61,
+   "A"
+  ],
+  [
+   1027.49,
+   1028.38,
+   "D"
+  ],
+  [
+   1027.88,
+   1029.96,
+   "A"
+  ],
+  [
+   1028.66,
+   1028.94,
+   "C"
+  ],
+  [
+   1031.58,
+   1036.09,
+   "D"
+  ],
+  [
+   1031.79,
+   1031.88,
+   "A"
+  ],
+  [
+   1034.39,
+   1037.23,
+   "A"
+  ],
+  [
+   1035.09,
+   1035.48,
+   "C"
+  ],
+  [
+   1037.25,
+   1046.72,
+   "C"
+  ],
+  [
+   1038.09,
+   1038.28,
+   "A"
+  ],
+  [
+   1046.44,
+   1053.32,
+   "A"
+  ],
+  [
+   1049.92,
+   1053.04,
+   "C"
+  ],
+  [
+   1054.21,
+   1058.88,
+   "A"
+  ],
+  [
+   1061.53,
+   1061.99,
+   "A"
+  ],
+  [
+   1064.03,
+   1079.32,
+   "A"
+  ],
+  [
+   1081.75,
+   1081.9,
+   "A"
+  ],
+  [
+   1082.2,
+   1083.4,
+   "B"
+  ],
+  [
+   1083.73,
+   1088.95,
+   "A"
+  ],
+  [
+   1091.53,
+   1093.06,
+   "B"
+  ],
+  [
+   1091.58,
+   1092.06,
+   "C"
+  ],
+  [
+   1092.25,
+   1093.87,
+   "D"
+  ],
+  [
+   1094.08,
+   1095.41,
+   "A"
+  ],
+  [
+   1094.96,
+   1095.89,
+   "B"
+  ],
+  [
+   1095.59,
+   1106.91,
+   "C"
+  ],
+  [
+   1109.0,
+   1121.4,
+   "A"
+  ],
+  [
+   1122.55,
+   1131.57,
+   "A"
+  ],
+  [
+   1132.24,
+   1133.27,
+   "B"
+  ],
+  [
+   1132.77,
+   1133.8,
+   "A"
+  ],
+  [
+   1134.89,
+   1139.47,
+   "A"
+  ],
+  [
+   1137.72,
+   1144.62,
+   "C"
+  ],
+  [
+   1140.52,
+   1141.37,
+   "D"
+  ],
+  [
+   1142.71,
+   1150.65,
+   "A"
+  ],
+  [
+   1144.27,
+   1147.14,
+   "D"
+  ],
+  [
+   1152.82,
+   1165.53,
+   "C"
+  ],
+  [
+   1164.72,
+   1165.71,
+   "D"
+  ],
+  [
+   1165.88,
+   1170.54,
+   "A"
+  ],
+  [
+   1169.62,
+   1181.56,
+   "C"
+  ],
+  [
+   1181.79,
+   1197.97,
+   "A"
+  ],
+  [
+   1198.93,
+   1213.39,
+   "C"
+  ],
+  [
+   1209.68,
+   1209.95,
+   "A"
+  ],
+  [
+   1210.32,
+   1213.05,
+   "B"
+  ],
+  [
+   1211.01,
+   1211.1,
+   "A"
+  ],
+  [
+   1214.34,
+   1221.04,
+   "B"
+  ],
+  [
+   1221.0,
+   1221.22,
+   "D"
+  ],
+  [
+   1222.58,
+   1227.18,
+   "B"
+  ],
+  [
+   1224.69,
+   1225.63,
+   "A"
+  ],
+  [
+   1228.03,
+   1238.38,
+   "D"
+  ],
+  [
+   1228.46,
+   1229.61,
+   "B"
+  ],
+  [
+   1230.27,
+   1230.88,
+   "A"
+  ],
+  [
+   1230.84,
+   1232.43,
+   "B"
+  ],
+  [
+   1230.92,
+   1231.66,
+   "C"
+  ],
+  [
+   1233.7,
+   1234.39,
+   "A"
+  ],
+  [
+   1234.47,
+   1235.66,
+   "B"
+  ],
+  [
+   1238.62,
+   1257.77,
+   "B"
+  ],
+  [
+   1244.74,
+   1245.07,
+   "A"
+  ],
+  [
+   1247.31,
+   1247.6,
+   "A"
+  ],
+  [
+   1247.43,
+   1248.53,
+   "C"
+  ],
+  [
+   1257.33,
+   1258.99,
+   "D"
+  ],
+  [
+   1259.29,
+   1284.86,
+   "B"
+  ],
+  [
+   1267.12,
+   1267.36,
+   "A"
+  ],
+  [
+   1267.3,
+   1267.52,
+   "C"
+  ],
+  [
+   1277.09,
+   1277.6,
+   "A"
+  ],
+  [
+   1277.25,
+   1277.5,
+   "C"
+  ],
+  [
+   1282.2,
+   1282.47,
+   "A"
+  ],
+  [
+   1284.3,
+   1286.17,
+   "C"
+  ],
+  [
+   1286.56,
+   1308.22,
+   "B"
+  ],
+  [
+   1287.43,
+   1287.74,
+   "C"
+  ],
+  [
+   1303.16,
+   1303.58,
+   "A"
+  ],
+  [
+   1304.18,
+   1304.45,
+   "C"
+  ],
+  [
+   1308.23,
+   1312.38,
+   "A"
+  ],
+  [
+   1314.4,
+   1315.55,
+   "B"
+  ],
+  [
+   1316.81,
+   1330.33,
+   "C"
+  ],
+  [
+   1319.68,
+   1321.07,
+   "A"
+  ],
+  [
+   1330.84,
+   1367.17,
+   "B"
+  ],
+  [
+   1333.62,
+   1335.81,
+   "C"
+  ],
+  [
+   1349.82,
+   1350.14,
+   "C"
+  ],
+  [
+   1363.27,
+   1363.57,
+   "C"
+  ],
+  [
+   1365.43,
+   1365.58,
+   "A"
+  ],
+  [
+   1367.54,
+   1367.67,
+   "C"
+  ],
+  [
+   1367.66,
+   1374.73,
+   "A"
+  ],
+  [
+   1369.09,
+   1369.69,
+   "B"
+  ],
+  [
+   1373.23,
+   1376.12,
+   "B"
+  ],
+  [
+   1377.59,
+   1380.4,
+   "A"
+  ],
+  [
+   1380.53,
+   1380.67,
+   "C"
+  ],
+  [
+   1381.69,
+   1387.69,
+   "D"
+  ],
+  [
+   1382.15,
+   1383.12,
+   "A"
+  ],
+  [
+   1383.53,
+   1384.77,
+   "C"
+  ],
+  [
+   1385.16,
+   1385.89,
+   "B"
+  ],
+  [
+   1389.2,
+   1394.93,
+   "B"
+  ],
+  [
+   1390.49,
+   1394.95,
+   "D"
+  ],
+  [
+   1396.42,
+   1418.63,
+   "A"
+  ],
+  [
+   1399.85,
+   1400.78,
+   "D"
+  ],
+  [
+   1419.51,
+   1426.37,
+   "A"
+  ],
+  [
+   1429.08,
+   1431.89,
+   "B"
+  ],
+  [
+   1429.92,
+   1430.18,
+   "A"
+  ],
+  [
+   1430.02,
+   1430.33,
+   "C"
+  ],
+  [
+   1430.48,
+   1430.9,
+   "D"
+  ],
+  [
+   1431.99,
+   1440.42,
+   "D"
+  ],
+  [
+   1433.0,
+   1435.16,
+   "A"
+  ],
+  [
+   1434.11,
+   1434.43,
+   "C"
+  ],
+  [
+   1436.39,
+   1437.72,
+   "A"
+  ],
+  [
+   1438.38,
+   1438.57,
+   "C"
+  ]
+ ],
+ "summary": {
+  "abstract": [
+   "The User Interface Designer presented the prototype of the product to the group.",
+   "The product featured an LCD display, a flip panel, and a customizable case back.",
+   "The Project Manager displayed the cost of all of the components, and the group decided that the current budget would not allow the addition of the LCD display.",
+   "The Project Manager decided to negotiate the cost of production to allow the addition of the display.",
+   "The Marketing Expert gave a presentation on sales projection and showed that the current projected sales point would probably not allow the project to reach its profit aim.",
+   "The group also discussed the distribution and promotion of the product on the internet.",
+   "The User Interface Designer expressed concern that there would not be time under the current plan to make changes to the product resulting from consumer testing; the Project Manager decided that no additional changes would be made.",
+   "The group then discussed other means of promoting the product: launching the remote at the same time as a large sporting event or DVD release."
+  ],
+  "decisions": [
+   "The group decided that the LCD display will be included in the design and that the microphone for the remote will be placed on the side of the device.",
+   "The Project Manager decided to negotiate the cost of production to allow the integration of the display into the design.",
+   "The group will work with other companies to promote the product and have it released along with other products or with an event, such as a sporting event.",
+   "The Project Manager decided that no additional changes will be made to the remote.",
+   "The product evaluation will occur at a later time, after the production of some real units have been produced, rather than evaluating the prototype."
+  ],
+  "actions": [
+   "The Project Manager will negotiate with production companies and with management to decrease the cost of production.",
+   "He will also present the new promotion plan to management.",
+   "The Marketing Expert will begin his marketing plan after production has begun.",
+   "The group will evaluate the product after real units have been produced."
+  ],
+  "problems": [
+   "The group will have to make many changes to their original budget plans after the final cost analysis showed that their current budget would not cover the cost of all components and that the current price point would not meet the expected profit goal.",
+   "The group had problems agreeing on the project agenda, if more or less time should have been alotted for user testing and making changes to the design."
+  ]
+ }
+}

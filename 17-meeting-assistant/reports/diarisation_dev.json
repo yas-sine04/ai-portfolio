@@ -1,0 +1,519 @@
+{
+ "collar": 0.25,
+ "meetings": [
+  "ES2011a",
+  "ES2011b",
+  "ES2011c",
+  "ES2011d",
+  "IS1008a",
+  "IS1008b",
+  "IS1008c",
+  "IS1008d",
+  "TS3004a",
+  "TS3004b",
+  "TS3004c",
+  "TS3004d",
+  "IB4001",
+  "IB4002",
+  "IB4003",
+  "IB4004",
+  "IB4010",
+  "IB4011"
+ ],
+ "best": {
+  "threshold": 0.7,
+  "min_cluster_frac": 0.02,
+  "der": 0.1361001058752482,
+  "confusion": 0.012764559733155028,
+  "n_speakers_exact": 17
+ },
+ "grid": [
+  {
+   "threshold": 0.4,
+   "min_cluster_frac": 0.0,
+   "der": 0.8928947458333759,
+   "confusion": 0.7695591996912827,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.4,
+   "min_cluster_frac": 0.02,
+   "der": 0.5372961964353723,
+   "confusion": 0.41396065029327916,
+   "n_speakers_exact": 4
+  },
+  {
+   "threshold": 0.4,
+   "min_cluster_frac": 0.05,
+   "der": 0.773105632726708,
+   "confusion": 0.6497700865846148,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.45,
+   "min_cluster_frac": 0.0,
+   "der": 0.7533402267880936,
+   "confusion": 0.6300046806460005,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.45,
+   "min_cluster_frac": 0.02,
+   "der": 0.32836670608079427,
+   "confusion": 0.20503115993870108,
+   "n_speakers_exact": 3
+  },
+  {
+   "threshold": 0.45,
+   "min_cluster_frac": 0.05,
+   "der": 0.4421684491760029,
+   "confusion": 0.3188329030339097,
+   "n_speakers_exact": 2
+  },
+  {
+   "threshold": 0.5,
+   "min_cluster_frac": 0.0,
+   "der": 0.5732428869587307,
+   "confusion": 0.4499073408166376,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.5,
+   "min_cluster_frac": 0.02,
+   "der": 0.22985719732643528,
+   "confusion": 0.1065216511843421,
+   "n_speakers_exact": 5
+  },
+  {
+   "threshold": 0.5,
+   "min_cluster_frac": 0.05,
+   "der": 0.2298257973814793,
+   "confusion": 0.10649025123938612,
+   "n_speakers_exact": 9
+  },
+  {
+   "threshold": 0.55,
+   "min_cluster_frac": 0.0,
+   "der": 0.4183368132493514,
+   "confusion": 0.2950012671072582,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.55,
+   "min_cluster_frac": 0.02,
+   "der": 0.17312462361464515,
+   "confusion": 0.04978907747255196,
+   "n_speakers_exact": 11
+  },
+  {
+   "threshold": 0.55,
+   "min_cluster_frac": 0.05,
+   "der": 0.18568225393751747,
+   "confusion": 0.062346707795424304,
+   "n_speakers_exact": 9
+  },
+  {
+   "threshold": 0.6,
+   "min_cluster_frac": 0.0,
+   "der": 0.30428039102783244,
+   "confusion": 0.18094484488573925,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.6,
+   "min_cluster_frac": 0.02,
+   "der": 0.14920591467641398,
+   "confusion": 0.025870368534320797,
+   "n_speakers_exact": 13
+  },
+  {
+   "threshold": 0.6,
+   "min_cluster_frac": 0.05,
+   "der": 0.15615540583171186,
+   "confusion": 0.03281985968961869,
+   "n_speakers_exact": 13
+  },
+  {
+   "threshold": 0.65,
+   "min_cluster_frac": 0.0,
+   "der": 0.22702730348885217,
+   "confusion": 0.10369175734675899,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.65,
+   "min_cluster_frac": 0.02,
+   "der": 0.1385890441022497,
+   "confusion": 0.01525349796015654,
+   "n_speakers_exact": 17
+  },
+  {
+   "threshold": 0.65,
+   "min_cluster_frac": 0.05,
+   "der": 0.1411295469918622,
+   "confusion": 0.01779400084976902,
+   "n_speakers_exact": 14
+  },
+  {
+   "threshold": 0.7,
+   "min_cluster_frac": 0.0,
+   "der": 0.18111211562055005,
+   "confusion": 0.057776569478456864,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.7,
+   "min_cluster_frac": 0.02,
+   "der": 0.1361001058752482,
+   "confusion": 0.012764559733155028,
+   "n_speakers_exact": 17
+  },
+  {
+   "threshold": 0.7,
+   "min_cluster_frac": 0.05,
+   "der": 0.13786881572529358,
+   "confusion": 0.0145332695832004,
+   "n_speakers_exact": 15
+  },
+  {
+   "threshold": 0.75,
+   "min_cluster_frac": 0.0,
+   "der": 0.20475388459031957,
+   "confusion": 0.08141833844822641,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.75,
+   "min_cluster_frac": 0.02,
+   "der": 0.18782113937362338,
+   "confusion": 0.0644855932315302,
+   "n_speakers_exact": 13
+  },
+  {
+   "threshold": 0.75,
+   "min_cluster_frac": 0.05,
+   "der": 0.1882001186825689,
+   "confusion": 0.06486457254047572,
+   "n_speakers_exact": 10
+  },
+  {
+   "threshold": 0.8,
+   "min_cluster_frac": 0.0,
+   "der": 0.2449852212742381,
+   "confusion": 0.12164967513214495,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.8,
+   "min_cluster_frac": 0.02,
+   "der": 0.23750599753621515,
+   "confusion": 0.11417045139412196,
+   "n_speakers_exact": 10
+  },
+  {
+   "threshold": 0.8,
+   "min_cluster_frac": 0.05,
+   "der": 0.2398880334139013,
+   "confusion": 0.11655248727180811,
+   "n_speakers_exact": 8
+  },
+  {
+   "threshold": 0.85,
+   "min_cluster_frac": 0.0,
+   "der": 0.24691382350086735,
+   "confusion": 0.12357827735877418,
+   "n_speakers_exact": 3
+  },
+  {
+   "threshold": 0.85,
+   "min_cluster_frac": 0.02,
+   "der": 0.24366902278047137,
+   "confusion": 0.12033347663837819,
+   "n_speakers_exact": 9
+  },
+  {
+   "threshold": 0.85,
+   "min_cluster_frac": 0.05,
+   "der": 0.2478201877331021,
+   "confusion": 0.12448464159100893,
+   "n_speakers_exact": 8
+  },
+  {
+   "threshold": 0.9,
+   "min_cluster_frac": 0.0,
+   "der": 0.3974646116541588,
+   "confusion": 0.2741290655120656,
+   "n_speakers_exact": 4
+  },
+  {
+   "threshold": 0.9,
+   "min_cluster_frac": 0.02,
+   "der": 0.3971028205660836,
+   "confusion": 0.2737672744239904,
+   "n_speakers_exact": 4
+  },
+  {
+   "threshold": 0.9,
+   "min_cluster_frac": 0.05,
+   "der": 0.39946221829920875,
+   "confusion": 0.27612667215711556,
+   "n_speakers_exact": 4
+  },
+  {
+   "threshold": 0.95,
+   "min_cluster_frac": 0.0,
+   "der": 0.6243260697728577,
+   "confusion": 0.5009905236307645,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.95,
+   "min_cluster_frac": 0.02,
+   "der": 0.6243642192386918,
+   "confusion": 0.5010286730965986,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 0.95,
+   "min_cluster_frac": 0.05,
+   "der": 0.6243642192386918,
+   "confusion": 0.5010286730965986,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 1.0,
+   "min_cluster_frac": 0.0,
+   "der": 0.652658546140626,
+   "confusion": 0.5293229999985328,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 1.0,
+   "min_cluster_frac": 0.02,
+   "der": 0.652658546140626,
+   "confusion": 0.5293229999985328,
+   "n_speakers_exact": 0
+  },
+  {
+   "threshold": 1.0,
+   "min_cluster_frac": 0.05,
+   "der": 0.652658546140626,
+   "confusion": 0.5293229999985328,
+   "n_speakers_exact": 0
+  }
+ ],
+ "une_personne": {
+  "missed": 0.10330665735428425,
+  "false_alarm": 0.020048173133175636,
+  "confusion": 0.5293376728700075,
+  "der": 0.6526925033574674,
+  "der_ci95": [
+   0.6018798912450757,
+   0.6974288899793906
+  ],
+  "n_speakers": {
+   "ES2011a": [
+    1,
+    4
+   ],
+   "ES2011b": [
+    1,
+    4
+   ],
+   "ES2011c": [
+    1,
+    4
+   ],
+   "ES2011d": [
+    1,
+    4
+   ],
+   "IS1008a": [
+    1,
+    4
+   ],
+   "IS1008b": [
+    1,
+    4
+   ],
+   "IS1008c": [
+    1,
+    4
+   ],
+   "IS1008d": [
+    1,
+    4
+   ],
+   "TS3004a": [
+    1,
+    4
+   ],
+   "TS3004b": [
+    1,
+    4
+   ],
+   "TS3004c": [
+    1,
+    4
+   ],
+   "TS3004d": [
+    1,
+    4
+   ],
+   "IB4001": [
+    1,
+    4
+   ],
+   "IB4002": [
+    1,
+    4
+   ],
+   "IB4003": [
+    1,
+    4
+   ],
+   "IB4004": [
+    1,
+    4
+   ],
+   "IB4010": [
+    1,
+    4
+   ],
+   "IB4011": [
+    1,
+    4
+   ]
+  },
+  "per_meeting_der": {
+   "ES2011a": 0.570299512168534,
+   "ES2011b": 0.7279541210989606,
+   "ES2011c": 0.6930411438477789,
+   "ES2011d": 0.6737483759733938,
+   "IS1008a": 0.47425089478510346,
+   "IS1008b": 0.7168631300616706,
+   "IS1008c": 0.6268935820513786,
+   "IS1008d": 0.7207233552817764,
+   "TS3004a": 0.5520531938571122,
+   "TS3004b": 0.7537642839063361,
+   "TS3004c": 0.7532341605911099,
+   "TS3004d": 0.7358744107672289,
+   "IB4001": 0.5388292594930995,
+   "IB4002": 0.6655152295311195,
+   "IB4003": 0.5142813574034327,
+   "IB4004": 0.4685140876019316,
+   "IB4010": 0.702333505466326,
+   "IB4011": 0.730762428007649
+  }
+ },
+ "oracle_k": {
+  "missed": 0.10333264929803937,
+  "false_alarm": 0.0200028968440538,
+  "confusion": 0.01271592964483904,
+  "der": 0.13605147578693222,
+  "der_ci95": [
+   0.1151784301036222,
+   0.16070917713387012
+  ],
+  "n_speakers": {
+   "ES2011a": [
+    4,
+    4
+   ],
+   "ES2011b": [
+    4,
+    4
+   ],
+   "ES2011c": [
+    4,
+    4
+   ],
+   "ES2011d": [
+    4,
+    4
+   ],
+   "IS1008a": [
+    4,
+    4
+   ],
+   "IS1008b": [
+    4,
+    4
+   ],
+   "IS1008c": [
+    4,
+    4
+   ],
+   "IS1008d": [
+    4,
+    4
+   ],
+   "TS3004a": [
+    4,
+    4
+   ],
+   "TS3004b": [
+    4,
+    4
+   ],
+   "TS3004c": [
+    4,
+    4
+   ],
+   "TS3004d": [
+    4,
+    4
+   ],
+   "IB4001": [
+    4,
+    4
+   ],
+   "IB4002": [
+    4,
+    4
+   ],
+   "IB4003": [
+    4,
+    4
+   ],
+   "IB4004": [
+    4,
+    4
+   ],
+   "IB4010": [
+    4,
+    4
+   ],
+   "IB4011": [
+    4,
+    4
+   ]
+  },
+  "per_meeting_der": {
+   "ES2011a": 0.3045948818575744,
+   "ES2011b": 0.10446341246554768,
+   "ES2011c": 0.14085182660506423,
+   "ES2011d": 0.16768125771157236,
+   "IS1008a": 0.04780075132369002,
+   "IS1008b": 0.07283263535391227,
+   "IS1008c": 0.08565929988302018,
+   "IS1008d": 0.0852027243740908,
+   "TS3004a": 0.1539338971733828,
+   "TS3004b": 0.10744954717470374,
+   "TS3004c": 0.15929008027100808,
+   "TS3004d": 0.16905914723887014,
+   "IB4001": 0.1592946694326661,
+   "IB4002": 0.29230142339855886,
+   "IB4003": 0.10212196924376356,
+   "IB4004": 0.14179891596269217,
+   "IB4010": 0.12990744541398067,
+   "IB4011": 0.10047976476050445
+  }
+ },
+ "oracle_k_liaison_moyenne": {
+  "der": 0.28719756329719537,
+  "confusion": 0.1638620171551022,
+  "missed": 0.10333264929803937,
+  "false_alarm": 0.0200028968440538
+ }
+}
