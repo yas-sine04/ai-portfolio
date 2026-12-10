@@ -1,0 +1,6 @@
+popularité (180 derniers jours)          NDCG@10 tous 0.0113  connus 0.0149
+ItemKNN (k = 400)                        NDCG@10 tous 0.0063  connus 0.0082
+EASE (λ = 100)                           NDCG@10 tous 0.0086  connus 0.0111
+contenu (demi-vie 2)                     NDCG@10 tous 0.0077  connus 0.0078
+hybride EASE + contenu (α = 0.9)         NDCG@10 tous 0.0103  connus 0.0132
+hybride + popularité récente (β = 0.1)   NDCG@10 tous 0.0235  connus 0.0302

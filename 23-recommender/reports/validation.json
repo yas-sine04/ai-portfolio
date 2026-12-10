@@ -1,0 +1,412 @@
+{
+ "cibles": {
+  "lignes_cibles": 34510,
+  "utilisateur_nouveau": 6404,
+  "article_nouveau_utilisateur_connu": 0,
+  "deja_vu": 0,
+  "lignes_evaluees": 28106,
+  "utilisateurs_evalues": 14239
+ },
+ "utilisateurs_connus_cibles_connues": 11403,
+ "resultats": {
+  "popularité (toute la période)": {
+   "duree_s": 4.5,
+   "tous": {
+    "recall": 0.006840813905916792,
+    "ndcg": 0.004119956544477196,
+    "hit": 0.013694781936933773
+   },
+   "connus": {
+    "recall": 0.009461099766282611,
+    "ndcg": 0.005623964539015827,
+    "hit": 0.017100762957116548
+   },
+   "couverture": 0.0007893643539675945,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 0.4
+  },
+  "popularité (30 derniers jours)": {
+   "duree_s": 3.5,
+   "tous": {
+    "recall": 0.017657406385547404,
+    "ndcg": 0.010260742543748456,
+    "hit": 0.03230563944097198
+   },
+   "connus": {
+    "recall": 0.024169287113249227,
+    "ndcg": 0.013721396315850204,
+    "hit": 0.04034026133473647
+   },
+   "couverture": 0.0005816368923971749,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 0.3
+  },
+  "popularité (90 derniers jours)": {
+   "duree_s": 3.2,
+   "tous": {
+    "recall": 0.020489612142818126,
+    "ndcg": 0.01220418725270311,
+    "hit": 0.03967975279162862
+   },
+   "connus": {
+    "recall": 0.028960006347535944,
+    "ndcg": 0.016623257690340988,
+    "hit": 0.04954836446549154
+   },
+   "couverture": 0.0006647278770253427,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 0.4
+  },
+  "popularité (180 derniers jours)": {
+   "duree_s": 3.2,
+   "tous": {
+    "recall": 0.024073916150255777,
+    "ndcg": 0.013129256561529147,
+    "hit": 0.044244680103939886
+   },
+   "connus": {
+    "recall": 0.03370475466634372,
+    "ndcg": 0.017804461630131847,
+    "hit": 0.055248618784530384
+   },
+   "couverture": 0.0007062733693394267,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 0.4
+  },
+  "popularité (365 derniers jours)": {
+   "duree_s": 3.2,
+   "tous": {
+    "recall": 0.023202093066549842,
+    "ndcg": 0.010578654611102226,
+    "hit": 0.0434721539433949
+   },
+   "connus": {
+    "recall": 0.03247213557000456,
+    "ndcg": 0.014402507582643114,
+    "hit": 0.05428396036130843
+   },
+   "couverture": 0.0006647278770253427,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 0.4
+  },
+  "ItemKNN (k = 50)": {
+   "duree_s": 2.3,
+   "tous": {
+    "recall": 0.00720731792962989,
+    "ndcg": 0.004362182931881397,
+    "hit": 0.014748226701313295
+   },
+   "connus": {
+    "recall": 0.010294979460988405,
+    "ndcg": 0.0060175826586376215,
+    "hit": 0.01841620626151013
+   },
+   "couverture": 0.7625259659326963,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 4.0
+  },
+  "ItemKNN (k = 100)": {
+   "duree_s": 2.6,
+   "tous": {
+    "recall": 0.007033109378779721,
+    "ndcg": 0.004286405043203912,
+    "hit": 0.01467799705035466
+   },
+   "connus": {
+    "recall": 0.010316485915012618,
+    "ndcg": 0.006017899063067946,
+    "hit": 0.018328510041217223
+   },
+   "couverture": 0.7643955130868301,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 4.7
+  },
+  "ItemKNN (k = 200)": {
+   "duree_s": 3.2,
+   "tous": {
+    "recall": 0.007598569544633173,
+    "ndcg": 0.00457322191760443,
+    "hit": 0.015029145305147833
+   },
+   "connus": {
+    "recall": 0.010869111303207593,
+    "ndcg": 0.006362819598035378,
+    "hit": 0.018766991142681752
+   },
+   "couverture": 0.7676776069796427,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 3.9
+  },
+  "ItemKNN (k = 400)": {
+   "duree_s": 3.8,
+   "tous": {
+    "recall": 0.0076620549195870495,
+    "ndcg": 0.004668817480543028,
+    "hit": 0.015239834258023737
+   },
+   "connus": {
+    "recall": 0.01095983513110585,
+    "ndcg": 0.0064724589626057386,
+    "hit": 0.019030079803560467
+   },
+   "couverture": 0.7675945159950145,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 4.3
+  },
+  "EASE (λ = 100)": {
+   "duree_s": 3.8,
+   "tous": {
+    "recall": 0.013985231707684124,
+    "ndcg": 0.00820736847142103,
+    "hit": 0.02577428190181895
+   },
+   "connus": {
+    "recall": 0.019413994367953852,
+    "ndcg": 0.011091309786915804,
+    "hit": 0.03218451284749627
+   },
+   "couverture": 0.27345243041130035,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 28.9
+  },
+  "EASE (λ = 300)": {
+   "duree_s": 3.8,
+   "tous": {
+    "recall": 0.01385906915614058,
+    "ndcg": 0.007937591922318967,
+    "hit": 0.025704052250860313
+   },
+   "connus": {
+    "recall": 0.019064531890104108,
+    "ndcg": 0.010688953303663156,
+    "hit": 0.032096816627203366
+   },
+   "couverture": 0.25355213959285416,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 27.3
+  },
+  "EASE (λ = 1000)": {
+   "duree_s": 4.1,
+   "tous": {
+    "recall": 0.01403193999935344,
+    "ndcg": 0.007923947790455637,
+    "hit": 0.026195659807570756
+   },
+   "connus": {
+    "recall": 0.019234495517052738,
+    "ndcg": 0.010625019173970143,
+    "hit": 0.0327106901692537
+   },
+   "couverture": 0.23938512671375156,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 27.7
+  },
+  "EASE (λ = 3000)": {
+   "duree_s": 3.9,
+   "tous": {
+    "recall": 0.013701665557484083,
+    "ndcg": 0.007798712078345782,
+    "hit": 0.02549336329798441
+   },
+   "connus": {
+    "recall": 0.01902301538581465,
+    "ndcg": 0.010499103213724275,
+    "hit": 0.03183372796632465
+   },
+   "couverture": 0.23132530120481928,
+   "part_nouveautes_recommandees": 0.0,
+   "apprentissage_s": 26.1
+  },
+  "contenu (demi-vie 2)": {
+   "duree_s": 2.8,
+   "tous": {
+    "recall": 0.013305313932113566,
+    "ndcg": 0.007847226156034243,
+    "hit": 0.02373762202401854
+   },
+   "connus": {
+    "recall": 0.01290616922029708,
+    "ndcg": 0.007622673431985101,
+    "hit": 0.02139787775146891
+   },
+   "couverture": 0.6253427503115911,
+   "part_nouveautes_recommandees": 0.06807360067420465,
+   "apprentissage_s": 4.6
+  },
+  "contenu (demi-vie 5)": {
+   "duree_s": 2.6,
+   "tous": {
+    "recall": 0.01220262480533567,
+    "ndcg": 0.007146493585092815,
+    "hit": 0.022754406910597654
+   },
+   "connus": {
+    "recall": 0.01208902836763926,
+    "ndcg": 0.006918751171613034,
+    "hit": 0.021310181531176007
+   },
+   "couverture": 0.5948483589530535,
+   "part_nouveautes_recommandees": 0.05967413441955193,
+   "apprentissage_s": 4.8
+  },
+  "contenu (demi-vie 20)": {
+   "duree_s": 2.6,
+   "tous": {
+    "recall": 0.01107184381817432,
+    "ndcg": 0.006390951491330556,
+    "hit": 0.020717747032797246
+   },
+   "connus": {
+    "recall": 0.010378952071927603,
+    "ndcg": 0.005948342511378741,
+    "hit": 0.018766991142681752
+   },
+   "couverture": 0.5930203572912339,
+   "part_nouveautes_recommandees": 0.05501088559589859,
+   "apprentissage_s": 4.4
+  },
+  "hybride EASE + contenu (α = 0.1)": {
+   "duree_s": 11.5,
+   "tous": {
+    "recall": 0.014661777345252308,
+    "ndcg": 0.008638767957917053,
+    "hit": 0.026897956317157103
+   },
+   "connus": {
+    "recall": 0.019991815019439328,
+    "ndcg": 0.011414495030837274,
+    "hit": 0.03323686749101114
+   },
+   "couverture": 0.32509347735770666,
+   "part_nouveautes_recommandees": 0.001439707844652012
+  },
+  "hybride EASE + contenu (α = 0.25)": {
+   "duree_s": 12.6,
+   "tous": {
+    "recall": 0.014993222281304308,
+    "ndcg": 0.00874618783224951,
+    "hit": 0.027459793524826182
+   },
+   "connus": {
+    "recall": 0.020476441036819885,
+    "ndcg": 0.011573063148477142,
+    "hit": 0.03393843725335438
+   },
+   "couverture": 0.3240548400498546,
+   "part_nouveautes_recommandees": 0.001439707844652012
+  },
+  "hybride EASE + contenu (α = 0.5)": {
+   "duree_s": 13.7,
+   "tous": {
+    "recall": 0.0156202169984739,
+    "ndcg": 0.009138255934102535,
+    "hit": 0.02844300863824707
+   },
+   "connus": {
+    "recall": 0.021259477803808245,
+    "ndcg": 0.012096729904190516,
+    "hit": 0.03516618433745505
+   },
+   "couverture": 0.32683838803489823,
+   "part_nouveautes_recommandees": 0.001439707844652012
+  },
+  "hybride EASE + contenu (α = 0.75)": {
+   "duree_s": 13.3,
+   "tous": {
+    "recall": 0.016603069816076347,
+    "ndcg": 0.009790219946165335,
+    "hit": 0.03040943886508884
+   },
+   "connus": {
+    "recall": 0.02264243327779239,
+    "ndcg": 0.012968504361619943,
+    "hit": 0.037621678505656404
+   },
+   "couverture": 0.3533859576235978,
+   "part_nouveautes_recommandees": 0.0015520752861858276
+  },
+  "hybride EASE + contenu (α = 0.9)": {
+   "duree_s": 12.3,
+   "tous": {
+    "recall": 0.01768159659865538,
+    "ndcg": 0.010687706853201941,
+    "hit": 0.031181965025633824
+   },
+   "connus": {
+    "recall": 0.02321068390523797,
+    "ndcg": 0.013817644907704684,
+    "hit": 0.03779707094624222
+   },
+   "couverture": 0.453469048608226,
+   "part_nouveautes_recommandees": 0.005232108996418288
+  },
+  "hybride + popularité récente (β = 0.1)": {
+   "duree_s": 14.6,
+   "tous": {
+    "recall": 0.035756479242679114,
+    "ndcg": 0.020520934457024312,
+    "hit": 0.06173186319263993
+   },
+   "connus": {
+    "recall": 0.04920481800250283,
+    "ndcg": 0.027559142534043082,
+    "hit": 0.07699728141717092
+   },
+   "couverture": 0.15999169090153717,
+   "part_nouveautes_recommandees": 9.832151134208864e-05
+  },
+  "hybride + popularité récente (β = 0.25)": {
+   "duree_s": 13.8,
+   "tous": {
+    "recall": 0.03424762863452378,
+    "ndcg": 0.02018177084525497,
+    "hit": 0.0618723224945572
+   },
+   "connus": {
+    "recall": 0.047461542423394565,
+    "ndcg": 0.02733840680932794,
+    "hit": 0.07726037007804963
+   },
+   "couverture": 0.01599501454092231,
+   "part_nouveautes_recommandees": 0.0
+  },
+  "hybride + popularité récente (β = 0.5)": {
+   "duree_s": 14.1,
+   "tous": {
+    "recall": 0.02894607031660195,
+    "ndcg": 0.0158298102616968,
+    "hit": 0.05204017136034834
+   },
+   "connus": {
+    "recall": 0.040255975523010516,
+    "ndcg": 0.021486331602452228,
+    "hit": 0.06498289923704288
+   },
+   "couverture": 0.0023265475695886995,
+   "part_nouveautes_recommandees": 0.0
+  },
+  "hybride + popularité récente (β = 0.75)": {
+   "duree_s": 14.4,
+   "tous": {
+    "recall": 0.024941837586686243,
+    "ndcg": 0.013561559131978212,
+    "hit": 0.045789732425029844
+   },
+   "connus": {
+    "recall": 0.03497123424774043,
+    "ndcg": 0.018426576131027897,
+    "hit": 0.05717793563097431
+   },
+   "couverture": 0.0007478188616535106,
+   "part_nouveautes_recommandees": 0.0
+  }
+ },
+ "choix": {
+  "popularite": "popularité (180 derniers jours)",
+  "itemknn": "ItemKNN (k = 400)",
+  "ease": "EASE (λ = 100)",
+  "contenu": "contenu (demi-vie 2)",
+  "hybride": "hybride EASE + contenu (α = 0.9)",
+  "tendance": "hybride + popularité récente (β = 0.1)"
+ }
+}

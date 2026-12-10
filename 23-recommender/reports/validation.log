@@ -1,0 +1,34 @@
+{"lignes_cibles": 34510, "utilisateur_nouveau": 6404, "article_nouveau_utilisateur_connu": 0, "deja_vu": 0, "lignes_evaluees": 28106, "utilisateurs_evalues": 14239}
+popularité (toute la période)            NDCG@10 tous 0.0041  connus 0.0056
+popularité (30 derniers jours)           NDCG@10 tous 0.0103  connus 0.0137
+popularité (90 derniers jours)           NDCG@10 tous 0.0122  connus 0.0166
+popularité (180 derniers jours)          NDCG@10 tous 0.0131  connus 0.0178
+popularité (365 derniers jours)          NDCG@10 tous 0.0106  connus 0.0144
+ItemKNN (k = 50)                         NDCG@10 tous 0.0044  connus 0.0060
+ItemKNN (k = 100)                        NDCG@10 tous 0.0043  connus 0.0060
+ItemKNN (k = 200)                        NDCG@10 tous 0.0046  connus 0.0064
+ItemKNN (k = 400)                        NDCG@10 tous 0.0047  connus 0.0065
+EASE (λ = 100)                           NDCG@10 tous 0.0082  connus 0.0111
+EASE (λ = 300)                           NDCG@10 tous 0.0079  connus 0.0107
+EASE (λ = 1000)                          NDCG@10 tous 0.0079  connus 0.0106
+EASE (λ = 3000)                          NDCG@10 tous 0.0078  connus 0.0105
+contenu (demi-vie 2)                     NDCG@10 tous 0.0078  connus 0.0076
+contenu (demi-vie 5)                     NDCG@10 tous 0.0071  connus 0.0069
+contenu (demi-vie 20)                    NDCG@10 tous 0.0064  connus 0.0059
+hybride EASE + contenu (α = 0.1)         NDCG@10 tous 0.0086  connus 0.0114
+hybride EASE + contenu (α = 0.25)        NDCG@10 tous 0.0087  connus 0.0116
+hybride EASE + contenu (α = 0.5)         NDCG@10 tous 0.0091  connus 0.0121
+hybride EASE + contenu (α = 0.75)        NDCG@10 tous 0.0098  connus 0.0130
+hybride EASE + contenu (α = 0.9)         NDCG@10 tous 0.0107  connus 0.0138
+hybride + popularité récente (β = 0.1)   NDCG@10 tous 0.0205  connus 0.0276
+hybride + popularité récente (β = 0.25)  NDCG@10 tous 0.0202  connus 0.0273
+hybride + popularité récente (β = 0.5)   NDCG@10 tous 0.0158  connus 0.0215
+hybride + popularité récente (β = 0.75)  NDCG@10 tous 0.0136  connus 0.0184
+{
+ "popularite": "popularité (180 derniers jours)",
+ "itemknn": "ItemKNN (k = 400)",
+ "ease": "EASE (λ = 100)",
+ "contenu": "contenu (demi-vie 2)",
+ "hybride": "hybride EASE + contenu (α = 0.9)",
+ "tendance": "hybride + popularité récente (β = 0.1)"
+}

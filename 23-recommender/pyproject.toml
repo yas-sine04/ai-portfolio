@@ -1,0 +1,26 @@
+[project]
+name = "recsys"
+version = "0.1.0"
+description = "Recommandation de jeux vidéo (Amazon Reviews 2023) : collaboratif, contenu, démarrage à froid"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "pandas", "torch", "transformers", "fastapi", "uvicorn", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "httpx"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::UserWarning"]
