@@ -19,10 +19,16 @@ production. Chaque projet est testé, reproductible et documenté avec des résu
 | 10 | [Extraction structurée de reçus](10-structured-extraction) | SROIE, **schéma Pydantic**, nouvelles tentatives guidées par l'erreur, **décodage contraint par grammaire**, découpage par magasin | 63 % de reçus entièrement justes vs 44 % pour les règles (+19 pts, p = 0,001) |
 | 11 | [Fine-tuning LoRA sur CPU](11-llm-finetuning) | Qwen2.5-0.5B, **LoRA** (1,75 % des poids), perte masquée sur le prompt, boucle explicite, 69 min sur CPU | 64 % vs 4 % avant fine-tuning, au niveau d'un modèle 8× plus gros |
 | 12 | ⭐ [Assistant documentaire en production](12-doc-assistant) | FastAPI + **SSE**, citations cliquables, refus hors périmètre, Prometheus, journal d'usage anonyme, **Docker Compose** (LLM + API), non-régression de bout en bout | Bonne fiche 11/12 · refus 3/3 · sources en 1 s, réponse complète en 25 à 40 s sur CPU |
+| 13 | [Agent à outils](13-tool-agent) | **Function calling** avec une boucle d'agent écrite à la main : calculatrice sûre, SQL en lecture seule, Wikipédia ; 44 questions aux réponses vérifiées | 40/44 (91 %) vs 13/44 pour le même modèle sans outils |
+| 14 | [Serveur MCP météo](14-mcp-server) | **Model Context Protocol** (SDK officiel, stdio et HTTP), API Open-Meteo, testé avec un vrai client MCP, Docker | 21/23 (91 %) vs 1/23 sans outils |
+| 15 | [Détection d'EPI sur chantier](15-object-detection) | **YOLO11 fine-tuné sur CPU**, AP recalculée par mon code avec IC bootstrap, ablation de l'augmentation, repérage des images en infraction | mAP50 77,2 % · infraction « sans casque » : F1 0,90 |
+| 16 | [Segmentation de polypes](16-medical-segmentation) | **U-Net** avec encodeur ResNet18 ImageNet vs appris de zéro, évaluation à la résolution d'origine, contrôle des quasi-doublons | Dice 0,870 vs 0,820 de zéro et 0,401 pour la référence |
+| 17 | [Assistant de réunion](17-meeting-assistant) | **Whisper + diarisation** (VAD, empreintes vocales, regroupement) + compte rendu par LLM, chaque étape évaluée sur AMI | WER 27,3 % · DER 15,9 % · ROUGE-1 36,3 vs 27,2 pour l'extractif |
+| 18 | ⭐ [Agent analyste de données](18-data-analyst-agent) | Question → **SQL validé (sqlglot) et exécuté en lecture seule**, correction sur erreur, graphique automatique, import de CSV, FastAPI + Docker ; mesuré contre le prompt officiel de BIRD | BIRD test : 11,2 %, à égalité avec la référence (p = 1) · 3,4× plus rapide · requêtes invalides 21 → 4 |
 
-**119 tests automatisés** au total, exécutés par la CI GitHub Actions (plus un build et un smoke test
-de l'image Docker). Les projets LLM (07 à 12) sont testés avec des LLM et des tokeniseurs factices :
-la CI n'a besoin ni de GPU, ni de modèle, ni de clé d'API.
+**301 tests automatisés** au total, exécutés par la CI GitHub Actions (plus le build et un smoke test
+de deux images Docker). Les projets à base de LLM sont testés avec des LLM, des tokeniseurs et des API
+factices : la CI n'a besoin ni de GPU, ni de modèle, ni de clé d'API.
 
 ## Compétences démontrées
 
@@ -32,10 +38,15 @@ la CI n'a besoin ni de GPU, ni de modèle, ni de clé d'API.
 - **LLM / IA générative** : RAG (découpage, recherche hybride, reranking), évaluation par LLM juge
   validé contre des annotations, extraction structurée (Pydantic, grammaires JSON), fine-tuning LoRA,
   LLM local (llama.cpp), streaming SSE.
+- **Agents** : appel d'outils (function calling) avec boucle écrite à la main, serveur MCP, text-to-SQL
+  avec validation statique et exécution en lecture seule, évaluation sur benchmark public (BIRD).
+- **Vision et audio** : détection d'objets (YOLO11), segmentation médicale (U-Net, transfert depuis
+  ImageNet), transcription (Whisper), diarisation (VAD, empreintes vocales, regroupement).
 - **MLOps / production** : FastAPI, Pydantic, Docker multi-étapes, Prometheus, logs structurés, CI,
   tests de non-régression, profilage et optimisation de latence.
-- **Rigueur** : aucune fuite de données (splits temporels, seuils choisis hors test), intervalles de
-  confiance, limites documentées.
+- **Rigueur** : aucune fuite de données (splits temporels, seuils choisis hors test), test lu une seule
+  fois, références simples systématiques, intervalles de confiance et tests appariés, résultats négatifs
+  rapportés tels quels, limites documentées.
 
 ## Reproduire
 
@@ -44,5 +55,8 @@ python -m venv .venv && source .venv/bin/activate
 bash scripts/download_data.sh            # Telco, Credit Card Fraud, M5, fiches travail-emploi (AgentPublic), SROIE
 cd 01-churn-prediction && make install train test
 ```
+
+Les projets 15 à 18 téléchargent leurs propres données avec `make data` (construction-safety de Roboflow 100,
+Kvasir-SEG, AMI, BIRD Mini-Dev). Le projet 14 interroge l'API publique Open-Meteo, sans téléchargement.
 
 Chaque projet a son README (démarche, résultats, limites) et un `Makefile`.

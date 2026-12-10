@@ -63,6 +63,28 @@ jobs:
             install: >-
               pip install torch --index-url https://download.pytorch.org/whl/cpu &&
               pip install -e 07-rag-chatbot -e 08-advanced-rag -e "12-doc-assistant[dev]"
+          - project: 13-tool-agent
+            python: "3.13"
+            install: pip install -e "13-tool-agent[dev]"
+          - project: 14-mcp-server
+            python: "3.13"
+            install: pip install -e "14-mcp-server[dev]"
+          - project: 15-object-detection
+            python: "3.13"
+            install: >-
+              pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e "15-object-detection[dev]"
+          - project: 16-medical-segmentation
+            python: "3.13"
+            install: >-
+              pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e "16-medical-segmentation[dev]"
+          - project: 17-meeting-assistant
+            python: "3.13"
+            install: pip install -e "17-meeting-assistant[dev]"
+          - project: 18-data-analyst-agent
+            python: "3.13"
+            install: pip install -e "18-data-analyst-agent[dev]"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -87,3 +109,12 @@ jobs:
           docker run -d --name api -p 8000:8000 churn-api:ci
           for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 1; done
           curl -sf localhost:8000/model/info
+      - name: Build analyst image
+        run: docker build -t data-analyst-agent:ci 18-data-analyst-agent
+      - name: Smoke test (sans LLM)
+        run: |
+          docker run -d --name analyst -p 8001:8000 data-analyst-agent:ci
+          for i in $(seq 1 30); do curl -sf localhost:8001/api/health && break; sleep 1; done
+          printf 'ville;habitants\nLyon;522250\nLille;236710\n' > villes.csv
+          curl -sf -F file=@villes.csv localhost:8001/api/upload | grep -q import_villes
+          curl -sf localhost:8001/api/databases/import_villes/schema | grep -q habitants
