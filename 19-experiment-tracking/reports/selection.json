@@ -1,0 +1,25 @@
+{
+  "choix": "lgbm-optuna",
+  "regle": "plus petite MAE de validation hors fuite et hors ablation",
+  "objectif": "l2_log",
+  "params": {
+    "learning_rate": 0.02139941757347016,
+    "num_leaves": 363,
+    "min_data_in_leaf": 116,
+    "feature_fraction": 0.6969121881917131,
+    "bagging_fraction": 0.7636624869187492,
+    "lambda_l2": 0.8703317092383835,
+    "cat_smooth": 42.28738938623529,
+    "bagging_freq": 1
+  },
+  "best_iteration": 1095,
+  "run_id_validation": "927e78b2079540d3823a414ba9aebb00",
+  "candidats_mae_val": {
+    "reference-mediane-globale": 7.8876308185963255,
+    "reference-mediane-paire": 4.291608437973495,
+    "reference-mediane-paire-tranche": 3.912241594433318,
+    "ridge-log": 5.053724351540093,
+    "lgbm-defaut": 3.5186803076812385,
+    "lgbm-optuna": 3.3150357523844947
+  }
+}

@@ -1,0 +1,51 @@
+2026/12/10 10:36:39 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/10 10:36:39 INFO mlflow.store.db.utils: Updating database tables
+données : 2898428 courses d'entraînement, 2944854 de validation (13 s)
+lgbm-defaut                              MAE val 3.519
+lgbm-defaut-sans-zones                   MAE val 3.616
+lgbm-defaut-sans-temps                   MAE val 4.089
+lgbm-defaut-sans-geometrie               MAE val 4.007
+lgbm-defaut-sans-passagers               MAE val 3.534
+lgbm-defaut-FUITE-distance-mesuree       MAE val 2.952
+[I 2026-12-10 10:39:00,561] A new study created in memory with name: no-name-13ae9b19-3a0a-4fd2-b00a-b0aec62778a5
+essai 00 l2_log  MAE 3.345 (324 arbres)
+essai 01 l1      MAE 3.379 (1500 arbres)
+essai 02 l2_log  MAE 3.344 (363 arbres)
+essai 03 l1      MAE 3.358 (105 arbres)
+essai 04 l2_log  MAE 3.358 (687 arbres)
+essai 05 l2_log  MAE 3.360 (1363 arbres)
+essai 06 l1      MAE 3.398 (111 arbres)
+essai 07 huber   MAE 3.378 (1185 arbres)
+essai 08 l2      MAE 3.442 (233 arbres)
+essai 09 huber   MAE 3.375 (456 arbres)
+essai 10 l2_log  MAE 3.350 (154 arbres)
+essai 11 l2_log  MAE 3.347 (149 arbres)
+essai 12 l2_log  MAE 3.349 (333 arbres)
+essai 13 l2_log  MAE 3.346 (666 arbres)
+essai 14 l2_log  MAE 3.341 (779 arbres)
+essai 15 l2_log  MAE 3.347 (359 arbres)
+essai 16 l2_log  MAE 3.348 (245 arbres)
+essai 17 l2_log  MAE 3.346 (607 arbres)
+essai 18 l2_log  MAE 3.341 (933 arbres)
+essai 19 l2_log  MAE 3.345 (326 arbres)
+essai 20 l2_log  MAE 3.349 (1105 arbres)
+essai 21 l2_log  MAE 3.343 (821 arbres)
+essai 22 l2_log  MAE 3.345 (618 arbres)
+essai 23 l2_log  MAE 3.341 (1276 arbres)
+essai 24 l2_log  MAE 3.340 (693 arbres)
+essai 25 l2_log  MAE 3.338 (527 arbres)
+essai 26 l2_log  MAE 3.339 (530 arbres)
+essai 27 l2_log  MAE 3.340 (369 arbres)
+essai 28 l2_log  MAE 3.339 (571 arbres)
+essai 29 l2_log  MAE 3.341 (434 arbres)
+essai 30 l2_log  MAE 3.339 (632 arbres)
+essai 31 l2_log  MAE 3.336 (974 arbres)
+essai 32 l2_log  MAE 3.339 (447 arbres)
+essai 33 l2_log  MAE 3.341 (642 arbres)
+essai 34 l2_log  MAE 3.346 (374 arbres)
+essai 35 l2_log  MAE 3.343 (342 arbres)
+essai 36 l2_log  MAE 3.339 (591 arbres)
+essai 37 l2_log  MAE 3.341 (525 arbres)
+essai 38 l2_log  MAE 3.339 (639 arbres)
+essai 39 l2_log  MAE 3.340 (642 arbres)
+choix : lgbm-optuna (MAE val 3.315) ; durée totale 4161 s

@@ -31,3 +31,6 @@ models_cache/
 15-object-detection/sorties/
 # Projet 16 : poids des U-Net (57 Mo et 13 Mo), reproduits par make train
 16-medical-segmentation/models/*.pt
+19-experiment-tracking/mlflow.db
+19-experiment-tracking/mlartifacts/
+19-experiment-tracking/reports/*.npy

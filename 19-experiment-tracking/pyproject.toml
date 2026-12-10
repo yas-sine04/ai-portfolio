@@ -1,0 +1,32 @@
+[project]
+name = "taxi-eta"
+version = "1.0.0"
+description = "Durée des courses de taxi new-yorkaises : suivi d'expériences et registre de modèles avec MLflow"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2", "numpy", "pyarrow", "scikit-learn>=1.5", "lightgbm>=4.0", "mlflow>=3.0",
+  "optuna>=4.0", "matplotlib", "pyshp", "shapely>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+taxi-eta = "taxi_eta.predict:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+  # avertissements internes à MLflow et SQLAlchemy, sans action possible de notre côté
+  "ignore::DeprecationWarning:mlflow.*",
+  "ignore:.*noload.*",
+  "ignore:Operation with range is deprecated",
+  "ignore:Hint. Inferred schema contains integer",
+]

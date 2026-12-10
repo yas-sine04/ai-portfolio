@@ -1,0 +1,27 @@
+2026/12/10 11:59:47 WARNING mlflow.pyfunc: Passing a Python object as `python_model` causes it to be serialized using CloudPickle, it requires exercising caution as Python object serialization mechanisms may execute arbitrary code during deserialization.Consider using a file path (str or Path) instead. See https://mlflow.org/docs/latest/ml/model/models-from-code/ for details.
+2026/12/10 11:59:47 INFO mlflow.pyfunc: Validating input example against model signature
+Downloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 36.06it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 35.86it/s]
+Downloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 2185.67it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1790.91it/s]
+Downloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 2400.86it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1790.14it/s]
+2026/12/10 11:59:47 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.
+Successfully registered model 'duree-course-taxi'.
+Created version '1' of model 'duree-course-taxi'.
+{
+  "champion": {
+    "mae": 3.43445169350727,
+    "rmse": 5.480595081280464,
+    "medae": 2.3144168394390228,
+    "r2": 0.8116007403960224,
+    "biais": -0.7405358514704871,
+    "mae_ic_bas": 3.3369506807333926,
+    "mae_ic_haut": 3.56164168984669
+  },
+  "champion_vs_reference": {
+    "delta_mae": -0.6185258174399122,
+    "ic_bas": -0.6749446133526144,
+    "ic_haut": -0.5634416604483353,
+    "p_bootstrap": 0.0,
+    "jours": 31
+  },
+  "version_registre": 1
+}
