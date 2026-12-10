@@ -1,0 +1,482 @@
+2024-04-01 jamais 3.621 mensuelle 3.621 alerte-performance 3.621 alerte-derive 3.621
+2024-04-08 jamais 3.525 mensuelle 3.525 alerte-performance 3.525 alerte-derive 3.525
+2024-04-15 jamais 3.661 mensuelle 3.661 alerte-performance 3.661 alerte-derive 3.661
+2024-04-22 jamais 3.687 mensuelle 3.687 alerte-performance 3.687 alerte-derive 3.687
+2024-04-29 jamais 3.559 mensuelle 3.559 alerte-performance 3.559 alerte-derive 3.559
+mensuelle            réentraîné avant 2024-05-06 sur 2024-03-01 → 2024-05-01
+2024-05-06 jamais 3.972 mensuelle 4.067 alerte-performance 3.972 alerte-derive 3.972
+alerte-performance   réentraîné avant 2024-05-13 sur 2024-03-18 → 2024-05-13
+2024-05-13 jamais 4.339 mensuelle 4.464 alerte-performance 4.026 alerte-derive 4.339
+2024-05-20 jamais 3.840 mensuelle 3.952 alerte-performance 3.748 alerte-derive 3.840
+2024-05-27 jamais 3.913 mensuelle 4.003 alerte-performance 3.930 alerte-derive 3.913
+mensuelle            réentraîné avant 2024-06-03 sur 2024-04-01 → 2024-06-01
+2024-06-03 jamais 3.993 mensuelle 3.766 alerte-performance 3.797 alerte-derive 3.993
+2024-06-10 jamais 3.480 mensuelle 3.483 alerte-performance 3.554 alerte-derive 3.480
+2024-06-17 jamais 3.673 mensuelle 3.566 alerte-performance 3.723 alerte-derive 3.673
+2024-06-24 jamais 4.398 mensuelle 4.145 alerte-performance 4.193 alerte-derive 4.398
+mensuelle            réentraîné avant 2024-07-01 sur 2024-05-01 → 2024-07-01
+alerte-performance   réentraîné avant 2024-07-01 sur 2024-05-06 → 2024-07-01
+2024-07-01 jamais 3.817 mensuelle 4.458 alerte-performance 4.473 alerte-derive 3.817
+2024-07-08 jamais 3.686 mensuelle 3.919 alerte-performance 3.939 alerte-derive 3.686
+2024-07-15 jamais 3.685 mensuelle 3.856 alerte-performance 3.863 alerte-derive 3.685
+2024-07-22 jamais 3.639 mensuelle 3.987 alerte-performance 4.008 alerte-derive 3.639
+alerte-performance   réentraîné avant 2024-07-29 sur 2024-06-03 → 2024-07-29
+2024-07-29 jamais 3.618 mensuelle 3.917 alerte-performance 3.518 alerte-derive 3.618
+mensuelle            réentraîné avant 2024-08-05 sur 2024-06-01 → 2024-08-01
+2024-08-05 jamais 3.757 mensuelle 3.622 alerte-performance 3.631 alerte-derive 3.757
+2024-08-12 jamais 3.580 mensuelle 3.508 alerte-performance 3.525 alerte-derive 3.580
+2024-08-19 jamais 3.669 mensuelle 3.548 alerte-performance 3.564 alerte-derive 3.669
+2024-08-26 jamais 3.538 mensuelle 3.445 alerte-performance 3.437 alerte-derive 3.538
+mensuelle            réentraîné avant 2024-09-02 sur 2024-07-01 → 2024-09-01
+2024-09-02 jamais 4.157 mensuelle 4.440 alerte-performance 4.207 alerte-derive 4.157
+alerte-performance   réentraîné avant 2024-09-09 sur 2024-07-15 → 2024-09-09
+2024-09-09 jamais 4.256 mensuelle 4.702 alerte-performance 4.043 alerte-derive 4.256
+2024-09-16 jamais 4.283 mensuelle 4.731 alerte-performance 3.995 alerte-derive 4.283
+2024-09-23 jamais 4.917 mensuelle 5.401 alerte-performance 4.605 alerte-derive 4.917
+2024-09-30 jamais 3.805 mensuelle 4.015 alerte-performance 3.899 alerte-derive 3.805
+mensuelle            réentraîné avant 2024-10-07 sur 2024-08-01 → 2024-10-01
+alerte-performance   réentraîné avant 2024-10-07 sur 2024-08-12 → 2024-10-07
+2024-10-07 jamais 4.091 mensuelle 3.883 alerte-performance 4.151 alerte-derive 4.091
+2024-10-14 jamais 4.316 mensuelle 4.055 alerte-performance 4.274 alerte-derive 4.316
+2024-10-21 jamais 4.084 mensuelle 3.954 alerte-performance 4.044 alerte-derive 4.084
+2024-10-28 jamais 3.952 mensuelle 3.908 alerte-performance 4.014 alerte-derive 3.952
+mensuelle            réentraîné avant 2024-11-04 sur 2024-09-01 → 2024-11-01
+alerte-performance   réentraîné avant 2024-11-04 sur 2024-09-09 → 2024-11-04
+2024-11-04 jamais 3.997 mensuelle 4.009 alerte-performance 4.034 alerte-derive 3.997
+2024-11-11 jamais 4.108 mensuelle 4.048 alerte-performance 4.086 alerte-derive 4.108
+2024-11-18 jamais 4.089 mensuelle 4.123 alerte-performance 4.127 alerte-derive 4.089
+2024-11-25 jamais 4.257 mensuelle 4.357 alerte-performance 4.311 alerte-derive 4.257
+mensuelle            réentraîné avant 2024-12-02 sur 2024-10-01 → 2024-12-01
+alerte-performance   réentraîné avant 2024-12-02 sur 2024-10-07 → 2024-12-02
+2024-12-02 jamais 5.004 mensuelle 5.486 alerte-performance 5.406 alerte-derive 5.004
+2024-12-09 jamais 5.480 mensuelle 6.009 alerte-performance 5.918 alerte-derive 5.480
+2024-12-16 jamais 4.647 mensuelle 5.106 alerte-performance 5.040 alerte-derive 4.647
+2024-12-23 jamais 4.592 mensuelle 4.275 alerte-performance 4.316 alerte-derive 4.592
+alerte-performance   réentraîné avant 2024-12-30 sur 2024-11-04 → 2024-12-30
+2024-12-30 jamais 3.590 mensuelle 3.914 alerte-performance 3.737 alerte-derive 3.590
+mensuelle            réentraîné avant 2025-01-06 sur 2024-11-01 → 2025-01-01
+2025-01-06 jamais 3.024 mensuelle 3.538 alerte-performance 3.266 alerte-derive 3.024
+2025-01-13 jamais 3.063 mensuelle 3.462 alerte-performance 3.234 alerte-derive 3.063
+2025-01-20 jamais 3.046 mensuelle 3.450 alerte-performance 3.240 alerte-derive 3.046
+2025-01-27 jamais 3.126 mensuelle 3.400 alerte-performance 3.225 alerte-derive 3.126
+mensuelle            réentraîné avant 2025-02-03 sur 2024-12-01 → 2025-02-01
+2025-02-03 jamais 3.230 mensuelle 3.268 alerte-performance 3.346 alerte-derive 3.230
+2025-02-10 jamais 3.229 mensuelle 3.155 alerte-performance 3.246 alerte-derive 3.229
+2025-02-17 jamais 3.058 mensuelle 3.074 alerte-performance 3.237 alerte-derive 3.058
+2025-02-24 jamais 3.095 mensuelle 3.054 alerte-performance 3.192 alerte-derive 3.095
+mensuelle            réentraîné avant 2025-03-03 sur 2025-01-01 → 2025-03-01
+2025-03-03 jamais 3.230 mensuelle 3.127 alerte-performance 3.277 alerte-derive 3.230
+2025-03-10 jamais 3.353 mensuelle 3.288 alerte-performance 3.434 alerte-derive 3.353
+2025-03-17 jamais 3.444 mensuelle 3.373 alerte-performance 3.479 alerte-derive 3.444
+2025-03-24 jamais 3.324 mensuelle 3.236 alerte-performance 3.395 alerte-derive 3.324
+2025-03-31 jamais 3.410 mensuelle 3.373 alerte-performance 3.424 alerte-derive 3.410
+mensuelle            réentraîné avant 2025-04-07 sur 2025-02-01 → 2025-04-01
+2025-04-07 jamais 3.302 mensuelle 3.303 alerte-performance 3.382 alerte-derive 3.302
+2025-04-14 jamais 3.461 mensuelle 3.262 alerte-performance 3.465 alerte-derive 3.461
+2025-04-21 jamais 3.612 mensuelle 3.655 alerte-performance 3.693 alerte-derive 3.612
+2025-04-28 jamais 3.661 mensuelle 3.759 alerte-performance 3.765 alerte-derive 3.661
+mensuelle            réentraîné avant 2025-05-05 sur 2025-03-01 → 2025-05-01
+2025-05-05 jamais 3.976 mensuelle 3.705 alerte-performance 4.076 alerte-derive 3.976
+alerte-performance   réentraîné avant 2025-05-12 sur 2025-03-17 → 2025-05-12
+2025-05-12 jamais 4.447 mensuelle 4.128 alerte-performance 4.087 alerte-derive 4.447
+2025-05-19 jamais 3.907 mensuelle 3.737 alerte-performance 3.749 alerte-derive 3.907
+2025-05-26 jamais 3.764 mensuelle 3.770 alerte-performance 3.938 alerte-derive 3.764
+mensuelle            réentraîné avant 2025-06-02 sur 2025-04-01 → 2025-06-01
+2025-06-02 jamais 3.875 mensuelle 3.734 alerte-performance 3.796 alerte-derive 3.875
+2025-06-09 jamais 3.693 mensuelle 3.556 alerte-performance 3.614 alerte-derive 3.693
+2025-06-16 jamais 3.644 mensuelle 3.480 alerte-performance 3.633 alerte-derive 3.644
+2025-06-23 jamais 4.017 mensuelle 3.819 alerte-performance 3.825 alerte-derive 4.017
+alerte-performance   réentraîné avant 2025-06-30 sur 2025-05-05 → 2025-06-30
+2025-06-30 jamais 3.742 mensuelle 3.797 alerte-performance 4.034 alerte-derive 3.742
+mensuelle            réentraîné avant 2025-07-07 sur 2025-05-01 → 2025-07-01
+alerte-derive        réentraîné avant 2025-07-07 sur 2025-05-12 → 2025-07-07
+2025-07-07 jamais 3.687 mensuelle 3.645 alerte-performance 3.780 alerte-derive 3.976
+2025-07-14 jamais 3.681 mensuelle 3.606 alerte-performance 3.712 alerte-derive 4.030
+2025-07-21 jamais 3.641 mensuelle 3.587 alerte-performance 3.691 alerte-derive 4.054
+2025-07-28 jamais 3.773 mensuelle 3.689 alerte-performance 3.806 alerte-derive 4.096
+mensuelle            réentraîné avant 2025-08-04 sur 2025-06-01 → 2025-08-01
+2025-08-04 jamais 3.684 mensuelle 3.736 alerte-performance 3.792 alerte-derive 3.862
+2025-08-11 jamais 3.647 mensuelle 3.780 alerte-performance 3.788 alerte-derive 3.767
+2025-08-18 jamais 3.645 mensuelle 3.718 alerte-performance 3.786 alerte-derive 3.763
+2025-08-25 jamais 3.761 mensuelle 3.884 alerte-performance 3.954 alerte-derive 3.733
+mensuelle            réentraîné avant 2025-09-01 sur 2025-07-01 → 2025-09-01
+alerte-performance   réentraîné avant 2025-09-01 sur 2025-07-07 → 2025-09-01
+2025-09-01 jamais 3.849 mensuelle 3.932 alerte-performance 3.986 alerte-derive 4.420
+2025-09-08 jamais 4.318 mensuelle 4.652 alerte-performance 4.669 alerte-derive 5.306
+2025-09-15 jamais 4.335 mensuelle 4.647 alerte-performance 4.662 alerte-derive 5.308
+2025-09-22 jamais 4.611 mensuelle 4.841 alerte-performance 4.849 alerte-derive 5.356
+alerte-performance   réentraîné avant 2025-09-29 sur 2025-08-04 → 2025-09-29
+2025-09-29 jamais 4.115 mensuelle 4.347 alerte-performance 4.150 alerte-derive 4.830
+mensuelle            réentraîné avant 2025-10-06 sur 2025-08-01 → 2025-10-01
+2025-10-06 jamais 4.308 mensuelle 4.064 alerte-performance 4.145 alerte-derive 5.222
+2025-10-13 jamais 4.206 mensuelle 3.913 alerte-performance 3.938 alerte-derive 5.111
+2025-10-20 jamais 4.134 mensuelle 3.805 alerte-performance 3.926 alerte-derive 5.115
+alerte-performance   réentraîné avant 2025-10-27 sur 2025-09-01 → 2025-10-27
+2025-10-27 jamais 4.729 mensuelle 4.387 alerte-performance 4.368 alerte-derive 5.717
+mensuelle            réentraîné avant 2025-11-03 sur 2025-09-01 → 2025-11-01
+2025-11-03 jamais 4.206 mensuelle 4.172 alerte-performance 3.880 alerte-derive 5.201
+2025-11-10 jamais 4.439 mensuelle 4.266 alerte-performance 4.095 alerte-derive 5.497
+2025-11-17 jamais 4.151 mensuelle 4.104 alerte-performance 3.843 alerte-derive 5.168
+alerte-performance   réentraîné avant 2025-11-24 sur 2025-09-29 → 2025-11-24
+2025-11-24 jamais 4.371 mensuelle 4.675 alerte-performance 4.456 alerte-derive 4.763
+mensuelle            réentraîné avant 2025-12-01 sur 2025-10-01 → 2025-12-01
+2025-12-01 jamais 5.009 mensuelle 5.526 alerte-performance 4.381 alerte-derive 6.124
+2025-12-08 jamais 5.228 mensuelle 5.846 alerte-performance 4.596 alerte-derive 6.374
+2025-12-15 jamais 4.744 mensuelle 5.256 alerte-performance 4.271 alerte-derive 5.764
+alerte-performance   réentraîné avant 2025-12-22 sur 2025-10-27 → 2025-12-22
+2025-12-22 jamais 4.467 mensuelle 4.207 alerte-performance 4.828 alerte-derive 4.517
+{
+ "jamais": {
+  "description": "le champion de départ reste en service",
+  "mae": 3.909291418363573,
+  "reentrainements": 0,
+  "detail": [],
+  "contre_jamais": null,
+  "contre_mensuelle": {
+   "delta_mae": -0.05733365282372471,
+   "ic_bas": -0.0850639392668784,
+   "ic_haut": -0.03125848930758599,
+   "jours": 637
+  }
+ },
+ "mensuelle": {
+  "description": "au début de chaque mois, réentraînement sur les deux mois précédents",
+  "mae": 3.966625071187298,
+  "reentrainements": 20,
+  "detail": [
+   {
+    "semaine": "2024-05-06",
+    "fenetre": [
+     "2024-03-01",
+     "2024-05-01"
+    ],
+    "duree_s": 116.0
+   },
+   {
+    "semaine": "2024-06-03",
+    "fenetre": [
+     "2024-04-01",
+     "2024-06-01"
+    ],
+    "duree_s": 132.3
+   },
+   {
+    "semaine": "2024-07-01",
+    "fenetre": [
+     "2024-05-01",
+     "2024-07-01"
+    ],
+    "duree_s": 113.1
+   },
+   {
+    "semaine": "2024-08-05",
+    "fenetre": [
+     "2024-06-01",
+     "2024-08-01"
+    ],
+    "duree_s": 104.4
+   },
+   {
+    "semaine": "2024-09-02",
+    "fenetre": [
+     "2024-07-01",
+     "2024-09-01"
+    ],
+    "duree_s": 100.2
+   },
+   {
+    "semaine": "2024-10-07",
+    "fenetre": [
+     "2024-08-01",
+     "2024-10-01"
+    ],
+    "duree_s": 106.9
+   },
+   {
+    "semaine": "2024-11-04",
+    "fenetre": [
+     "2024-09-01",
+     "2024-11-01"
+    ],
+    "duree_s": 110.5
+   },
+   {
+    "semaine": "2024-12-02",
+    "fenetre": [
+     "2024-10-01",
+     "2024-12-01"
+    ],
+    "duree_s": 108.4
+   },
+   {
+    "semaine": "2025-01-06",
+    "fenetre": [
+     "2024-11-01",
+     "2025-01-01"
+    ],
+    "duree_s": 104.8
+   },
+   {
+    "semaine": "2025-02-03",
+    "fenetre": [
+     "2024-12-01",
+     "2025-02-01"
+    ],
+    "duree_s": 115.1
+   },
+   {
+    "semaine": "2025-03-03",
+    "fenetre": [
+     "2025-01-01",
+     "2025-03-01"
+    ],
+    "duree_s": 102.5
+   },
+   {
+    "semaine": "2025-04-07",
+    "fenetre": [
+     "2025-02-01",
+     "2025-04-01"
+    ],
+    "duree_s": 102.1
+   },
+   {
+    "semaine": "2025-05-05",
+    "fenetre": [
+     "2025-03-01",
+     "2025-05-01"
+    ],
+    "duree_s": 103.7
+   },
+   {
+    "semaine": "2025-06-02",
+    "fenetre": [
+     "2025-04-01",
+     "2025-06-01"
+    ],
+    "duree_s": 103.3
+   },
+   {
+    "semaine": "2025-07-07",
+    "fenetre": [
+     "2025-05-01",
+     "2025-07-01"
+    ],
+    "duree_s": 103.0
+   },
+   {
+    "semaine": "2025-08-04",
+    "fenetre": [
+     "2025-06-01",
+     "2025-08-01"
+    ],
+    "duree_s": 103.4
+   },
+   {
+    "semaine": "2025-09-01",
+    "fenetre": [
+     "2025-07-01",
+     "2025-09-01"
+    ],
+    "duree_s": 106.9
+   },
+   {
+    "semaine": "2025-10-06",
+    "fenetre": [
+     "2025-08-01",
+     "2025-10-01"
+    ],
+    "duree_s": 104.9
+   },
+   {
+    "semaine": "2025-11-03",
+    "fenetre": [
+     "2025-09-01",
+     "2025-11-01"
+    ],
+    "duree_s": 124.2
+   },
+   {
+    "semaine": "2025-12-01",
+    "fenetre": [
+     "2025-10-01",
+     "2025-12-01"
+    ],
+    "duree_s": 105.8
+   }
+  ],
+  "contre_jamais": {
+   "delta_mae": 0.05733365282372471,
+   "ic_bas": 0.03125848930758599,
+   "ic_haut": 0.08506393926687833,
+   "jours": 637
+  },
+  "contre_mensuelle": null
+ },
+ "alerte-performance": {
+  "description": "après une semaine en alerte de performance, réentraînement sur les 8 dernières semaines",
+  "mae": 3.9182737132701835,
+  "reentrainements": 15,
+  "detail": [
+   {
+    "semaine": "2024-05-13",
+    "fenetre": [
+     "2024-03-18",
+     "2024-05-13"
+    ],
+    "duree_s": 133.4
+   },
+   {
+    "semaine": "2024-07-01",
+    "fenetre": [
+     "2024-05-06",
+     "2024-07-01"
+    ],
+    "duree_s": 120.1
+   },
+   {
+    "semaine": "2024-07-29",
+    "fenetre": [
+     "2024-06-03",
+     "2024-07-29"
+    ],
+    "duree_s": 111.6
+   },
+   {
+    "semaine": "2024-09-09",
+    "fenetre": [
+     "2024-07-15",
+     "2024-09-09"
+    ],
+    "duree_s": 109.1
+   },
+   {
+    "semaine": "2024-10-07",
+    "fenetre": [
+     "2024-08-12",
+     "2024-10-07"
+    ],
+    "duree_s": 102.1
+   },
+   {
+    "semaine": "2024-11-04",
+    "fenetre": [
+     "2024-09-09",
+     "2024-11-04"
+    ],
+    "duree_s": 105.4
+   },
+   {
+    "semaine": "2024-12-02",
+    "fenetre": [
+     "2024-10-07",
+     "2024-12-02"
+    ],
+    "duree_s": 111.1
+   },
+   {
+    "semaine": "2024-12-30",
+    "fenetre": [
+     "2024-11-04",
+     "2024-12-30"
+    ],
+    "duree_s": 106.2
+   },
+   {
+    "semaine": "2025-05-12",
+    "fenetre": [
+     "2025-03-17",
+     "2025-05-12"
+    ],
+    "duree_s": 103.6
+   },
+   {
+    "semaine": "2025-06-30",
+    "fenetre": [
+     "2025-05-05",
+     "2025-06-30"
+    ],
+    "duree_s": 110.5
+   },
+   {
+    "semaine": "2025-09-01",
+    "fenetre": [
+     "2025-07-07",
+     "2025-09-01"
+    ],
+    "duree_s": 120.5
+   },
+   {
+    "semaine": "2025-09-29",
+    "fenetre": [
+     "2025-08-04",
+     "2025-09-29"
+    ],
+    "duree_s": 105.5
+   },
+   {
+    "semaine": "2025-10-27",
+    "fenetre": [
+     "2025-09-01",
+     "2025-10-27"
+    ],
+    "duree_s": 108.7
+   },
+   {
+    "semaine": "2025-11-24",
+    "fenetre": [
+     "2025-09-29",
+     "2025-11-24"
+    ],
+    "duree_s": 129.2
+   },
+   {
+    "semaine": "2025-12-22",
+    "fenetre": [
+     "2025-10-27",
+     "2025-12-22"
+    ],
+    "duree_s": 103.9
+   }
+  ],
+  "contre_jamais": {
+   "delta_mae": 0.008982294906610289,
+   "ic_bas": -0.016449271038659043,
+   "ic_haut": 0.03403868725234127,
+   "jours": 637
+  },
+  "contre_mensuelle": {
+   "delta_mae": -0.048351357917114424,
+   "ic_bas": -0.07813932050477303,
+   "ic_haut": -0.019194245116733236,
+   "jours": 637
+  }
+ },
+ "alerte-derive": {
+  "description": "après une semaine en alerte de dérive des entrées, réentraînement sur les 8 dernières semaines",
+  "mae": 4.08880206946155,
+  "reentrainements": 1,
+  "detail": [
+   {
+    "semaine": "2025-07-07",
+    "fenetre": [
+     "2025-05-12",
+     "2025-07-07"
+    ],
+    "duree_s": 102.3
+   }
+  ],
+  "contre_jamais": {
+   "delta_mae": 0.17951065109797648,
+   "ic_bas": 0.14837640464941174,
+   "ic_haut": 0.21100459452050002,
+   "jours": 637
+  },
+  "contre_mensuelle": {
+   "delta_mae": 0.12217699827425177,
+   "ic_bas": 0.0803245294840369,
+   "ic_haut": 0.16171572930390485,
+   "jours": 637
+  }
+ }
+}

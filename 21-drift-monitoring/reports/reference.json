@@ -1,0 +1,14 @@
+{
+ "mois": "2024-03",
+ "modele": "duree-course-taxi-suivi v1",
+ "courses": 50000,
+ "mae": 3.470174887052177,
+ "biais": -0.7690426137677039,
+ "mediane_duree": 12.608333333333334,
+ "mediane_prediction": 11.999366628614247,
+ "courses_peage": 21448,
+ "mae_peage": 3.0950971613823013,
+ "biais_peage": -0.9190981669415341,
+ "mediane_duree_peage": 10.95,
+ "seuil_alerte_performance": 3.8171923757573953
+}

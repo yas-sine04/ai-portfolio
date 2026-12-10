@@ -1,0 +1,158 @@
+{
+ "reference": {
+  "mois": "2024-03",
+  "modele": "duree-course-taxi-suivi v1",
+  "courses": 50000,
+  "mae": 3.470174887052177,
+  "biais": -0.7690426137677039,
+  "mediane_duree": 12.608333333333334,
+  "mediane_prediction": 11.999366628614247,
+  "courses_peage": 21448,
+  "mae_peage": 3.0950971613823013,
+  "biais_peage": -0.9190981669415341,
+  "mediane_duree_peage": 10.95,
+  "seuil_alerte_performance": 3.8171923757573953
+ },
+ "semaines_rejeu": 91,
+ "semaines_alerte_performance": 44,
+ "controle": {
+  "semaines": 4,
+  "ratio_mae_max": 1.0386813133546862,
+  "part_colonnes_derive_max": 0.0,
+  "derive_prediction_max": 0.0330802430991872,
+  "derive_duree_max": 0.0196875790820759,
+  "score_heure_max": 0.0253771087442583,
+  "score_distance_km_max": 0.0373293082641911,
+  "score_jour_semaine_max": 0.0455689755786534,
+  "score_zone_depart_max": 0.0422006336182629,
+  "score_zone_arrivee_max": 0.0404532569241547,
+  "score_passagers_max": 0.0272468298451456
+ },
+ "detecteurs": {
+  "alerte_derive": {
+   "description": "dérive des entrées (Evidently, ≥ 50 % des colonnes)",
+   "semaines_signalees": 7,
+   "vrais_positifs": 2,
+   "faux_positifs": 5,
+   "manques": 42,
+   "precision": 0.2857142857142857,
+   "rappel": 0.045454545454545456
+  },
+  "alerte_derive_prediction": {
+   "description": "dérive des prédictions (≥ 0,1)",
+   "semaines_signalees": 13,
+   "vrais_positifs": 5,
+   "faux_positifs": 8,
+   "manques": 39,
+   "precision": 0.38461538461538464,
+   "rappel": 0.11363636363636363
+  },
+  "une_colonne_en_derive": {
+   "description": "au moins une colonne d'entrée en dérive",
+   "semaines_signalees": 42,
+   "vrais_positifs": 22,
+   "faux_positifs": 20,
+   "manques": 22,
+   "precision": 0.5238095238095238,
+   "rappel": 0.5
+  }
+ },
+ "correlations": {
+  "part_colonnes_derive": {
+   "spearman": 0.17859070156745682,
+   "ic_bas": -0.18304200244126775,
+   "ic_haut": 0.4188403854751913
+  },
+  "derive_prediction": {
+   "spearman": 0.040404523013218674,
+   "ic_bas": -0.2862285334687602,
+   "ic_haut": 0.2746566889826281
+  },
+  "derive_duree": {
+   "spearman": 0.7164675903806339,
+   "ic_bas": 0.44504169845027164,
+   "ic_haut": 0.8695983931455097
+  },
+  "score_heure": {
+   "spearman": 0.043637521898391464,
+   "ic_bas": -0.2753011380210543,
+   "ic_haut": 0.2551250646840328
+  },
+  "score_distance_km": {
+   "spearman": 0.10817009077878643,
+   "ic_bas": -0.20229164918983567,
+   "ic_haut": 0.33717874157518196
+  },
+  "score_jour_semaine": {
+   "spearman": 0.08138238573021181,
+   "ic_bas": -0.2130476671602654,
+   "ic_haut": 0.3468985949509483
+  },
+  "score_zone_depart": {
+   "spearman": 0.07349896480331262,
+   "ic_bas": -0.27476259134208336,
+   "ic_haut": 0.29871395283502555
+  },
+  "score_zone_arrivee": {
+   "spearman": 0.09149546106067846,
+   "ic_bas": -0.26077496501489256,
+   "ic_haut": 0.326856865222133
+  },
+  "score_passagers": {
+   "spearman": 0.08515687211339384,
+   "ic_bas": -0.30569506397068524,
+   "ic_haut": 0.348940213078732
+  }
+ },
+ "colonnes_en_derive": {
+  "heure": 0,
+  "distance_km": 9,
+  "jour_semaine": 1,
+  "zone_depart": 24,
+  "zone_arrivee": 4,
+  "passagers": 40
+ },
+ "peage_urbain": {
+  "2024": {
+   "biais_peage": -1.5296666723867836,
+   "biais_hors": -1.502979340719392,
+   "jours": 303,
+   "courses_peage": 912752
+  },
+  "2025": {
+   "biais_peage": -1.284974471202928,
+   "biais_hors": -1.3326491811123726,
+   "jours": 303,
+   "courses_peage": 875365
+  },
+  "difference_de_differences": 0.07436204157683601,
+  "ic_bas": -0.05176529741175096,
+  "ic_haut": 0.20369666009498333
+ },
+ "passagers_inconnus": {
+  "2024-01": 0.04781005427769812,
+  "2024-02": 0.06252975529516913,
+  "2024-03": 0.12071083201795474,
+  "2024-04": 0.11807308247357318,
+  "2024-05": 0.11041973285158699,
+  "2024-06": 0.11809897911736333,
+  "2024-07": 0.09237226778597496,
+  "2024-08": 0.0884821378131067,
+  "2024-09": 0.13551083613123016,
+  "2024-10": 0.10462011407511079,
+  "2024-11": 0.1040951231692478,
+  "2024-12": 0.09035615382104685,
+  "2025-01": 0.15768340158190314,
+  "2025-02": 0.22882765092843996,
+  "2025-03": 0.22523022449016872,
+  "2025-04": 0.19202439279504316,
+  "2025-05": 0.2678188987703017,
+  "2025-06": 0.2889713879205476,
+  "2025-07": 0.2742300423950719,
+  "2025-08": 0.25527211130995714,
+  "2025-09": 0.257958230980348,
+  "2025-10": 0.23027622536216816,
+  "2025-11": 0.24932668542668907,
+  "2025-12": 0.2852445922469942
+ }
+}

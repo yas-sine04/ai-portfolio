@@ -1,0 +1,355 @@
+{
+ "jamais": {
+  "description": "le champion de départ reste en service",
+  "mae": 3.909291418363573,
+  "reentrainements": 0,
+  "detail": [],
+  "contre_jamais": null,
+  "contre_mensuelle": {
+   "delta_mae": -0.05733365282372471,
+   "ic_bas": -0.0850639392668784,
+   "ic_haut": -0.03125848930758599,
+   "jours": 637
+  }
+ },
+ "mensuelle": {
+  "description": "au début de chaque mois, réentraînement sur les deux mois précédents",
+  "mae": 3.966625071187298,
+  "reentrainements": 20,
+  "detail": [
+   {
+    "semaine": "2024-05-06",
+    "fenetre": [
+     "2024-03-01",
+     "2024-05-01"
+    ],
+    "duree_s": 116.0
+   },
+   {
+    "semaine": "2024-06-03",
+    "fenetre": [
+     "2024-04-01",
+     "2024-06-01"
+    ],
+    "duree_s": 132.3
+   },
+   {
+    "semaine": "2024-07-01",
+    "fenetre": [
+     "2024-05-01",
+     "2024-07-01"
+    ],
+    "duree_s": 113.1
+   },
+   {
+    "semaine": "2024-08-05",
+    "fenetre": [
+     "2024-06-01",
+     "2024-08-01"
+    ],
+    "duree_s": 104.4
+   },
+   {
+    "semaine": "2024-09-02",
+    "fenetre": [
+     "2024-07-01",
+     "2024-09-01"
+    ],
+    "duree_s": 100.2
+   },
+   {
+    "semaine": "2024-10-07",
+    "fenetre": [
+     "2024-08-01",
+     "2024-10-01"
+    ],
+    "duree_s": 106.9
+   },
+   {
+    "semaine": "2024-11-04",
+    "fenetre": [
+     "2024-09-01",
+     "2024-11-01"
+    ],
+    "duree_s": 110.5
+   },
+   {
+    "semaine": "2024-12-02",
+    "fenetre": [
+     "2024-10-01",
+     "2024-12-01"
+    ],
+    "duree_s": 108.4
+   },
+   {
+    "semaine": "2025-01-06",
+    "fenetre": [
+     "2024-11-01",
+     "2025-01-01"
+    ],
+    "duree_s": 104.8
+   },
+   {
+    "semaine": "2025-02-03",
+    "fenetre": [
+     "2024-12-01",
+     "2025-02-01"
+    ],
+    "duree_s": 115.1
+   },
+   {
+    "semaine": "2025-03-03",
+    "fenetre": [
+     "2025-01-01",
+     "2025-03-01"
+    ],
+    "duree_s": 102.5
+   },
+   {
+    "semaine": "2025-04-07",
+    "fenetre": [
+     "2025-02-01",
+     "2025-04-01"
+    ],
+    "duree_s": 102.1
+   },
+   {
+    "semaine": "2025-05-05",
+    "fenetre": [
+     "2025-03-01",
+     "2025-05-01"
+    ],
+    "duree_s": 103.7
+   },
+   {
+    "semaine": "2025-06-02",
+    "fenetre": [
+     "2025-04-01",
+     "2025-06-01"
+    ],
+    "duree_s": 103.3
+   },
+   {
+    "semaine": "2025-07-07",
+    "fenetre": [
+     "2025-05-01",
+     "2025-07-01"
+    ],
+    "duree_s": 103.0
+   },
+   {
+    "semaine": "2025-08-04",
+    "fenetre": [
+     "2025-06-01",
+     "2025-08-01"
+    ],
+    "duree_s": 103.4
+   },
+   {
+    "semaine": "2025-09-01",
+    "fenetre": [
+     "2025-07-01",
+     "2025-09-01"
+    ],
+    "duree_s": 106.9
+   },
+   {
+    "semaine": "2025-10-06",
+    "fenetre": [
+     "2025-08-01",
+     "2025-10-01"
+    ],
+    "duree_s": 104.9
+   },
+   {
+    "semaine": "2025-11-03",
+    "fenetre": [
+     "2025-09-01",
+     "2025-11-01"
+    ],
+    "duree_s": 124.2
+   },
+   {
+    "semaine": "2025-12-01",
+    "fenetre": [
+     "2025-10-01",
+     "2025-12-01"
+    ],
+    "duree_s": 105.8
+   }
+  ],
+  "contre_jamais": {
+   "delta_mae": 0.05733365282372471,
+   "ic_bas": 0.03125848930758599,
+   "ic_haut": 0.08506393926687833,
+   "jours": 637
+  },
+  "contre_mensuelle": null
+ },
+ "alerte-performance": {
+  "description": "après une semaine en alerte de performance, réentraînement sur les 8 dernières semaines",
+  "mae": 3.9182737132701835,
+  "reentrainements": 15,
+  "detail": [
+   {
+    "semaine": "2024-05-13",
+    "fenetre": [
+     "2024-03-18",
+     "2024-05-13"
+    ],
+    "duree_s": 133.4
+   },
+   {
+    "semaine": "2024-07-01",
+    "fenetre": [
+     "2024-05-06",
+     "2024-07-01"
+    ],
+    "duree_s": 120.1
+   },
+   {
+    "semaine": "2024-07-29",
+    "fenetre": [
+     "2024-06-03",
+     "2024-07-29"
+    ],
+    "duree_s": 111.6
+   },
+   {
+    "semaine": "2024-09-09",
+    "fenetre": [
+     "2024-07-15",
+     "2024-09-09"
+    ],
+    "duree_s": 109.1
+   },
+   {
+    "semaine": "2024-10-07",
+    "fenetre": [
+     "2024-08-12",
+     "2024-10-07"
+    ],
+    "duree_s": 102.1
+   },
+   {
+    "semaine": "2024-11-04",
+    "fenetre": [
+     "2024-09-09",
+     "2024-11-04"
+    ],
+    "duree_s": 105.4
+   },
+   {
+    "semaine": "2024-12-02",
+    "fenetre": [
+     "2024-10-07",
+     "2024-12-02"
+    ],
+    "duree_s": 111.1
+   },
+   {
+    "semaine": "2024-12-30",
+    "fenetre": [
+     "2024-11-04",
+     "2024-12-30"
+    ],
+    "duree_s": 106.2
+   },
+   {
+    "semaine": "2025-05-12",
+    "fenetre": [
+     "2025-03-17",
+     "2025-05-12"
+    ],
+    "duree_s": 103.6
+   },
+   {
+    "semaine": "2025-06-30",
+    "fenetre": [
+     "2025-05-05",
+     "2025-06-30"
+    ],
+    "duree_s": 110.5
+   },
+   {
+    "semaine": "2025-09-01",
+    "fenetre": [
+     "2025-07-07",
+     "2025-09-01"
+    ],
+    "duree_s": 120.5
+   },
+   {
+    "semaine": "2025-09-29",
+    "fenetre": [
+     "2025-08-04",
+     "2025-09-29"
+    ],
+    "duree_s": 105.5
+   },
+   {
+    "semaine": "2025-10-27",
+    "fenetre": [
+     "2025-09-01",
+     "2025-10-27"
+    ],
+    "duree_s": 108.7
+   },
+   {
+    "semaine": "2025-11-24",
+    "fenetre": [
+     "2025-09-29",
+     "2025-11-24"
+    ],
+    "duree_s": 129.2
+   },
+   {
+    "semaine": "2025-12-22",
+    "fenetre": [
+     "2025-10-27",
+     "2025-12-22"
+    ],
+    "duree_s": 103.9
+   }
+  ],
+  "contre_jamais": {
+   "delta_mae": 0.008982294906610289,
+   "ic_bas": -0.016449271038659043,
+   "ic_haut": 0.03403868725234127,
+   "jours": 637
+  },
+  "contre_mensuelle": {
+   "delta_mae": -0.048351357917114424,
+   "ic_bas": -0.07813932050477303,
+   "ic_haut": -0.019194245116733236,
+   "jours": 637
+  }
+ },
+ "alerte-derive": {
+  "description": "après une semaine en alerte de dérive des entrées, réentraînement sur les 8 dernières semaines",
+  "mae": 4.08880206946155,
+  "reentrainements": 1,
+  "detail": [
+   {
+    "semaine": "2025-07-07",
+    "fenetre": [
+     "2025-05-12",
+     "2025-07-07"
+    ],
+    "duree_s": 102.3
+   }
+  ],
+  "contre_jamais": {
+   "delta_mae": 0.17951065109797648,
+   "ic_bas": 0.14837640464941174,
+   "ic_haut": 0.21100459452050002,
+   "jours": 637
+  },
+  "contre_mensuelle": {
+   "delta_mae": 0.12217699827425177,
+   "ic_bas": 0.0803245294840369,
+   "ic_haut": 0.16171572930390485,
+   "jours": 637
+  }
+ }
+}

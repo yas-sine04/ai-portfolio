@@ -1,0 +1,80 @@
+# promtool test rules prometheus/tests/alertes_test.yml (voir Makefile : make test-alertes)
+rule_files:
+  - ../rules/alertes.yml
+evaluation_interval: 1m
+
+tests:
+  - name: MAE au-dessus du seuil pendant plus de 10 min, avec assez de retours
+    interval: 1m
+    input_series:
+      - series: taxi_mae_glissante_minutes{job="duree-course"}
+        values: "3.5x4 4.1x20"
+      - series: taxi_retours_fenetre{job="duree-course"}
+        values: "2000x25"
+    alert_rule_test:
+      - {eval_time: 10m, alertname: TaxiPerformanceDegradee, exp_alerts: []}      # en attente (for: 10m)
+      - eval_time: 16m
+        alertname: TaxiPerformanceDegradee
+        exp_alerts:
+          - exp_labels: {severite: page, job: duree-course}
+            exp_annotations:
+              summary: "MAE glissante 4.10 min, au-dessus de 110 % de la référence (3,817 min)"
+              description: "Comparer au rejeu (reports/hebdo.csv) : saison, travaux, événement ? Réentraîner si cela dure."
+
+  - name: MAE élevée mais trop peu de retours pour conclure
+    interval: 1m
+    input_series:
+      - series: taxi_mae_glissante_minutes
+        values: "5x30"
+      - series: taxi_retours_fenetre
+        values: "300x30"
+    alert_rule_test:
+      - {eval_time: 25m, alertname: TaxiPerformanceDegradee, exp_alerts: []}
+
+  - name: prédictions sans retours pendant 30 min
+    interval: 1m
+    input_series:
+      - series: taxi_requetes_total{route="predict", statut="200"}
+        values: "0+60x80"
+      - series: taxi_requetes_total{route="retour", statut="200"}
+        values: "0+10x20 200x60"
+    alert_rule_test:
+      - {eval_time: 40m, alertname: TaxiRetoursInterrompus, exp_alerts: []}
+      - eval_time: 70m
+        alertname: TaxiRetoursInterrompus
+        exp_alerts:
+          - exp_labels: {severite: ticket}
+            exp_annotations:
+              summary: "Des prédictions sont servies mais aucune durée réelle ne revient depuis 30 min"
+
+  - name: dérive d'une seule colonne
+    interval: 1m
+    input_series:
+      - series: taxi_derive_psi{colonne="heure"}
+        values: "0.4x40"
+      - series: taxi_derive_psi{colonne="zone_depart"}
+        values: "0.05x40"
+    alert_rule_test:
+      - eval_time: 35m
+        alertname: TaxiDeriveEntrees
+        exp_alerts:
+          - exp_labels: {severite: ticket, colonne: heure}
+            exp_annotations:
+              summary: "PSI glissant de heure à 0.40 (seuil 0,25)"
+
+  - name: latence p95 au-dessus de 200 ms
+    interval: 1m
+    input_series:
+      - series: taxi_latence_secondes_bucket{le="0.1"}
+        values: "0+10x30"
+      - series: taxi_latence_secondes_bucket{le="0.5"}
+        values: "0+100x30"
+      - series: taxi_latence_secondes_bucket{le="+Inf"}
+        values: "0+100x30"
+    alert_rule_test:
+      - eval_time: 20m
+        alertname: TaxiLatenceElevee
+        exp_alerts:
+          - exp_labels: {severite: page}
+            exp_annotations:
+              summary: "Latence p95 de /predict au-dessus de 200 ms"

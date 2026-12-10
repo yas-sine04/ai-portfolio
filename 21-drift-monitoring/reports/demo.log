@@ -1,0 +1,31 @@
+début 19:22:28
+../.venv-monitor/bin/python -m drift_monitor loadgen --semaine 2024-03-11 --minutes 6
+2024-03-11 : 2000 prédictions, 1800 retours (50 s)
+2024-03-11 : 4000 prédictions, 3800 retours (100 s)
+2024-03-11 : 6000 prédictions, 5800 retours (150 s)
+2024-03-11 : 8000 prédictions, 7800 retours (200 s)
+2024-03-11 : 10000 prédictions, 9800 retours (250 s)
+2024-03-11 : 12000 prédictions, 11799 retours (300 s)
+2024-03-11 : 14000 prédictions, 13800 retours (350 s)
+{"semaine": "2024-03-11", "predictions": 14400, "retours": 14199, "duree_s": 360}
+../.venv-monitor/bin/python -m drift_monitor loadgen --semaine 2025-12-08 --minutes 15
+2025-12-08 : 2000 prédictions, 1799 retours (50 s)
+2025-12-08 : 4000 prédictions, 3799 retours (100 s)
+2025-12-08 : 6000 prédictions, 5800 retours (150 s)
+2025-12-08 : 8000 prédictions, 7799 retours (200 s)
+2025-12-08 : 10000 prédictions, 9799 retours (250 s)
+2025-12-08 : 12000 prédictions, 11799 retours (300 s)
+2025-12-08 : 14000 prédictions, 13799 retours (350 s)
+2025-12-08 : 16000 prédictions, 15800 retours (400 s)
+2025-12-08 : 18000 prédictions, 17799 retours (450 s)
+2025-12-08 : 20000 prédictions, 19800 retours (500 s)
+2025-12-08 : 22000 prédictions, 21799 retours (550 s)
+2025-12-08 : 24000 prédictions, 23799 retours (600 s)
+2025-12-08 : 26000 prédictions, 25799 retours (650 s)
+2025-12-08 : 28000 prédictions, 27800 retours (700 s)
+2025-12-08 : 30000 prédictions, 29799 retours (750 s)
+2025-12-08 : 32000 prédictions, 31799 retours (800 s)
+2025-12-08 : 34000 prédictions, 33799 retours (850 s)
+2025-12-08 : 36000 prédictions, 35799 retours (900 s)
+{"semaine": "2025-12-08", "predictions": 36000, "retours": 35799, "duree_s": 900}
+fin 19:43:33

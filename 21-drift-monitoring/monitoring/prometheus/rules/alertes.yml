@@ -1,0 +1,47 @@
+# Alertes du service de durée de course. Seuils : reports/reference.json et src/drift_monitor/config.py.
+groups:
+  - name: duree-course
+    rules:
+      - record: taxi:latence_p95_secondes:5m
+        expr: histogram_quantile(0.95, sum by (le) (rate(taxi_latence_secondes_bucket[5m])))
+
+      # La vérité arrive à la fin de la course : on surveille d'abord la performance elle-même.
+      - alert: TaxiPerformanceDegradee
+        expr: taxi_mae_glissante_minutes > 3.817 and taxi_retours_fenetre >= 1000
+        for: 10m
+        labels: {severite: page}
+        annotations:
+          summary: "MAE glissante {{ $value | printf \"%.2f\" }} min, au-dessus de 110 % de la référence (3,817 min)"
+          description: "Comparer au rejeu (reports/hebdo.csv) : saison, travaux, événement ? Réentraîner si cela dure."
+
+      # Sans retours, la performance n'est plus mesurée : c'est une panne de la surveillance elle-même.
+      - alert: TaxiRetoursInterrompus
+        expr: |
+          (sum(rate(taxi_requetes_total{route="predict"}[15m])) > 0)
+          unless (sum(rate(taxi_requetes_total{route="retour"}[15m])) > 0)
+        for: 30m
+        labels: {severite: ticket}
+        annotations:
+          summary: "Des prédictions sont servies mais aucune durée réelle ne revient depuis 30 min"
+
+      # Dérive des entrées : signal secondaire (voir README : sur 44 semaines dégradées du rejeu, elle en a annoncé 2).
+      - alert: TaxiDeriveEntrees
+        expr: max by (colonne) (taxi_derive_psi) > 0.25
+        for: 30m
+        labels: {severite: ticket}
+        annotations:
+          summary: "PSI glissant de {{ $labels.colonne }} à {{ $value | printf \"%.2f\" }} (seuil 0,25)"
+
+      - alert: TaxiLatenceElevee
+        expr: taxi:latence_p95_secondes:5m > 0.2
+        for: 10m
+        labels: {severite: page}
+        annotations:
+          summary: "Latence p95 de /predict au-dessus de 200 ms"
+
+      - alert: TaxiServiceInjoignable
+        expr: up{job="duree-course"} == 0
+        for: 2m
+        labels: {severite: page}
+        annotations:
+          summary: "Prometheus n'arrive plus à interroger le service"

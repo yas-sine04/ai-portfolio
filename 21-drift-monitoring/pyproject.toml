@@ -1,0 +1,43 @@
+[project]
+name = "drift-monitor"
+version = "0.1.0"
+description = "Suivi en production du modèle de durée de course : dérive, performance, politiques de réentraînement"
+requires-python = ">=3.12"
+dependencies = [
+    "taxi-eta",
+    "model-ci",
+    "evidently==0.7.23",
+    "pandas>=2.3,<3",          # Evidently 0.7 importe une fonction interne retirée dans pandas 3
+    "numpy",
+    "scipy",
+    "lightgbm",
+    "mlflow",
+    "prometheus-client",
+    "fastapi",
+    "uvicorn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "httpx"]
+
+[project.scripts]
+drift-monitor = "drift_monitor.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::UserWarning",
+                  "ignore::SyntaxWarning", "ignore::RuntimeWarning"]
