@@ -1,0 +1,64 @@
+{
+ "sql": "SELECT \n    s.`County` AS `County Name`,\n    COUNT(*) AS `Number of Exclusive-Virtual Schools`\nFROM \n    `schools` s\nWHERE \n    s.`County` = 'Santa Barbara'\n    OR s.`CDSCode` = '01100170109835'\nGROUP BY \n    s.`County`\nHAVING \n    s.`Virtual` = 'F'\nORDER BY \n    `Number of Exclusive-Virtual Schools` DESC, \n    `County Name` ASC",
+ "raw": "```sql\nSELECT \n    s.`County` AS `County Name`,\n    COUNT(*) AS `Number of Exclusive-Virtual Schools`\nFROM \n    `schools` s\nWHERE \n    s.`County` = 'Santa Barbara'\n    OR s.`CDSCode` = '01100170109835'\nGROUP BY \n    s.`County`\nHAVING \n    s.`Virtual` = 'F'\nORDER BY \n    `Number of Exclusive-Virtual Schools` DESC, \n    `County Name` ASC;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6591,
+ "completion_tokens": 232,
+ "attempts": 2,
+ "values": [
+  [
+   "frpm",
+   "County Name",
+   "Santa Barbara"
+  ],
+  [
+   "satscores",
+   "cname",
+   "Santa Barbara"
+  ],
+  [
+   "schools",
+   "County",
+   "Santa Barbara"
+  ],
+  [
+   "schools",
+   "AdmFName1",
+   "Santa"
+  ],
+  [
+   "schools",
+   "AdmFName1",
+   "Barbara"
+  ],
+  [
+   "schools",
+   "AdmLName1",
+   "Barbara"
+  ],
+  [
+   "schools",
+   "AdmFName3",
+   "Barbara"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`County` AS `County Name`,\n    COUNT(*) AS `Number of Exclusive-Virtual Schools`\nFROM \n    `schools` s\nWHERE \n    s.`County` = 'Santa Barbara'\n    OR s.`CDSCode` = '01100170109835'\nGROUP BY \n    s.`County`\nHAVING \n    s.`Virtual` = 'F'\nORDER BY \n    `Number of Exclusive-Virtual Schools` DESC, \n    `County Name` ASC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    s.`County` AS `County Name`,\n    COUNT(*) AS `Number of Exclusive-Virtual Schools`\nFROM \n    `schools` s\nWHERE \n    s.`County` = 'Santa Barbara'\n    OR s.`CDSCode` = '01100170109835'\nGROUP BY \n    s.`County`\nHAVING \n    s.`Virtual` = 'F'\nORDER BY \n    `Number of Exclusive-Virtual Schools` DESC, \n    `County Name` ASC",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 39,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 61.42936417000601
+}

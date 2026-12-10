@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    r.year,\n    (r2.time - r1.time) AS time_gap\nFROM `races` r\nJOIN `results` r1 ON r.raceId = r1.raceId AND r1.position = 1\nJOIN `results` r2 ON r.raceId = r2.raceId AND r2.position = 2\nWHERE r.name = 'Chinese Grand Prix'\n    AND r.year BETWEEN 2000 AND 2009\nORDER BY r.time ASC, r.year DESC\nLIMIT 1",
+ "raw": "I need to find the Chinese Grand Prix edition from the 2000s (2000-2009) with the earliest scheduled local start time, and return the season year and the runner-up's time gap to the winner.\n\nLet me break down the steps:\n\n1. First, I need to identify the Chinese Grand Prix races from 2000-2009\n2. Find the one with the earliest scheduled local start time (time column in races table)\n3. If there are ties, pick the most recent one (highest year)\n4. For that race, find the runner-up (second place finisher) and calculate their time gap to the winner\n\nLooking at the schema:\n- The `races` table has `name` column where I can filter for 'Chinese Grand Prix'\n- The `time` column contains the scheduled local start time\n- The `results` table has `position` (1st place is winner, 2nd place is runner-up) and `time` (finish time)\n\nSteps to write the query:\n1. Filter races where name = 'Chinese Grand Prix' and year between 2000 and 2009\n2. Order by time (ascending) to get earliest start time, then by year (descending) to get most recent in case of ties\n3. Limit to 1 to get the earliest (and most recent if tied)\n4. Join with results table to get finish times for all drivers\n5. Find the driver with position 1 (winner) and position 2 (runner-up)\n6. Calculate the time gap (difference between runner-up time and winner time)\n\nNote: The time column in results is the finish time, not the start time. The question asks for the runner-up's time gap to the winner, which means the difference in finish times.\n\n```sql\nSELECT \n    r.year,\n    (r2.time - r1.time) AS time_gap\nFROM `races` r\nJOIN `results` r1 ON r.raceId = r1.raceId AND r1.position = 1\nJOIN `results` r2 ON r.raceId = r2.raceId AND r2.position = 2\nWHERE r.name = 'Chinese Grand Prix'\n    AND r.year BETWEEN 2000 AND 2009\nORDER BY r.time ASC, r.year DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3160,
+ "completion_tokens": 507,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 286,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 126.50409637100165
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT e.expense_description, COUNT(*) AS record_count\nFROM expense e\nJOIN budget b ON e.link_to_budget = b.budget_id\nWHERE b.category = 'Food'\nGROUP BY e.expense_description\nORDER BY COUNT(*) DESC, e.expense_description ASC\nLIMIT 1",
+ "raw": "I need to find the food and drink item that appears most frequently in purchase records under the food budget.\n\nLet me think through this step by step:\n\n1. I need to look at the `expense` table which contains purchase records with `expense_description` (the item name) and `approved` status\n2. I need to filter for expenses that are under the food budget - this means I need to join with the `budget` table where `category` = 'Food'\n3. I need to count how many times each item appears (purchase records)\n4. I need to find the item with the highest count\n5. If there's a tie, I need to return the one that comes first alphabetically\n6. I only need to return the item name and the record count\n\nThe steps:\n- Join `expense` table with `budget` table on `link_to_budget`\n- Filter where `budget.category` = 'Food'\n- Group by `expense.expense_description` to count occurrences\n- Order by count (descending) and then by expense_description (ascending) for alphabetical order in case of ties\n- Limit to 1 result to get the most frequent item\n\n```sql\nSELECT e.expense_description, COUNT(*) AS record_count\nFROM expense e\nJOIN budget b ON e.link_to_budget = b.budget_id\nWHERE b.category = 'Food'\nGROUP BY e.expense_description\nORDER BY COUNT(*) DESC, e.expense_description ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2289,
+ "completion_tokens": 306,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 326,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 80.74929988599979
+}

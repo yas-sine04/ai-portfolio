@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `schools` s\nWHERE s.`StatusType` = 'Active'\n  AND s.`EILName` = 'High School'\n  AND s.`CDSCode` NOT IN (\n    SELECT DISTINCT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  )",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `schools` s\nWHERE s.`StatusType` = 'Active'\n  AND s.`EILName` = 'High School'\n  AND s.`CDSCode` NOT IN (\n    SELECT DISTINCT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3131,
+ "completion_tokens": 81,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `schools` s\nWHERE s.`StatusType` = 'Active'\n  AND s.`EILName` = 'High School'\n  AND s.`CDSCode` NOT IN (\n    SELECT DISTINCT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 31,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 25.559723146994656
+}

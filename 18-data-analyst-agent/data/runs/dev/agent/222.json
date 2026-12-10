@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    a.account_id,\n    a.date AS account_opened_date,\n    a.frequency,\n    d.A2 AS district_name,\n    d.A3 AS district_region,\n    CASE WHEN c.district_id = d.district_id THEN 'Yes' ELSE 'No' END AS is_home_district,\n    d.A11 AS average_salary,\n    COALESCE(l.status, 'none') AS loan_repayment_status,\n    COALESCE(l.amount, 0) AS loan_amount,\n    COUNT(t.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) AS total_income,\n    SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END) AS total_expense,\n    (SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) - \n     SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END)) AS net_balance,\n    COUNT(DISTINCT c2.district_id) AS number_of_clients_in_region,\n    MAX(d2.A2) AS most_populous_district_name_in_region,\n    MAX(d2.A4) AS most_populous_district_inhabitants,\n    RANK() OVER (PARTITION BY d.A3 ORDER BY d.A4 DESC) AS district_population_rank_in_region\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    JOIN `district` d ON a.district_id = d.district_id\n    LEFT JOIN `loan` l ON a.account_id = l.account_id\n    LEFT JOIN `trans` t ON a.account_id = t.account_id\n    JOIN `district` d2 ON d2.A3 = d.A3\n    JOIN `client` c2 ON c2.district_id = d2.district_id\nWHERE \n    c.client_id = 3541\n    AND d.A2 = 'Most'\nGROUP BY \n    a.account_id, a.date, a.frequency, d.A2, d.A3, c.district_id, d.A11, l.status, l.amount\nORDER BY \n    number_of_transactions DESC, a.account_id ASC",
+ "raw": "```sql\nSELECT \n    a.account_id,\n    a.date AS account_opened_date,\n    a.frequency,\n    d.A2 AS district_name,\n    d.A3 AS district_region,\n    CASE WHEN c.district_id = d.district_id THEN 'Yes' ELSE 'No' END AS is_home_district,\n    d.A11 AS average_salary,\n    COALESCE(l.status, 'none') AS loan_repayment_status,\n    COALESCE(l.amount, 0) AS loan_amount,\n    COUNT(t.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) AS total_income,\n    SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END) AS total_expense,\n    (SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) - \n     SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END)) AS net_balance,\n    COUNT(DISTINCT c2.district_id) AS number_of_clients_in_region,\n    MAX(d2.A2) AS most_populous_district_name_in_region,\n    MAX(d2.A4) AS most_populous_district_inhabitants,\n    RANK() OVER (PARTITION BY d.A3 ORDER BY d.A4 DESC) AS district_population_rank_in_region\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    JOIN `district` d ON a.district_id = d.district_id\n    LEFT JOIN `loan` l ON a.account_id = l.account_id\n    LEFT JOIN `trans` t ON a.account_id = t.account_id\n    JOIN `district` d2 ON d2.A3 = d.A3\n    JOIN `client` c2 ON c2.district_id = d2.district_id\nWHERE \n    c.client_id = 3541\n    AND d.A2 = 'Most'\nGROUP BY \n    a.account_id, a.date, a.frequency, d.A2, d.A3, c.district_id, d.A11, l.status, l.amount\nORDER BY \n    number_of_transactions DESC, a.account_id ASC;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 4627,
+ "completion_tokens": 960,
+ "attempts": 2,
+ "values": [
+  [
+   "district",
+   "A2",
+   "Most"
+  ],
+  [
+   "trans",
+   "type",
+   "PRIJEM"
+  ],
+  [
+   "trans",
+   "type",
+   "VYDAJ"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    a.account_id,\n    a.date AS account_opened_date,\n    a.frequency,\n    d.A2 AS district_name,\n    d.A3 AS district_region,\n    CASE WHEN c.district_id = d.district_id THEN 'Yes' ELSE 'No' END AS is_home_district,\n    d.A11 AS average_salary,\n    COALESCE(l.status, 'none') AS loan_repayment_status,\n    COALESCE(l.amount, 0) AS loan_amount,\n    COUNT(t.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) AS total_income,\n    SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END) AS total_expense,\n    (SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) - \n     SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END)) AS net_balance,\n    COUNT(DISTINCT c2.district_id) AS number_of_clients_in_region,\n    MAX(d2.A2) AS most_populous_district_name_in_region,\n    MAX(d2.A4) AS most_populous_district_inhabitants,\n    RANK() OVER (PARTITION BY d.A3 ORDER BY d.A4 DESC) AS district_population_rank_in_region\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    JOIN `district` d ON a.district_id = d.district_id\n    LEFT JOIN `loan` l ON a.account_id = l.account_id\n    LEFT JOIN `trans` t ON a.account_id = t.account_id\n    JOIN `district` d2 ON d2.A3 = d.A3\n    JOIN `client` c2 ON c2.district_id = d2.district_id\nWHERE \n    c.client_id = 3541\n    AND d.A2 = 'Most'\nGROUP BY \n    a.account_id, a.date, a.frequency, d.A2, d.A3, c.district_id, d.A11, l.status, l.amount\nORDER BY \n    number_of_transactions DESC, a.account_id ASC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    a.account_id,\n    a.date AS account_opened_date,\n    a.frequency,\n    d.A2 AS district_name,\n    d.A3 AS district_region,\n    CASE WHEN c.district_id = d.district_id THEN 'Yes' ELSE 'No' END AS is_home_district,\n    d.A11 AS average_salary,\n    COALESCE(l.status, 'none') AS loan_repayment_status,\n    COALESCE(l.amount, 0) AS loan_amount,\n    COUNT(t.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) AS total_income,\n    SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END) AS total_expense,\n    (SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END) - \n     SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END)) AS net_balance,\n    COUNT(DISTINCT c2.district_id) AS number_of_clients_in_region,\n    MAX(d2.A2) AS most_populous_district_name_in_region,\n    MAX(d2.A4) AS most_populous_district_inhabitants,\n    RANK() OVER (PARTITION BY d.A3 ORDER BY d.A4 DESC) AS district_population_rank_in_region\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    JOIN `district` d ON a.district_id = d.district_id\n    LEFT JOIN `loan` l ON a.account_id = l.account_id\n    LEFT JOIN `trans` t ON a.account_id = t.account_id\n    JOIN `district` d2 ON d2.A3 = d.A3\n    JOIN `client` c2 ON c2.district_id = d2.district_id\nWHERE \n    c.client_id = 3541\n    AND d.A2 = 'Most'\nGROUP BY \n    a.account_id, a.date, a.frequency, d.A2, d.A3, c.district_id, d.A11, l.status, l.amount\nORDER BY \n    number_of_transactions DESC, a.account_id ASC",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 222,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 232.6591657789977
+}

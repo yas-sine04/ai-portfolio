@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Admission` = '-'\n  AND l.`RNP` = '0'",
+ "raw": "I need to find the number of patients who were never admitted to the hospital (outpatient follow-up only) and had at least one normal anti-ribonuclear protein (RNP) result.\n\nLet me break down the requirements:\n1. Patients who were never admitted to the hospital - this means patients with `Admission = '-'` in the Patient table\n2. Normal RNP result - this means RNP test result is zero (negative result)\n3. The RNP test result is stored in the Laboratory table under the column `RNP`\n4. I need to count how many such patients exist\n\nSteps:\n1. Join the Patient and Laboratory tables on Patient.ID = Laboratory.ID\n2. Filter for patients where Admission = '-' (outpatient follow-up only)\n3. Filter for patients where RNP = '0' (normal result, meaning no anti-ribonuclear protein antibody)\n4. Count the number of such patients\n\nNote: The RNP column in the Laboratory table is TEXT type, and a normal result would be represented as '0' or possibly NULL. Since the question specifies \"a negative result, or a measured value of zero\", I'll interpret this as RNP = '0'.\n\n```sql\nSELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Admission` = '-'\n  AND l.`RNP` = '0';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1812,
+ "completion_tokens": 299,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 461,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 46.453298120999534
+}

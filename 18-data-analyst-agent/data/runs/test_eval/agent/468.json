@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    AVG(oxygen_count) \nFROM (\n    SELECT \n        m.molecule_id,\n        COUNT(a.atom_id) AS oxygen_count\n    FROM `molecule` m\n    JOIN `atom` a ON m.molecule_id = a.molecule_id\n    JOIN `connected` c ON a.atom_id = c.atom_id\n    JOIN `bond` b ON c.bond_id = b.bond_id\n    WHERE b.bond_type = '-'\n        AND a.element = 'o'\n    GROUP BY m.molecule_id\n    HAVING COUNT(c.bond_id) > 0\n) AS subquery",
+ "raw": "```sql\nSELECT \n    AVG(oxygen_count) \nFROM (\n    SELECT \n        m.molecule_id,\n        COUNT(a.atom_id) AS oxygen_count\n    FROM `molecule` m\n    JOIN `atom` a ON m.molecule_id = a.molecule_id\n    JOIN `connected` c ON a.atom_id = c.atom_id\n    JOIN `bond` b ON c.bond_id = b.bond_id\n    WHERE b.bond_type = '-'\n        AND a.element = 'o'\n    GROUP BY m.molecule_id\n    HAVING COUNT(c.bond_id) > 0\n) AS subquery\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 688,
+ "completion_tokens": 135,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    AVG(oxygen_count) \nFROM (\n    SELECT \n        m.molecule_id,\n        COUNT(a.atom_id) AS oxygen_count\n    FROM `molecule` m\n    JOIN `atom` a ON m.molecule_id = a.molecule_id\n    JOIN `connected` c ON a.atom_id = c.atom_id\n    JOIN `bond` b ON c.bond_id = b.bond_id\n    WHERE b.bond_type = '-'\n        AND a.element = 'o'\n    GROUP BY m.molecule_id\n    HAVING COUNT(c.bond_id) > 0\n) AS subquery",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 468,
+ "db_id": "toxicology",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.938888532999954
+}

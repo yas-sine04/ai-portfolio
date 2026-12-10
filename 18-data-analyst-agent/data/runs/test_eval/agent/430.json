@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    'admitted to the hospital' AS Group_Label,\n    COUNT(CASE WHEN `LDH` <= 500 THEN 1 END) AS Normal_LDH_Count\nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`Admission` = '+'\n\nUNION ALL\n\nSELECT \n    'followed at the outpatient clinic' AS Group_Label,\n    COUNT(CASE WHEN `LDH` <= 500 THEN 1 END) AS Normal_LDH_Count\nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`Admission` = '-'",
+ "raw": "```sql\nSELECT \n    'admitted to the hospital' AS Group_Label,\n    COUNT(CASE WHEN `LDH` <= 500 THEN 1 END) AS Normal_LDH_Count\nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`Admission` = '+'\n\nUNION ALL\n\nSELECT \n    'followed at the outpatient clinic' AS Group_Label,\n    COUNT(CASE WHEN `LDH` <= 500 THEN 1 END) AS Normal_LDH_Count\nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`Admission` = '-';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1808,
+ "completion_tokens": 149,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    'admitted to the hospital' AS Group_Label,\n    COUNT(CASE WHEN `LDH` <= 500 THEN 1 END) AS Normal_LDH_Count\nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`Admission` = '+'\n\nUNION ALL\n\nSELECT \n    'followed at the outpatient clinic' AS Group_Label,\n    COUNT(CASE WHEN `LDH` <= 500 THEN 1 END) AS Normal_LDH_Count\nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`Admission` = '-'",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 430,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 36.6870249450003
+}

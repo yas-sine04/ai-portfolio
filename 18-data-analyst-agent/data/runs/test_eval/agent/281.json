@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT \n    d.`forename`,\n    d.`surname`,\n    c.`name`\nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nJOIN `constructors` c ON q.`constructorId` = c.`constructorId`\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix'\n    AND r.`year` = 2017\n    AND q.`position` = 2\nORDER BY q.`q2` ASC, q.`position` ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    d.`forename`,\n    d.`surname`,\n    c.`name`\nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nJOIN `constructors` c ON q.`constructorId` = c.`constructorId`\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix'\n    AND r.`year` = 2017\n    AND q.`position` = 2\nORDER BY q.`q2` ASC, q.`position` ASC\nLIMIT 1;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 10017,
+ "completion_tokens": 408,
+ "attempts": 3,
+ "values": [
+  [
+   "races",
+   "name",
+   "Italian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Italian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Italian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.`forename`,\n    d.`surname`,\n    c.`name`\nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nJOIN `constructors` c ON q.`constructorId` = c.`constructorId`\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix'\n    AND r.`year` = 2017\n    AND q.`position` = 2\nORDER BY q.`q2` ASC, q.`grid` ASC\nLIMIT 1",
+   "error": "no such column: q.grid",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    d.`forename`,\n    d.`surname`,\n    c.`name`\nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nJOIN `constructors` c ON q.`constructorId` = c.`constructorId`\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix'\n    AND r.`year` = 2017\n    AND q.`position` = 2\nORDER BY q.`q2` ASC, d.`grid` ASC\nLIMIT 1",
+   "error": "no such column: d.grid",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    d.`forename`,\n    d.`surname`,\n    c.`name`\nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nJOIN `constructors` c ON q.`constructorId` = c.`constructorId`\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix'\n    AND r.`year` = 2017\n    AND q.`position` = 2\nORDER BY q.`q2` ASC, q.`position` ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 281,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 114.13578999599986
+}

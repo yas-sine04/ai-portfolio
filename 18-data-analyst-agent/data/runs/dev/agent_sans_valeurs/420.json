@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    SUM(CASE WHEN `Admission` = '+' THEN 1 ELSE 0 END) AS admitted_count,\n    SUM(CASE WHEN `Admission` = '-' THEN 1 ELSE 0 END) AS outpatient_count\nFROM `Patient`\nWHERE `Diagnosis` = 'SLE'\n  AND EXISTS (\n    SELECT 1 \n    FROM `Laboratory` \n    WHERE `Laboratory`.`ID` = `Patient`.`ID` \n      AND `Laboratory`.`U-PRO` IS NOT NULL \n      AND CAST(`Laboratory`.`U-PRO` AS INTEGER) >= 30\n  )",
+ "raw": "```sql\nSELECT \n    SUM(CASE WHEN `Admission` = '+' THEN 1 ELSE 0 END) AS admitted_count,\n    SUM(CASE WHEN `Admission` = '-' THEN 1 ELSE 0 END) AS outpatient_count\nFROM `Patient`\nWHERE `Diagnosis` = 'SLE'\n  AND EXISTS (\n    SELECT 1 \n    FROM `Laboratory` \n    WHERE `Laboratory`.`ID` = `Patient`.`ID` \n      AND `Laboratory`.`U-PRO` IS NOT NULL \n      AND CAST(`Laboratory`.`U-PRO` AS INTEGER) >= 30\n  )\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1752,
+ "completion_tokens": 133,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    SUM(CASE WHEN `Admission` = '+' THEN 1 ELSE 0 END) AS admitted_count,\n    SUM(CASE WHEN `Admission` = '-' THEN 1 ELSE 0 END) AS outpatient_count\nFROM `Patient`\nWHERE `Diagnosis` = 'SLE'\n  AND EXISTS (\n    SELECT 1 \n    FROM `Laboratory` \n    WHERE `Laboratory`.`ID` = `Patient`.`ID` \n      AND `Laboratory`.`U-PRO` IS NOT NULL \n      AND CAST(`Laboratory`.`U-PRO` AS INTEGER) >= 30\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 420,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 30.94945995400485
+}

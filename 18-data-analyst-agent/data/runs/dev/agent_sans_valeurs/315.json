@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    e.event_name,\n    ROUND(COALESCE(SUM(b.spent), 0.00) / COUNT(a.link_to_member), 2) AS amount_per_attendee\nFROM \n    `event` e\nLEFT JOIN \n    `attendance` a ON e.event_id = a.link_to_event\nLEFT JOIN \n    `budget` b ON e.event_id = b.link_to_event AND b.category = 'Water'\nGROUP BY \n    e.event_id, e.event_name\nORDER BY \n    e.event_name",
+ "raw": "```sql\nSELECT \n    e.event_name,\n    ROUND(COALESCE(SUM(b.spent), 0.00) / COUNT(a.link_to_member), 2) AS amount_per_attendee\nFROM \n    `event` e\nLEFT JOIN \n    `attendance` a ON e.event_id = a.link_to_event\nLEFT JOIN \n    `budget` b ON e.event_id = b.link_to_event AND b.category = 'Water'\nGROUP BY \n    e.event_id, e.event_name\nORDER BY \n    e.event_name;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2234,
+ "completion_tokens": 117,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    e.event_name,\n    ROUND(COALESCE(SUM(b.spent), 0.00) / COUNT(a.link_to_member), 2) AS amount_per_attendee\nFROM \n    `event` e\nLEFT JOIN \n    `attendance` a ON e.event_id = a.link_to_event\nLEFT JOIN \n    `budget` b ON e.event_id = b.link_to_event AND b.category = 'Water'\nGROUP BY \n    e.event_id, e.event_name\nORDER BY \n    e.event_name",
+   "error": "",
+   "n_rows": 42
+  }
+ ],
+ "question_id": 315,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 42,
+ "latency_s": 27.79253257399978
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(AVG(s.height_cm) * 1.0, 2) AS average_height,\n    ROUND(AVG(s.weight_kg) * 1.0, 2) AS average_weight\nFROM `superhero` s\nJOIN `alignment` a ON s.alignment_id = a.id\nJOIN `colour` c ON s.skin_colour_id = c.id\nWHERE a.alignment = 'Bad'\n  AND c.colour = 'Green'\n  AND s.height_cm IS NOT NULL\n  AND s.weight_kg IS NOT NULL",
+ "raw": "```sql\nSELECT \n    ROUND(AVG(s.height_cm) * 1.0, 2) AS average_height,\n    ROUND(AVG(s.weight_kg) * 1.0, 2) AS average_weight\nFROM `superhero` s\nJOIN `alignment` a ON s.alignment_id = a.id\nJOIN `colour` c ON s.skin_colour_id = c.id\nWHERE a.alignment = 'Bad'\n  AND c.colour = 'Green'\n  AND s.height_cm IS NOT NULL\n  AND s.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1314,
+ "completion_tokens": 119,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(AVG(s.height_cm) * 1.0, 2) AS average_height,\n    ROUND(AVG(s.weight_kg) * 1.0, 2) AS average_weight\nFROM `superhero` s\nJOIN `alignment` a ON s.alignment_id = a.id\nJOIN `colour` c ON s.skin_colour_id = c.id\nWHERE a.alignment = 'Bad'\n  AND c.colour = 'Green'\n  AND s.height_cm IS NOT NULL\n  AND s.weight_kg IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 366,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 26.391489032997924
+}

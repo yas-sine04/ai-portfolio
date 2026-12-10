@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN t.`amount` ELSE 0 END) - \n    SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN -t.`amount` ELSE 0 END) AS net_interest\nFROM `trans` t\nJOIN `account` a ON t.`account_id` = a.`account_id`\nJOIN `client` c ON a.`district_id` = c.`district_id`\nWHERE c.`client_id` = 2823\n  AND t.`date` >= '1998-01-01'\n  AND t.`date` <= '1998-12-31'\n  AND t.`k_symbol` IN ('UROK')",
+ "raw": "```sql\nSELECT \n    SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN t.`amount` ELSE 0 END) - \n    SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN -t.`amount` ELSE 0 END) AS net_interest\nFROM `trans` t\nJOIN `account` a ON t.`account_id` = a.`account_id`\nJOIN `client` c ON a.`district_id` = c.`district_id`\nWHERE c.`client_id` = 2823\n  AND t.`date` >= '1998-01-01'\n  AND t.`date` <= '1998-12-31'\n  AND t.`k_symbol` IN ('UROK')\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2002,
+ "completion_tokens": 170,
+ "attempts": 1,
+ "values": [
+  [
+   "trans",
+   "k_symbol",
+   "UROK"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN t.`amount` ELSE 0 END) - \n    SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN -t.`amount` ELSE 0 END) AS net_interest\nFROM `trans` t\nJOIN `account` a ON t.`account_id` = a.`account_id`\nJOIN `client` c ON a.`district_id` = c.`district_id`\nWHERE c.`client_id` = 2823\n  AND t.`date` >= '1998-01-01'\n  AND t.`date` <= '1998-12-31'\n  AND t.`k_symbol` IN ('UROK')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 229,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 33.9500539560031
+}

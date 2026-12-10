@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT e.expense_description AS item_name, COUNT(*) AS purchase_count\nFROM `expense` e\nJOIN `member` m ON e.link_to_member = m.member_id\nWHERE m.first_name = 'Sacha' \n  AND m.last_name = 'Harrison'\n  AND m.zip IN (SELECT z.zip_code FROM `zip_code` z WHERE z.city = 'Harrison')\nGROUP BY e.expense_description",
+ "raw": "```sql\nSELECT e.expense_description AS item_name, COUNT(*) AS purchase_count\nFROM `expense` e\nJOIN `member` m ON e.link_to_member = m.member_id\nWHERE m.first_name = 'Sacha' \n  AND m.last_name = 'Harrison'\n  AND m.zip IN (SELECT z.zip_code FROM `zip_code` z WHERE z.city = 'Harrison')\nGROUP BY e.expense_description;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 4601,
+ "completion_tokens": 184,
+ "attempts": 2,
+ "values": [
+  [
+   "member",
+   "first_name",
+   "Sacha"
+  ],
+  [
+   "zip_code",
+   "city",
+   "Harrison"
+  ],
+  [
+   "member",
+   "last_name",
+   "Harrison"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT e.expense_description AS item_name, COUNT(*) AS purchase_count\nFROM `expense` e\nJOIN `member` m ON e.link_to_member = m.member_id\nWHERE m.first_name = 'Sacha' \n  AND m.last_name = 'Harrison'\n  AND m.zip IN (SELECT z.zip_code FROM `zip_code` z WHERE z.city = 'Harrison')\nGROUP BY e.expense_description",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT e.expense_description AS item_name, COUNT(*) AS purchase_count\nFROM `expense` e\nJOIN `member` m ON e.link_to_member = m.member_id\nWHERE m.first_name = 'Sacha' \n  AND m.last_name = 'Harrison'\n  AND m.zip IN (SELECT z.zip_code FROM `zip_code` z WHERE z.city = 'Harrison')\nGROUP BY e.expense_description",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 329,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 47.872459854000226
+}

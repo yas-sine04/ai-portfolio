@@ -1,0 +1,27 @@
+{
+ "question_id": 360,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    CAST(AVG(s.weight_kg) AS REAL) ROUND(1) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL",
+ "error": "SQL syntax error: Invalid expression / Unexpected token. Line 2, Col: 41.",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "DC Comics"
+  ],
+  [
+   "race",
+   "race",
+   "Human"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    p.Admission,\n    COUNT(*) AS patient_count\nFROM \n    Laboratory l\nJOIN \n    Patient p ON l.ID = p.ID\nWHERE \n    l.RNP > 16\nGROUP BY \n    p.Admission",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n- Patients who have had an anti-ribonuclear protein (anti-RNP) antibody result above 16\n- For these patients, count how many were admitted to the hospital (+) and how many were followed at the outpatient clinic (-)\n- Return one row per care setting with the count\n\nLet me trace through the schema:\n1. The `Laboratory` table has the `RNP` column for anti-ribonuclear protein\n2. The `Patient` table has the `Admission` column which indicates care setting (+ for admitted, - for outpatient)\n3. Both tables are linked by `ID`\n\nSteps to write the query:\n1. Filter patients from the `Laboratory` table where `RNP` > 16\n2. Join with the `Patient` table on `ID` to get the admission status\n3. Group by `Admission` to count patients in each care setting\n4. Return the count for each setting\n\nNote: The question asks for \"one row per care setting\" with '+' and '-' indicating the care setting, showing the number of such patients.\n\n```sql\nSELECT \n    p.Admission,\n    COUNT(*) AS patient_count\nFROM \n    Laboratory l\nJOIN \n    Patient p ON l.ID = p.ID\nWHERE \n    l.RNP > 16\nGROUP BY \n    p.Admission;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1813,
+ "completion_tokens": 297,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 397,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 69.67202653799905
+}

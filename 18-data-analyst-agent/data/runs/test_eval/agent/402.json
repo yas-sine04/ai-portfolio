@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN `Birthday` >= '1960-01-01' THEN 1 END) * 100.0 / COUNT(*), 1) AS percentage\nFROM `Patient`\nWHERE `Diagnosis` = 'Psoriatic Arthritis' OR `Diagnosis` = 'Psoriatic arthritis'",
+ "raw": "```sql\nSELECT \n    ROUND(1.0 * COUNT(CASE WHEN `Birthday` >= '1960-01-01' THEN 1 END) * 100.0 / COUNT(*), 1) AS percentage\nFROM `Patient`\nWHERE `Diagnosis` = 'Psoriatic Arthritis' OR `Diagnosis` = 'Psoriatic arthritis';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1752,
+ "completion_tokens": 85,
+ "attempts": 1,
+ "values": [
+  [
+   "Patient",
+   "Diagnosis",
+   "Psoriatic Arthritis"
+  ],
+  [
+   "Patient",
+   "Diagnosis",
+   "Psoriatic arthritis"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN `Birthday` >= '1960-01-01' THEN 1 END) * 100.0 / COUNT(*), 1) AS percentage\nFROM `Patient`\nWHERE `Diagnosis` = 'Psoriatic Arthritis' OR `Diagnosis` = 'Psoriatic arthritis'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 402,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 21.414972218000003
+}

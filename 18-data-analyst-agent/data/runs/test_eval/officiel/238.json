@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT ROUND(AVG(d.A11), 2)\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nJOIN `district` d ON a.district_id = d.district_id\nWHERE l.amount < 100000 \n  AND l.status = 'C'",
+ "raw": "I need to find the average district salary for districts where accounts holding loans with specific criteria are located.\n\nLet me break down the requirements:\n1. We need loans with approved amount below 100,000\n2. These loans must be \"running without issues\" - status 'C' (as defined in the question)\n3. We need the average district salary (A11 column in district table) for these districts\n4. The result should be rounded to two decimal places\n\nSteps to write the query:\n1. Start with the loan table to filter loans with amount < 100,000 and status = 'C'\n2. Join with the account table to get the district_id for each loan (since account has district_id)\n3. Join with the district table to get the average salary (A11) for each district\n4. Calculate the average of the district salaries across all qualifying loans\n5. Round the result to two decimal places\n\n```sql\nSELECT ROUND(AVG(d.A11), 2)\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nJOIN `district` d ON a.district_id = d.district_id\nWHERE l.amount < 100000 \n  AND l.status = 'C';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1931,
+ "completion_tokens": 274,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 238,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 44.10043947999975
+}

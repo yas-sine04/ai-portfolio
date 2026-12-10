@@ -1,0 +1,16 @@
+{
+ "question_id": 444,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    p.`ID`, \n    p.`Diagnosis`, \n    d.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Examination` e ON p.`ID` = e.`ID`\nJOIN \n    (SELECT `ID`, `DNA-II` \n     FROM `Examination` \n     WHERE `DNA` IS NOT NULL AND `DNA-II` IS NOT NULL \n     AND `Diagnosis` LIKE '%SLE%') d ON p.`ID` = d.`ID`\nORDER BY \n    d.`DNA-II` DESC\nLIMIT 100",
+ "error": "no such column: DNA-II",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

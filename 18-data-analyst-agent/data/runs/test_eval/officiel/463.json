@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`RBC` <= 3.5 OR l.`RBC` >= 6.0)\n  AND l.`RNP` > 0",
+ "raw": "I need to find patients who:\n1. Followed at the outpatient clinic (Admission = '-')\n2. Have an abnormal red blood cell count (RBC <= 3.5 OR RBC >= 6.0)\n3. Have a positive anti-ribonuclear protein antibody result (RNP > 0)\n\nLet me think through the steps:\n\n1. The patient information (including Admission status) is in the `Patient` table\n2. The laboratory test results (including RBC and RNP) are in the `Laboratory` table\n3. I need to join these tables on Patient.ID = Laboratory.ID\n4. Filter for patients where Admission = '-'\n5. Filter for patients who have at least one lab test with abnormal RBC (RBC <= 3.5 OR RBC >= 6.0)\n6. Filter for patients who have at least one lab test with positive RNP (RNP > 0)\n\nSince the question asks for patients who have both conditions (abnormal RBC AND positive RNP), I need to ensure both conditions are met for the same patient.\n\n```sql\nSELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`RBC` <= 3.5 OR l.`RBC` >= 6.0)\n  AND l.`RNP` > 0;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1860,
+ "completion_tokens": 306,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 463,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 47.00902617000065
+}

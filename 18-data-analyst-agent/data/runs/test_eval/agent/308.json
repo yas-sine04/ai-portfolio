@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT COUNT(m.major_name)\nFROM `major` m\nWHERE m.college = (\n    SELECT DISTINCT maj.college\n    FROM `member` mem\n    JOIN `major` maj ON mem.link_to_major = maj.major_id\n    WHERE mem.first_name = 'Tyler' AND mem.last_name = 'Hewitt'\n)\nAND NOT EXISTS (\n    SELECT 1\n    FROM `member` mem2\n    JOIN `major` maj2 ON mem2.link_to_major = maj2.major_id\n    WHERE maj2.college = m.college AND maj2.major_name = m.major_name\n)",
+ "raw": "```sql\nSELECT COUNT(m.major_name)\nFROM `major` m\nWHERE m.college = (\n    SELECT DISTINCT maj.college\n    FROM `member` mem\n    JOIN `major` maj ON mem.link_to_major = maj.major_id\n    WHERE mem.first_name = 'Tyler' AND mem.last_name = 'Hewitt'\n)\nAND NOT EXISTS (\n    SELECT 1\n    FROM `member` mem2\n    JOIN `major` maj2 ON mem2.link_to_major = maj2.major_id\n    WHERE maj2.college = m.college AND maj2.major_name = m.major_name\n);\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 7113,
+ "completion_tokens": 383,
+ "attempts": 3,
+ "values": [
+  [
+   "zip_code",
+   "city",
+   "Tyler"
+  ],
+  [
+   "member",
+   "first_name",
+   "Tyler"
+  ],
+  [
+   "member",
+   "last_name",
+   "Hewitt"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(m.major_name)\nFROM `major` m\nWHERE m.college = (\n    SELECT DISTINCT mc.college\n    FROM `member` mc\n    JOIN `major` m ON mc.link_to_major = m.major_id\n    WHERE mc.first_name = 'Tyler' AND mc.last_name = 'Hewitt'\n)\nAND NOT EXISTS (\n    SELECT 1\n    FROM `member` mem\n    JOIN `major` maj ON mem.link_to_major = maj.major_id\n    WHERE maj.college = m.college AND maj.major_name = m.major_name\n)",
+   "error": "no such column: mc.college",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(m.major_name)\nFROM `major` m\nWHERE m.college = (\n    SELECT DISTINCT m2.college\n    FROM `member` m2\n    JOIN `major` maj ON m2.link_to_major = maj.major_id\n    WHERE m2.first_name = 'Tyler' AND m2.last_name = 'Hewitt'\n)\nAND NOT EXISTS (\n    SELECT 1\n    FROM `member` mem\n    JOIN `major` maj ON mem.link_to_major = maj.major_id\n    WHERE maj.college = m.college AND maj.major_name = m.major_name\n)",
+   "error": "no such column: m2.college",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(m.major_name)\nFROM `major` m\nWHERE m.college = (\n    SELECT DISTINCT maj.college\n    FROM `member` mem\n    JOIN `major` maj ON mem.link_to_major = maj.major_id\n    WHERE mem.first_name = 'Tyler' AND mem.last_name = 'Hewitt'\n)\nAND NOT EXISTS (\n    SELECT 1\n    FROM `member` mem2\n    JOIN `major` maj2 ON mem2.link_to_major = maj2.major_id\n    WHERE maj2.college = m.college AND maj2.major_name = m.major_name\n)",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 308,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 90.59954928100024
+}

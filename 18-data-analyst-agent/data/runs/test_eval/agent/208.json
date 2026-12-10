@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    AVG(d.A11) AS average_salary,\n    COUNT(DISTINCT d.district_id) AS number_of_districts\nFROM `district` d\nJOIN `client` c ON d.district_id = c.district_id\nWHERE d.A3 = 'east Bohemia'\n  AND c.birth_date LIKE '1980-%'\n  AND c.birth_date LIKE '%1989'",
+ "raw": "```sql\nSELECT \n    AVG(d.A11) AS average_salary,\n    COUNT(DISTINCT d.district_id) AS number_of_districts\nFROM `district` d\nJOIN `client` c ON d.district_id = c.district_id\nWHERE d.A3 = 'east Bohemia'\n  AND c.birth_date LIKE '1980-%'\n  AND c.birth_date LIKE '%1989';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1916,
+ "completion_tokens": 91,
+ "attempts": 1,
+ "values": [
+  [
+   "district",
+   "A3",
+   "east Bohemia"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    AVG(d.A11) AS average_salary,\n    COUNT(DISTINCT d.district_id) AS number_of_districts\nFROM `district` d\nJOIN `client` c ON d.district_id = c.district_id\nWHERE d.A3 = 'east Bohemia'\n  AND c.birth_date LIKE '1980-%'\n  AND c.birth_date LIKE '%1989'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 208,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.88333564200002
+}

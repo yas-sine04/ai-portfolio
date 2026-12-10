@@ -1,0 +1,16 @@
+{
+ "sql": "SELECT \n    ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 6)\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`SOC` = '66'\nORDER BY f.`FRPM Count (K-12)` DESC\nLIMIT 5",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Schools with ownership code 66 (this refers to the SOC code in the schools table)\n2. Among those schools, the ones with the largest K-12 free-or-reduced-price meal counts\n3. Each school's K-12 eligible meal rate (which is the Percent (%) Eligible FRPM (K-12) field)\n\nLooking at the schema:\n- The `schools` table has the `SOC` field which represents the School Ownership Code\n- The `frpm` table has the `Percent (%) Eligible FRPM (K-12)` field which is what we need\n- The `frpm` table also has the `School Name` which should match with the `School` field in the `schools` table\n\nSince we need to join these tables, I'll:\n1. Join `schools` and `frpm` tables on their school codes (CDSCode)\n2. Filter for schools where SOC = '66'\n3. Order by FRPM count in descending order (to get the largest counts)\n4. Limit to top 5 schools\n5. Select only the Percent (%) Eligible FRPM (K-12) field, rounded to 6 decimal places\n\nNote: The question asks for \"K-12 eligible meal rate\" which is clearly the Percent (%) Eligible FRPM (K-12) field in the frpm table.\n\n```sql\nSELECT \n    ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 6)\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`SOC` = '66'\nORDER BY f.`FRPM Count (K-12)` DESC\nLIMIT 5;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3110,
+ "completion_tokens": 387,
+ "attempts": 1,
+ "values": [],
+ "question_id": 2,
+ "db_id": "california_schools",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": true,
+ "n_rows": 5,
+ "latency_s": 158.1410411629995
+}

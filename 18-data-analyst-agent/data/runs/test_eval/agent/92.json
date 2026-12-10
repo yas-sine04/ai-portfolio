@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    c.`mtgjsonV4Id` AS `card_kingdom_foil_id`,\n    c.`mtgjsonV4Id` AS `card_kingdom_id`\nFROM \n    `cards` c\nWHERE \n    c.`types` LIKE '%Creature%'\n    AND c.`cardKingdomFoilId` IS NOT NULL \n    AND c.`cardKingdomId` IS NOT NULL\nORDER BY \n    c.`cardKingdomFoilId` ASC, \n    c.`cardKingdomId` ASC\nLIMIT 3",
+ "raw": "```sql\nSELECT \n    c.`mtgjsonV4Id` AS `card_kingdom_foil_id`,\n    c.`mtgjsonV4Id` AS `card_kingdom_id`\nFROM \n    `cards` c\nWHERE \n    c.`types` LIKE '%Creature%'\n    AND c.`cardKingdomFoilId` IS NOT NULL \n    AND c.`cardKingdomId` IS NOT NULL\nORDER BY \n    c.`cardKingdomFoilId` ASC, \n    c.`cardKingdomId` ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4263,
+ "completion_tokens": 122,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "types",
+   "Creature"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.`mtgjsonV4Id` AS `card_kingdom_foil_id`,\n    c.`mtgjsonV4Id` AS `card_kingdom_id`\nFROM \n    `cards` c\nWHERE \n    c.`types` LIKE '%Creature%'\n    AND c.`cardKingdomFoilId` IS NOT NULL \n    AND c.`cardKingdomId` IS NOT NULL\nORDER BY \n    c.`cardKingdomFoilId` ASC, \n    c.`cardKingdomId` ASC\nLIMIT 3",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 92,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 30.969300971999473
+}

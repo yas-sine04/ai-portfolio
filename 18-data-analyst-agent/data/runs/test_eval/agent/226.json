@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    d.`A2` AS `branch_name`,\n    COUNT(t.`trans_id`) AS `transaction_count`\nFROM \n    `district` d\nJOIN \n    `account` a ON d.`district_id` = a.`district_id`\nJOIN \n    `trans` t ON a.`account_id` = t.`account_id`\nWHERE \n    d.`A3` = 'north Moravia'\n    AND t.`date` <= '1998-10-14'\n    AND t.`k_symbol` IS NULL\nGROUP BY \n    d.`A2`\nORDER BY \n    `transaction_count` DESC, \n    `branch_name` ASC\nLIMIT 3",
+ "raw": "```sql\nSELECT \n    d.`A2` AS `branch_name`,\n    COUNT(t.`trans_id`) AS `transaction_count`\nFROM \n    `district` d\nJOIN \n    `account` a ON d.`district_id` = a.`district_id`\nJOIN \n    `trans` t ON a.`account_id` = t.`account_id`\nWHERE \n    d.`A3` = 'north Moravia'\n    AND t.`date` <= '1998-10-14'\n    AND t.`k_symbol` IS NULL\nGROUP BY \n    d.`A2`\nORDER BY \n    `transaction_count` DESC, \n    `branch_name` ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1911,
+ "completion_tokens": 150,
+ "attempts": 1,
+ "values": [
+  [
+   "district",
+   "A3",
+   "north Moravia"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.`A2` AS `branch_name`,\n    COUNT(t.`trans_id`) AS `transaction_count`\nFROM \n    `district` d\nJOIN \n    `account` a ON d.`district_id` = a.`district_id`\nJOIN \n    `trans` t ON a.`account_id` = t.`account_id`\nWHERE \n    d.`A3` = 'north Moravia'\n    AND t.`date` <= '1998-10-14'\n    AND t.`k_symbol` IS NULL\nGROUP BY \n    d.`A2`\nORDER BY \n    `transaction_count` DESC, \n    `branch_name` ASC\nLIMIT 3",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 226,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 35.829298179000034
+}

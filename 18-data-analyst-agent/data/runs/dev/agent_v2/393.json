@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT DISTINCT l.`ID`, l.`RNP`\nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`SSA` IS NOT NULL AND l.`SSA` != 'negative' AND l.`SSA` != '0' OR l.`SSA` IS NULL)\n  AND l.`RNP` IS NOT NULL\nORDER BY CAST(l.`RNP` AS REAL) DESC\nLIMIT 100",
+ "raw": "```sql\nSELECT DISTINCT l.`ID`, l.`RNP`\nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`SSA` IS NOT NULL AND l.`SSA` != 'negative' AND l.`SSA` != '0' OR l.`SSA` IS NULL)\n  AND l.`RNP` IS NOT NULL\nORDER BY CAST(l.`RNP` AS REAL) DESC\nLIMIT 100;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1899,
+ "completion_tokens": 117,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT l.`ID`, l.`RNP`\nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`SSA` IS NOT NULL AND l.`SSA` != 'negative' AND l.`SSA` != '0' OR l.`SSA` IS NULL)\n  AND l.`RNP` IS NOT NULL\nORDER BY CAST(l.`RNP` AS REAL) DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 43
+  }
+ ],
+ "question_id": 393,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 43,
+ "latency_s": 34.81537243800267
+}

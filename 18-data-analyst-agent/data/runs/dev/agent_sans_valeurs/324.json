@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed'\n  AND b.spent <= b.amount\nGROUP BY e.event_id, e.event_name\nORDER BY SUM(CASE WHEN EXISTS (\n    SELECT 1 FROM `expense` exp\n    WHERE exp.link_to_budget = b.budget_id\n) THEN 1 ELSE 0 END) DESC, e.event_id\nLIMIT 1",
+ "raw": "```sql\nSELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed'\n  AND b.spent <= b.amount\nGROUP BY e.event_id, e.event_name\nORDER BY SUM(CASE WHEN EXISTS (\n    SELECT 1 FROM `expense` exp\n    WHERE exp.link_to_budget = b.budget_id\n) THEN 1 ELSE 0 END) DESC, e.event_id\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2246,
+ "completion_tokens": 106,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed'\n  AND b.spent <= b.amount\nGROUP BY e.event_id, e.event_name\nORDER BY SUM(CASE WHEN EXISTS (\n    SELECT 1 FROM `expense` exp\n    WHERE exp.link_to_budget = b.budget_id\n) THEN 1 ELSE 0 END) DESC, e.event_id\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 324,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.494979215000058
+}

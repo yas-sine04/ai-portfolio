@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT \n    s.year AS season_year,\n    COUNT(ps.raceId) AS total_pit_stops\nFROM \n    `seasons` s\n    JOIN `races` r ON s.year = r.year\n    JOIN `driverStandings` ds ON r.raceId = ds.raceId\n    JOIN `drivers` d ON ds.driverId = d.driverId\n    JOIN `pitStops` ps ON r.raceId = ps.raceId\nWHERE \n    s.year BETWEEN 2002 AND 2013\n    AND d.nationality = 'Australian'\n    AND ds.position <= 19\nGROUP BY \n    s.year",
+ "raw": "```sql\nSELECT \n    s.year AS season_year,\n    COUNT(ps.raceId) AS total_pit_stops\nFROM \n    `seasons` s\n    JOIN `races` r ON s.year = r.year\n    JOIN `driverStandings` ds ON r.raceId = ds.raceId\n    JOIN `drivers` d ON ds.driverId = d.driverId\n    JOIN `pitStops` ps ON r.raceId = ps.raceId\nWHERE \n    s.year BETWEEN 2002 AND 2013\n    AND d.nationality = 'Australian'\n    AND ds.position <= 19\nGROUP BY \n    s.year\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6572,
+ "completion_tokens": 295,
+ "attempts": 2,
+ "values": [
+  [
+   "status",
+   "status",
+   "Refuelling"
+  ],
+  [
+   "circuits",
+   "country",
+   "Australia"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Australian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Australian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.year AS season_year,\n    SUM(ps.stop_count) AS total_pit_stops\nFROM \n    `seasons` s\n    JOIN `races` r ON s.year = r.year\n    JOIN `driverStandings` ds ON r.raceId = ds.raceId\n    JOIN `drivers` d ON ds.driverId = d.driverId\n    JOIN `pitStops` ps ON r.raceId = ps.raceId\nWHERE \n    s.year BETWEEN 2002 AND 2013\n    AND d.nationality = 'Australian'\n    AND ds.position <= 19\nGROUP BY \n    s.year",
+   "error": "no such column: ps.stop_count",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    s.year AS season_year,\n    COUNT(ps.raceId) AS total_pit_stops\nFROM \n    `seasons` s\n    JOIN `races` r ON s.year = r.year\n    JOIN `driverStandings` ds ON r.raceId = ds.raceId\n    JOIN `drivers` d ON ds.driverId = d.driverId\n    JOIN `pitStops` ps ON r.raceId = ps.raceId\nWHERE \n    s.year BETWEEN 2002 AND 2013\n    AND d.nationality = 'Australian'\n    AND ds.position <= 19\nGROUP BY \n    s.year",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 276,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 78.68407080999987
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    COUNT(l.ID) AS total_laboratory_tests,\n    COUNT(CASE WHEN l.ID IS NULL THEN 1 END) AS patients_with_no_laboratory_tests\nFROM Patient p\nLEFT JOIN Laboratory l ON p.ID = l.ID AND p.Diagnosis = 'PSS'\nWHERE p.Diagnosis = 'PSS'",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. The total number of laboratory tests recorded for patients with diagnosis of \"psoriatic arthritis\"\n2. The number of patients with psoriatic arthritis who have no laboratory tests recorded\n\nFirst, I need to identify the relevant tables and columns:\n- The `Patient` table has a `Diagnosis` column where I can filter for \"Psoriatic arthritis\" (note: the example shows \"PSS\" which might be shorthand)\n- The `Laboratory` table has records of laboratory tests with a `Date` and `ID` (foreign key to Patient)\n\nLooking at the schema, the diagnosis in the Patient table is stored as text, and the example shows \"PSS\" which might be a shorthand for psoriatic arthritis. However, the question specifically states \"psoriatic arthritis\", so I need to check if \"PSS\" is the code for psoriatic arthritis.\n\nGiven that the example shows \"PSS\" and the question mentions \"psoriatic arthritis\", I'll assume that \"PSS\" stands for psoriatic arthritis in this context.\n\nSteps to write the query:\n1. First, I need to find all patients with diagnosis of psoriatic arthritis (PSS)\n2. Count the total number of laboratory tests for these patients (sum of records in Laboratory table)\n3. Count how many of these patients have no laboratory tests (i.e., patients who don't appear in the Laboratory table)\n\nI can use a subquery or a join approach. A good approach would be:\n- Join Patient and Laboratory tables on ID\n- Filter for patients with diagnosis = 'PSS' (assuming this is psoriatic arthritis)\n- Count total tests (this will give us the first part)\n- For the second part, I need to count patients with diagnosis = 'PSS' who have no matching records in Laboratory table\n\nI can use a LEFT JOIN with NULL check to identify patients with no laboratory tests.\n\n```sql\nSELECT \n    COUNT(l.ID) AS total_laboratory_tests,\n    COUNT(CASE WHEN l.ID IS NULL THEN 1 END) AS patients_with_no_laboratory_tests\nFROM Patient p\nLEFT JOIN Laboratory l ON p.ID = l.ID AND p.Diagnosis = 'PSS'\nWHERE p.Diagnosis = 'PSS';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1812,
+ "completion_tokens": 483,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 408,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 116.45722794800167
+}

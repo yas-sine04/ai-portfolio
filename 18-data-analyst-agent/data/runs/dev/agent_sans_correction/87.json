@@ -1,0 +1,22 @@
+{
+ "question_id": 87,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(*) \nFROM `rulings` r\nJOIN `cards` c ON r.uuid = c.uuid\nWHERE c.name = 'Fireball' \n  AND c.name = 'Fireball'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ]
+ ],
+ "prompt_tokens": 4195,
+ "completion_tokens": 46,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.8001748889983
+}

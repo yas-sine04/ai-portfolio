@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT AVG(bond_count) \nFROM (\n    SELECT a.atom_id, COUNT(b.bond_id) AS bond_count\n    FROM `atom` a\n    JOIN `connected` c ON a.atom_id = c.atom_id\n    JOIN `bond` b ON c.bond_id = b.bond_id\n    WHERE a.molecule_id = 'TR397'\n    GROUP BY a.atom_id\n) AS atom_bond_counts",
+ "raw": "```sql\nSELECT AVG(bond_count) \nFROM (\n    SELECT a.atom_id, COUNT(b.bond_id) AS bond_count\n    FROM `atom` a\n    JOIN `connected` c ON a.atom_id = c.atom_id\n    JOIN `bond` b ON c.bond_id = b.bond_id\n    WHERE a.molecule_id = 'TR397'\n    GROUP BY a.atom_id\n) AS atom_bond_counts;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 749,
+ "completion_tokens": 96,
+ "attempts": 1,
+ "values": [
+  [
+   "atom",
+   "molecule_id",
+   "TR397"
+  ],
+  [
+   "bond",
+   "molecule_id",
+   "TR397"
+  ],
+  [
+   "molecule",
+   "molecule_id",
+   "TR397"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(bond_count) \nFROM (\n    SELECT a.atom_id, COUNT(b.bond_id) AS bond_count\n    FROM `atom` a\n    JOIN `connected` c ON a.atom_id = c.atom_id\n    JOIN `bond` b ON c.bond_id = b.bond_id\n    WHERE a.molecule_id = 'TR397'\n    GROUP BY a.atom_id\n) AS atom_bond_counts",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 493,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 17.41510534600002
+}

@@ -1,0 +1,47 @@
+{
+ "question_id": 65,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT SUM(s.totalSetSize) AS total_card_count\nFROM `sets` s\nWHERE s.totalSetSize < 5\n  AND NOT EXISTS (\n    SELECT 1\n    FROM `set_translations` st\n    WHERE st.setCode = s.code\n      AND st.language != 'French'\n  )\n  AND NOT EXISTS (\n    SELECT 1\n    FROM `set_translations` st\n    WHERE st.setCode = s.code\n      AND st.language = 'French'\n      AND st.translation = (\n        SELECT st2.translation\n        FROM `set_translations` st2\n        WHERE st2.setCode = s.code\n          AND st2.language = 'French'\n      )\n  )",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "sets",
+   "block",
+   "Core Set"
+  ],
+  [
+   "cards",
+   "promoTypes",
+   "release"
+  ],
+  [
+   "sets",
+   "type",
+   "core"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ],
+  [
+   "foreign_data",
+   "language",
+   "French"
+  ],
+  [
+   "set_translations",
+   "language",
+   "French"
+  ]
+ ],
+ "prompt_tokens": 4333,
+ "completion_tokens": 151,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 65.64713073999883
+}

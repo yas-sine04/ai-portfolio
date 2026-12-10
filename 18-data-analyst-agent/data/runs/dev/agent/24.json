@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT \n    `School Type`, \n    `School Name`, \n    `Latitude`\nFROM `frpm`\nJOIN `schools` ON `frpm`.`School Code` = `schools`.`School`\nWHERE \n    (`frpm`.`School Type` LIKE '%Middle%' OR `frpm`.`School Name` LIKE '%Middle%' OR `schools`.`EILName` = 'Elementary-High Combination' OR `schools`.`EILName` = 'High School')\n    AND (`schools`.`StatusType` = 'Active' OR `schools`.`StatusType` = 'Closed')\nORDER BY `Latitude` DESC\nLIMIT 100",
+ "raw": "```sql\nSELECT \n    `School Type`, \n    `School Name`, \n    `Latitude`\nFROM `frpm`\nJOIN `schools` ON `frpm`.`School Code` = `schools`.`School`\nWHERE \n    (`frpm`.`School Type` LIKE '%Middle%' OR `frpm`.`School Name` LIKE '%Middle%' OR `schools`.`EILName` = 'Elementary-High Combination' OR `schools`.`EILName` = 'High School')\n    AND (`schools`.`StatusType` = 'Active' OR `schools`.`StatusType` = 'Closed')\nORDER BY `Latitude` DESC\nLIMIT 100;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6620,
+ "completion_tokens": 274,
+ "attempts": 2,
+ "values": [
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ],
+  [
+   "schools",
+   "AdmLName1",
+   "Northern"
+  ],
+  [
+   "schools",
+   "EILName",
+   "Elementary"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Closed"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    `School Type`, \n    `School Name`, \n    `Latitude`\nFROM `frpm`\nJOIN `schools` ON `frpm`.`School Code` = `schools`.`School`\nWHERE \n    (`frpm`.`School Type` LIKE '%Middle%' OR `frpm`.`School Name` LIKE '%Middle%' OR `schools`.`EILName` = 'Elementary-High Combination' OR `schools`.`EILName` = 'High School')\n    AND (`schools`.`StatusType` = 'Active' OR `schools`.`StatusType` = 'Closed')\nORDER BY `Latitude` DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    `School Type`, \n    `School Name`, \n    `Latitude`\nFROM `frpm`\nJOIN `schools` ON `frpm`.`School Code` = `schools`.`School`\nWHERE \n    (`frpm`.`School Type` LIKE '%Middle%' OR `frpm`.`School Name` LIKE '%Middle%' OR `schools`.`EILName` = 'Elementary-High Combination' OR `schools`.`EILName` = 'High School')\n    AND (`schools`.`StatusType` = 'Active' OR `schools`.`StatusType` = 'Closed')\nORDER BY `Latitude` DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 24,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 93.12260799599972
+}

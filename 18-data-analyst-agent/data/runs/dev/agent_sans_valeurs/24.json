@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    f.`School Type` AS `School Type`,\n    f.`School Name` AS `School Name`,\n    s.`Latitude`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    (f.`School Type` LIKE '%Middle%' OR \n     f.`School Type` LIKE '%Junior%' OR \n     f.`School Name` LIKE '%Middle%' OR \n     f.`School Name` LIKE '%Junior%')\nORDER BY \n    s.`Latitude` DESC\nLIMIT 100",
+ "raw": "```sql\nSELECT \n    f.`School Type` AS `School Type`,\n    f.`School Name` AS `School Name`,\n    s.`Latitude`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    (f.`School Type` LIKE '%Middle%' OR \n     f.`School Type` LIKE '%Junior%' OR \n     f.`School Name` LIKE '%Middle%' OR \n     f.`School Name` LIKE '%Junior%')\nORDER BY \n    s.`Latitude` DESC\nLIMIT 100;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 9969,
+ "completion_tokens": 389,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School Type` AS `School Type`,\n    s.`School` AS `School Name`,\n    s.`Latitude`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    (s.`School Type` LIKE '%Middle%' OR \n     s.`School Type` LIKE '%Junior%' OR \n     s.`School Name` LIKE '%Middle%' OR \n     s.`School Name` LIKE '%Junior%')\nORDER BY \n    s.`Latitude` DESC\nLIMIT 100",
+   "error": "no such column: s.School Type",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    f.`School Type` AS `School Type`,\n    f.`School Name` AS `School Name`,\n    f.`Latitude`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    (f.`School Type` LIKE '%Middle%' OR \n     f.`School Type` LIKE '%Junior%' OR \n     f.`School Name` LIKE '%Middle%' OR \n     f.`School Name` LIKE '%Junior%')\nORDER BY \n    f.`Latitude` DESC\nLIMIT 100",
+   "error": "no such column: f.Latitude",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    f.`School Type` AS `School Type`,\n    f.`School Name` AS `School Name`,\n    s.`Latitude`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    (f.`School Type` LIKE '%Middle%' OR \n     f.`School Type` LIKE '%Junior%' OR \n     f.`School Name` LIKE '%Middle%' OR \n     f.`School Name` LIKE '%Junior%')\nORDER BY \n    s.`Latitude` DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 100
+  }
+ ],
+ "question_id": 24,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 100,
+ "latency_s": 140.03222015400024
+}

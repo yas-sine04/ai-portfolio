@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    d.forename,\n    d.surname\nFROM drivers d\nJOIN results r ON d.driverId = r.driverId\nWHERE d.dob BETWEEN '1980-01-01' AND '1990-12-31'\nORDER BY \n    CAST(r.fastestLapSpeed AS REAL) DESC,\n    d.dob ASC,\n    d.surname ASC\nLIMIT 3",
+ "raw": "I need to find the three drivers born between 1980 and 1990 who achieved the highest single fastest-lap speeds, ranked from highest to lowest.\n\nLet me think through the steps:\n\n1. I need to join the `drivers` table with the `results` table to get the fastest lap speed data for each driver\n2. Filter drivers born between 1980 and 1990 (dob between '1980-01-01' and '1990-12-31')\n3. Get the maximum fastest lap speed for each driver (since we want their career-high speed)\n4. Order by:\n   - Fastest lap speed (descending)\n   - Birth date (ascending) for tied speeds\n   - Last name (ascending) for tied speeds\n5. Limit to top 3 drivers\n\nThe `results` table has a `fastestLapSpeed` column which is stored as text (like '209.158'). I need to convert this to a numeric value for proper comparison.\n\n```sql\nSELECT \n    d.forename,\n    d.surname\nFROM drivers d\nJOIN results r ON d.driverId = r.driverId\nWHERE d.dob BETWEEN '1980-01-01' AND '1990-12-31'\nORDER BY \n    CAST(r.fastestLapSpeed AS REAL) DESC,\n    d.dob ASC,\n    d.surname ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3217,
+ "completion_tokens": 318,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 291,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 3,
+ "latency_s": 79.22375079199992
+}

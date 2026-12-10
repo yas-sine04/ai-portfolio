@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(pit_stops.total_pit_stops) \nFROM (\n    SELECT r.raceId, COUNT(ps.stop) AS total_pit_stops\n    FROM `races` r\n    LEFT JOIN `pitStops` ps ON r.raceId = ps.raceId\n    WHERE r.year = 2017 \n      AND r.raceId NOT IN (\n          SELECT rr.raceId \n          FROM `races` rr \n          WHERE rr.year = 2000\n      )\n    GROUP BY r.raceId\n) AS pit_stops",
+ "raw": "```sql\nSELECT AVG(pit_stops.total_pit_stops) \nFROM (\n    SELECT r.raceId, COUNT(ps.stop) AS total_pit_stops\n    FROM `races` r\n    LEFT JOIN `pitStops` ps ON r.raceId = ps.raceId\n    WHERE r.year = 2017 \n      AND r.raceId NOT IN (\n          SELECT rr.raceId \n          FROM `races` rr \n          WHERE rr.year = 2000\n      )\n    GROUP BY r.raceId\n) AS pit_stops\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3072,
+ "completion_tokens": 128,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(pit_stops.total_pit_stops) \nFROM (\n    SELECT r.raceId, COUNT(ps.stop) AS total_pit_stops\n    FROM `races` r\n    LEFT JOIN `pitStops` ps ON r.raceId = ps.raceId\n    WHERE r.year = 2017 \n      AND r.raceId NOT IN (\n          SELECT rr.raceId \n          FROM `races` rr \n          WHERE rr.year = 2000\n      )\n    GROUP BY r.raceId\n) AS pit_stops",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 251,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 30.695467420000114
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT 'F' AS `Sex`, COUNT(*) AS `Number` FROM `Patient` WHERE `SEX` = 'F' AND `ID` IN (SELECT `ID` FROM `Laboratory`)\nUNION ALL\nSELECT 'M' AS `Sex`, COUNT(*) AS `Number` FROM `Patient` WHERE `SEX` = 'M' AND `ID` IN (SELECT `ID` FROM `Laboratory`)",
+ "raw": "```sql\nSELECT 'F' AS `Sex`, COUNT(*) AS `Number` FROM `Patient` WHERE `SEX` = 'F' AND `ID` IN (SELECT `ID` FROM `Laboratory`)\nUNION ALL\nSELECT 'M' AS `Sex`, COUNT(*) AS `Number` FROM `Patient` WHERE `SEX` = 'M' AND `ID` IN (SELECT `ID` FROM `Laboratory`);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1709,
+ "completion_tokens": 91,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT 'F' AS `Sex`, COUNT(*) AS `Number` FROM `Patient` WHERE `SEX` = 'F' AND `ID` IN (SELECT `ID` FROM `Laboratory`)\nUNION ALL\nSELECT 'M' AS `Sex`, COUNT(*) AS `Number` FROM `Patient` WHERE `SEX` = 'M' AND `ID` IN (SELECT `ID` FROM `Laboratory`)",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 458,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 2,
+ "latency_s": 22.696310732997517
+}

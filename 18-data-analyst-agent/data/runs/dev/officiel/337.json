@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM superhero s\nJOIN publisher p ON s.publisher_id = p.id\nWHERE s.height_cm BETWEEN 150 AND 180",
+ "raw": "I need to find the percentage of superheroes with height between 150 and 180 cm who were published by Marvel Comics.\n\nLet me think through this step by step:\n\n1. First, I need to identify which table contains publisher information - that's the `publisher` table with `publisher_name` column.\n\n2. The `superhero` table has the height information (`height_cm`) and the publisher_id that links to the publisher table.\n\n3. I need to:\n   - Filter superheroes with height between 150 and 180 cm (inclusive)\n   - Count how many of these have publisher_name = 'Marvel Comics'\n   - Count the total number of superheroes with height in that range\n   - Calculate the percentage\n\n4. Since the publisher name might not be directly in the superhero table, I need to join the superhero table with the publisher table on publisher_id.\n\n5. The percentage formula is: (count of Marvel Comics superheroes / total count of superheroes in height range) * 100\n\n6. I need to round to two decimal places.\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM superhero s\nJOIN publisher p ON s.publisher_id = p.id\nWHERE s.height_cm BETWEEN 150 AND 180;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1266,
+ "completion_tokens": 295,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 337,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 70.55342666200158
+}

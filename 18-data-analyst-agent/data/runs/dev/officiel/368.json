@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(s.height_cm)\nFROM superhero s\nINNER JOIN hero_power hp ON s.id = hp.hero_id\nWHERE s.superhero_name != '3-D Man'\n  AND s.height_cm IS NOT NULL\n  AND hp.hero_id IN (\n    SELECT hp2.hero_id\n    FROM hero_power hp2\n    INNER JOIN superhero s2 ON hp2.hero_id = s2.id\n    WHERE s2.superhero_name = '3-D Man'\n  )",
+ "raw": "I need to find the average height of heroes who share at least one superpower with 3-D Man, excluding 3-D Man himself and only counting heroes with known height.\n\nLet me think through this step by step:\n\n1. First, I need to identify 3-D Man's ID from the superhero table\n2. Find all superpowers that 3-D Man has\n3. Find all heroes who have any of those superpowers (excluding 3-D Man himself)\n4. Calculate the average height of those heroes, only including heroes with known height\n\nThe steps:\n- Join the superhero table with hero_power to find which heroes have which superpowers\n- Join with the superhero table again to get the superhero names\n- Filter out 3-D Man himself\n- Only include heroes with known height (height_cm is not NULL)\n- Calculate the average height\n\n```sql\nSELECT AVG(s.height_cm)\nFROM superhero s\nINNER JOIN hero_power hp ON s.id = hp.hero_id\nWHERE s.superhero_name != '3-D Man'\n  AND s.height_cm IS NOT NULL\n  AND hp.hero_id IN (\n    SELECT hp2.hero_id\n    FROM hero_power hp2\n    INNER JOIN superhero s2 ON hp2.hero_id = s2.id\n    WHERE s2.superhero_name = '3-D Man'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1301,
+ "completion_tokens": 276,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 368,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 60.28988916199887
+}

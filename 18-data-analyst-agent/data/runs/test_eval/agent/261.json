@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT r.raceId\n    FROM `races` r\n    WHERE r.name = 'Italian Grand Prix' AND r.year = 2017\n)\nAND q.q2 IS NOT NULL\nORDER BY q.q2 ASC\nLIMIT 1 OFFSET 1",
+ "raw": "```sql\nSELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT r.raceId\n    FROM `races` r\n    WHERE r.name = 'Italian Grand Prix' AND r.year = 2017\n)\nAND q.q2 IS NOT NULL\nORDER BY q.q2 ASC\nLIMIT 1 OFFSET 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3113,
+ "completion_tokens": 98,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Italian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Italian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Italian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT r.raceId\n    FROM `races` r\n    WHERE r.name = 'Italian Grand Prix' AND r.year = 2017\n)\nAND q.q2 IS NOT NULL\nORDER BY q.q2 ASC\nLIMIT 1 OFFSET 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 261,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 26.389213860999917
+}

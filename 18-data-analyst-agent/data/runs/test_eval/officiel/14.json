@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    s.School,\n    s.City\nFROM \n    schools s\nJOIN \n    `frpm` f ON s.CDSCode = f.CDSCode\nWHERE \n    f.`NSLP Provision Status` = 'Provision 2'\n    AND s.EILCode = 'HS'\n    AND f.`Low Grade` > '9'\nORDER BY \n    s.School",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n- Name and city of schools\n- That are high schools (educational instruction level code HS)\n- With NSLP Provision Status exactly \"Provision 2\"\n- Whose lowest grade served is above ninth grade\n- Ordered by school name\n\nLet me identify the relevant tables and columns:\n\n1. The `frpm` table has the NSLP Provision Status column and School Type/Grade information\n2. The `schools` table has the school name, city, and educational instruction level information\n\nLooking at the schema:\n- In `frpm` table: `NSLP Provision Status` column contains the status (like \"Breakfast Provision 2\")\n- In `frpm` table: `Low Grade` column shows the lowest grade\n- In `schools` table: `EILCode` (Educational Instruction Level Code) contains the level (like 'HS' for high school)\n- In `schools` table: `School` column contains the school name\n- In `schools` table: `City` column contains the city\n\nImportant note: The question specifies \"exactly Provision 2\" and mentions that breakfast and lunch variants are separate. Looking at the example data, the NSLP Provision Status includes \"Breakfast Provision 2\", so I need to filter for exactly \"Provision 2\" (not including \"Breakfast Provision 2\").\n\nFor the grade condition: \"lowest grade served is above ninth grade\" means `Low Grade > '9'`.\n\nThe join will be on `CDSCode` which is the primary key in `schools` and a foreign key in `frpm`.\n\nSteps:\n1. Join `schools` and `frpm` tables on `CDSCode`\n2. Filter for schools where `EILCode = 'HS'` (high school)\n3. Filter for NSLP Provision Status = 'Provision 2' (not including variants)\n4. Filter for `Low Grade > '9'`\n5. Select school name and city\n6. Order by school name\n\n```sql\nSELECT \n    s.School,\n    s.City\nFROM \n    schools s\nJOIN \n    `frpm` f ON s.CDSCode = f.CDSCode\nWHERE \n    f.`NSLP Provision Status` = 'Provision 2'\n    AND s.EILCode = 'HS'\n    AND f.`Low Grade` > '9'\nORDER BY \n    s.School;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3151,
+ "completion_tokens": 516,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 14,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 132.29035007899984
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT c.name, COUNT(r.id) AS ruling_count\nFROM `cards` c\nJOIN `rulings` r ON c.uuid = r.uuid\nWHERE c.`originalType` = 'Creature - Elf'\nGROUP BY c.name\nORDER BY ruling_count DESC",
+ "raw": "```sql\nSELECT c.name, COUNT(r.id) AS ruling_count\nFROM `cards` c\nJOIN `rulings` r ON c.uuid = r.uuid\nWHERE c.`originalType` = 'Creature - Elf'\nGROUP BY c.name\nORDER BY ruling_count DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4194,
+ "completion_tokens": 59,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT c.name, COUNT(r.id) AS ruling_count\nFROM `cards` c\nJOIN `rulings` r ON c.uuid = r.uuid\nWHERE c.`originalType` = 'Creature - Elf'\nGROUP BY c.name\nORDER BY ruling_count DESC",
+   "error": "",
+   "n_rows": 23
+  }
+ ],
+ "question_id": 88,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 23,
+ "latency_s": 26.049513525002112
+}

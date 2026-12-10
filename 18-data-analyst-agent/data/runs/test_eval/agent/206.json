@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    d.`A3` AS region_name,\n    SUM(l.`amount`) AS total_amount\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `district` d ON a.`district_id` = d.`district_id`\nWHERE \n    l.`date` <= '1995-12-31'\n    AND l.`status` IN ('C', 'D')\n    AND (\n        l.`date` + (l.`duration` * 30) >= '1995-12-31'\n    )\nGROUP BY \n    d.`A3`\nORDER BY \n    total_amount DESC",
+ "raw": "```sql\nSELECT \n    d.`A3` AS region_name,\n    SUM(l.`amount`) AS total_amount\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `district` d ON a.`district_id` = d.`district_id`\nWHERE \n    l.`date` <= '1995-12-31'\n    AND l.`status` IN ('C', 'D')\n    AND (\n        l.`date` + (l.`duration` * 30) >= '1995-12-31'\n    )\nGROUP BY \n    d.`A3`\nORDER BY \n    total_amount DESC\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 6587,
+ "completion_tokens": 520,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.`A3` AS region_name,\n    SUM(l.`amount`) AS total_amount\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `client` c ON a.`district_id` = c.`district_id`\nJOIN \n    `district` d ON c.`district_id` = d.`district_id`\nWHERE \n    l.`date` <= '1995-12-31'\n    AND l.`status` IN ('C', 'D')\n    AND (\n        l.`date` + (l.`duration` * 30) >= '1995-12-31'\n        OR l.`date` + (l.`duration` * 30) = '1995-12-31'\n    )\nGROUP BY \n    d.`A3`\nORDER BY \n    total_amount DESC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    d.`A3` AS region_name,\n    SUM(l.`amount`) AS total_amount\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `district` d ON a.`district_id` = d.`district_id`\nWHERE \n    l.`date` <= '1995-12-31'\n    AND l.`status` IN ('C', 'D')\n    AND (\n        l.`date` + (l.`duration` * 30) >= '1995-12-31'\n    )\nGROUP BY \n    d.`A3`\nORDER BY \n    total_amount DESC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    d.`A3` AS region_name,\n    SUM(l.`amount`) AS total_amount\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `district` d ON a.`district_id` = d.`district_id`\nWHERE \n    l.`date` <= '1995-12-31'\n    AND l.`status` IN ('C', 'D')\n    AND (\n        l.`date` + (l.`duration` * 30) >= '1995-12-31'\n    )\nGROUP BY \n    d.`A3`\nORDER BY \n    total_amount DESC",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 206,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 109.58196622299988
+}

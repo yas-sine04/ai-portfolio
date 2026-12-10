@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT t.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nJOIN \n    `transactions_1k` t \n    ON c.`CustomerID` = t.`CustomerID`\nWHERE \n    t.`Date` LIKE '2013-%'\nGROUP BY \n    c.`Segment`",
+ "raw": "```sql\nSELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT t.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nJOIN \n    `transactions_1k` t \n    ON c.`CustomerID` = t.`CustomerID`\nWHERE \n    t.`Date` LIKE '2013-%'\nGROUP BY \n    c.`Segment`;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 1818,
+ "completion_tokens": 178,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT t.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nJOIN \n    `transactions_1k` t \n    ON c.`CustomerID` = t.`CustomerID`\nWHERE \n    t.`Date` LIKE '2013-%'\nGROUP BY \n    c.`Segment`",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT t.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nJOIN \n    `transactions_1k` t \n    ON c.`CustomerID` = t.`CustomerID`\nWHERE \n    t.`Date` LIKE '2013-%'\nGROUP BY \n    c.`Segment`",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 154,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 40.11142666799424
+}

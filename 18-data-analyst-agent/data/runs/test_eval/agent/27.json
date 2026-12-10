@@ -1,0 +1,69 @@
+{
+ "sql": "SELECT \n    s.`School` AS `school_name`,\n    MIN(CASE WHEN f.`Low Grade` = 'K' THEN 'K' ELSE f.`Low Grade` END) AS `earliest_grade_level`,\n    f.`Enrollment (K-12)` AS `k12_enrollment`,\n    COALESCE(sats.`NumTstTakr`, 0) AS `sat_test_takers`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nLEFT JOIN `satscores` sats ON f.`CDSCode` = sats.`cds`\nWHERE \n    f.`Academic Year` = '2014-2015'\n    AND (f.`District Type` = 'State Special Schools' OR s.`DOCType` = 'State Special Schools')\n    AND (f.`School Type` = 'State Special Schools' OR s.`EdOpsName` = 'State Special School')\n    AND (f.`Educational Option Type` = 'State Special School' OR s.`EdOpsCode` = 'ST')\n    AND (s.`GSoffered` = 'K-12' OR s.`GSserved` = 'K-12')\nORDER BY \n    CASE WHEN f.`Low Grade` = 'K' THEN 0 ELSE 1 END,\n    f.`Low Grade`,\n    f.`Enrollment (K-12)` DESC,\n    s.`School` ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    s.`School` AS `school_name`,\n    MIN(CASE WHEN f.`Low Grade` = 'K' THEN 'K' ELSE f.`Low Grade` END) AS `earliest_grade_level`,\n    f.`Enrollment (K-12)` AS `k12_enrollment`,\n    COALESCE(sats.`NumTstTakr`, 0) AS `sat_test_takers`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nLEFT JOIN `satscores` sats ON f.`CDSCode` = sats.`cds`\nWHERE \n    f.`Academic Year` = '2014-2015'\n    AND (f.`District Type` = 'State Special Schools' OR s.`DOCType` = 'State Special Schools')\n    AND (f.`School Type` = 'State Special Schools' OR s.`EdOpsName` = 'State Special School')\n    AND (f.`Educational Option Type` = 'State Special School' OR s.`EdOpsCode` = 'ST')\n    AND (s.`GSoffered` = 'K-12' OR s.`GSserved` = 'K-12')\nORDER BY \n    CASE WHEN f.`Low Grade` = 'K' THEN 0 ELSE 1 END,\n    f.`Low Grade`,\n    f.`Enrollment (K-12)` DESC,\n    s.`School` ASC\nLIMIT 1;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 7041,
+ "completion_tokens": 652,
+ "attempts": 2,
+ "values": [
+  [
+   "frpm",
+   "District Type",
+   "State Special Schools"
+  ],
+  [
+   "frpm",
+   "School Type",
+   "State Special Schools"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "State Special Schools"
+  ],
+  [
+   "frpm",
+   "Educational Option Type",
+   "State Special School"
+  ],
+  [
+   "schools",
+   "EdOpsName",
+   "State Special School"
+  ],
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ],
+  [
+   "frpm",
+   "Academic Year",
+   "2014-2015"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School` AS `school_name`,\n    MIN(CASE WHEN f.`Low Grade` = 'K' THEN 'K' ELSE f.`Low Grade` END) AS `earliest_grade_level`,\n    f.`Enrollment (K-12)` AS `k12_enrollment`,\n    COALESCE(sats.`NumTstTakr`, 0) AS `sat_test_takers`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nLEFT JOIN `satscores` sats ON f.`CDSCode` = sats.`cds`\nWHERE \n    f.`Academic Year` = '2014-2015'\n    AND (f.`District Type` = 'State Special Schools' OR s.`DOCType` = 'State Special Schools')\n    AND (f.`School Type` = 'State Special Schools' OR s.`EdOpsName` = 'State Special School')\n    AND (f.`Educational Option Type` = 'State Special School' OR s.`EdOpsCode` = 'ST')\n    AND (f.`GSserved` = 'K-12' OR s.`GSoffered` = 'K-12')\nORDER BY \n    CASE WHEN f.`Low Grade` = 'K' THEN 0 ELSE 1 END,\n    f.`Low Grade`,\n    f.`Enrollment (K-12)` DESC,\n    s.`School` ASC\nLIMIT 1",
+   "error": "no such column: f.GSserved",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    s.`School` AS `school_name`,\n    MIN(CASE WHEN f.`Low Grade` = 'K' THEN 'K' ELSE f.`Low Grade` END) AS `earliest_grade_level`,\n    f.`Enrollment (K-12)` AS `k12_enrollment`,\n    COALESCE(sats.`NumTstTakr`, 0) AS `sat_test_takers`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nLEFT JOIN `satscores` sats ON f.`CDSCode` = sats.`cds`\nWHERE \n    f.`Academic Year` = '2014-2015'\n    AND (f.`District Type` = 'State Special Schools' OR s.`DOCType` = 'State Special Schools')\n    AND (f.`School Type` = 'State Special Schools' OR s.`EdOpsName` = 'State Special School')\n    AND (f.`Educational Option Type` = 'State Special School' OR s.`EdOpsCode` = 'ST')\n    AND (s.`GSoffered` = 'K-12' OR s.`GSserved` = 'K-12')\nORDER BY \n    CASE WHEN f.`Low Grade` = 'K' THEN 0 ELSE 1 END,\n    f.`Low Grade`,\n    f.`Enrollment (K-12)` DESC,\n    s.`School` ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 27,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 159.3980845870028
+}

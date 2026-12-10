@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    s.`AdmFName1`,\n    s.`AdmLName1`\nFROM `schools` s\nJOIN `satscores` sc ON s.`CDSCode` = sc.`cds`\nWHERE s.`County` = (\n    SELECT `County` \n    FROM `schools` \n    WHERE `CDSCode` = '1611430131177'\n)\nORDER BY sc.`NumGE1500` DESC, s.`CDSCode` ASC\nLIMIT 1",
+ "raw": "I need to find the school with the highest number of students scoring at least 1500 on SATs, in the same county as a school with CDS code 1611430131177, and return the administrator's first and last name.\n\nLet me think through the steps:\n\n1. First, I need to find the county of the school with CDS code 1611430131177. This information is in the `schools` table.\n\n2. Then, I need to find all schools in that same county that have SAT records showing students scoring at least 1500 (the `NumGE1500` column in the `satscores` table).\n\n3. Among those schools, I need to find the one with the maximum `NumGE1500` value.\n\n4. If there's a tie, I need to choose the school with the smaller CDS code.\n\n5. Finally, I need to return the administrator's first and last name (`AdmFName1` and `AdmLName1`) for that school.\n\nThe query will need to:\n- Join the `schools` table with the `satscores` table on `CDSCode` = `cds`\n- Filter for schools in the same county as the school with CDS code 1611430131177\n- Order by `NumGE1500` descending, then by `CDSCode` ascending (to get the smaller CDS code in case of ties)\n- Limit to 1 result\n\n```sql\nSELECT \n    s.`AdmFName1`,\n    s.`AdmLName1`\nFROM `schools` s\nJOIN `satscores` sc ON s.`CDSCode` = sc.`cds`\nWHERE s.`County` = (\n    SELECT `County` \n    FROM `schools` \n    WHERE `CDSCode` = '1611430131177'\n)\nORDER BY sc.`NumGE1500` DESC, s.`CDSCode` ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3199,
+ "completion_tokens": 459,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 44,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 96.27613343399935
+}

@@ -1,0 +1,64 @@
+{
+ "sql": "SELECT ROUND(AVG(p.height), 2)\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE pa.defensive_work_rate = 'medium'\n  AND p.birthday LIKE '1990-%'\n  AND p.birthday LIKE '1991-%'\n  AND p.birthday LIKE '1992-%'\n  AND p.birthday LIKE '1993-%'\n  AND p.birthday LIKE '1994-%'\n  AND p.birthday LIKE '1995-%'",
+ "raw": "```sql\nSELECT ROUND(AVG(p.height), 2)\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE pa.defensive_work_rate = 'medium'\n  AND p.birthday LIKE '1990-%'\n  AND p.birthday LIKE '1991-%'\n  AND p.birthday LIKE '1992-%'\n  AND p.birthday LIKE '1993-%'\n  AND p.birthday LIKE '1994-%'\n  AND p.birthday LIKE '1995-%';\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 16147,
+ "completion_tokens": 462,
+ "attempts": 3,
+ "values": [
+  [
+   "Player_Attributes",
+   "attacking_work_rate",
+   "medium"
+  ],
+  [
+   "Player_Attributes",
+   "defensive_work_rate",
+   "medium"
+  ],
+  [
+   "Team_Attributes",
+   "defencePressureClass",
+   "Medium"
+  ],
+  [
+   "Player_Attributes",
+   "attacking_work_rate",
+   "high"
+  ],
+  [
+   "Player_Attributes",
+   "defensive_work_rate",
+   "high"
+  ],
+  [
+   "Team_Attributes",
+   "defencePressureClass",
+   "High"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(p.height) \nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE pa.defensive_work_rate = 'medium'\n  AND p.birthday LIKE '1990-%'\n  AND p.birthday LIKE '1991-%'\n  AND p.birthday LIKE '1992-%'\n  AND p.birthday LIKE '1993-%'\n  AND p.birthday LIKE '1994-%'\n  AND p.birthday LIKE '1995-%'\n  AND pa.date = (\n    SELECT MAX(pa2.date)\n    FROM `Player_Attributes` pa2\n    WHERE pa2.player_api_id = p.player_api_id\n  )\nROUND(1.0 * AVG(p.height), 2)",
+   "error": "SQL syntax error: Invalid expression / Unexpected token. Line 16, Col: 5.",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT ROUND(AVG(p.height), 2)\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE pa.defensive_work_rate = 'medium'\n  AND (p.birthday LIKE '1990-%' OR p.birthday LIKE '1991-%' OR p.birthday LIKE '1992-%' OR p.birthday LIKE '1993-%' OR p.birthday LIKE '1994-%' OR p.birthday LIKE '1995-%')\n  AND pa.date = (\n    SELECT MAX(pa2.date)\n    FROM `Player_Attributes` pa2\n    WHERE pa2.player_api_id = p.player_api_id\n  )",
+   "error": "query timed out after 20 s (simplify it or add filters)",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT ROUND(AVG(p.height), 2)\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE pa.defensive_work_rate = 'medium'\n  AND p.birthday LIKE '1990-%'\n  AND p.birthday LIKE '1991-%'\n  AND p.birthday LIKE '1992-%'\n  AND p.birthday LIKE '1993-%'\n  AND p.birthday LIKE '1994-%'\n  AND p.birthday LIKE '1995-%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 177,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 204.87601612100002
+}

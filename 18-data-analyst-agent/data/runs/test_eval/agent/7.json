@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT \n    t1.`Percent (%) Eligible Free (K-12)`,\n    s.`District Code`\nFROM `frpm` t1\nJOIN `schools` s ON t1.`CDSCode` = s.`CDSCode`\nWHERE s.`AdmFName1` = 'Alusine' \n  AND s.`AdmLName1` = 'Free'\n  AND s.`GSoffered` = 'K-12'\n  AND s.`GSserved` = 'K-12'",
+ "raw": "```sql\nSELECT \n    t1.`Percent (%) Eligible Free (K-12)`,\n    s.`District Code`\nFROM `frpm` t1\nJOIN `schools` s ON t1.`CDSCode` = s.`CDSCode`\nWHERE s.`AdmFName1` = 'Alusine' \n  AND s.`AdmLName1` = 'Free'\n  AND s.`GSoffered` = 'K-12'\n  AND s.`GSserved` = 'K-12';\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 9861,
+ "completion_tokens": 351,
+ "attempts": 3,
+ "values": [
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ],
+  [
+   "schools",
+   "AdmLName1",
+   "Free"
+  ],
+  [
+   "schools",
+   "AdmFName1",
+   "Alusine"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    t1.`Percent (%) Eligible Free (K-12)`,\n    s.`District Code`\nFROM `frpm` t1\nJOIN `schools` s ON t1.`CDSCode` = s.`CDSCode`\nWHERE s.`AdmFName1` = 'Alusine' \n  AND s.`AdmLName1` = 'Free'\n  AND s.`GSoffered` = 'K-12'\n  AND s.`GSserved` = 'K-12'",
+   "error": "no such column: s.District Code",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    t1.`Percent (%) Eligible Free (K-12)`,\n    s.`District Code`\nFROM `frpm` t1\nJOIN `schools` s ON t1.`CDSCode` = s.`CDSCode`\nWHERE s.`AdmFName1` = 'Alusine' \n  AND s.`AdmLName1` = 'Free'\n  AND s.`GSoffered` = 'K-12'\n  AND s.`GSserved` = 'K-12'",
+   "error": "no such column: s.District Code",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    t1.`Percent (%) Eligible Free (K-12)`,\n    s.`District Code`\nFROM `frpm` t1\nJOIN `schools` s ON t1.`CDSCode` = s.`CDSCode`\nWHERE s.`AdmFName1` = 'Alusine' \n  AND s.`AdmLName1` = 'Free'\n  AND s.`GSoffered` = 'K-12'\n  AND s.`GSserved` = 'K-12'",
+   "error": "no such column: s.District Code",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 7,
+ "db_id": "california_schools",
+ "difficulty": "moderate",
+ "error": "no such column: s.District Code",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 90.65542417400138
+}

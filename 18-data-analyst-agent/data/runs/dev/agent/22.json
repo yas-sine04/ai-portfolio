@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT \n    s.`School` AS `school_name`,\n    s.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`County` = 'Alameda'\n    AND f.`CDSCode` = '1612590136051'",
+ "raw": "```sql\nSELECT \n    s.`School` AS `school_name`,\n    s.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`County` = 'Alameda'\n    AND f.`CDSCode` = '1612590136051';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6576,
+ "completion_tokens": 230,
+ "attempts": 2,
+ "values": [
+  [
+   "frpm",
+   "NSLP Provision Status",
+   "Breakfast Provision 2"
+  ],
+  [
+   "frpm",
+   "NSLP Provision Status",
+   "Provision 2"
+  ],
+  [
+   "frpm",
+   "County Name",
+   "Alameda"
+  ],
+  [
+   "satscores",
+   "cname",
+   "Alameda"
+  ],
+  [
+   "schools",
+   "County",
+   "Alameda"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School` AS `school_name`,\n    s.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`County` = 'Alameda'\n    AND f.`CDSCode` = '1612590136051'",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    s.`School` AS `school_name`,\n    s.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`County` = 'Alameda'\n    AND f.`CDSCode` = '1612590136051'",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 22,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 76.74926388500171
+}

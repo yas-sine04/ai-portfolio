@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nWHERE p.`SEX` = 'F'\n  AND l.`WBC` BETWEEN 3.5 AND 9.0\n  AND (l.`FG` IS NULL OR l.`FG` <= 150 OR l.`FG` >= 450)\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS REAL) > 15",
+ "raw": "```sql\nSELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nWHERE p.`SEX` = 'F'\n  AND l.`WBC` BETWEEN 3.5 AND 9.0\n  AND (l.`FG` IS NULL OR l.`FG` <= 150 OR l.`FG` >= 450)\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS REAL) > 15;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1786,
+ "completion_tokens": 119,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "CRP",
+   "3.5"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nWHERE p.`SEX` = 'F'\n  AND l.`WBC` BETWEEN 3.5 AND 9.0\n  AND (l.`FG` IS NULL OR l.`FG` <= 150 OR l.`FG` >= 450)\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS REAL) > 15",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 465,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.92112020100012
+}

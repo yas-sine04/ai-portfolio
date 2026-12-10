@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.id NOT IN (\n    SELECT h1.id\n    FROM `superhero` h1\n    JOIN `hero_power` hp1 ON h1.id = hp1.hero_id\n    JOIN `superhero` h2 ON h2.id = (\n        SELECT id\n        FROM `superhero`\n        WHERE `superhero_name` = '3-D Man'\n    )\n    JOIN `hero_power` hp2 ON h2.id = hp2.hero_id\n    WHERE hp1.power_id = hp2.power_id\n)\nAND s.height_cm IS NOT NULL",
+ "raw": "```sql\nSELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.id NOT IN (\n    SELECT h1.id\n    FROM `superhero` h1\n    JOIN `hero_power` hp1 ON h1.id = hp1.hero_id\n    JOIN `superhero` h2 ON h2.id = (\n        SELECT id\n        FROM `superhero`\n        WHERE `superhero_name` = '3-D Man'\n    )\n    JOIN `hero_power` hp2 ON h2.id = hp2.hero_id\n    WHERE hp1.power_id = hp2.power_id\n)\nAND s.height_cm IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1231,
+ "completion_tokens": 139,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.id NOT IN (\n    SELECT h1.id\n    FROM `superhero` h1\n    JOIN `hero_power` hp1 ON h1.id = hp1.hero_id\n    JOIN `superhero` h2 ON h2.id = (\n        SELECT id\n        FROM `superhero`\n        WHERE `superhero_name` = '3-D Man'\n    )\n    JOIN `hero_power` hp2 ON h2.id = hp2.hero_id\n    WHERE hp1.power_id = hp2.power_id\n)\nAND s.height_cm IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 368,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.6948022209981
+}

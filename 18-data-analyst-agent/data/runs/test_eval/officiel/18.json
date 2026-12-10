@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM schools s\nJOIN satscores sc ON s.CDSCode = sc.cds\nWHERE s.MailCity = 'San Francisco'\n  AND s.DOCType IN ('Unified School District', 'High School District', 'Elementary School District', 'County Office of Education (COE)')\n  AND (sc.AvgScrRead + sc.AvgScrMath + sc.AvgScrWrite) >= 1500",
+ "raw": "I need to find the count of public schools in San Francisco with an average total SAT score of at least 1500, where the district type is one of the specified types.\n\nLet me think through this step by step:\n\n1. I need to join the `schools` table with the `satscores` table on the CDSCode field (which is `CDSCode` in schools and `cds` in satscores)\n\n2. Filter for schools where the mailing city is San Francisco (from the `schools` table's `MailCity` column)\n\n3. Filter for schools where the district type is one of: 'Unified School District', 'High School District', 'Elementary School District', or 'County Office of Education (COE)' - I need to check which column contains the district type information.\n\nLooking at the schema, the `schools` table has a `DOCType` column which contains descriptions like 'County Office of Education (COE)', and also has a `SOCType` column which contains descriptions like 'K-12 Schools (Public)'.\n\nThe question specifically asks for district types: 'Unified School District', 'High School District', 'Elementary School District', or 'County Office of Education (COE)'.\n\nLooking at the `DOCType` column examples, I see 'County Office of Education (COE)' is present. For the other types, I need to check if they're in `DOCType` or `SOCType`.\n\nActually, looking at the `schools` table, the `DOCType` column has values like 'County Office of Education (COE)', which matches one of the requested types. The other types like 'Unified School District' might be in the `SOCType` column, but the examples show 'K-12 Schools (Public)' and 'High Schools (Public)'.\n\nWait, I need to be more careful. The question asks for district types, and the `DOCType` column seems to represent district ownership types. The examples show 'County Office of Education (COE)' which is one of the requested types.\n\nFor the other types, I need to check if they exist in the schema. The `SOCType` column represents school ownership types, not district types.\n\nGiven that the question specifically lists \"district type\" and provides examples including 'County Office of Education (COE)', and since `DOCType` contains these district type descriptions, I'll use `DOCType`.\n\n4. Calculate the total SAT score as the sum of average reading, math, and writing scores from the `satscores` table.\n\n5. Filter for schools where the total SAT score is at least 1500.\n\n6. Count only the qualifying schools.\n\n```sql\nSELECT COUNT(*)\nFROM schools s\nJOIN satscores sc ON s.CDSCode = sc.cds\nWHERE s.MailCity = 'San Francisco'\n  AND s.DOCType IN ('Unified School District', 'High School District', 'Elementary School District', 'County Office of Education (COE)')\n  AND (sc.AvgScrRead + sc.AvgScrMath + sc.AvgScrWrite) >= 1500;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3187,
+ "completion_tokens": 655,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 18,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 162.71597095500056
+}

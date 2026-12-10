@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    FLOOR(MAX(T1.Time) - MIN(T1.Time)) / 60.0\nFROM \n    `transactions_1k` T1\n    JOIN `gasstations` G ON T1.`GasStationID` = G.`GasStationID`\nWHERE \n    G.`Country` = 'CZE' \n    AND T1.`Price` > 1000.0",
+ "raw": "```sql\nSELECT \n    FLOOR(MAX(T1.Time) - MIN(T1.Time)) / 60.0\nFROM \n    `transactions_1k` T1\n    JOIN `gasstations` G ON T1.`GasStationID` = G.`GasStationID`\nWHERE \n    G.`Country` = 'CZE' \n    AND T1.`Price` > 1000.0\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 781,
+ "completion_tokens": 91,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    FLOOR(MAX(T1.Time) - MIN(T1.Time)) / 60.0\nFROM \n    `transactions_1k` T1\n    JOIN `gasstations` G ON T1.`GasStationID` = G.`GasStationID`\nWHERE \n    G.`Country` = 'CZE' \n    AND T1.`Price` > 1000.0",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 155,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 11.714581896005257
+}

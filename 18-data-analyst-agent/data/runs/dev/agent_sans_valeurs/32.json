@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    s.`County` AS `county_name`,\n    COUNT(f.`CDSCode`) AS `number_of_schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average_free_meal_percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average_frpm_percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number_of_charter_schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number_of_non_charter_schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average_sat_score`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`County` = (\n    SELECT DISTINCT `County`\n    FROM `schools`\n    WHERE `CDSCode` = '1612590125716'\n)\n  AND f.`Free Meal Count (K-12)` > 500\n  AND f.`FRPM Count (K-12)` < 700\n  AND EXISTS (\n    SELECT 1\n    FROM `satscores` sc\n    WHERE sc.`cds` = s.`CDSCode`\n  )\nGROUP BY s.`County`",
+ "raw": "```sql\nSELECT \n    s.`County` AS `county_name`,\n    COUNT(f.`CDSCode`) AS `number_of_schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average_free_meal_percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average_frpm_percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number_of_charter_schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number_of_non_charter_schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average_sat_score`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`County` = (\n    SELECT DISTINCT `County`\n    FROM `schools`\n    WHERE `CDSCode` = '1612590125716'\n)\n  AND f.`Free Meal Count (K-12)` > 500\n  AND f.`FRPM Count (K-12)` < 700\n  AND EXISTS (\n    SELECT 1\n    FROM `satscores` sc\n    WHERE sc.`cds` = s.`CDSCode`\n  )\nGROUP BY s.`County`;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 11320,
+ "completion_tokens": 1156,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.`County Name` AS `county_name`,\n    COUNT(f.`CDSCode`) AS `number_of_schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average_free_meal_percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average_frpm_percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number_of_charter_schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number_of_non_charter_schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average_sat_score`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nJOIN `schools` sc ON s.`County` = sc.`County`\nJOIN `frpm` f2 ON sc.`CDSCode` = f2.`CDSCode`\nWHERE s.`County` = (\n    SELECT DISTINCT `County`\n    FROM `schools`\n    WHERE `CDSCode` = '1612590125716'\n)\n  AND f.`Free Meal Count (K-12)` > 500\n  AND f.`FRPM Count (K-12)` < 700\n  AND s.`CDSCode` IN (\n    SELECT `CDSCode`\n    FROM `frpm`\n    WHERE `CDSCode` IN (\n        SELECT `CDSCode`\n        FROM `schools`\n        WHERE `County` = (\n            SELECT DISTINCT `County`\n            FROM `schools`\n            WHERE `CDSCode` = '1612590125716'\n        )\n    )\n)\n  AND s.`CDSCode` IN (\n    SELECT `cds`\n    FROM `satscores`\n)\nGROUP BY c.`County Name`",
+   "error": "no such column: c.County Name",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    s.`County` AS `county_name`,\n    COUNT(f.`CDSCode`) AS `number_of_schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average_free_meal_percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average_frpm_percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number_of_charter_schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number_of_non_charter_schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average_sat_score`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`County` = (\n    SELECT DISTINCT `County`\n    FROM `schools`\n    WHERE `CDSCode` = '1612590125716'\n)\n  AND f.`Free Meal Count (K-12)` > 500\n  AND f.`FRPM Count (K-12)` < 700\n  AND s.`CDSCode` IN (\n    SELECT `cds`\n    FROM `satscores`\n)\nGROUP BY s.`County`",
+   "error": "no such column: s.AvgScrRead",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    s.`County` AS `county_name`,\n    COUNT(f.`CDSCode`) AS `number_of_schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average_free_meal_percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average_frpm_percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number_of_charter_schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number_of_non_charter_schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average_sat_score`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`County` = (\n    SELECT DISTINCT `County`\n    FROM `schools`\n    WHERE `CDSCode` = '1612590125716'\n)\n  AND f.`Free Meal Count (K-12)` > 500\n  AND f.`FRPM Count (K-12)` < 700\n  AND EXISTS (\n    SELECT 1\n    FROM `satscores` sc\n    WHERE sc.`cds` = s.`CDSCode`\n  )\nGROUP BY s.`County`",
+   "error": "no such column: s.AvgScrRead",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 32,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "no such column: s.AvgScrRead",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 371.35788778999995
+}

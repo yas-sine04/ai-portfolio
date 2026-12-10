@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    l.`T-BIL`,\n    l.`Date`,\n    p.`ID`,\n    p.`SEX`,\n    p.`Birthday`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    l.`RNP` IS NOT NULL \n    AND l.`RNP` != ''\n    AND l.`T-BIL` = (\n        SELECT MAX(`T-BIL`)\n        FROM `Laboratory` l2\n        JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n        WHERE l2.`RNP` IS NOT NULL \n          AND l2.`RNP` != ''\n    )\nORDER BY \n    l.`T-BIL` DESC",
+ "raw": "```sql\nSELECT \n    l.`T-BIL`,\n    l.`Date`,\n    p.`ID`,\n    p.`SEX`,\n    p.`Birthday`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    l.`RNP` IS NOT NULL \n    AND l.`RNP` != ''\n    AND l.`T-BIL` = (\n        SELECT MAX(`T-BIL`)\n        FROM `Laboratory` l2\n        JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n        WHERE l2.`RNP` IS NOT NULL \n          AND l2.`RNP` != ''\n    )\nORDER BY \n    l.`T-BIL` DESC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1784,
+ "completion_tokens": 163,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    l.`T-BIL`,\n    l.`Date`,\n    p.`ID`,\n    p.`SEX`,\n    p.`Birthday`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    l.`RNP` IS NOT NULL \n    AND l.`RNP` != ''\n    AND l.`T-BIL` = (\n        SELECT MAX(`T-BIL`)\n        FROM `Laboratory` l2\n        JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n        WHERE l2.`RNP` IS NOT NULL \n          AND l2.`RNP` != ''\n    )\nORDER BY \n    l.`T-BIL` DESC",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 391,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 31.428265062000264
+}

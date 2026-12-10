@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT AVG(h.weight_kg) AS average_weight\nFROM `superhero` h\nJOIN `publisher` p ON h.publisher_id = p.id\nWHERE p.publisher_name = 'George Lucas'\n  AND h.weight_kg IS NOT NULL\n  AND h.id IN (\n    SELECT hp.hero_id\n    FROM `hero_power` hp\n  )",
+ "raw": "```sql\nSELECT AVG(h.weight_kg) AS average_weight\nFROM `superhero` h\nJOIN `publisher` p ON h.publisher_id = p.id\nWHERE p.publisher_name = 'George Lucas'\n  AND h.weight_kg IS NOT NULL\n  AND h.id IN (\n    SELECT hp.hero_id\n    FROM `hero_power` hp\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1261,
+ "completion_tokens": 77,
+ "attempts": 1,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "George Lucas"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(h.weight_kg) AS average_weight\nFROM `superhero` h\nJOIN `publisher` p ON h.publisher_id = p.id\nWHERE p.publisher_name = 'George Lucas'\n  AND h.weight_kg IS NOT NULL\n  AND h.id IN (\n    SELECT hp.hero_id\n    FROM `hero_power` hp\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 370,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 17.32016121300012
+}

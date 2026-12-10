@@ -1,0 +1,32 @@
+{
+ "question_id": 107,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    fd.name AS japanese_card_name,\n    c.type AS english_card_type,\n    COALESCE(SUM(r.id), 0) AS total_rulings\nFROM \n    `foreign_data` fd\n    JOIN `cards` c ON fd.uuid = c.uuid\nWHERE \n    fd.language = 'Japanese'\n    AND c.watermark = 'boros'\nGROUP BY \n    fd.name, c.type\nORDER BY \n    fd.name, c.type",
+ "error": "no such column: r.id",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "foreign_data",
+   "language",
+   "Japanese"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Japanese"
+  ],
+  [
+   "cards",
+   "watermark",
+   "boros"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    b.`bond_type` AS `bond_kind_symbol`,\n    COUNT(b.`bond_id`) AS `number_of_bonds`,\n    COUNT(c.`atom_id`) AS `number_of_element_pairs`,\n    m.`label` AS `carcinogenicity_label`\nFROM \n    `bond` b\nJOIN \n    `molecule` m ON b.`molecule_id` = m.`molecule_id`\nLEFT JOIN \n    `connected` c ON b.`bond_id` = c.`bond_id`\nWHERE \n    b.`molecule_id` = 'TR377'\n    AND b.`bond_type` IN ('-', '=')\nGROUP BY \n    b.`bond_type`\nORDER BY \n    COUNT(b.`bond_id`) DESC, \n    b.`bond_type` ASC",
+ "raw": "```sql\nSELECT \n    b.`bond_type` AS `bond_kind_symbol`,\n    COUNT(b.`bond_id`) AS `number_of_bonds`,\n    COUNT(c.`atom_id`) AS `number_of_element_pairs`,\n    m.`label` AS `carcinogenicity_label`\nFROM \n    `bond` b\nJOIN \n    `molecule` m ON b.`molecule_id` = m.`molecule_id`\nLEFT JOIN \n    `connected` c ON b.`bond_id` = c.`bond_id`\nWHERE \n    b.`molecule_id` = 'TR377'\n    AND b.`bond_type` IN ('-', '=')\nGROUP BY \n    b.`bond_type`\nORDER BY \n    COUNT(b.`bond_id`) DESC, \n    b.`bond_type` ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 821,
+ "completion_tokens": 168,
+ "attempts": 1,
+ "values": [
+  [
+   "atom",
+   "molecule_id",
+   "TR377"
+  ],
+  [
+   "bond",
+   "molecule_id",
+   "TR377"
+  ],
+  [
+   "molecule",
+   "molecule_id",
+   "TR377"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    b.`bond_type` AS `bond_kind_symbol`,\n    COUNT(b.`bond_id`) AS `number_of_bonds`,\n    COUNT(c.`atom_id`) AS `number_of_element_pairs`,\n    m.`label` AS `carcinogenicity_label`\nFROM \n    `bond` b\nJOIN \n    `molecule` m ON b.`molecule_id` = m.`molecule_id`\nLEFT JOIN \n    `connected` c ON b.`bond_id` = c.`bond_id`\nWHERE \n    b.`molecule_id` = 'TR377'\n    AND b.`bond_type` IN ('-', '=')\nGROUP BY \n    b.`bond_type`\nORDER BY \n    COUNT(b.`bond_id`) DESC, \n    b.`bond_type` ASC",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 495,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 30.339832399999977
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    s.id,\n    s.name,\n    COUNT(st.id) AS language_count\nFROM sets s\nLEFT JOIN set_translations st ON s.code = st.setCode\nWHERE s.type = 'commander'\n    AND s.releaseDate >= '2020-01-01'\n    AND s.releaseDate < '2021-01-01'\nGROUP BY s.id, s.name\nORDER BY s.totalSetSize DESC, s.id ASC",
+ "raw": "I need to analyze this step by step to find the correct SQL query.\n\nThe question asks for:\n1. The set id from the sets listing\n2. The set name\n3. The number of official languages it was released in (which would be from the set_translations table)\n4. Only sets that are Commander-type expansion sets released in 2020\n5. The one with the highest total card count (totalSetSize)\n6. If there's a tie, list all of them ordered by set id ascending\n\nLet me break down the requirements:\n\n1. \"Commander: a multiplayer expansion type of the game\" - Looking at the schema, the sets table has a `type` column. I need to filter for sets where `type` is 'commander'.\n\n2. \"Released in calendar year 2020\" - The sets table has a `releaseDate` column. I need to filter for dates between '2020-01-01' and '2020-12-31'.\n\n3. \"Highest total card count\" - The sets table has a `totalSetSize` column which represents the total number of cards in the set (including promotional and related supplemental products but excluding Alchemy modifications).\n\n4. \"Number of official languages it was released in\" - This would be the count of entries in the `set_translations` table for each set, grouped by set code.\n\n5. \"If two sets tie for the highest total card count, list each of them, ordered by set id ascending\" - I need to order by set id ascending in case of ties.\n\nSteps to write the query:\n1. Join the `sets` table with `set_translations` on `sets.code = set_translations.setCode`\n2. Filter for sets where `type` = 'commander' and `releaseDate` is in 2020\n3. Group by set to get the count of languages per set\n4. Order by totalSetSize descending, then by set id ascending\n5. Select the set id, name, and language count\n\n```sql\nSELECT \n    s.id,\n    s.name,\n    COUNT(st.id) AS language_count\nFROM sets s\nLEFT JOIN set_translations st ON s.code = st.setCode\nWHERE s.type = 'commander'\n    AND s.releaseDate >= '2020-01-01'\n    AND s.releaseDate < '2021-01-01'\nGROUP BY s.id, s.name\nORDER BY s.totalSetSize DESC, s.id ASC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4314,
+ "completion_tokens": 543,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 115,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 201.88310509700023
+}

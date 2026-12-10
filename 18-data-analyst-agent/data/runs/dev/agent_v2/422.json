@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT DISTINCT l.`ID`\nFROM `Laboratory` l\nWHERE l.`SC170` = 'negative'\n  AND l.`Date` > '1997-01-01'\n  AND EXISTS (\n    SELECT 1\n    FROM `Laboratory` l2\n    WHERE l2.`ID` = l.`ID`\n      AND l2.`Date` > '1997-01-01'\n      AND l2.`SC170` = 'negative'\n  )",
+ "raw": "```sql\nSELECT DISTINCT l.`ID`\nFROM `Laboratory` l\nWHERE l.`SC170` = 'negative'\n  AND l.`Date` > '1997-01-01'\n  AND EXISTS (\n    SELECT 1\n    FROM `Laboratory` l2\n    WHERE l2.`ID` = l.`ID`\n      AND l2.`Date` > '1997-01-01'\n      AND l2.`SC170` = 'negative'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1876,
+ "completion_tokens": 115,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT l.`ID`\nFROM `Laboratory` l\nWHERE l.`SC170` = 'negative'\n  AND l.`Date` > '1997-01-01'\n  AND EXISTS (\n    SELECT 1\n    FROM `Laboratory` l2\n    WHERE l2.`ID` = l.`ID`\n      AND l2.`Date` > '1997-01-01'\n      AND l2.`SC170` = 'negative'\n  )",
+   "error": "",
+   "n_rows": 4
+  }
+ ],
+ "question_id": 422,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 4,
+ "latency_s": 30.821492739996756
+}

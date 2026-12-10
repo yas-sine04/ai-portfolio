@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    j.`name` AS japanese_card_name,\n    c.`type` AS english_card_type,\n    COALESCE(SUM(r.`id`), 0) AS total_rulings\nFROM \n    `foreign_data` j\n    JOIN `cards` c ON j.`uuid` = c.`uuid`\n    JOIN `rulings` r ON r.`uuid` = c.`uuid`\nWHERE \n    j.`language` = 'Japanese'\n    AND c.`watermark` = 'boros'\nGROUP BY \n    j.`name`, c.`type`",
+ "raw": "```sql\nSELECT \n    j.`name` AS japanese_card_name,\n    c.`type` AS english_card_type,\n    COALESCE(SUM(r.`id`), 0) AS total_rulings\nFROM \n    `foreign_data` j\n    JOIN `cards` c ON j.`uuid` = c.`uuid`\n    JOIN `rulings` r ON r.`uuid` = c.`uuid`\nWHERE \n    j.`language` = 'Japanese'\n    AND c.`watermark` = 'boros'\nGROUP BY \n    j.`name`, c.`type`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4275,
+ "completion_tokens": 123,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    j.`name` AS japanese_card_name,\n    c.`type` AS english_card_type,\n    COALESCE(SUM(r.`id`), 0) AS total_rulings\nFROM \n    `foreign_data` j\n    JOIN `cards` c ON j.`uuid` = c.`uuid`\n    JOIN `rulings` r ON r.`uuid` = c.`uuid`\nWHERE \n    j.`language` = 'Japanese'\n    AND c.`watermark` = 'boros'\nGROUP BY \n    j.`name`, c.`type`",
+   "error": "",
+   "n_rows": 68
+  }
+ ],
+ "question_id": 107,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 68,
+ "latency_s": 51.18804813400493
+}

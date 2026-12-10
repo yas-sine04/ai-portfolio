@@ -1,0 +1,64 @@
+{
+ "sql": "SELECT \n    e.`type` AS `event_category`,\n    COALESCE(COUNT(a.`link_to_member`), 0) AS `number_of_attendees`\nFROM \n    `event` e\n    LEFT JOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE \n    e.`location` = 'MU 215'\nGROUP BY \n    e.`type`\nORDER BY \n    e.`type`",
+ "raw": "```sql\nSELECT \n    e.`type` AS `event_category`,\n    COALESCE(COUNT(a.`link_to_member`), 0) AS `number_of_attendees`\nFROM \n    `event` e\n    LEFT JOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE \n    e.`location` = 'MU 215'\nGROUP BY \n    e.`type`\nORDER BY \n    e.`type`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2302,
+ "completion_tokens": 100,
+ "attempts": 1,
+ "values": [
+  [
+   "event",
+   "location",
+   "MU 215"
+  ],
+  [
+   "member",
+   "position",
+   "Member"
+  ],
+  [
+   "event",
+   "status",
+   "Planning"
+  ],
+  [
+   "budget",
+   "event_status",
+   "Planning"
+  ],
+  [
+   "event",
+   "status",
+   "Open"
+  ],
+  [
+   "budget",
+   "event_status",
+   "Open"
+  ],
+  [
+   "event",
+   "status",
+   "Closed"
+  ],
+  [
+   "budget",
+   "event_status",
+   "Closed"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    e.`type` AS `event_category`,\n    COALESCE(COUNT(a.`link_to_member`), 0) AS `number_of_attendees`\nFROM \n    `event` e\n    LEFT JOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE \n    e.`location` = 'MU 215'\nGROUP BY \n    e.`type`\nORDER BY \n    e.`type`",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 319,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 31.05122167599984
+}

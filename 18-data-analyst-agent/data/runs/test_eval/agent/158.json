@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(\n        (SELECT MAX(consumption) \n         FROM `yearmonth` \n         WHERE substr(`Date`, 1, 4) = '2013') -\n        (SELECT MAX(consumption) \n         FROM `yearmonth` \n         WHERE substr(`Date`, 1, 4) = '2012')\n    )",
+ "raw": "```sql\nSELECT \n    ROUND(\n        (SELECT MAX(consumption) \n         FROM `yearmonth` \n         WHERE substr(`Date`, 1, 4) = '2013') -\n        (SELECT MAX(consumption) \n         FROM `yearmonth` \n         WHERE substr(`Date`, 1, 4) = '2012')\n    )\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 807,
+ "completion_tokens": 83,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        (SELECT MAX(consumption) \n         FROM `yearmonth` \n         WHERE substr(`Date`, 1, 4) = '2013') -\n        (SELECT MAX(consumption) \n         FROM `yearmonth` \n         WHERE substr(`Date`, 1, 4) = '2012')\n    )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 158,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 10.80763598199701
+}

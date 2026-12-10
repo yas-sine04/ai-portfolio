@@ -1,0 +1,16 @@
+{
+ "question_id": 494,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    a.`element` AS element,\n    COUNT(c.`bond_id`) AS count\nFROM `atom` a\nJOIN `connected` c ON a.`atom_id` = c.`atom_id`\nJOIN `bond` b ON c.`bond_id` = b.`bond_id`\nJOIN `molecule` m ON a.`molecule_id` = m.`molecule_id`\nWHERE m.`label` = '-'\n  AND b.`bond_type` IN ('=', '||')\n  AND a.`element` = 'c'\nGROUP BY a.`element`",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 725,
+ "completion_tokens": 122,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 26.635687284000596
+}

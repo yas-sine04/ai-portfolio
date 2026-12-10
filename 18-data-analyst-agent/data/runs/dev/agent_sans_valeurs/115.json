@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    s.`id`,\n    s.`name`,\n    COUNT(st.`id`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`releaseDate` LIKE '2020-%'\n    AND s.`type` = 'commander'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC",
+ "raw": "```sql\nSELECT \n    s.`id`,\n    s.`name`,\n    COUNT(st.`id`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`releaseDate` LIKE '2020-%'\n    AND s.`type` = 'commander'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4245,
+ "completion_tokens": 103,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`id`,\n    s.`name`,\n    COUNT(st.`id`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`releaseDate` LIKE '2020-%'\n    AND s.`type` = 'commander'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 115,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 39.921529723003914
+}

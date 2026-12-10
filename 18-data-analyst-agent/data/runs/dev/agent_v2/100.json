@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nJOIN `set_translations` st ON c.setCode = st.setCode AND st.language IN ('French', 'Italian')\nWHERE c.name = 'Counterspell'\n  AND f.language IN ('French', 'Italian')\n  AND c.promoTypes = 'release'",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nJOIN `set_translations` st ON c.setCode = st.setCode AND st.language IN ('French', 'Italian')\nWHERE c.name = 'Counterspell'\n  AND f.language IN ('French', 'Italian')\n  AND c.promoTypes = 'release';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4305,
+ "completion_tokens": 83,
+ "attempts": 1,
+ "values": [
+  [
+   "foreign_data",
+   "language",
+   "French"
+  ],
+  [
+   "set_translations",
+   "language",
+   "French"
+  ],
+  [
+   "foreign_data",
+   "language",
+   "Italian"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Italian"
+  ],
+  [
+   "cards",
+   "promoTypes",
+   "release"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nJOIN `set_translations` st ON c.setCode = st.setCode AND st.language IN ('French', 'Italian')\nWHERE c.name = 'Counterspell'\n  AND f.language IN ('French', 'Italian')\n  AND c.promoTypes = 'release'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 100,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 26.592416872001195
+}

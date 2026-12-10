@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT id \nFROM cards \nWHERE duelDeck = 'a'",
+ "raw": "I need to find cards that belong to the duel deck \"a\" and list their IDs.\n\nLet me think through this step by step:\n\n1. The question asks for cards that belong to \"duel deck a\"\n2. Looking at the schema, the `cards` table has a column called `duelDeck` which contains the duel deck indicator\n3. The question specifically asks for the ID of these cards\n4. The `duelDeck` column is of type TEXT and can contain values like 'a', 'b', etc.\n\nSo I need to:\n- Select the `id` column from the `cards` table\n- Filter where `duelDeck` equals 'a'\n\n```sql\nSELECT id \nFROM cards \nWHERE duelDeck = 'a';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4188,
+ "completion_tokens": 160,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 54,
+ "db_id": "card_games",
+ "difficulty": "simple",
+ "error": "",
+ "correct": true,
+ "n_rows": 804,
+ "latency_s": 42.12709300000097
+}

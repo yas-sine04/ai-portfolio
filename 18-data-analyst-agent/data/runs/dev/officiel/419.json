@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(l.HCT)\nFROM `Laboratory` l\nJOIN `Examination` e ON l.ID = e.ID\nWHERE e.`Thrombosis` = 1\n  AND l.`Date` LIKE '1991%'\n  AND l.`U-PRO` >= 300\n  AND l.HCT IS NOT NULL",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n- The average hematocrit value from laboratory tests done in 1991\n- Among records where proteinuria was at least 300 mg/dL\n- For patients in the thrombosis cohort (which I need to identify)\n\nLet me break down the requirements:\n\n1. **Time period**: Only laboratory tests from 1991 (Date column in Laboratory table)\n2. **Proteinuria condition**: U-PRO value should be at least 300 mg/dL (the question says \"at least 300 mg/dL\")\n3. **Exclusion**: Tests without hematocrit reading should be left out (so I need to include only records where HCT is not NULL)\n4. **Cohort**: The thrombosis cohort - this refers to patients with thrombosis in the Examination table\n5. **Output**: The average hematocrit value\n\nTo connect the cohorts:\n- Patient ID is the common key between Patient, Laboratory, and Examination tables\n- Thrombosis is in the Examination table (Thrombosis column)\n- Proteinuria is in the Laboratory table (U-PRO column)\n- Hematocrit is in the Laboratory table (HCT column)\n\nSteps:\n1. Join Laboratory table with Examination table on Patient ID\n2. Filter for patients with thrombosis (Thrombosis = 1)\n3. Filter for laboratory tests in 1991 (Date >= '1991-01-01' and Date < '1992-01-01')\n4. Filter for proteinuria >= 300 mg/dL (U-PRO >= 300)\n5. Filter for records with hematocrit readings (HCT is not NULL)\n6. Calculate the average of HCT\n\nNote: The question mentions \"proteinuria levels are measured in mg/dL\" and \"a proteinuria result reported only as a lower bound that the reading reached or exceeded still counts as being at least that level\". This means if U-PRO is \"300+\" or \"≥300\", it should count.\n\n```sql\nSELECT AVG(l.HCT)\nFROM `Laboratory` l\nJOIN `Examination` e ON l.ID = e.ID\nWHERE e.`Thrombosis` = 1\n  AND l.`Date` LIKE '1991%'\n  AND l.`U-PRO` >= 300\n  AND l.HCT IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1874,
+ "completion_tokens": 537,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 419,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 126.60384655000234
+}

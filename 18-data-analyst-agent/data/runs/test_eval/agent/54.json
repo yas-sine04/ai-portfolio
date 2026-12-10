@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT c.id\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE l.format = 'duel' \n  AND c.faceName = 'What'",
+ "raw": "```sql\nSELECT c.id\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE l.format = 'duel' \n  AND c.faceName = 'What';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 8423,
+ "completion_tokens": 92,
+ "attempts": 2,
+ "values": [
+  [
+   "sets",
+   "type",
+   "duel_deck"
+  ],
+  [
+   "cards",
+   "faceName",
+   "What"
+  ],
+  [
+   "legalities",
+   "format",
+   "duel"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT c.id\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE l.format = 'duel' \n  AND c.faceName = 'What'",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT c.id\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE l.format = 'duel' \n  AND c.faceName = 'What'",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 54,
+ "db_id": "card_games",
+ "difficulty": "simple",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 29.78055345499888
+}

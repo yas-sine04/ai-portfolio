@@ -1,0 +1,42 @@
+{
+ "question_id": 352,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(*) \nFROM `superhero` s\nJOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE p.`publisher_name` = 'A-Bomb'\n  AND s.`race_id` IS NULL",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "superhero",
+   "superhero_name",
+   "A-Bomb"
+  ],
+  [
+   "race",
+   "race",
+   "Human"
+  ],
+  [
+   "race",
+   "race",
+   "Alien"
+  ],
+  [
+   "superhero",
+   "superhero_name",
+   "Alien"
+  ],
+  [
+   "race",
+   "race",
+   "Mutant"
+  ]
+ ],
+ "prompt_tokens": 1290,
+ "completion_tokens": 54,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 14.568070747001912
+}

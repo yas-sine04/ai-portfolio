@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT p.`ViewCount`, u.`DisplayName`\nFROM `posts` p\nJOIN `users` u ON p.`LastEditorUserId` = u.`Id`\nWHERE p.`Title` = 'Computer game datasets'",
+ "raw": "```sql\nSELECT p.`ViewCount`, u.`DisplayName`\nFROM `posts` p\nJOIN `users` u ON p.`LastEditorUserId` = u.`Id`\nWHERE p.`Title` = 'Computer game datasets';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2701,
+ "completion_tokens": 49,
+ "attempts": 1,
+ "values": [
+  [
+   "badges",
+   "Name",
+   "Editor"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT p.`ViewCount`, u.`DisplayName`\nFROM `posts` p\nJOIN `users` u ON p.`LastEditorUserId` = u.`Id`\nWHERE p.`Title` = 'Computer game datasets'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 123,
+ "db_id": "codebase_community",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 10.677299983006378
+}

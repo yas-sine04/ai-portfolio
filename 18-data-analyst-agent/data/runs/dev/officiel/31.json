@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM schools \nLEFT JOIN satscores ON schools.CDSCode = satscores.cds\nWHERE schools.StatusType = 'Active'\n  AND schools.EILName = 'High School'\n  AND (satscores.NumTstTakr = 0 OR satscores.cds IS NULL)",
+ "raw": "I need to find the number of currently open public high schools in California that had zero students take the SAT.\n\nLet me break down the requirements:\n1. \"Currently open\" means StatusType = 'Active' (not closed or merged)\n2. \"High school\" means Educational Instruction Level is 'High School' (EILName = 'High School')\n3. Need to count schools with zero SAT test takers\n4. If a school has no SAT record at all, it should be counted as having zero test takers\n\nSteps:\n1. I need to join the `schools` table with the `satscores` table on CDSCode\n2. Filter for schools that are active (StatusType = 'Active')\n3. Filter for schools where the educational instruction level is 'High School' (EILName = 'High School')\n4. Count schools that have zero test takers (NumTstTakr = 0)\n5. Also include schools that have no SAT record at all (where satscores table has no entry)\n\nSince the question asks for schools with zero test takers (including those with no SAT record), I need to:\n- First, find all active public high schools\n- Then, count how many of them have zero test takers (either from having NumTstTakr = 0 or having no record in satscores)\n\nHowever, looking at the schema, the satscores table has a foreign key to schools.CDSCode, so schools without SAT records won't have entries in satscores. I need to count schools that either:\n1. Have a record in satscores with NumTstTakr = 0, OR\n2. Don't have any record in satscores (which means zero test takers)\n\nBut the question says \"count a school that has no SAT record at all as having zero test takers\", so I need to count all active public high schools that have zero test takers.\n\nI'll use a LEFT JOIN to include schools without SAT records, and then filter for those with zero test takers.\n\n```sql\nSELECT COUNT(*) \nFROM schools \nLEFT JOIN satscores ON schools.CDSCode = satscores.cds\nWHERE schools.StatusType = 'Active'\n  AND schools.EILName = 'High School'\n  AND (satscores.NumTstTakr = 0 OR satscores.cds IS NULL);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3199,
+ "completion_tokens": 504,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 31,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 153.01150365000103
+}

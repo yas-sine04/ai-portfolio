@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN p.`SEX` = 'F' THEN 1 END) * 100.0 / COUNT(*), 2) AS percentage_female\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Birthday` <= '1970-10-09' \n  AND l.`PT` IS NOT NULL \n  AND CAST(l.`PT` AS REAL) >= 14\n  AND p.`Birthday` <= '1970-10-09'",
+ "raw": "```sql\nSELECT \n    ROUND(1.0 * COUNT(CASE WHEN p.`SEX` = 'F' THEN 1 END) * 100.0 / COUNT(*), 2) AS percentage_female\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Birthday` <= '1970-10-09' \n  AND l.`PT` IS NOT NULL \n  AND CAST(l.`PT` AS REAL) >= 14\n  AND p.`Birthday` <= '1970-10-09'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1712,
+ "completion_tokens": 134,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN p.`SEX` = 'F' THEN 1 END) * 100.0 / COUNT(*), 2) AS percentage_female\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Birthday` <= '1970-10-09' \n  AND l.`PT` IS NOT NULL \n  AND CAST(l.`PT` AS REAL) >= 14\n  AND p.`Birthday` <= '1970-10-09'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 387,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 26.89054023899962
+}

@@ -1,0 +1,32 @@
+{
+ "question_id": 422,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`Date` > '1997-01-01'\n  AND l.`SC170` = 'negative'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "prompt_tokens": 1807,
+ "completion_tokens": 64,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 4,
+ "latency_s": 19.752985023998917
+}

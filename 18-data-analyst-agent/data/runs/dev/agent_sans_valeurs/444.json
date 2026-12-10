@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    p.`ID`, \n    p.`Diagnosis`, \n    l.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\n    AND l.`DNA-II` IS NOT NULL\nORDER BY \n    l.`DNA-II` DESC",
+ "raw": "```sql\nSELECT \n    p.`ID`, \n    p.`Diagnosis`, \n    l.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\n    AND l.`DNA-II` IS NOT NULL\nORDER BY \n    l.`DNA-II` DESC\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 5757,
+ "completion_tokens": 284,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.`ID`, \n    p.`Diagnosis`, \n    d.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Examination` e ON p.`ID` = e.`ID`\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\n    AND l.`DNA` IS NOT NULL\nORDER BY \n    l.`DNA-II` DESC\nLIMIT 100",
+   "error": "no such column: d.DNA-II",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    p.`ID`, \n    p.`Diagnosis`, \n    l.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\n    AND l.`DNA-II` IS NOT NULL\nORDER BY \n    l.`DNA-II` DESC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    p.`ID`, \n    p.`Diagnosis`, \n    l.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\n    AND l.`DNA-II` IS NOT NULL\nORDER BY \n    l.`DNA-II` DESC",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 444,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 76.00621609999507
+}

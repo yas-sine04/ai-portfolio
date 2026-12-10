@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    u.`DisplayName`,\n    COUNT(b.`Id`) AS badge_total\nFROM \n    `users` u\nJOIN \n    `badges` b ON u.`Id` = b.`UserId`\nWHERE \n    u.`Location` LIKE 'Germany' OR u.`Location` LIKE 'germany'\nGROUP BY \n    u.`Id`, u.`DisplayName`\nORDER BY \n    badge_total DESC, u.`DisplayName`\nLIMIT 1 OFFSET 1",
+ "raw": "```sql\nSELECT \n    u.`DisplayName`,\n    COUNT(b.`Id`) AS badge_total\nFROM \n    `users` u\nJOIN \n    `badges` b ON u.`Id` = b.`UserId`\nWHERE \n    u.`Location` LIKE 'Germany' OR u.`Location` LIKE 'germany'\nGROUP BY \n    u.`Id`, u.`DisplayName`\nORDER BY \n    badge_total DESC, u.`DisplayName`\nLIMIT 1 OFFSET 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2789,
+ "completion_tokens": 100,
+ "attempts": 1,
+ "values": [
+  [
+   "users",
+   "Location",
+   "Germany"
+  ],
+  [
+   "users",
+   "Location",
+   "germany"
+  ],
+  [
+   "badges",
+   "Name",
+   "mean"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    u.`DisplayName`,\n    COUNT(b.`Id`) AS badge_total\nFROM \n    `users` u\nJOIN \n    `badges` b ON u.`Id` = b.`UserId`\nWHERE \n    u.`Location` LIKE 'Germany' OR u.`Location` LIKE 'germany'\nGROUP BY \n    u.`Id`, u.`DisplayName`\nORDER BY \n    badge_total DESC, u.`DisplayName`\nLIMIT 1 OFFSET 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 136,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.550064710005245
+}

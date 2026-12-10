@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(p.weight) AS average_weight\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.`player_api_id` = pa.`player_api_id`\nWHERE pa.`preferred_foot` = 'left'",
+ "raw": "```sql\nSELECT AVG(p.weight) AS average_weight\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.`player_api_id` = pa.`player_api_id`\nWHERE pa.`preferred_foot` = 'left';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5016,
+ "completion_tokens": 51,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(p.weight) AS average_weight\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.`player_api_id` = pa.`player_api_id`\nWHERE pa.`preferred_foot` = 'left'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 178,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.65361059499992
+}

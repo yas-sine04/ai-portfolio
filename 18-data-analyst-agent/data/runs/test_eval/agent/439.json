@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` IS NOT NULL\n  AND l.`PT` < 14\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS INTEGER) >= 16",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` IS NOT NULL\n  AND l.`PT` < 14\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS INTEGER) >= 16;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1776,
+ "completion_tokens": 88,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` IS NOT NULL\n  AND l.`PT` < 14\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS INTEGER) >= 16",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 439,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 20.032301578999977
+}

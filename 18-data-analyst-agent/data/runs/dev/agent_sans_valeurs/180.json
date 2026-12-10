@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Country` c ON tm.`country_id` = c.`id`\nWHERE tm.`team_short_name` = 'POR'\n  AND t.`date` = '2015-09-10'\n  AND c.`name` = 'England'",
+ "raw": "```sql\nSELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Country` c ON tm.`country_id` = c.`id`\nWHERE tm.`team_short_name` = 'POR'\n  AND t.`date` = '2015-09-10'\n  AND c.`name` = 'England';\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 15466,
+ "completion_tokens": 296,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nWHERE tm.`team_short_name` = 'POR'\n  AND t.`date` = '2015-09-10'\n  AND tm.`country_id` = (SELECT `id` FROM `Country` WHERE `name` = 'England')",
+   "error": "no such column: tm.country_id",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Country` c ON tm.`country_id` = c.`id`\nWHERE tm.`team_short_name` = 'POR'\n  AND t.`date` = '2015-09-10'\n  AND c.`name` = 'England'",
+   "error": "no such column: tm.country_id",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Country` c ON tm.`country_id` = c.`id`\nWHERE tm.`team_short_name` = 'POR'\n  AND t.`date` = '2015-09-10'\n  AND c.`name` = 'England'",
+   "error": "no such column: tm.country_id",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 180,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "no such column: tm.country_id",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 109.0565729650043
+}

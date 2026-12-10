@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    e.event_name\nFROM \n    `event` e\nJOIN \n    `budget` b ON e.event_id = b.link_to_event\nWHERE \n    e.status = 'Closed'\nORDER BY \n    (b.spent / b.amount) DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    e.event_name\nFROM \n    `event` e\nJOIN \n    `budget` b ON e.event_id = b.link_to_event\nWHERE \n    e.status = 'Closed'\nORDER BY \n    (b.spent / b.amount) DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2136,
+ "completion_tokens": 64,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    e.event_name\nFROM \n    `event` e\nJOIN \n    `budget` b ON e.event_id = b.link_to_event\nWHERE \n    e.status = 'Closed'\nORDER BY \n    (b.spent / b.amount) DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 299,
+ "db_id": "student_club",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 16.483364754996728
+}

@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    p.player_name,\n    COUNT(m.id) AS match_count\nFROM \n    `Player` p\nJOIN \n    `Match` m \n    ON p.player_api_id = m.home_player_1 \n    OR p.player_api_id = m.home_player_2 \n    OR p.player_api_id = m.home_player_3 \n    OR p.player_api_id = m.home_player_4 \n    OR p.player_api_id = m.home_player_5 \n    OR p.player_api_id = m.home_player_6 \n    OR p.player_api_id = m.home_player_7 \n    OR p.player_api_id = m.home_player_8 \n    OR p.player_api_id = m.home_player_9 \n    OR p.player_api_id = m.home_player_10 \n    OR p.player_api_id = m.home_player_11 \n    OR p.player_api_id = m.away_player_1 \n    OR p.player_api_id = m.away_player_2 \n    OR p.player_api_id = m.away_player_3 \n    OR p.player_api_id = m.away_player_4 \n    OR p.player_api_id = m.away_player_5 \n    OR p.player_api_id = m.away_player_6 \n    OR p.player_api_id = m.away_player_7 \n    OR p.player_api_id = m.away_player_8 \n    OR p.player_api_id = m.away_player_9 \n    OR p.player_api_id = m.away_player_10 \n    OR p.player_api_id = m.away_player_11\nWHERE \n    p.player_name LIKE 'Aaron%'\n    AND p.birthday >= '1991-01-01'\n    AND m.season = '2015/2016'\nGROUP BY \n    p.player_name\nORDER BY \n    p.player_name",
+ "raw": "```sql\nSELECT \n    p.player_name,\n    COUNT(m.id) AS match_count\nFROM \n    `Player` p\nJOIN \n    `Match` m \n    ON p.player_api_id = m.home_player_1 \n    OR p.player_api_id = m.home_player_2 \n    OR p.player_api_id = m.home_player_3 \n    OR p.player_api_id = m.home_player_4 \n    OR p.player_api_id = m.home_player_5 \n    OR p.player_api_id = m.home_player_6 \n    OR p.player_api_id = m.home_player_7 \n    OR p.player_api_id = m.home_player_8 \n    OR p.player_api_id = m.home_player_9 \n    OR p.player_api_id = m.home_player_10 \n    OR p.player_api_id = m.home_player_11 \n    OR p.player_api_id = m.away_player_1 \n    OR p.player_api_id = m.away_player_2 \n    OR p.player_api_id = m.away_player_3 \n    OR p.player_api_id = m.away_player_4 \n    OR p.player_api_id = m.away_player_5 \n    OR p.player_api_id = m.away_player_6 \n    OR p.player_api_id = m.away_player_7 \n    OR p.player_api_id = m.away_player_8 \n    OR p.player_api_id = m.away_player_9 \n    OR p.player_api_id = m.away_player_10 \n    OR p.player_api_id = m.away_player_11\nWHERE \n    p.player_name LIKE 'Aaron%'\n    AND p.birthday >= '1991-01-01'\n    AND m.season = '2015/2016'\nGROUP BY \n    p.player_name\nORDER BY \n    p.player_name;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5132,
+ "completion_tokens": 399,
+ "attempts": 1,
+ "values": [
+  [
+   "Match",
+   "season",
+   "2015/2016"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.player_name,\n    COUNT(m.id) AS match_count\nFROM \n    `Player` p\nJOIN \n    `Match` m \n    ON p.player_api_id = m.home_player_1 \n    OR p.player_api_id = m.home_player_2 \n    OR p.player_api_id = m.home_player_3 \n    OR p.player_api_id = m.home_player_4 \n    OR p.player_api_id = m.home_player_5 \n    OR p.player_api_id = m.home_player_6 \n    OR p.player_api_id = m.home_player_7 \n    OR p.player_api_id = m.home_player_8 \n    OR p.player_api_id = m.home_player_9 \n    OR p.player_api_id = m.home_player_10 \n    OR p.player_api_id = m.home_player_11 \n    OR p.player_api_id = m.away_player_1 \n    OR p.player_api_id = m.away_player_2 \n    OR p.player_api_id = m.away_player_3 \n    OR p.player_api_id = m.away_player_4 \n    OR p.player_api_id = m.away_player_5 \n    OR p.player_api_id = m.away_player_6 \n    OR p.player_api_id = m.away_player_7 \n    OR p.player_api_id = m.away_player_8 \n    OR p.player_api_id = m.away_player_9 \n    OR p.player_api_id = m.away_player_10 \n    OR p.player_api_id = m.away_player_11\nWHERE \n    p.player_name LIKE 'Aaron%'\n    AND p.birthday >= '1991-01-01'\n    AND m.season = '2015/2016'\nGROUP BY \n    p.player_name\nORDER BY \n    p.player_name",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 190,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 148.27459317700016
+}

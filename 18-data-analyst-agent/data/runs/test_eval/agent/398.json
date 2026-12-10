@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '-'\n  AND e.`Thrombosis` IS NOT NULL\n  AND (\n    l.`HCT` < 29 OR l.`HCT` > 52\n  )\n  AND l.`RNP` >= '16'",
+ "raw": "```sql\nSELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '-'\n  AND e.`Thrombosis` IS NOT NULL\n  AND (\n    l.`HCT` < 29 OR l.`HCT` > 52\n  )\n  AND l.`RNP` >= '16'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1845,
+ "completion_tokens": 107,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '-'\n  AND e.`Thrombosis` IS NOT NULL\n  AND (\n    l.`HCT` < 29 OR l.`HCT` > 52\n  )\n  AND l.`RNP` >= '16'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 398,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.146553932000188
+}

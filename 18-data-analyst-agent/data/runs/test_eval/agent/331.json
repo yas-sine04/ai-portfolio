@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(DISTINCT m.major_name) AS number_of_majors\nFROM `member` AS mem\nJOIN `major` AS m ON mem.link_to_major = m.major_id\nWHERE m.department = 'Political Science Department' \n  AND m.major_name = 'Political Science'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT m.major_name) AS number_of_majors\nFROM `member` AS mem\nJOIN `major` AS m ON mem.link_to_major = m.major_id\nWHERE m.department = 'Political Science Department' \n  AND m.major_name = 'Political Science';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2229,
+ "completion_tokens": 64,
+ "attempts": 1,
+ "values": [
+  [
+   "major",
+   "department",
+   "Political Science Department"
+  ],
+  [
+   "major",
+   "major_name",
+   "Political Science"
+  ],
+  [
+   "zip_code",
+   "city",
+   "Only"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT m.major_name) AS number_of_majors\nFROM `member` AS mem\nJOIN `major` AS m ON mem.link_to_major = m.major_id\nWHERE m.department = 'Political Science Department' \n  AND m.major_name = 'Political Science'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 331,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 14.907739023999966
+}

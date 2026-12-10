@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT DISTINCT u.`Id`\nFROM `users` u\nJOIN `postHistory` ph ON u.`Id` = ph.`UserId`\nJOIN `posts` p ON ph.`PostId` = p.`Id`\nWHERE p.`ViewCount` >= 1000\nGROUP BY u.`Id`\nHAVING COUNT(ph.`Id`) = 1",
+ "raw": "```sql\nSELECT DISTINCT u.`Id`\nFROM `users` u\nJOIN `postHistory` ph ON u.`Id` = ph.`UserId`\nJOIN `posts` p ON ph.`PostId` = p.`Id`\nWHERE p.`ViewCount` >= 1000\nGROUP BY u.`Id`\nHAVING COUNT(ph.`Id`) = 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2686,
+ "completion_tokens": 79,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT u.`Id`\nFROM `users` u\nJOIN `postHistory` ph ON u.`Id` = ph.`UserId`\nJOIN `posts` p ON ph.`PostId` = p.`Id`\nWHERE p.`ViewCount` >= 1000\nGROUP BY u.`Id`\nHAVING COUNT(ph.`Id`) = 1",
+   "error": "",
+   "n_rows": 77
+  }
+ ],
+ "question_id": 119,
+ "db_id": "codebase_community",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 77,
+ "latency_s": 16.872084875998553
+}

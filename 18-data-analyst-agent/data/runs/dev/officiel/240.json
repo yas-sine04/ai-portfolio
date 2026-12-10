@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    ROUND(\n        ((r853.fastestLapSpeed - r854.fastestLapSpeed) / r854.fastestLapSpeed) * 100.0, \n        2\n    ) AS percentage_increase\nFROM \n    `results` r853\nJOIN \n    `drivers` d ON r853.driverId = d.driverId\nJOIN \n    `results` r854 ON r854.driverId = d.driverId\nWHERE \n    d.driverRef = 'di_resta'\n    AND r853.raceId = 853\n    AND r854.raceId = 854",
+ "raw": "I need to find the percentage increase in Paul di Resta's fastest-lap speed from race 853 to race 854.\n\nLet me think through the steps:\n\n1. First, I need to identify which table contains the fastest lap speed information. Looking at the schema, the `results` table has a column `fastestLapSpeed` which contains the fastest lap speed in text format.\n\n2. I need to find Paul di Resta's driverId. The `drivers` table has `driverRef` column which contains driver names. I need to find the driver with `driverRef` = 'di_resta'.\n\n3. I need to get the fastest lap speed for Paul di Resta in race 853 and race 854 from the `results` table.\n\n4. To calculate the percentage increase, I'll use the formula: ((new_value - old_value) / old_value) * 100\n\n5. Since the question asks for the percentage that race 853's speed was higher than race 854's speed, I'll calculate the percentage increase from race 854 to race 853.\n\n6. I need to ensure the speeds are in the same units and properly formatted for calculation.\n\n7. The result should be rounded to two decimal places.\n\n```sql\nSELECT \n    ROUND(\n        ((r853.fastestLapSpeed - r854.fastestLapSpeed) / r854.fastestLapSpeed) * 100.0, \n        2\n    ) AS percentage_increase\nFROM \n    `results` r853\nJOIN \n    `drivers` d ON r853.driverId = d.driverId\nJOIN \n    `results` r854 ON r854.driverId = d.driverId\nWHERE \n    d.driverRef = 'di_resta'\n    AND r853.raceId = 853\n    AND r854.raceId = 854;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3104,
+ "completion_tokens": 430,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 240,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 154.8903958560004
+}

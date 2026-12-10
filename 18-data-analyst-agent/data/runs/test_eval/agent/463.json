@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`RBC` <= 3.5 OR l.`RBC` >= 6.0)\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS REAL) > 0",
+ "raw": "```sql\nSELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`RBC` <= 3.5 OR l.`RBC` >= 6.0)\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS REAL) > 0;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1815,
+ "completion_tokens": 93,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "CRP",
+   "3.5"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Admission` = '-'\n  AND (l.`RBC` <= 3.5 OR l.`RBC` >= 6.0)\n  AND l.`RNP` IS NOT NULL\n  AND CAST(l.`RNP` AS REAL) > 0",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 463,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 25.64132537200021
+}

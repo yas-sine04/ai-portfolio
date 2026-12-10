@@ -1,0 +1,59 @@
+{
+ "sql": "SELECT \n    CAST(SUM(CASE WHEN m.position IN ('President', 'Vice President', 'Secretary', 'Treasurer') THEN 1 ELSE 0 END) AS REAL) * 1.0 / COUNT(*) AS avg_attendance_officer,\n    CAST(SUM(CASE WHEN m.position NOT IN ('President', 'Vice President', 'Secretary', 'Treasurer') THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS REAL) AS avg_attendance_other\nFROM `member` m\nJOIN `attendance` a ON m.member_id = a.link_to_member\nWHERE m.position IN ('President', 'Vice President', 'Secretary', 'Treasurer') OR m.position NOT IN ('President', 'Vice President', 'Secretary', 'Treasurer')",
+ "raw": "```sql\nSELECT \n    CAST(SUM(CASE WHEN m.position IN ('President', 'Vice President', 'Secretary', 'Treasurer') THEN 1 ELSE 0 END) AS REAL) * 1.0 / COUNT(*) AS avg_attendance_officer,\n    CAST(SUM(CASE WHEN m.position NOT IN ('President', 'Vice President', 'Secretary', 'Treasurer') THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS REAL) AS avg_attendance_other\nFROM `member` m\nJOIN `attendance` a ON m.member_id = a.link_to_member\nWHERE m.position IN ('President', 'Vice President', 'Secretary', 'Treasurer') OR m.position NOT IN ('President', 'Vice President', 'Secretary', 'Treasurer')\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2318,
+ "completion_tokens": 173,
+ "attempts": 1,
+ "values": [
+  [
+   "member",
+   "position",
+   "Vice President"
+  ],
+  [
+   "event",
+   "type",
+   "Meeting"
+  ],
+  [
+   "member",
+   "position",
+   "President"
+  ],
+  [
+   "zip_code",
+   "city",
+   "Secretary"
+  ],
+  [
+   "member",
+   "position",
+   "Secretary"
+  ],
+  [
+   "member",
+   "position",
+   "Treasurer"
+  ],
+  [
+   "member",
+   "position",
+   "Member"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    CAST(SUM(CASE WHEN m.position IN ('President', 'Vice President', 'Secretary', 'Treasurer') THEN 1 ELSE 0 END) AS REAL) * 1.0 / COUNT(*) AS avg_attendance_officer,\n    CAST(SUM(CASE WHEN m.position NOT IN ('President', 'Vice President', 'Secretary', 'Treasurer') THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS REAL) AS avg_attendance_other\nFROM `member` m\nJOIN `attendance` a ON m.member_id = a.link_to_member\nWHERE m.position IN ('President', 'Vice President', 'Secretary', 'Treasurer') OR m.position NOT IN ('President', 'Vice President', 'Secretary', 'Treasurer')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 313,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 46.34092282599977
+}

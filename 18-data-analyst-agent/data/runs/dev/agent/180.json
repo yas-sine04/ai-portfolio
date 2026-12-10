@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT ta.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` ta\nJOIN `Team` t ON ta.`team_api_id` = t.`team_api_id`\nJOIN `Match` m ON ta.`team_api_id` = m.`home_team_api_id` OR ta.`team_api_id` = m.`away_team_api_id`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND t.`team_short_name` = 'POR'\n  AND ta.`date` = '2015-09-10'\n  AND ta.`buildUpPlayPassingClass` = 'Short'",
+ "raw": "```sql\nSELECT ta.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` ta\nJOIN `Team` t ON ta.`team_api_id` = t.`team_api_id`\nJOIN `Match` m ON ta.`team_api_id` = m.`home_team_api_id` OR ta.`team_api_id` = m.`away_team_api_id`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND t.`team_short_name` = 'POR'\n  AND ta.`date` = '2015-09-10'\n  AND ta.`buildUpPlayPassingClass` = 'Short';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 10340,
+ "completion_tokens": 330,
+ "attempts": 2,
+ "values": [
+  [
+   "Country",
+   "name",
+   "England"
+  ],
+  [
+   "Team_Attributes",
+   "buildUpPlayPassingClass",
+   "Short"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT ta.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` ta\nJOIN `Team` t ON ta.`team_api_id` = t.`team_api_id`\nJOIN `Match` m ON ta.`team_api_id` = m.`home_team_api_id` OR ta.`team_api_id` = m.`away_team_api_id`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND t.`team_short_name` = 'POR'\n  AND ta.`date` = '2015-09-10'\n  AND ta.`buildUpPlayPassingClass` = 'Short'",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT ta.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` ta\nJOIN `Team` t ON ta.`team_api_id` = t.`team_api_id`\nJOIN `Match` m ON ta.`team_api_id` = m.`home_team_api_id` OR ta.`team_api_id` = m.`away_team_api_id`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND t.`team_short_name` = 'POR'\n  AND ta.`date` = '2015-09-10'\n  AND ta.`buildUpPlayPassingClass` = 'Short'",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 180,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 132.70383905900235
+}

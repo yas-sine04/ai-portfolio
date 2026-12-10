@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN `Patient`.`SEX` = 'F' THEN 1 END) / COUNT(*), 1) AS women_percentage\nFROM `Patient`\nJOIN `Laboratory` ON `Patient`.`ID` = `Laboratory`.`ID`\nWHERE `Patient`.`Birthday` BETWEEN '1936-01-01' AND '1956-12-31'\n  AND (`Laboratory`.`CPK` IS NULL OR `Laboratory`.`CPK` < 250)",
+ "raw": "```sql\nSELECT \n    ROUND(1.0 * COUNT(CASE WHEN `Patient`.`SEX` = 'F' THEN 1 END) / COUNT(*), 1) AS women_percentage\nFROM `Patient`\nJOIN `Laboratory` ON `Patient`.`ID` = `Laboratory`.`ID`\nWHERE `Patient`.`Birthday` BETWEEN '1936-01-01' AND '1956-12-31'\n  AND (`Laboratory`.`CPK` IS NULL OR `Laboratory`.`CPK` < 250);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1783,
+ "completion_tokens": 122,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN `Patient`.`SEX` = 'F' THEN 1 END) / COUNT(*), 1) AS women_percentage\nFROM `Patient`\nJOIN `Laboratory` ON `Patient`.`ID` = `Laboratory`.`ID`\nWHERE `Patient`.`Birthday` BETWEEN '1936-01-01' AND '1956-12-31'\n  AND (`Laboratory`.`CPK` IS NULL OR `Laboratory`.`CPK` < 250)",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 466,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.19292507299997
+}

@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    m.molecule_id,\n    CASE WHEN m.label = '+' THEN 'YES' ELSE 'NO' END AS carcinogenic,\n    COUNT(b.bond_type) FILTER (WHERE b.bond_type = '=') AS number_of_multiple_bonds\nFROM \n    `molecule` m\nJOIN \n    `atom` a ON m.molecule_id = a.molecule_id\nJOIN \n    `connected` c ON a.atom_id = c.atom_id\nJOIN \n    `bond` b ON c.bond_id = b.bond_id\nWHERE \n    a.atom_id = 'TR041_10'\nGROUP BY \n    m.molecule_id, m.label",
+ "raw": "```sql\nSELECT \n    m.molecule_id,\n    CASE WHEN m.label = '+' THEN 'YES' ELSE 'NO' END AS carcinogenic,\n    COUNT(b.bond_type) FILTER (WHERE b.bond_type = '=') AS number_of_multiple_bonds\nFROM \n    `molecule` m\nJOIN \n    `atom` a ON m.molecule_id = a.molecule_id\nJOIN \n    `connected` c ON a.atom_id = c.atom_id\nJOIN \n    `bond` b ON c.bond_id = b.bond_id\nWHERE \n    a.atom_id = 'TR041_10'\nGROUP BY \n    m.molecule_id, m.label;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 768,
+ "completion_tokens": 146,
+ "attempts": 1,
+ "values": [
+  [
+   "atom",
+   "atom_id",
+   "TR041_10"
+  ],
+  [
+   "connected",
+   "atom_id",
+   "TR041_10"
+  ],
+  [
+   "connected",
+   "atom_id2",
+   "TR041_10"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    m.molecule_id,\n    CASE WHEN m.label = '+' THEN 'YES' ELSE 'NO' END AS carcinogenic,\n    COUNT(b.bond_type) FILTER (WHERE b.bond_type = '=') AS number_of_multiple_bonds\nFROM \n    `molecule` m\nJOIN \n    `atom` a ON m.molecule_id = a.molecule_id\nJOIN \n    `connected` c ON a.atom_id = c.atom_id\nJOIN \n    `bond` b ON c.bond_id = b.bond_id\nWHERE \n    a.atom_id = 'TR041_10'\nGROUP BY \n    m.molecule_id, m.label",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 482,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 27.246855025000514
+}

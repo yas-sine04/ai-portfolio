@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(AVG(u.UpVotes) * 1.0, 2) AS average_up_votes,\n    ROUND(AVG(u.Age) * 1.0, 2) AS average_age\nFROM `users` u\nJOIN `posts` p ON u.Id = p.OwnerUserId\nWHERE strftime('%Y', p.CreaionDate) = '2012'\nGROUP BY u.Id\nHAVING COUNT(p.Id) > 10",
+ "raw": "```sql\nSELECT \n    ROUND(AVG(u.UpVotes) * 1.0, 2) AS average_up_votes,\n    ROUND(AVG(u.Age) * 1.0, 2) AS average_age\nFROM `users` u\nJOIN `posts` p ON u.Id = p.OwnerUserId\nWHERE strftime('%Y', p.CreaionDate) = '2012'\nGROUP BY u.Id\nHAVING COUNT(p.Id) > 10;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2745,
+ "completion_tokens": 102,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(AVG(u.UpVotes) * 1.0, 2) AS average_up_votes,\n    ROUND(AVG(u.Age) * 1.0, 2) AS average_age\nFROM `users` u\nJOIN `posts` p ON u.Id = p.OwnerUserId\nWHERE strftime('%Y', p.CreaionDate) = '2012'\nGROUP BY u.Id\nHAVING COUNT(p.Id) > 10",
+   "error": "",
+   "n_rows": 268
+  }
+ ],
+ "question_id": 145,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 268,
+ "latency_s": 19.539330589999736
+}

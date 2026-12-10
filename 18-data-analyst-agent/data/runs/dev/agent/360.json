@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    ROUND(AVG(s.weight_kg), 1) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL",
+ "raw": "```sql\nSELECT \n    ROUND(AVG(s.weight_kg), 1) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 2680,
+ "completion_tokens": 150,
+ "attempts": 2,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "DC Comics"
+  ],
+  [
+   "race",
+   "race",
+   "Human"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    CAST(AVG(s.weight_kg) AS REAL) ROUND(1) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL",
+   "error": "SQL syntax error: Invalid expression / Unexpected token. Line 2, Col: 41.",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    ROUND(AVG(s.weight_kg), 1) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 360,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 36.020968275002815
+}

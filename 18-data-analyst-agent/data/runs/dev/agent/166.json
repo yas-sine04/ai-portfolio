@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT l.name\nFROM `Match` m\nJOIN `League` l ON m.league_id = l.id\nWHERE m.season = '2009/2010'\nGROUP BY l.id, l.name\nHAVING AVG(m.home_team_goal) > AVG(m.away_team_goal)",
+ "raw": "```sql\nSELECT l.name\nFROM `Match` m\nJOIN `League` l ON m.league_id = l.id\nWHERE m.season = '2009/2010'\nGROUP BY l.id, l.name\nHAVING AVG(m.home_team_goal) > AVG(m.away_team_goal);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5043,
+ "completion_tokens": 69,
+ "attempts": 1,
+ "values": [
+  [
+   "Match",
+   "season",
+   "2009/2010"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT l.name\nFROM `Match` m\nJOIN `League` l ON m.league_id = l.id\nWHERE m.season = '2009/2010'\nGROUP BY l.id, l.name\nHAVING AVG(m.home_team_goal) > AVG(m.away_team_goal)",
+   "error": "",
+   "n_rows": 11
+  }
+ ],
+ "question_id": 166,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 11,
+ "latency_s": 128.62089432100038
+}

@@ -1,0 +1,22 @@
+{
+ "question_id": 286,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    s.year,\n    (r2.position - r1.position) * 1.0 AS time_gap\nFROM \n    `races` r\nJOIN `seasons` s ON r.year = s.year\nJOIN `results` r1 ON r.raceId = r1.raceId\nJOIN `results` r2 ON r.raceId = r2.raceId\nWHERE \n    r.name = 'Chinese Grand Prix'\n    AND r.year BETWEEN 2000 AND 2009\nORDER BY \n    r.time ASC, \n    r.year DESC\nLIMIT 1",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Chinese Grand Prix"
+  ]
+ ],
+ "prompt_tokens": 3116,
+ "completion_tokens": 134,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 42.917908657000226
+}

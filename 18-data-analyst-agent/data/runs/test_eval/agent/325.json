@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT e.`type`, COUNT(a.`link_to_member`) AS member_count\nFROM `event` e\nJOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE e.`type` IN ('Community Service', 'Meeting', 'Social', 'Game', 'Election')\n  AND e.`event_date` >= '2019-09-01T00:00:00'\n  AND e.`event_date` <= '2020-05-31T23:59:59'\nGROUP BY e.`type`\nORDER BY member_count DESC",
+ "raw": "```sql\nSELECT e.`type`, COUNT(a.`link_to_member`) AS member_count\nFROM `event` e\nJOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE e.`type` IN ('Community Service', 'Meeting', 'Social', 'Game', 'Election')\n  AND e.`event_date` >= '2019-09-01T00:00:00'\n  AND e.`event_date` <= '2020-05-31T23:59:59'\nGROUP BY e.`type`\nORDER BY member_count DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2310,
+ "completion_tokens": 138,
+ "attempts": 1,
+ "values": [
+  [
+   "event",
+   "type",
+   "Community Service"
+  ],
+  [
+   "member",
+   "position",
+   "Member"
+  ],
+  [
+   "event",
+   "type",
+   "Meeting"
+  ],
+  [
+   "event",
+   "type",
+   "Social"
+  ],
+  [
+   "event",
+   "type",
+   "Game"
+  ],
+  [
+   "event",
+   "type",
+   "Election"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT e.`type`, COUNT(a.`link_to_member`) AS member_count\nFROM `event` e\nJOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE e.`type` IN ('Community Service', 'Meeting', 'Social', 'Game', 'Election')\n  AND e.`event_date` >= '2019-09-01T00:00:00'\n  AND e.`event_date` <= '2020-05-31T23:59:59'\nGROUP BY e.`type`\nORDER BY member_count DESC",
+   "error": "",
+   "n_rows": 4
+  }
+ ],
+ "question_id": 325,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 4,
+ "latency_s": 36.1268958669998
+}

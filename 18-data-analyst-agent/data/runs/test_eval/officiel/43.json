@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    f.`County Name` AS `County`,\n    COUNT(*) AS `Number of Qualifying Schools`\nFROM `frpm` f\nJOIN `satscores` s ON f.`CDSCode` = s.`cds`\nWHERE f.`Academic Year` = '2014-2015'\n    AND f.`Percent (%) Eligible Free (K-12)` > 0.1\n    AND s.`NumGE1500` >= 1\nGROUP BY f.`County Name`\nHAVING COUNT(*) > 0\nORDER BY COUNT(*) DESC, f.`County Name` ASC",
+ "raw": "I need to analyze this step by step to find schools that meet both criteria:\n\n1. K-12 free-meal eligibility rate > 0.1 (free meal count / K-12 enrollment > 0.1)\n2. At least one SAT taker scoring 1500 or higher (NumGE1500 >= 1)\n\nThen I need to:\n- Group by county\n- Count the number of qualifying schools per county\n- Only include counties that have at least one such school\n- Sort by number of qualifying schools (descending), then alphabetically by county name\n\nLet me trace through the schema:\n- The `frpm` table has the K-12 free-meal eligibility rate in `Percent (%) Eligible Free (K-12)` column\n- The `satscores` table has the `NumGE1500` column which indicates test takers with scores >= 1500\n- Both tables can be joined on `CDSCode` (which is the primary key in `schools` table)\n- The `frpm` table has an `Academic Year` column that I need to filter for '2014-2015'\n\nSteps:\n1. Join `frpm` and `satscores` on CDSCode\n2. Filter for academic year '2014-2015'\n3. Filter for schools where `Percent (%) Eligible Free (K-12)` > 0.1\n4. Filter for schools where `NumGE1500` >= 1\n5. Join with schools table to get county name (using `County` column)\n6. Group by county\n7. Count the number of qualifying schools per county\n8. Order by count (descending) then by county name (ascending)\n\n```sql\nSELECT \n    f.`County Name` AS `County`,\n    COUNT(*) AS `Number of Qualifying Schools`\nFROM `frpm` f\nJOIN `satscores` s ON f.`CDSCode` = s.`cds`\nWHERE f.`Academic Year` = '2014-2015'\n    AND f.`Percent (%) Eligible Free (K-12)` > 0.1\n    AND s.`NumGE1500` >= 1\nGROUP BY f.`County Name`\nHAVING COUNT(*) > 0\nORDER BY COUNT(*) DESC, f.`County Name` ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3232,
+ "completion_tokens": 519,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 43,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 56,
+ "latency_s": 107.81683073199929
+}

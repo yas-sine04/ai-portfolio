@@ -1,0 +1,59 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE c.`isPromo` = 1\n  AND c.`types` LIKE '%Creature%'\n  AND l.`format` = 'brawl'\n  AND l.`status` = 'Legal'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE c.`isPromo` = 1\n  AND c.`types` LIKE '%Creature%'\n  AND l.`format` = 'brawl'\n  AND l.`status` = 'Legal';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4275,
+ "completion_tokens": 87,
+ "attempts": 1,
+ "values": [
+  [
+   "legalities",
+   "format",
+   "brawl"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ],
+  [
+   "legalities",
+   "format",
+   "commander"
+  ],
+  [
+   "sets",
+   "block",
+   "Commander"
+  ],
+  [
+   "sets",
+   "type",
+   "commander"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "legalities",
+   "status",
+   "Legal"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE c.`isPromo` = 1\n  AND c.`types` LIKE '%Creature%'\n  AND l.`format` = 'brawl'\n  AND l.`status` = 'Legal'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 62,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.49157784399722
+}

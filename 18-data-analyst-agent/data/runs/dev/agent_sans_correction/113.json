@@ -1,0 +1,22 @@
+{
+ "question_id": 113,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT t.language, COUNT(*) AS printing_count\nFROM `set_translations` t\nWHERE t.translation = 'Magic: Истоки'\nGROUP BY t.language\nORDER BY printing_count ASC\nLIMIT 1",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ]
+ ],
+ "prompt_tokens": 4223,
+ "completion_tokens": 50,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.828444710998156
+}

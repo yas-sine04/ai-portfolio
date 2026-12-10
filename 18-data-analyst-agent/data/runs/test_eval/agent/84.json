@@ -1,0 +1,59 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.artist) AS artist_count\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE c.availability LIKE '%arena%'\n  AND c.availability NOT LIKE '%mtgo%'\n  AND c.watermark = 'arena'\n  AND c.borderColor = 'black'\n  AND c.types = 'Creature'\n  AND c.power IS NOT NULL\n  AND c.power >= '5'\n  AND c.power NOT LIKE '%-%'  -- ensures fixed power (not variable)\n  AND l.format = 'standard'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT c.artist) AS artist_count\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE c.availability LIKE '%arena%'\n  AND c.availability NOT LIKE '%mtgo%'\n  AND c.watermark = 'arena'\n  AND c.borderColor = 'black'\n  AND c.types = 'Creature'\n  AND c.power IS NOT NULL\n  AND c.power >= '5'\n  AND c.power NOT LIKE '%-%'  -- ensures fixed power (not variable)\n  AND l.format = 'standard';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4333,
+ "completion_tokens": 122,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "availability",
+   "arena"
+  ],
+  [
+   "cards",
+   "watermark",
+   "arena"
+  ],
+  [
+   "cards",
+   "borderColor",
+   "black"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "cards",
+   "availability",
+   "mtgo"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ],
+  [
+   "legalities",
+   "format",
+   "standard"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT c.artist) AS artist_count\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE c.availability LIKE '%arena%'\n  AND c.availability NOT LIKE '%mtgo%'\n  AND c.watermark = 'arena'\n  AND c.borderColor = 'black'\n  AND c.types = 'Creature'\n  AND c.power IS NOT NULL\n  AND c.power >= '5'\n  AND c.power NOT LIKE '%-%'  -- ensures fixed power (not variable)\n  AND l.format = 'standard'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 84,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 32.67174272799457
+}

@@ -1,0 +1,22 @@
+{
+ "question_id": 178,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "sql": "SELECT AVG(p.weight) AS average_weight\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE pa.preferred_foot = 'left'\nROUND(AVG(p.weight), 1)",
+ "error": "SQL syntax error: Invalid expression / Unexpected token. Line 5, Col: 5.",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "Player_Attributes",
+   "preferred_foot",
+   "left"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

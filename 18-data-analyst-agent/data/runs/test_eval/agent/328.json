@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    e.event_name,\n    e.event_date,\n    SUM(b.amount) AS total_amount_budgeted,\n    COUNT(a.link_to_member) AS number_of_members_attended\nFROM `event` e\nLEFT JOIN `budget` b ON e.event_id = b.link_to_event\nLEFT JOIN `attendance` a ON e.event_id = a.link_to_event\nGROUP BY e.event_name, e.event_date\nORDER BY e.event_name ASC, e.event_date ASC",
+ "raw": "```sql\nSELECT \n    e.event_name,\n    e.event_date,\n    SUM(b.amount) AS total_amount_budgeted,\n    COUNT(a.link_to_member) AS number_of_members_attended\nFROM `event` e\nLEFT JOIN `budget` b ON e.event_id = b.link_to_event\nLEFT JOIN `attendance` a ON e.event_id = a.link_to_event\nGROUP BY e.event_name, e.event_date\nORDER BY e.event_name ASC, e.event_date ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2174,
+ "completion_tokens": 102,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    e.event_name,\n    e.event_date,\n    SUM(b.amount) AS total_amount_budgeted,\n    COUNT(a.link_to_member) AS number_of_members_attended\nFROM `event` e\nLEFT JOIN `budget` b ON e.event_id = b.link_to_event\nLEFT JOIN `attendance` a ON e.event_id = a.link_to_event\nGROUP BY e.event_name, e.event_date\nORDER BY e.event_name ASC, e.event_date ASC",
+   "error": "",
+   "n_rows": 42
+  }
+ ],
+ "question_id": 328,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 42,
+ "latency_s": 26.05013763399984
+}

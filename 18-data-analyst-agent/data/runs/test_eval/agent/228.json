@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(DISTINCT l.account_id)\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nWHERE a.district_id = 1\n  AND l.date <= '1995-12-31'\n  AND l.status IN ('C', 'D')",
+ "raw": "```sql\nSELECT COUNT(DISTINCT l.account_id)\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nWHERE a.district_id = 1\n  AND l.date <= '1995-12-31'\n  AND l.status IN ('C', 'D');\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1874,
+ "completion_tokens": 71,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT l.account_id)\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nWHERE a.district_id = 1\n  AND l.date <= '1995-12-31'\n  AND l.status IN ('C', 'D')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 228,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 16.95930059500006
+}

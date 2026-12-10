@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `qualifying` q\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix' \n  AND r.`year` = 2017 \n  AND q.`q2` < '1:40.000'",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `qualifying` q\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix' \n  AND r.`year` = 2017 \n  AND q.`q2` < '1:40.000';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3082,
+ "completion_tokens": 77,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Italian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Italian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Italian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `qualifying` q\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE r.`name` = 'Italian Grand Prix' \n  AND r.`year` = 2017 \n  AND q.`q2` < '1:40.000'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 262,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.925730649999878
+}

@@ -1,0 +1,89 @@
+{
+ "sql": "SELECT \n    c.`watermark` AS guild,\n    COUNT(DISTINCT fd.`id`) AS num_cards_printed_in_other_language\nFROM \n    `cards` c\nJOIN \n    `foreign_data` fd ON c.`uuid` = fd.`uuid`\nWHERE \n    c.`watermark` IN ('azorius', 'boros', 'dimir', 'golgari', 'gruul', 'izzet', 'orzhov', 'rakdos', 'selesnya')\n    AND fd.`name` != 'Ausgewählter der Ahnfrau' \n    AND fd.`name` != 'Elegido de la Antepasada'\n    AND fd.`name` NOT LIKE 'Magic: Истоки'\nGROUP BY \n    c.`watermark`\nORDER BY \n    num_cards_printed_in_other_language DESC",
+ "raw": "```sql\nSELECT \n    c.`watermark` AS guild,\n    COUNT(DISTINCT fd.`id`) AS num_cards_printed_in_other_language\nFROM \n    `cards` c\nJOIN \n    `foreign_data` fd ON c.`uuid` = fd.`uuid`\nWHERE \n    c.`watermark` IN ('azorius', 'boros', 'dimir', 'golgari', 'gruul', 'izzet', 'orzhov', 'rakdos', 'selesnya')\n    AND fd.`name` != 'Ausgewählter der Ahnfrau' \n    AND fd.`name` != 'Elegido de la Antepasada'\n    AND fd.`name` NOT LIKE 'Magic: Истоки'\nGROUP BY \n    c.`watermark`\nORDER BY \n    num_cards_printed_in_other_language DESC\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 9088,
+ "completion_tokens": 351,
+ "attempts": 2,
+ "values": [
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "cards",
+   "subtypes",
+   "Ravnica"
+  ],
+  [
+   "sets",
+   "block",
+   "Ravnica"
+  ],
+  [
+   "cards",
+   "watermark",
+   "azorius"
+  ],
+  [
+   "cards",
+   "watermark",
+   "boros"
+  ],
+  [
+   "cards",
+   "watermark",
+   "dimir"
+  ],
+  [
+   "cards",
+   "watermark",
+   "golgari"
+  ],
+  [
+   "cards",
+   "watermark",
+   "gruul"
+  ],
+  [
+   "cards",
+   "watermark",
+   "izzet"
+  ],
+  [
+   "cards",
+   "watermark",
+   "orzhov"
+  ],
+  [
+   "cards",
+   "watermark",
+   "rakdos"
+  ],
+  [
+   "cards",
+   "watermark",
+   "selesnya"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.`watermark` AS guild,\n    COUNT(DISTINCT ft.`id`) AS num_cards_printed_in_other_language\nFROM \n    `cards` c\nJOIN \n    `foreign_data` fd ON c.`uuid` = fd.`uuid`\nJOIN \n    `set_translations` st ON fd.`name` = st.`translation`\nWHERE \n    c.`watermark` IN ('azorius', 'boros', 'dimir', 'golgari', 'gruul', 'izzet', 'orzhov', 'rakdos', 'selesnya')\n    AND st.`translation` != 'Magic: Истоки'\nGROUP BY \n    c.`watermark`\nORDER BY \n    num_cards_printed_in_other_language DESC",
+   "error": "no such column: ft.id",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    c.`watermark` AS guild,\n    COUNT(DISTINCT fd.`id`) AS num_cards_printed_in_other_language\nFROM \n    `cards` c\nJOIN \n    `foreign_data` fd ON c.`uuid` = fd.`uuid`\nWHERE \n    c.`watermark` IN ('azorius', 'boros', 'dimir', 'golgari', 'gruul', 'izzet', 'orzhov', 'rakdos', 'selesnya')\n    AND fd.`name` != 'Ausgewählter der Ahnfrau' \n    AND fd.`name` != 'Elegido de la Antepasada'\n    AND fd.`name` NOT LIKE 'Magic: Истоки'\nGROUP BY \n    c.`watermark`\nORDER BY \n    num_cards_printed_in_other_language DESC",
+   "error": "",
+   "n_rows": 9
+  }
+ ],
+ "question_id": 94,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 9,
+ "latency_s": 102.36774197100021
+}

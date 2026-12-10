@@ -1,0 +1,32 @@
+{
+ "question_id": 120,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    (1.0 * (SELECT COUNT(*) FROM badges WHERE Name = 'Student' AND strftime('%Y', Date) = '2010') - \n           SELECT COUNT(*) FROM badges WHERE Name = 'Student' AND strftime('%Y', Date) = '2011') * 100.0 / \n           (SELECT COUNT(*) FROM badges WHERE Name = 'Student' AND strftime('%Y', Date) = '2010' OR strftime('%Y', Date) = '2011') AS difference_in_percentage_points",
+ "error": "SQL syntax error: Required keyword: 'expression' missing for <class 'sqlglot.expressions.core.Sub'>. Line 3, Col: 17.",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "badges",
+   "Name",
+   "Student"
+  ],
+  [
+   "postHistory",
+   "UserDisplayName",
+   "student"
+  ],
+  [
+   "posts",
+   "OwnerDisplayName",
+   "student"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

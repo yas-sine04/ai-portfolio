@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    CAST(SUM(s.weight_kg) AS FLOAT) / COUNT(s.id) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL",
+ "raw": "```sql\nSELECT \n    CAST(SUM(s.weight_kg) AS FLOAT) / COUNT(s.id) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1246,
+ "completion_tokens": 78,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    CAST(SUM(s.weight_kg) AS FLOAT) / COUNT(s.id) AS average_weight,\n    COUNT(s.id) AS count_of_superheroes\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND s.weight_kg IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 360,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 16.327436156003387
+}

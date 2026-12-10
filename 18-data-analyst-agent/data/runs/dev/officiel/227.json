@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    t.bank,\n    t.account,\n    COUNT(*) AS number_of_outgoing_payments,\n    SUM(t.amount) AS total_amount_paid\nFROM `trans` t\nJOIN `loan` l ON t.account_id = (SELECT account_id FROM loan WHERE loan_id = 98832)\nWHERE t.type = 'VYDAJ' \n    AND t.date < '1996-01-03'\nGROUP BY t.bank, t.account\nORDER BY total_amount_paid DESC",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Counterparties (bank code and account number) that the loan account with ID 98832 paid to\n2. Only outgoing payments (VYDAJ) made before January 3rd, 1996\n3. For each counterparty: bank code, account number, number of outgoing payments, and total amount paid\n4. Sort by total amount paid (largest first)\n\nLet me trace through the schema:\n- The loan with ID 98832 has an account_id that links to the account table\n- The trans table contains transaction records with type (VYDAJ for outgoing payments)\n- The trans table has bank and account columns that represent the counterparty\n- I need to filter transactions where type = 'VYDAJ' and date < '1996-01-03'\n\nSteps:\n1. Find the account_id associated with loan_id 98832 from the loan table\n2. Join this with the trans table to get all transactions from that account\n3. Filter for VYDAJ transactions (outgoing payments) before 1996-01-03\n4. Group by bank and account to get one row per counterparty\n5. Count the number of transactions and sum the amounts\n6. Order by total amount (descending)\n\n```sql\nSELECT \n    t.bank,\n    t.account,\n    COUNT(*) AS number_of_outgoing_payments,\n    SUM(t.amount) AS total_amount_paid\nFROM `trans` t\nJOIN `loan` l ON t.account_id = (SELECT account_id FROM loan WHERE loan_id = 98832)\nWHERE t.type = 'VYDAJ' \n    AND t.date < '1996-01-03'\nGROUP BY t.bank, t.account\nORDER BY total_amount_paid DESC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1993,
+ "completion_tokens": 405,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 227,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 99.14144572499936
+}

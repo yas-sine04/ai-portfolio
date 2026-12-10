@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT e.`Symptoms`\nFROM `Examination` e\nJOIN `Patient` p ON e.`ID` = p.`ID`\nWHERE p.`Diagnosis` LIKE '%SLE%'\n  AND e.`Thrombosis` = 1\nGROUP BY e.`Symptoms`\nORDER BY COUNT(*) DESC, e.`Symptoms` ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT e.`Symptoms`\nFROM `Examination` e\nJOIN `Patient` p ON e.`ID` = p.`ID`\nWHERE p.`Diagnosis` LIKE '%SLE%'\n  AND e.`Thrombosis` = 1\nGROUP BY e.`Symptoms`\nORDER BY COUNT(*) DESC, e.`Symptoms` ASC\nLIMIT 1;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 3679,
+ "completion_tokens": 162,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT s.`Symptoms`\nFROM `Examination` e\nJOIN `Patient` p ON e.`ID` = p.`ID`\nWHERE p.`Diagnosis` LIKE '%SLE%'\n  AND e.`Thrombosis` = 1\nGROUP BY s.`Symptoms`\nORDER BY COUNT(*) DESC, s.`Symptoms` ASC\nLIMIT 1",
+   "error": "no such column: s.Symptoms",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT e.`Symptoms`\nFROM `Examination` e\nJOIN `Patient` p ON e.`ID` = p.`ID`\nWHERE p.`Diagnosis` LIKE '%SLE%'\n  AND e.`Thrombosis` = 1\nGROUP BY e.`Symptoms`\nORDER BY COUNT(*) DESC, e.`Symptoms` ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 410,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 38.24005791200034
+}

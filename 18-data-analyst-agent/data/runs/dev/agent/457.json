@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    p.`Admission` AS `Care Setting`,\n    COUNT(p.`ID`) AS `Patient Count`,\n    ROUND(AVG(JULIANDAY('2026-10-09') - JULIANDAY(p.`Birthday`)) / 365.25, 1) AS `Average Completed Age`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    l.`RBC` < 3.5\nGROUP BY \n    p.`Admission`",
+ "raw": "```sql\nSELECT \n    p.`Admission` AS `Care Setting`,\n    COUNT(p.`ID`) AS `Patient Count`,\n    ROUND(AVG(JULIANDAY('2026-10-09') - JULIANDAY(p.`Birthday`)) / 365.25, 1) AS `Average Completed Age`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    l.`RBC` < 3.5\nGROUP BY \n    p.`Admission`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1808,
+ "completion_tokens": 127,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "CRP",
+   "3.5"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.`Admission` AS `Care Setting`,\n    COUNT(p.`ID`) AS `Patient Count`,\n    ROUND(AVG(JULIANDAY('2026-10-09') - JULIANDAY(p.`Birthday`)) / 365.25, 1) AS `Average Completed Age`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    l.`RBC` < 3.5\nGROUP BY \n    p.`Admission`",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 457,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 33.65416828000161
+}

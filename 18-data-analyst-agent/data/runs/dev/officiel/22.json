@@ -1,0 +1,16 @@
+{
+ "sql": "SELECT \n    f.`School Name`,\n    s.`EILName`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE f.`CDSCode` = '1612590136051'\n  AND f.`NSLP Provision Status` = 'Breakfast Provision 2'",
+ "raw": "I need to find the school name and educational instruction level name for a school with CDS code 1612590136051 that has \"Breakfast Provision 2\" as its NSLP provision status.\n\nLet me think through the steps:\n\n1. I need to find the school with CDS code 1612590136051\n2. The school's NSLP provision status is stored in the `frpm` table in the `NSLP Provision Status` column\n3. I need to get the school name from the `frpm` table (in the `School Name` column)\n4. I need to get the educational instruction level name (EILName) from the `schools` table (in the `EILName` column)\n\nSince the CDS code is the primary key in both tables, I can join the `frpm` and `schools` tables on the CDS code.\n\nThe conditions are:\n- CDS code = '1612590136051'\n- NSLP Provision Status = 'Breakfast Provision 2'\n\nHowever, looking at the schema more carefully, the `frpm` table has a `School Name` column and the `schools` table has an `EILName` column. I need to join these tables to get both pieces of information.\n\n```sql\nSELECT \n    f.`School Name`,\n    s.`EILName`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE f.`CDSCode` = '1612590136051'\n  AND f.`NSLP Provision Status` = 'Breakfast Provision 2';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3193,
+ "completion_tokens": 373,
+ "attempts": 1,
+ "values": [],
+ "question_id": 22,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 119.41065188299945
+}

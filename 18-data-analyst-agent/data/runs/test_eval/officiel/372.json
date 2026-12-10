@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(DISTINCT sp.power_name)\nFROM superhero s\nJOIN gender g ON s.gender_id = g.id\nJOIN hero_power hp ON s.id = hp.hero_id\nJOIN superpower sp ON hp.power_id = sp.id\nWHERE g.gender = 'Male'\n  AND s.weight_kg < 70\n  AND s.weight_kg IS NOT NULL",
+ "raw": "I need to find the number of different superpowers held by male superheroes who weigh under 70 kilograms.\n\nLet me think through this step by step:\n\n1. I need to identify male superheroes - this requires joining the `superhero` table with the `gender` table where gender is 'Male'\n\n2. I need to filter for superheroes who weigh under 70 kilograms - this is in the `superhero` table with `weight_kg < 70`\n\n3. I need to count the distinct superpowers these heroes have - this requires joining with the `hero_power` table and then with the `superpower` table\n\n4. The question asks for \"how many different superpowers\", so I need to count distinct power names\n\n5. I need to exclude heroes whose weight isn't recorded (weight_kg is NULL)\n\nLet me trace the joins:\n- Start with `superhero` table to get heroes with male gender and weight < 70\n- Join with `gender` table to filter for male heroes\n- Join with `hero_power` table to get which powers each hero has\n- Join with `superpower` table to get the power names\n- Count distinct power names\n\n```sql\nSELECT COUNT(DISTINCT sp.power_name)\nFROM superhero s\nJOIN gender g ON s.gender_id = g.id\nJOIN hero_power hp ON s.id = hp.hero_id\nJOIN superpower sp ON hp.power_id = sp.id\nWHERE g.gender = 'Male'\n  AND s.weight_kg < 70\n  AND s.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1283,
+ "completion_tokens": 328,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 372,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 44.99541813900032
+}

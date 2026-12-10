@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `superhero`\nWHERE `alignment_id` IN (\n    SELECT `id` \n    FROM `alignment` \n    WHERE `alignment` = 'Neutral'\n)\nAND `full_name` IS NOT NULL",
+ "raw": "```sql\nSELECT COUNT(*)\nFROM `superhero`\nWHERE `alignment_id` IN (\n    SELECT `id` \n    FROM `alignment` \n    WHERE `alignment` = 'Neutral'\n)\nAND `full_name` IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1310,
+ "completion_tokens": 52,
+ "attempts": 1,
+ "values": [
+  [
+   "alignment",
+   "alignment",
+   "Neutral"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*)\nFROM `superhero`\nWHERE `alignment_id` IN (\n    SELECT `id` \n    FROM `alignment` \n    WHERE `alignment` = 'Neutral'\n)\nAND `full_name` IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 375,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 14.823091361999104
+}

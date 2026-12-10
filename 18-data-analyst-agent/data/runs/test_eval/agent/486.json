@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT DISTINCT b.`bond_id`, b.`molecule_id`\nFROM `bond` b\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nJOIN `atom` a ON b.`molecule_id` = a.`molecule_id`\nWHERE m.`label` = '+'\n  AND a.`element` NOT IN (\n    SELECT DISTINCT a2.`element`\n    FROM `atom` a2\n    JOIN `molecule` m2 ON a2.`molecule_id` = m2.`molecule_id`\n    WHERE m2.`label` != '+'\n  )",
+ "raw": "```sql\nSELECT DISTINCT b.`bond_id`, b.`molecule_id`\nFROM `bond` b\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nJOIN `atom` a ON b.`molecule_id` = a.`molecule_id`\nWHERE m.`label` = '+'\n  AND a.`element` NOT IN (\n    SELECT DISTINCT a2.`element`\n    FROM `atom` a2\n    JOIN `molecule` m2 ON a2.`molecule_id` = m2.`molecule_id`\n    WHERE m2.`label` != '+'\n  )\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 742,
+ "completion_tokens": 132,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT b.`bond_id`, b.`molecule_id`\nFROM `bond` b\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nJOIN `atom` a ON b.`molecule_id` = a.`molecule_id`\nWHERE m.`label` = '+'\n  AND a.`element` NOT IN (\n    SELECT DISTINCT a2.`element`\n    FROM `atom` a2\n    JOIN `molecule` m2 ON a2.`molecule_id` = m2.`molecule_id`\n    WHERE m2.`label` != '+'\n  )",
+   "error": "",
+   "n_rows": 112
+  }
+ ],
+ "question_id": 486,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 112,
+ "latency_s": 26.422587670999746
+}

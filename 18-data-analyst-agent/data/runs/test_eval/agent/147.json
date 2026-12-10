@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    ROUND(\n        (CAST(COUNT(CASE WHEN u.Reputation < 1000 THEN 1 END) AS FLOAT) * 100.0) / \n        COUNT(*), 2\n    ) AS percentage\nFROM `posts` p\nJOIN `users` u ON p.OwnerUserId = u.Id\nWHERE strftime('%Y', p.CreaionDate) = '2010'\n  AND p.Score > 5",
+ "raw": "```sql\nSELECT \n    ROUND(\n        (CAST(COUNT(CASE WHEN u.Reputation < 1000 THEN 1 END) AS FLOAT) * 100.0) / \n        COUNT(*), 2\n    ) AS percentage\nFROM `posts` p\nJOIN `users` u ON p.OwnerUserId = u.Id\nWHERE strftime('%Y', p.CreaionDate) = '2010'\n  AND p.Score > 5;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2788,
+ "completion_tokens": 102,
+ "attempts": 1,
+ "values": [
+  [
+   "badges",
+   "Name",
+   "mean"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        (CAST(COUNT(CASE WHEN u.Reputation < 1000 THEN 1 END) AS FLOAT) * 100.0) / \n        COUNT(*), 2\n    ) AS percentage\nFROM `posts` p\nJOIN `users` u ON p.OwnerUserId = u.Id\nWHERE strftime('%Y', p.CreaionDate) = '2010'\n  AND p.Score > 5",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 147,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.05491680099658
+}

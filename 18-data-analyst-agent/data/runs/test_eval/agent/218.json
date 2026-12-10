@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    c.type,\n    d2.A4 AS inhabitants\nFROM \n    `card` c\nJOIN \n    `disp` d ON c.disp_id = d.disp_id\nJOIN \n    `client` cl ON d.client_id = cl.client_id\nJOIN \n    `district` d2 ON cl.district_id = d2.district_id\nWHERE \n    c.type IN ('gold', 'classic', 'junior')\nORDER BY \n    c.type, d2.A4 ASC",
+ "raw": "```sql\nSELECT \n    c.type,\n    d2.A4 AS inhabitants\nFROM \n    `card` c\nJOIN \n    `disp` d ON c.disp_id = d.disp_id\nJOIN \n    `client` cl ON d.client_id = cl.client_id\nJOIN \n    `district` d2 ON cl.district_id = d2.district_id\nWHERE \n    c.type IN ('gold', 'classic', 'junior')\nORDER BY \n    c.type, d2.A4 ASC\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 3940,
+ "completion_tokens": 219,
+ "attempts": 2,
+ "values": [
+  [
+   "card",
+   "type",
+   "gold"
+  ],
+  [
+   "card",
+   "type",
+   "classic"
+  ],
+  [
+   "card",
+   "type",
+   "junior"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.type,\n    d.A4 AS inhabitants\nFROM \n    `card` c\nJOIN \n    `disp` d ON c.disp_id = d.disp_id\nJOIN \n    `client` cl ON d.client_id = cl.client_id\nJOIN \n    `district` d2 ON cl.district_id = d2.district_id\nWHERE \n    c.type IN ('gold', 'classic', 'junior')\nORDER BY \n    c.type, d2.A4 ASC",
+   "error": "no such column: d.A4",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    c.type,\n    d2.A4 AS inhabitants\nFROM \n    `card` c\nJOIN \n    `disp` d ON c.disp_id = d.disp_id\nJOIN \n    `client` cl ON d.client_id = cl.client_id\nJOIN \n    `district` d2 ON cl.district_id = d2.district_id\nWHERE \n    c.type IN ('gold', 'classic', 'junior')\nORDER BY \n    c.type, d2.A4 ASC",
+   "error": "",
+   "n_rows": 892
+  }
+ ],
+ "question_id": 218,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 892,
+ "latency_s": 47.82590310799992
+}

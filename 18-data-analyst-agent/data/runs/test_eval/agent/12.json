@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    s.`School` AS `School Name`,\n    s.`MailStreet` AS `Full Mailing Street Address`\nFROM \n    `satscores` AS ss\nJOIN \n    `schools` AS s ON ss.`cds` = s.`CDSCode`\nWHERE \n    s.`DOCType` = 'State Board of Education'\n    AND ss.`rtype` = 'D'\nORDER BY \n    ss.`AvgScrRead` DESC\nLIMIT 100",
+ "raw": "```sql\nSELECT \n    s.`School` AS `School Name`,\n    s.`MailStreet` AS `Full Mailing Street Address`\nFROM \n    `satscores` AS ss\nJOIN \n    `schools` AS s ON ss.`cds` = s.`CDSCode`\nWHERE \n    s.`DOCType` = 'State Board of Education'\n    AND ss.`rtype` = 'D'\nORDER BY \n    ss.`AvgScrRead` DESC\nLIMIT 100;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3146,
+ "completion_tokens": 106,
+ "attempts": 1,
+ "values": [
+  [
+   "frpm",
+   "District Type",
+   "State Board of Education"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "State Board of Education"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School` AS `School Name`,\n    s.`MailStreet` AS `Full Mailing Street Address`\nFROM \n    `satscores` AS ss\nJOIN \n    `schools` AS s ON ss.`cds` = s.`CDSCode`\nWHERE \n    s.`DOCType` = 'State Board of Education'\n    AND ss.`rtype` = 'D'\nORDER BY \n    ss.`AvgScrRead` DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 5
+  }
+ ],
+ "question_id": 12,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 5,
+ "latency_s": 30.11534175900306
+}

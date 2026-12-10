@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    COUNT(CASE WHEN maj.`college` = 'College of Humanities and Social Sciences' THEN 1 END) AS in_college,\n    COUNT(CASE WHEN maj.`college` != 'College of Humanities and Social Sciences' THEN 1 END) AS not_in_college\nFROM `member` m\nJOIN `major` maj ON m.`link_to_major` = maj.`major_id`\nWHERE m.`position` = 'Member'",
+ "raw": "```sql\nSELECT \n    COUNT(CASE WHEN maj.`college` = 'College of Humanities and Social Sciences' THEN 1 END) AS in_college,\n    COUNT(CASE WHEN maj.`college` != 'College of Humanities and Social Sciences' THEN 1 END) AS not_in_college\nFROM `member` m\nJOIN `major` maj ON m.`link_to_major` = maj.`major_id`\nWHERE m.`position` = 'Member';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 4840,
+ "completion_tokens": 194,
+ "attempts": 2,
+ "values": [
+  [
+   "major",
+   "college",
+   "College of Humanities and Social Sciences"
+  ],
+  [
+   "event",
+   "type",
+   "Social"
+  ],
+  [
+   "member",
+   "position",
+   "Member"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    COUNT(CASE WHEN m.`college` = 'College of Humanities and Social Sciences' THEN 1 END) AS in_college,\n    COUNT(CASE WHEN m.`college` != 'College of Humanities and Social Sciences' THEN 1 END) AS not_in_college\nFROM `member` m\nJOIN `major` maj ON m.`link_to_major` = maj.`major_id`\nWHERE m.`position` = 'Member'",
+   "error": "no such column: m.college",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    COUNT(CASE WHEN maj.`college` = 'College of Humanities and Social Sciences' THEN 1 END) AS in_college,\n    COUNT(CASE WHEN maj.`college` != 'College of Humanities and Social Sciences' THEN 1 END) AS not_in_college\nFROM `member` m\nJOIN `major` maj ON m.`link_to_major` = maj.`major_id`\nWHERE m.`position` = 'Member'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 316,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 45.42705782899429
+}

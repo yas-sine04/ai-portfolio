@@ -1,0 +1,27 @@
+{
+ "question_id": 347,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT sp.`power_name`, COUNT(*) AS count\nFROM `superhero` s\nJOIN `hero_power` hp ON s.`id` = hp.`hero_id`\nJOIN `superpower` sp ON hp.`power_id` = sp.`id`\nJOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE s.`full_name` = 'Richard Milhouse Jones'\n  AND p.`publisher_name` = 'Marvel Comics'\nGROUP BY sp.`power_name`\nORDER BY count DESC",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "superhero",
+   "full_name",
+   "Richard Milhouse Jones"
+  ],
+  [
+   "publisher",
+   "publisher_name",
+   "Marvel Comics"
+  ]
+ ],
+ "prompt_tokens": 1282,
+ "completion_tokens": 110,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 7,
+ "latency_s": 25.87891718100218
+}

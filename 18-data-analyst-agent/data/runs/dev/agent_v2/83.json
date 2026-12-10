@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT \n    s.type AS `expansion type`,\n    COUNT(st.id) AS `count`\nFROM \n    `sets` s\nLEFT JOIN \n    `set_translations` st \n    ON s.code = st.setCode \n    AND st.language = 'Japanese'\nGROUP BY \n    s.type\nORDER BY \n    s.type ASC",
+ "raw": "```sql\nSELECT \n    s.type AS `expansion type`,\n    COUNT(st.id) AS `count`\nFROM \n    `sets` s\nLEFT JOIN \n    `set_translations` st \n    ON s.code = st.setCode \n    AND st.language = 'Japanese'\nGROUP BY \n    s.type\nORDER BY \n    s.type ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4395,
+ "completion_tokens": 76,
+ "attempts": 1,
+ "values": [
+  [
+   "foreign_data",
+   "language",
+   "Japanese"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Japanese"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ],
+  [
+   "sets",
+   "type",
+   "core"
+  ],
+  [
+   "sets",
+   "type",
+   "promo"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.type AS `expansion type`,\n    COUNT(st.id) AS `count`\nFROM \n    `sets` s\nLEFT JOIN \n    `set_translations` st \n    ON s.code = st.setCode \n    AND st.language = 'Japanese'\nGROUP BY \n    s.type\nORDER BY \n    s.type ASC",
+   "error": "",
+   "n_rows": 20
+  }
+ ],
+ "question_id": 83,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 20,
+ "latency_s": 27.188229871004296
+}

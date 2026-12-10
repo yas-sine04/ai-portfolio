@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT DISTINCT c.name\nFROM `cards` c\nWHERE c.isPromo = 1\n  AND c.otherFaceIds IS NOT NULL \n  AND c.otherFaceIds != ''\n  AND c.frameVersion = (\n    SELECT MAX(frameVersion)\n    FROM `cards`\n  )",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Card names that have promotional printing AND have multiple faces\n2. Only those printed in the most recent card frame version (the newest frame style overall)\n3. Each card name listed once\n\nLet me break down the requirements:\n\n1. **Promotional printing**: This is indicated by the `isPromo` column in the `cards` table. A value of 1 means it's a promotional printing.\n\n2. **Multiple faces**: This is indicated by the `otherFaceIds` column in the `cards` table. If this column is not null and contains values, it means the card has multiple faces.\n\n3. **Most recent frame version**: The `frameVersion` column in the `cards` table contains the frame style version. I need to find the latest (most recent) frame version across all cards.\n\n4. **List each card name once**: I need to ensure no duplicates in the result.\n\nSteps to write the query:\n1. Filter cards that have promotional printing (`isPromo = 1`)\n2. Filter cards that have multiple faces (check if `otherFaceIds` is not null and has content)\n3. Find the most recent frame version by getting the maximum value of `frameVersion` \n4. Filter cards that have this most recent frame version\n5. Select only the `name` column\n\nNote: The `frameVersion` column contains text values like '2003', so I need to find the maximum value among these text values.\n\n```sql\nSELECT DISTINCT c.name\nFROM `cards` c\nWHERE c.isPromo = 1\n  AND c.otherFaceIds IS NOT NULL \n  AND c.otherFaceIds != ''\n  AND c.frameVersion = (\n    SELECT MAX(frameVersion)\n    FROM `cards`\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4309,
+ "completion_tokens": 381,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 97,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 81.73063849400023
+}

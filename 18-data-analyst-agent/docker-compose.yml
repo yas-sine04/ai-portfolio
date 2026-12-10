@@ -1,0 +1,40 @@
+# Agent analyste complet : serveur LLM (llama.cpp) + API/interface web.
+#   bash ../scripts/start_llm.sh --download-only     (une fois : modèle GGUF dans ../models_cache/gguf)
+#   make data                                         (une fois : bases BIRD Mini-Dev)
+#   docker compose up --build                         puis http://localhost:8000
+services:
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: >
+      -m /models/qwen3-4b-instruct-2507-q4_k_m.gguf --alias qwen3-4b-instruct-2507-q4_k_m
+      --host 0.0.0.0 --port 8080 -c 8192
+    volumes:
+      - ../models_cache/gguf:/models:ro
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    restart: unless-stopped
+
+  api:
+    build: .
+    image: data-analyst-agent:1.0
+    environment:
+      LLM_BASE_URL: http://llm:8080/v1
+      ANALYST_API_KEY: ${ANALYST_API_KEY:-}     # à définir (fichier .env non versionné) hors usage local
+    volumes:
+      - ./data/raw/bird/dev_databases:/data/databases:ro
+      - uploads:/data/uploads
+      - audit:/srv/app/data
+    ports:
+      - "8000:8000"
+    depends_on:
+      llm:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  uploads:
+  audit:

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    COUNT(CASE WHEN l.`Date` IS NOT NULL THEN 1 END) AS total_laboratory_results,\n    COUNT(CASE WHEN l.`T-BIL` >= 2.0 THEN 1 END) AS elevated_total_bilirubin_count\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` IS NULL",
+ "raw": "```sql\nSELECT \n    COUNT(CASE WHEN l.`Date` IS NOT NULL THEN 1 END) AS total_laboratory_results,\n    COUNT(CASE WHEN l.`T-BIL` >= 2.0 THEN 1 END) AS elevated_total_bilirubin_count\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` IS NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1752,
+ "completion_tokens": 93,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    COUNT(CASE WHEN l.`Date` IS NOT NULL THEN 1 END) AS total_laboratory_results,\n    COUNT(CASE WHEN l.`T-BIL` >= 2.0 THEN 1 END) AS elevated_total_bilirubin_count\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` IS NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 431,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 23.936280568006623
+}

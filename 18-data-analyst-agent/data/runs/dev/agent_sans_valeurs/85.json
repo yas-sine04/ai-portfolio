@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `cards` c\nJOIN `sets` s ON c.`setCode` = s.`code`\nWHERE c.`name` = 'Ancestor''s Chosen'\n  AND c.`type` LIKE 'Creature%'\n  AND c.`power` IS NOT NULL\n  AND c.`toughness` IS NOT NULL\n  AND CAST(c.`power` AS REAL) > CAST(c.`toughness` AS REAL)\n  AND s.`releaseDate` = (\n    SELECT MAX(s2.`releaseDate`)\n    FROM `sets` s2\n    WHERE s2.`code` IN (\n      SELECT c2.`setCode`\n      FROM `cards` c2\n      WHERE c2.`name` = 'Ancestor''s Chosen'\n    )\n  )",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `cards` c\nJOIN `sets` s ON c.`setCode` = s.`code`\nWHERE c.`name` = 'Ancestor''s Chosen'\n  AND c.`type` LIKE 'Creature%'\n  AND c.`power` IS NOT NULL\n  AND c.`toughness` IS NOT NULL\n  AND CAST(c.`power` AS REAL) > CAST(c.`toughness` AS REAL)\n  AND s.`releaseDate` = (\n    SELECT MAX(s2.`releaseDate`)\n    FROM `sets` s2\n    WHERE s2.`code` IN (\n      SELECT c2.`setCode`\n      FROM `cards` c2\n      WHERE c2.`name` = 'Ancestor''s Chosen'\n    )\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4202,
+ "completion_tokens": 169,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `cards` c\nJOIN `sets` s ON c.`setCode` = s.`code`\nWHERE c.`name` = 'Ancestor''s Chosen'\n  AND c.`type` LIKE 'Creature%'\n  AND c.`power` IS NOT NULL\n  AND c.`toughness` IS NOT NULL\n  AND CAST(c.`power` AS REAL) > CAST(c.`toughness` AS REAL)\n  AND s.`releaseDate` = (\n    SELECT MAX(s2.`releaseDate`)\n    FROM `sets` s2\n    WHERE s2.`code` IN (\n      SELECT c2.`setCode`\n      FROM `cards` c2\n      WHERE c2.`name` = 'Ancestor''s Chosen'\n    )\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 85,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 62.831674452994775
+}

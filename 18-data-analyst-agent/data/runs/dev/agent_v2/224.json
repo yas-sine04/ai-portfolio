@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    d.`A2` AS `district`,\n    l.`amount` AS `approved_amount`,\n    l.`date` AS `approval_date`,\n    t.`balance` AS `account_balance`\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `district` d ON a.`district_id` = d.`district_id`\nJOIN \n    `trans` t ON a.`account_id` = t.`account_id`\nWHERE \n    l.`duration` = 24\n    AND a.`frequency` = 'POPLATEK TYDNE'\n    AND t.`date` = l.`date`\nORDER BY \n    l.`amount` DESC,\n    l.`date` ASC,\n    t.`trans_id` DESC\nLIMIT 10",
+ "raw": "```sql\nSELECT \n    d.`A2` AS `district`,\n    l.`amount` AS `approved_amount`,\n    l.`date` AS `approval_date`,\n    t.`balance` AS `account_balance`\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `district` d ON a.`district_id` = d.`district_id`\nJOIN \n    `trans` t ON a.`account_id` = t.`account_id`\nWHERE \n    l.`duration` = 24\n    AND a.`frequency` = 'POPLATEK TYDNE'\n    AND t.`date` = l.`date`\nORDER BY \n    l.`amount` DESC,\n    l.`date` ASC,\n    t.`trans_id` DESC\nLIMIT 10;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2016,
+ "completion_tokens": 181,
+ "attempts": 1,
+ "values": [
+  [
+   "account",
+   "frequency",
+   "POPLATEK TYDNE"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.`A2` AS `district`,\n    l.`amount` AS `approved_amount`,\n    l.`date` AS `approval_date`,\n    t.`balance` AS `account_balance`\nFROM \n    `loan` l\nJOIN \n    `account` a ON l.`account_id` = a.`account_id`\nJOIN \n    `district` d ON a.`district_id` = d.`district_id`\nJOIN \n    `trans` t ON a.`account_id` = t.`account_id`\nWHERE \n    l.`duration` = 24\n    AND a.`frequency` = 'POPLATEK TYDNE'\n    AND t.`date` = l.`date`\nORDER BY \n    l.`amount` DESC,\n    l.`date` ASC,\n    t.`trans_id` DESC\nLIMIT 10",
+   "error": "",
+   "n_rows": 4
+  }
+ ],
+ "question_id": 224,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 4,
+ "latency_s": 41.631367069996486
+}

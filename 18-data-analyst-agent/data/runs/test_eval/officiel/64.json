@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `cards`\nWHERE `borderColor` = 'black'\n  AND `power` >= '10'\n  AND availability LIKE '%mtgo%'",
+ "raw": "I need to find the number of black-border cards with power 10 or greater that are available on Magic: The Gathering Online.\n\nLet me break down the requirements:\n1. Black-border cards: cards where `borderColor` = 'black'\n2. Power 10 or greater: cards where `power` >= '10' (note: power is stored as text)\n3. Available on Magic: The Gathering Online: this relates to the `availability` field in the cards table\n4. The question asks for a single number (count)\n\nLooking at the schema:\n- The `cards` table has the `borderColor`, `power`, and `availability` fields\n- The `availability` field contains a list of available printing types, and we need to check if \"mtgo\" is in that list (since mtgo refers to Magic: The Gathering Online)\n\nSteps:\n1. Filter cards where `borderColor` = 'black'\n2. Filter cards where `power` >= '10' (since power is stored as text, I need to compare as text)\n3. Check if 'mtgo' is in the `availability` field (which contains a list of printing types)\n4. Count the number of such cards\n\nNote: The power field is stored as text (e.g., '4', '3'), so I need to compare it as text.\n\n```sql\nSELECT COUNT(*) \nFROM `cards`\nWHERE `borderColor` = 'black'\n  AND `power` >= '10'\n  AND 'mtgo' IN (SELECT split_part(value, ',', 1) FROM (SELECT split(value, ',') AS value FROM (SELECT availability AS value FROM cards WHERE availability LIKE '%mtgo%' OR availability LIKE '%mtgo,%') AS t) AS t2)\n```\n\nWait, that approach is overly complex. Let me simplify:\n\nThe availability field is stored as a string with comma-separated values. I need to check if 'mtgo' appears in that string.\n\n```sql\nSELECT COUNT(*) \nFROM `cards`\nWHERE `borderColor` = 'black'\n  AND `power` >= '10'\n  AND availability LIKE '%mtgo%'\n```\n\nThis should work because:\n- `borderColor = 'black'` filters for black-border cards\n- `power >= '10'` filters for power 10 or greater (since power is stored as text)\n- `availability LIKE '%mtgo%'` checks if the card is available on Magic: The Gathering Online (mtgo)\n\nThe query returns a single count as requested.",
+ "llm_calls": 1,
+ "prompt_tokens": 4235,
+ "completion_tokens": 531,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 64,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 137.71330320999914
+}

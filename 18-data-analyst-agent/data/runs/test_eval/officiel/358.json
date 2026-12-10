@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(DISTINCT s.publisher_id)\nFROM superhero s\nWHERE s.height_cm > 200",
+ "raw": "I need to find the number of publishers that have released at least one hero taller than 200 cm.\n\nLet me think through this step by step:\n\n1. I need to identify heroes with height > 200 cm from the `superhero` table\n2. I need to find which publishers these heroes are associated with (using the `publisher_id` field in the `superhero` table)\n3. I need to count the number of unique publishers that have at least one such hero\n\nThe steps:\n- Filter superheroes where `height_cm > 200`\n- Join with the publisher table to get publisher names (though I only need the count of publishers)\n- Count the distinct publishers that have heroes taller than 200 cm\n\nSince the question only asks for the number of publishers (not the publisher names), I just need to count the distinct publisher IDs.\n\n```sql\nSELECT COUNT(DISTINCT s.publisher_id)\nFROM superhero s\nWHERE s.height_cm > 200;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1335,
+ "completion_tokens": 209,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 358,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 29.655723244999535
+}

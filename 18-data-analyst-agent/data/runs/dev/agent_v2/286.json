@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    r.year,\n    (SELECT dr.points - rs.points \n     FROM `driverStandings` dr \n     JOIN `results` rs ON dr.raceId = rs.raceId AND dr.driverId = rs.driverId\n     WHERE rs.position = 2\n     ORDER BY rs.position ASC\n     LIMIT 1) AS time_gap\nFROM `races` r\nWHERE r.name = 'Chinese Grand Prix'\n  AND r.year BETWEEN 2000 AND 2009\nORDER BY r.time ASC, r.year DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    r.year,\n    (SELECT dr.points - rs.points \n     FROM `driverStandings` dr \n     JOIN `results` rs ON dr.raceId = rs.raceId AND dr.driverId = rs.driverId\n     WHERE rs.position = 2\n     ORDER BY rs.position ASC\n     LIMIT 1) AS time_gap\nFROM `races` r\nWHERE r.name = 'Chinese Grand Prix'\n  AND r.year BETWEEN 2000 AND 2009\nORDER BY r.time ASC, r.year DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3185,
+ "completion_tokens": 125,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Chinese Grand Prix"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    r.year,\n    (SELECT dr.points - rs.points \n     FROM `driverStandings` dr \n     JOIN `results` rs ON dr.raceId = rs.raceId AND dr.driverId = rs.driverId\n     WHERE rs.position = 2\n     ORDER BY rs.position ASC\n     LIMIT 1) AS time_gap\nFROM `races` r\nWHERE r.name = 'Chinese Grand Prix'\n  AND r.year BETWEEN 2000 AND 2009\nORDER BY r.time ASC, r.year DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 286,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 35.40493273000175
+}

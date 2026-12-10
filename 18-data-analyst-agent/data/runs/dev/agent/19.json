@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT MIN(CAST(SUBSTR(gs, 1, INSTR(gs, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM schools\nWHERE `NCESDist` = '0632640'\n  AND (`SOCType` = 'Preschool' OR `EILName` = 'Preschool')",
+ "raw": "```sql\nSELECT MIN(CAST(SUBSTR(gs, 1, INSTR(gs, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM schools\nWHERE `NCESDist` = '0632640'\n  AND (`SOCType` = 'Preschool' OR `EILName` = 'Preschool');\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 9650,
+ "completion_tokens": 227,
+ "attempts": 3,
+ "values": [
+  [
+   "frpm",
+   "School Type",
+   "Preschool"
+  ],
+  [
+   "schools",
+   "SOCType",
+   "Preschool"
+  ],
+  [
+   "schools",
+   "EILName",
+   "Preschool"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT MIN(CAST(SUBSTR(gserved, 1, INSTR(gserved, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM schools\nWHERE `NCESDist` = '0632640'\n  AND `SOCType` = 'Preschool'\n  OR `EILName` = 'Preschool'",
+   "error": "no such column: gserved",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT MIN(CAST(SUBSTR(gserved, 1, INSTR(gserved, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM schools\nWHERE `NCESDist` = '0632640'\n  AND (`SOCType` = 'Preschool' OR `EILName` = 'Preschool')",
+   "error": "no such column: gserved",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT MIN(CAST(SUBSTR(gs, 1, INSTR(gs, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM schools\nWHERE `NCESDist` = '0632640'\n  AND (`SOCType` = 'Preschool' OR `EILName` = 'Preschool')",
+   "error": "no such column: gs",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 19,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "no such column: gs",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 74.65545484099857
+}

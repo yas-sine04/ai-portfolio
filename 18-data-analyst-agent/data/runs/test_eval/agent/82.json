@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.id) AS count\nFROM `cards` c\nWHERE c.hasContentWarning = 1\n  AND c.availability LIKE '%paper%'\n  AND c.availability NOT LIKE '%mtgo%'\n  AND c.availability NOT LIKE '%mtgo,%'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT c.id) AS count\nFROM `cards` c\nWHERE c.hasContentWarning = 1\n  AND c.availability LIKE '%paper%'\n  AND c.availability NOT LIKE '%mtgo%'\n  AND c.availability NOT LIKE '%mtgo,%';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4264,
+ "completion_tokens": 63,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "availability",
+   "paper"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "cards",
+   "availability",
+   "mtgo"
+  ],
+  [
+   "sets",
+   "keyruneCode",
+   "MTGO"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT c.id) AS count\nFROM `cards` c\nWHERE c.hasContentWarning = 1\n  AND c.availability LIKE '%paper%'\n  AND c.availability NOT LIKE '%mtgo%'\n  AND c.availability NOT LIKE '%mtgo,%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 82,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.608134458001587
+}

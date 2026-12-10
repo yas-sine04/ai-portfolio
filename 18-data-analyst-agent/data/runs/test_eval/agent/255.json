@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    d.`forename`, \n    d.`surname`, \n    q.`q1`\nFROM \n    `qualifying` q\nJOIN \n    `drivers` d ON q.`driverId` = d.`driverId`\nJOIN \n    `races` r ON q.`raceId` = r.`raceId`\nWHERE \n    r.`name` = 'Japanese Grand Prix' \n    AND r.`year` = 1995\nORDER BY \n    q.`q1` ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    d.`forename`, \n    d.`surname`, \n    q.`q1`\nFROM \n    `qualifying` q\nJOIN \n    `drivers` d ON q.`driverId` = d.`driverId`\nJOIN \n    `races` r ON q.`raceId` = r.`raceId`\nWHERE \n    r.`name` = 'Japanese Grand Prix' \n    AND r.`year` = 1995\nORDER BY \n    q.`q1` ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3131,
+ "completion_tokens": 116,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Japanese Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Japanese"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Japanese"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.`forename`, \n    d.`surname`, \n    q.`q1`\nFROM \n    `qualifying` q\nJOIN \n    `drivers` d ON q.`driverId` = d.`driverId`\nJOIN \n    `races` r ON q.`raceId` = r.`raceId`\nWHERE \n    r.`name` = 'Japanese Grand Prix' \n    AND r.`year` = 1995\nORDER BY \n    q.`q1` ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 255,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 33.118473170000016
+}

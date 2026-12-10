@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN a.element = 'cl' THEN 1 END) / COUNT(*), 4\n    ) AS percentage\nFROM `atom` a\nJOIN `molecule` m ON a.molecule_id = m.molecule_id\nJOIN `bond` b ON b.molecule_id = m.molecule_id\nWHERE b.bond_type = '-'",
+ "raw": "```sql\nSELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN a.element = 'cl' THEN 1 END) / COUNT(*), 4\n    ) AS percentage\nFROM `atom` a\nJOIN `molecule` m ON a.molecule_id = m.molecule_id\nJOIN `bond` b ON b.molecule_id = m.molecule_id\nWHERE b.bond_type = '-'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 749,
+ "completion_tokens": 90,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN a.element = 'cl' THEN 1 END) / COUNT(*), 4\n    ) AS percentage\nFROM `atom` a\nJOIN `molecule` m ON a.molecule_id = m.molecule_id\nJOIN `bond` b ON b.molecule_id = m.molecule_id\nWHERE b.bond_type = '-'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 477,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 15.746341644000495
+}

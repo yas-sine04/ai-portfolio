@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    c.`frameVersion`,\n    COUNT(*) AS card_count\nFROM `cards` c\nWHERE c.`convertedManaCost` = 0\nGROUP BY c.`frameVersion`\nORDER BY c.`frameVersion` DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    c.`frameVersion`,\n    COUNT(*) AS card_count\nFROM `cards` c\nWHERE c.`convertedManaCost` = 0\nGROUP BY c.`frameVersion`\nORDER BY c.`frameVersion` DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4242,
+ "completion_tokens": 57,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "frameEffects",
+   "showcase"
+  ],
+  [
+   "cards",
+   "faceName",
+   "What"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.`frameVersion`,\n    COUNT(*) AS card_count\nFROM `cards` c\nWHERE c.`convertedManaCost` = 0\nGROUP BY c.`frameVersion`\nORDER BY c.`frameVersion` DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 69,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 16.92788167300023
+}

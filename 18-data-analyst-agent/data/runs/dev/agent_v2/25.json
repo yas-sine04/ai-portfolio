@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT \n    AVG(COALESCE(ss.`NumTstTakr`, 0)) AS avg_test_takers\nFROM \n    `schools` s\nJOIN \n    `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE \n    s.`County` = 'Los Angeles'\n    AND s.`OpenDate` LIKE '2007-%'\n    AND s.`Charter` = 0",
+ "raw": "```sql\nSELECT \n    AVG(COALESCE(ss.`NumTstTakr`, 0)) AS avg_test_takers\nFROM \n    `schools` s\nJOIN \n    `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE \n    s.`County` = 'Los Angeles'\n    AND s.`OpenDate` LIKE '2007-%'\n    AND s.`Charter` = 0;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 10260,
+ "completion_tokens": 309,
+ "attempts": 3,
+ "values": [
+  [
+   "frpm",
+   "County Name",
+   "Los Angeles"
+  ],
+  [
+   "satscores",
+   "cname",
+   "Los Angeles"
+  ],
+  [
+   "schools",
+   "County",
+   "Los Angeles"
+  ],
+  [
+   "schools",
+   "AdmFName3",
+   "Drew"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    AVG(COALESCE(s.`NumTstTakr`, 0)) AS avg_test_takers\nFROM \n    `schools` s\nJOIN \n    `frpm` f ON s.`CDSCode` = f.`CDSCode`\nWHERE \n    s.`County` = 'Los Angeles'\n    AND s.`OpenDate` LIKE '2007-%'\n    AND s.`Charter` = 0\n    AND f.`County Name` = 'Los Angeles'",
+   "error": "no such column: s.NumTstTakr",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    AVG(COALESCE(s.`NumTstTakr`, 0)) AS avg_test_takers\nFROM \n    `schools` s\nJOIN \n    `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE \n    s.`County` = 'Los Angeles'\n    AND s.`OpenDate` LIKE '2007-%'\n    AND s.`Charter` = 0",
+   "error": "no such column: s.NumTstTakr",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    AVG(COALESCE(ss.`NumTstTakr`, 0)) AS avg_test_takers\nFROM \n    `schools` s\nJOIN \n    `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE \n    s.`County` = 'Los Angeles'\n    AND s.`OpenDate` LIKE '2007-%'\n    AND s.`Charter` = 0",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 25,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 83.3391934320025
+}

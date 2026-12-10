@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(\n        (COUNT(CASE WHEN u.Reputation < 1000 THEN 1 END) * 100.0) / \n        COUNT(*) AS REAL\n    ) AS REAL\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE strftime('%Y', p.CreaionDate) = '2010'\n    AND p.Score > 5",
+ "raw": "I need to find the percentage of posts created in 2010 with a score above 5 that were NOT made by high-reputation users (reputation >= 1000).\n\nLet me break this down step by step:\n\n1. First, I need to identify posts created in 2010 (using the CreaionDate column in posts table)\n2. Filter posts with score > 5\n3. Join with users table to get the reputation of the post creator\n4. Count total posts with score > 5 created in 2010\n5. Count posts with score > 5 created in 2010 that were NOT made by users with reputation >= 1000\n6. Calculate the percentage\n\nThe key steps:\n- The posts table has `CreaionDate` (note: typo in schema, should be `CreationDate`)\n- The posts table has `Score` column\n- The posts table has `OwnerUserId` which links to users table\n- The users table has `Reputation` column\n\nI need to:\n1. Filter posts where `CreaionDate` is in 2010 (extract year from date)\n2. Filter posts where `Score` > 5\n3. Join with users on `OwnerUserId = Id`\n4. Count total posts with score > 5 in 2010\n5. Count posts with score > 5 in 2010 where reputation < 1000\n6. Calculate percentage: (count of non-high-reputation posts / total count) * 100\n\n```sql\nSELECT \n    CAST(\n        (COUNT(CASE WHEN u.Reputation < 1000 THEN 1 END) * 100.0) / \n        COUNT(*) AS REAL\n    ) AS REAL\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE strftime('%Y', p.CreaionDate) = '2010'\n    AND p.Score > 5;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2834,
+ "completion_tokens": 429,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 147,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 106.81150350200005
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(DISTINCT p.`ID`) \nFROM `Patient` p \nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F' \n  AND l.`DNA-II` IS NOT NULL \n  AND l.`DNA-II` < 8",
+ "raw": "```sql\nSELECT COUNT(DISTINCT p.`ID`) \nFROM `Patient` p \nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F' \n  AND l.`DNA-II` IS NOT NULL \n  AND l.`DNA-II` < 8;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1739,
+ "completion_tokens": 69,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT p.`ID`) \nFROM `Patient` p \nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F' \n  AND l.`DNA-II` IS NOT NULL \n  AND l.`DNA-II` < 8",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 424,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 16.97022581299825
+}

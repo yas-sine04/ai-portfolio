@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    p.Title,\n    COUNT(pl.RelatedPostId) AS related_post_count\nFROM \n    posts p\nJOIN \n    postLinks pl ON p.Id = pl.PostId\nWHERE \n    p.Title LIKE '%principal component scores%'\nGROUP BY \n    p.Title\nORDER BY \n    related_post_count DESC",
+ "raw": "```sql\nSELECT \n    p.Title,\n    COUNT(pl.RelatedPostId) AS related_post_count\nFROM \n    posts p\nJOIN \n    postLinks pl ON p.Id = pl.PostId\nWHERE \n    p.Title LIKE '%principal component scores%'\nGROUP BY \n    p.Title\nORDER BY \n    related_post_count DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2748,
+ "completion_tokens": 71,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.Title,\n    COUNT(pl.RelatedPostId) AS related_post_count\nFROM \n    posts p\nJOIN \n    postLinks pl ON p.Id = pl.PostId\nWHERE \n    p.Title LIKE '%principal component scores%'\nGROUP BY \n    p.Title\nORDER BY \n    related_post_count DESC",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 141,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 24.54235536300257
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.CustomerID)\nFROM `customers` c\nINNER JOIN `yearmonth` ym ON c.CustomerID = ym.CustomerID\nWHERE c.Currency = 'EUR'\n  AND ym.Date LIKE '2012%'\n  AND EXISTS (\n    SELECT 1 \n    FROM `yearmonth` ym2 \n    WHERE ym2.CustomerID = c.CustomerID \n      AND ym2.Date LIKE '2013%'\n  )",
+ "raw": "I need to find the count of customers who:\n1. Pay in EUR (from the customers table)\n2. Had gas consumption in both 2012 and 2013 (from the yearmonth table)\n\nLet me think through this step by step:\n\n1. First, I need to identify customers who pay in EUR - this is in the `customers` table where `Currency = 'EUR'`\n\n2. Next, I need to find customers who had gas consumption in both 2012 and 2013. The `yearmonth` table has consumption data with a `Date` field in format 'YYYYMM'. I need to check if a customer has records for both 2012 (e.g., '201201', '201202', etc.) and 2013 (e.g., '201301', '201302', etc.).\n\n3. To check if a customer had consumption in both years, I can:\n   - Find customers with consumption in 2012 (Date LIKE '2012%')\n   - Find customers with consumption in 2013 (Date LIKE '2013%')\n   - Find the intersection of these two groups\n\n4. Since I need customers who are in both groups, I'll use an INNER JOIN or a subquery approach.\n\n5. Finally, I need to count the number of such customers.\n\n```sql\nSELECT COUNT(DISTINCT c.CustomerID)\nFROM `customers` c\nINNER JOIN `yearmonth` ym ON c.CustomerID = ym.CustomerID\nWHERE c.Currency = 'EUR'\n  AND ym.Date LIKE '2012%'\n  AND EXISTS (\n    SELECT 1 \n    FROM `yearmonth` ym2 \n    WHERE ym2.CustomerID = c.CustomerID \n      AND ym2.Date LIKE '2013%'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 846,
+ "completion_tokens": 410,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 152,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 64.98537362000002
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    b.bond_type AS bond_kind_symbol,\n    COUNT(b.bond_id) AS number_of_bonds,\n    COUNT(c.atom_id) AS number_of_element_pairs,\n    m.label AS carcinogenicity_label\nFROM \n    bond b\n    JOIN molecule m ON b.molecule_id = m.molecule_id\n    JOIN connected c ON b.bond_id = c.bond_id\nWHERE \n    b.molecule_id = 'TR377'\n    AND b.bond_type IN ('-', '=')\nGROUP BY \n    b.bond_type\nORDER BY \n    COUNT(b.bond_id) DESC, \n    b.bond_type ASC",
+ "raw": "I need to analyze this step by step to create a query that answers the question about molecule TR377's bond composition.\n\nFirst, let me understand what's being asked:\n1. For molecule TR377, I need to analyze bond composition (single and double bonds only)\n2. For each bond kind, I need to provide:\n   - The bond kind symbol (either '-' for single or '=' for double)\n   - The number of bonds of that kind in the molecule\n   - The number of element pairs that bond kind joins (this means the number of atom pairs connected by that bond type)\n   - The molecule's carcinogenicity label\n3. Results should be ordered by frequency (most frequent first), and if tied, alphabetically by symbol\n\nLet me trace through the schema:\n- The `bond` table has `bond_type` (single or double bonds) and `molecule_id`\n- The `connected` table links atoms through bonds, with `bond_id` as the foreign key\n- The `molecule` table has the `label` (carcinogenicity)\n\nFor molecule TR377:\n1. I need to filter bonds where `molecule_id` = 'TR377'\n2. I need to count the number of bonds for each bond type\n3. I need to count the number of element pairs (which is the number of connections in the connected table for each bond)\n4. I need to get the carcinogenicity label from the molecule table\n\nThe key insight is that each bond in the `bond` table corresponds to one entry in the `connected` table, so the count of bonds of each type is simply the count of rows in the `bond` table filtered by molecule_id and bond_type.\n\nFor the \"number of element pairs that bond kind joins\", since each bond connects two atoms, and each bond entry in the connected table represents one such pair, the count of element pairs for each bond type is just the count of connected entries for that bond type.\n\nSo the query structure:\n- Join bond table with molecule table to get the carcinogenicity label\n- Group by bond_type to get counts\n- Order by frequency (count descending), then by symbol (alphabetically)\n\n```sql\nSELECT \n    b.bond_type AS bond_kind_symbol,\n    COUNT(b.bond_id) AS number_of_bonds,\n    COUNT(c.atom_id) AS number_of_element_pairs,\n    m.label AS carcinogenicity_label\nFROM \n    bond b\n    JOIN molecule m ON b.molecule_id = m.molecule_id\n    JOIN connected c ON b.bond_id = c.bond_id\nWHERE \n    b.molecule_id = 'TR377'\n    AND b.bond_type IN ('-', '=')\nGROUP BY \n    b.bond_type\nORDER BY \n    COUNT(b.bond_id) DESC, \n    b.bond_type ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 838,
+ "completion_tokens": 599,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 495,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 76.33517838499938
+}

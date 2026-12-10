@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    t1.`Segment`,\n    ROUND(\n        (t1.`Consumption_2013` - t1.`Consumption_2012`) * 100.0 / t1.`Consumption_2012`, 2\n    ) AS `IncreasePercentage`\nFROM (\n    SELECT \n        c.`Segment`,\n        ym1.`Consumption` AS `Consumption_2013`,\n        ym2.`Consumption` AS `Consumption_2012`\n    FROM `yearmonth` ym1\n    JOIN `yearmonth` ym2 ON ym1.`CustomerID` = ym2.`CustomerID`\n    JOIN `customers` c ON ym1.`CustomerID` = c.`CustomerID`\n    WHERE c.`Currency` = 'EUR'\n      AND c.`Segment` IN ('SME', 'LAM', 'KAM')\n      AND ym1.`Date` LIKE '2013%'\n      AND ym2.`Date` LIKE '2012%'\n) t1\nGROUP BY t1.`Segment`, t1.`Consumption_2012`, t1.`Consumption_2013`\nORDER BY `IncreasePercentage` DESC\nLIMIT 2",
+ "raw": "```sql\nSELECT \n    t1.`Segment`,\n    ROUND(\n        (t1.`Consumption_2013` - t1.`Consumption_2012`) * 100.0 / t1.`Consumption_2012`, 2\n    ) AS `IncreasePercentage`\nFROM (\n    SELECT \n        c.`Segment`,\n        ym1.`Consumption` AS `Consumption_2013`,\n        ym2.`Consumption` AS `Consumption_2012`\n    FROM `yearmonth` ym1\n    JOIN `yearmonth` ym2 ON ym1.`CustomerID` = ym2.`CustomerID`\n    JOIN `customers` c ON ym1.`CustomerID` = c.`CustomerID`\n    WHERE c.`Currency` = 'EUR'\n      AND c.`Segment` IN ('SME', 'LAM', 'KAM')\n      AND ym1.`Date` LIKE '2013%'\n      AND ym2.`Date` LIKE '2012%'\n) t1\nGROUP BY t1.`Segment`, t1.`Consumption_2012`, t1.`Consumption_2013`\nORDER BY `IncreasePercentage` DESC\nLIMIT 2;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 1864,
+ "completion_tokens": 572,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    t1.`Segment` AS `Segment`,\n    ROUND(\n        (t1.`Consumption` - t1.`Consumption_2012`) * 100.0 / t1.`Consumption_2012`, 2\n    ) AS `IncreasePercentage`\nFROM (\n    SELECT \n        ym1.`CustomerID`,\n        ym1.`Date` AS `Date_2013`,\n        ym1.`Consumption` AS `Consumption_2013`,\n        ym2.`Consumption` AS `Consumption_2012`,\n        c.`Segment`\n    FROM `yearmonth` ym1\n    JOIN `yearmonth` ym2 ON ym1.`CustomerID` = ym2.`CustomerID` AND ym2.`Date` LIKE '2012%'\n    JOIN `customers` c ON ym1.`CustomerID` = c.`CustomerID`\n    WHERE c.`Currency` = 'EUR'\n      AND c.`Segment` IN ('SME', 'LAM', 'KAM')\n      AND ym1.`Date` LIKE '2013%'\n) t1\nGROUP BY t1.`Segment`, t1.`Consumption_2012`, t1.`Consumption_2013`\nORDER BY `IncreasePercentage` DESC\nLIMIT 2",
+   "error": "no such column: t1.Consumption",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    t1.`Segment`,\n    ROUND(\n        (t1.`Consumption_2013` - t1.`Consumption_2012`) * 100.0 / t1.`Consumption_2012`, 2\n    ) AS `IncreasePercentage`\nFROM (\n    SELECT \n        c.`Segment`,\n        ym1.`Consumption` AS `Consumption_2013`,\n        ym2.`Consumption` AS `Consumption_2012`\n    FROM `yearmonth` ym1\n    JOIN `yearmonth` ym2 ON ym1.`CustomerID` = ym2.`CustomerID`\n    JOIN `customers` c ON ym1.`CustomerID` = c.`CustomerID`\n    WHERE c.`Currency` = 'EUR'\n      AND c.`Segment` IN ('SME', 'LAM', 'KAM')\n      AND ym1.`Date` LIKE '2013%'\n      AND ym2.`Date` LIKE '2012%'\n) t1\nGROUP BY t1.`Segment`, t1.`Consumption_2012`, t1.`Consumption_2013`\nORDER BY `IncreasePercentage` DESC\nLIMIT 2",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 150,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 67.77910110199446
+}

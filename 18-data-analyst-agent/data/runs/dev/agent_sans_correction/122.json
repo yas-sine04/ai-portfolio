@@ -1,0 +1,16 @@
+{
+ "question_id": 122,
+ "db_id": "codebase_community",
+ "difficulty": "moderate",
+ "sql": "SELECT p.`Id`, u.`DisplayName`\nFROM `posts` p\nJOIN `users` u ON p.`OwnerUserId` = u.`Id`\nWHERE strftime('%Y', p.`CreaionDate`) = '2010'\nORDER BY p.`FavoriteCount` DESC\nLIMIT 1",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 2682,
+ "completion_tokens": 68,
+ "derived_from": "agent",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 22.350636561997817
+}

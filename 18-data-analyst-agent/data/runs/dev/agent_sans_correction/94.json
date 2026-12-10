@@ -1,0 +1,77 @@
+{
+ "question_id": 94,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    c.`watermark` AS guild,\n    COUNT(*) AS card_count\nFROM \n    `cards` c\nJOIN \n    `set_translations` st ON c.`uuid` = st.`uuid`\nWHERE \n    c.`watermark` IN ('azorius', 'boros', 'dimir', 'golgari', 'gruul', 'izzet', 'orzhov', 'rakdos', 'selesnya')\n    AND st.`translation` != 'Magic: Истоки'\nGROUP BY \n    c.`watermark`\nORDER BY \n    card_count DESC",
+ "error": "no such column: st.uuid",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "cards",
+   "subtypes",
+   "Ravnica"
+  ],
+  [
+   "sets",
+   "block",
+   "Ravnica"
+  ],
+  [
+   "cards",
+   "watermark",
+   "azorius"
+  ],
+  [
+   "cards",
+   "watermark",
+   "boros"
+  ],
+  [
+   "cards",
+   "watermark",
+   "dimir"
+  ],
+  [
+   "cards",
+   "watermark",
+   "golgari"
+  ],
+  [
+   "cards",
+   "watermark",
+   "gruul"
+  ],
+  [
+   "cards",
+   "watermark",
+   "izzet"
+  ],
+  [
+   "cards",
+   "watermark",
+   "orzhov"
+  ],
+  [
+   "cards",
+   "watermark",
+   "rakdos"
+  ],
+  [
+   "cards",
+   "watermark",
+   "selesnya"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

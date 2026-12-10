@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    s.`AdmFName1`, \n    s.`AdmLName1`\nFROM \n    `satscores` ss\nJOIN \n    `schools` s ON ss.`cds` = s.`CDSCode`\nWHERE \n    ss.`NumGE1500` = (\n        SELECT MAX(ss2.`NumGE1500`)\n        FROM `satscores` ss2\n        JOIN `schools` s2 ON ss2.`cds` = s2.`CDSCode`\n        WHERE s2.`County` = (\n            SELECT `County`\n            FROM `schools`\n            WHERE `CDSCode` = '1611430131177'\n        )\n    )\nORDER BY \n    s.`CDSCode` ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    s.`AdmFName1`, \n    s.`AdmLName1`\nFROM \n    `satscores` ss\nJOIN \n    `schools` s ON ss.`cds` = s.`CDSCode`\nWHERE \n    ss.`NumGE1500` = (\n        SELECT MAX(ss2.`NumGE1500`)\n        FROM `satscores` ss2\n        JOIN `schools` s2 ON ss2.`cds` = s2.`CDSCode`\n        WHERE s2.`County` = (\n            SELECT `County`\n            FROM `schools`\n            WHERE `CDSCode` = '1611430131177'\n        )\n    )\nORDER BY \n    s.`CDSCode` ASC\nLIMIT 1;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6498,
+ "completion_tokens": 354,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`AdmFName1`, \n    s.`AdmLName1`\nFROM \n    `satscores` ss\nJOIN \n    `schools` s ON ss.`cds` = s.`CDSCode`\nWHERE \n    ss.`NumGE1500` = (\n        SELECT MAX(ss2.`NumGE1500`)\n        FROM `satscores` ss2\n        JOIN `schools` s2 ON ss2.`cds` = s2.`CDSCode`\n        WHERE s2.`County` = (\n            SELECT `County`\n            FROM `schools`\n            WHERE `CDSCode` = '1611430131177'\n        )\n    )\nORDER BY \n    s.`CDSCode` ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    s.`AdmFName1`, \n    s.`AdmLName1`\nFROM \n    `satscores` ss\nJOIN \n    `schools` s ON ss.`cds` = s.`CDSCode`\nWHERE \n    ss.`NumGE1500` = (\n        SELECT MAX(ss2.`NumGE1500`)\n        FROM `satscores` ss2\n        JOIN `schools` s2 ON ss2.`cds` = s2.`CDSCode`\n        WHERE s2.`County` = (\n            SELECT `County`\n            FROM `schools`\n            WHERE `CDSCode` = '1611430131177'\n        )\n    )\nORDER BY \n    s.`CDSCode` ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 44,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 85.82062221600063
+}

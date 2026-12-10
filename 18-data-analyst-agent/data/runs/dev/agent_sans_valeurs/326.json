@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT e.expense_description AS item_name, COUNT(*) AS record_count\nFROM `expense` e\nJOIN `budget` b ON e.link_to_budget = b.budget_id\nWHERE b.category = 'Food'\nGROUP BY e.expense_description\nORDER BY record_count DESC, e.expense_description ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT e.expense_description AS item_name, COUNT(*) AS record_count\nFROM `expense` e\nJOIN `budget` b ON e.link_to_budget = b.budget_id\nWHERE b.category = 'Food'\nGROUP BY e.expense_description\nORDER BY record_count DESC, e.expense_description ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2221,
+ "completion_tokens": 72,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT e.expense_description AS item_name, COUNT(*) AS record_count\nFROM `expense` e\nJOIN `budget` b ON e.link_to_budget = b.budget_id\nWHERE b.category = 'Food'\nGROUP BY e.expense_description\nORDER BY record_count DESC, e.expense_description ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 326,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.1972975710014
+}

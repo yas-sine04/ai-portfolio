@@ -1,0 +1,22 @@
+{
+ "question_id": 346,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(*) \nFROM `superhero` s\nJOIN `alignment` a ON s.alignment_id = a.id\nWHERE a.alignment NOT IN ('Good', 'Bad')",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "alignment",
+   "alignment",
+   "Good"
+  ]
+ ],
+ "prompt_tokens": 1270,
+ "completion_tokens": 40,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 11.862631657000748
+}

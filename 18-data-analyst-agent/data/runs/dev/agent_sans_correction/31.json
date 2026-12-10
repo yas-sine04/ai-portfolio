@@ -1,0 +1,37 @@
+{
+ "question_id": 31,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(*) \nFROM `schools` \nWHERE `EILName` = 'High School' \n  AND `StatusType` = 'Active'\n  AND `cds` NOT IN (\n    SELECT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  )",
+ "error": "no such column: cds",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Active"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Closed"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Merged"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    ROUND(\n        (COUNT(CASE WHEN ST.`translation` LIKE '%Simplified%' THEN 1 END) * 100.0) / COUNT(*), 2\n    ) AS percentage\nFROM `cards` C\nLEFT JOIN `set_translations` ST ON C.`setCode` = ST.`setCode`\nWHERE ST.`language` = 'Chinese Simplified'",
+ "raw": "```sql\nSELECT \n    ROUND(\n        (COUNT(CASE WHEN ST.`translation` LIKE '%Simplified%' THEN 1 END) * 100.0) / COUNT(*), 2\n    ) AS percentage\nFROM `cards` C\nLEFT JOIN `set_translations` ST ON C.`setCode` = ST.`setCode`\nWHERE ST.`language` = 'Chinese Simplified';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4146,
+ "completion_tokens": 87,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "faceName",
+   "What"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        (COUNT(CASE WHEN ST.`translation` LIKE '%Simplified%' THEN 1 END) * 100.0) / COUNT(*), 2\n    ) AS percentage\nFROM `cards` C\nLEFT JOIN `set_translations` ST ON C.`setCode` = ST.`setCode`\nWHERE ST.`language` = 'Chinese Simplified'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 51,
+ "db_id": "card_games",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 23.20745195299969
+}

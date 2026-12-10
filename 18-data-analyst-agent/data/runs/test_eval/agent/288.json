@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    r.year AS race_year,\n    d.forename,\n    d.surname,\n    res.time AS finish_time\nFROM \n    `races` r\nJOIN \n    `results` res ON r.raceId = res.raceId\nJOIN \n    `drivers` d ON res.driverId = d.driverId\nWHERE \n    r.name = 'Canadian Grand Prix'\n    AND r.year BETWEEN 2007 AND 2017\n    AND r.time <= '17:00:00'\n    AND res.position = 1",
+ "raw": "```sql\nSELECT \n    r.year AS race_year,\n    d.forename,\n    d.surname,\n    res.time AS finish_time\nFROM \n    `races` r\nJOIN \n    `results` res ON r.raceId = res.raceId\nJOIN \n    `drivers` d ON res.driverId = d.driverId\nWHERE \n    r.name = 'Canadian Grand Prix'\n    AND r.year BETWEEN 2007 AND 2017\n    AND r.time <= '17:00:00'\n    AND res.position = 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3192,
+ "completion_tokens": 124,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Canadian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Canadian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Canadian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    r.year AS race_year,\n    d.forename,\n    d.surname,\n    res.time AS finish_time\nFROM \n    `races` r\nJOIN \n    `results` res ON r.raceId = res.raceId\nJOIN \n    `drivers` d ON res.driverId = d.driverId\nWHERE \n    r.name = 'Canadian Grand Prix'\n    AND r.year BETWEEN 2007 AND 2017\n    AND r.time <= '17:00:00'\n    AND res.position = 1",
+   "error": "",
+   "n_rows": 4
+  }
+ ],
+ "question_id": 288,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 4,
+ "latency_s": 36.82222515300009
+}

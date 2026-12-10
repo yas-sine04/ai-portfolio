@@ -1,0 +1,27 @@
+{
+ "question_id": 341,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) / COUNT(*), 2) AS percentage\nFROM `superhero` s\nJOIN `gender` g ON s.gender_id = g.id\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE g.gender = 'Female'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "Marvel Comics"
+  ],
+  [
+   "gender",
+   "gender",
+   "Female"
+  ]
+ ],
+ "prompt_tokens": 1215,
+ "completion_tokens": 81,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.2937013189985
+}

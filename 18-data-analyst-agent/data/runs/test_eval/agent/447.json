@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`SEX` = 'F'\n  AND L.`RNP` = 'negative'\n  AND L.`SC170` = 'negative'\n  AND L.`SM` = 'negative'\n  AND L.`IGG` > 64\n  AND L.`CPK` < 250",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`SEX` = 'F'\n  AND L.`RNP` = 'negative'\n  AND L.`SC170` = 'negative'\n  AND L.`SM` = 'negative'\n  AND L.`IGG` > 64\n  AND L.`CPK` < 250;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1842,
+ "completion_tokens": 99,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE P.`SEX` = 'F'\n  AND L.`RNP` = 'negative'\n  AND L.`SC170` = 'negative'\n  AND L.`SM` = 'negative'\n  AND L.`IGG` > 64\n  AND L.`CPK` < 250",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 447,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 23.915038523000476
+}

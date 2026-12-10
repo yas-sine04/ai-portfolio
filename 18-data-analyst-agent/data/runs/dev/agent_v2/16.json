@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    s.`AvgScrMath`,\n    s.`NumTstTakr`\nFROM `satscores` s\nJOIN `schools` sc ON s.`cds` = sc.`CDSCode`\nWHERE sc.`CDSCode` = '1611190130609'\n  AND sc.`EILName` = 'High School'\n  AND sc.`FundingType` = 'Directly funded'",
+ "raw": "```sql\nSELECT \n    s.`AvgScrMath`,\n    s.`NumTstTakr`\nFROM `satscores` s\nJOIN `schools` sc ON s.`cds` = sc.`CDSCode`\nWHERE sc.`CDSCode` = '1611190130609'\n  AND sc.`EILName` = 'High School'\n  AND sc.`FundingType` = 'Directly funded';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6641,
+ "completion_tokens": 200,
+ "attempts": 2,
+ "values": [
+  [
+   "frpm",
+   "Charter Funding Type",
+   "Directly funded"
+  ],
+  [
+   "schools",
+   "FundingType",
+   "Directly funded"
+  ],
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`AvgScrMath`,\n    s.`NumTstTakr`\nFROM `satscores` s\nJOIN `schools` sc ON s.`cds` = sc.`CDSCode`\nWHERE sc.`CDSCode` = '1611190130609'\n  AND sc.`EILName` = 'High School'\n  AND sc.`FundingType` = 'Directly funded'",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    s.`AvgScrMath`,\n    s.`NumTstTakr`\nFROM `satscores` s\nJOIN `schools` sc ON s.`cds` = sc.`CDSCode`\nWHERE sc.`CDSCode` = '1611190130609'\n  AND sc.`EILName` = 'High School'\n  AND sc.`FundingType` = 'Directly funded'",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 16,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 86.57086329199956
+}

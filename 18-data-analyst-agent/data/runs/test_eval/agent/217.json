@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    d.A2 AS district_name,\n    d.A14 AS crimes_1996,\n    ROUND(AVG(d.A16) OVER (ORDER BY d.A8 ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS three_district_avg_crimes_1996,\n    ROUND(AVG(d.A16) OVER (), 2) AS overall_avg_crimes_1996,\n    ROUND(\n        (AVG(d.A16) OVER (ORDER BY d.A8 ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) - AVG(d.A16) OVER ()) * 1.0, 2\n    ) AS difference\nFROM `district` d\nWHERE d.A3 = 'central Bohemia'\nORDER BY d.A8 DESC, d.A2 ASC\nLIMIT 3",
+ "raw": "```sql\nSELECT \n    d.A2 AS district_name,\n    d.A14 AS crimes_1996,\n    ROUND(AVG(d.A16) OVER (ORDER BY d.A8 ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS three_district_avg_crimes_1996,\n    ROUND(AVG(d.A16) OVER (), 2) AS overall_avg_crimes_1996,\n    ROUND(\n        (AVG(d.A16) OVER (ORDER BY d.A8 ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) - AVG(d.A16) OVER ()) * 1.0, 2\n    ) AS difference\nFROM `district` d\nWHERE d.A3 = 'central Bohemia'\nORDER BY d.A8 DESC, d.A2 ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1959,
+ "completion_tokens": 182,
+ "attempts": 1,
+ "values": [
+  [
+   "district",
+   "A3",
+   "central Bohemia"
+  ],
+  [
+   "district",
+   "A2",
+   "Most"
+  ],
+  [
+   "district",
+   "A3",
+   "Prague"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.A2 AS district_name,\n    d.A14 AS crimes_1996,\n    ROUND(AVG(d.A16) OVER (ORDER BY d.A8 ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS three_district_avg_crimes_1996,\n    ROUND(AVG(d.A16) OVER (), 2) AS overall_avg_crimes_1996,\n    ROUND(\n        (AVG(d.A16) OVER (ORDER BY d.A8 ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) - AVG(d.A16) OVER ()) * 1.0, 2\n    ) AS difference\nFROM `district` d\nWHERE d.A3 = 'central Bohemia'\nORDER BY d.A8 DESC, d.A2 ASC\nLIMIT 3",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 217,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 37.73819455399985
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    c.name AS racetrack_name,\n    c.location,\n    c.country,\n    r.year AS season_year,\n    ps.duration AS pit_stop_length\nFROM `pitStops` ps\nJOIN `races` r ON ps.raceId = r.raceId\nJOIN `circuits` c ON r.circuitId = c.circuitId\nORDER BY ps.duration DESC\nLIMIT 100",
+ "raw": "```sql\nSELECT \n    c.name AS racetrack_name,\n    c.location,\n    c.country,\n    r.year AS season_year,\n    ps.duration AS pit_stop_length\nFROM `pitStops` ps\nJOIN `races` r ON ps.raceId = r.raceId\nJOIN `circuits` c ON r.circuitId = c.circuitId\nORDER BY ps.duration DESC\nLIMIT 100;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3093,
+ "completion_tokens": 93,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.name AS racetrack_name,\n    c.location,\n    c.country,\n    r.year AS season_year,\n    ps.duration AS pit_stop_length\nFROM `pitStops` ps\nJOIN `races` r ON ps.raceId = r.raceId\nJOIN `circuits` c ON r.circuitId = c.circuitId\nORDER BY ps.duration DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 100
+  }
+ ],
+ "question_id": 263,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 100,
+ "latency_s": 23.70804272100031
+}

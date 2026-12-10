@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    l.`ID` AS `Patient ID`,\n    l.`Date` AS `Laboratory Test Date`,\n    l.`DNA-II` AS `Anti-DNA Antibody Level`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    p.`SEX` = 'F' \n    AND p.`Admission` = '+'\nORDER BY \n    l.`ID`, \n    l.`DNA-II` DESC",
+ "raw": "```sql\nSELECT \n    l.`ID` AS `Patient ID`,\n    l.`Date` AS `Laboratory Test Date`,\n    l.`DNA-II` AS `Anti-DNA Antibody Level`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    p.`SEX` = 'F' \n    AND p.`Admission` = '+'\nORDER BY \n    l.`ID`, \n    l.`DNA-II` DESC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1779,
+ "completion_tokens": 109,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    l.`ID` AS `Patient ID`,\n    l.`Date` AS `Laboratory Test Date`,\n    l.`DNA-II` AS `Anti-DNA Antibody Level`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    p.`SEX` = 'F' \n    AND p.`Admission` = '+'\nORDER BY \n    l.`ID`, \n    l.`DNA-II` DESC",
+   "error": "",
+   "n_rows": 1000
+  }
+ ],
+ "question_id": 396,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 5895,
+ "latency_s": 28.063540274999923
+}

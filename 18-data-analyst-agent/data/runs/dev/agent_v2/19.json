@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT MIN(`Low Grade`) AS `Lowest Grade Level`\nFROM `frpm`\nWHERE `School Type` = 'Preschool'\n  AND EXISTS (\n    SELECT 1\n    FROM `schools`\n    WHERE `schools`.`CDSCode` = `frpm`.`CDSCode`\n      AND `schools`.`NCESDist` = '0632640'\n  )",
+ "raw": "```sql\nSELECT MIN(`Low Grade`) AS `Lowest Grade Level`\nFROM `frpm`\nWHERE `School Type` = 'Preschool'\n  AND EXISTS (\n    SELECT 1\n    FROM `schools`\n    WHERE `schools`.`CDSCode` = `frpm`.`CDSCode`\n      AND `schools`.`NCESDist` = '0632640'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3175,
+ "completion_tokens": 86,
+ "attempts": 1,
+ "values": [
+  [
+   "frpm",
+   "School Type",
+   "Preschool"
+  ],
+  [
+   "schools",
+   "SOCType",
+   "Preschool"
+  ],
+  [
+   "schools",
+   "EILName",
+   "Preschool"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT MIN(`Low Grade`) AS `Lowest Grade Level`\nFROM `frpm`\nWHERE `School Type` = 'Preschool'\n  AND EXISTS (\n    SELECT 1\n    FROM `schools`\n    WHERE `schools`.`CDSCode` = `frpm`.`CDSCode`\n      AND `schools`.`NCESDist` = '0632640'\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 19,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 37.72152243600431
+}

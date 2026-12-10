@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT DISTINCT p.`ID`, p.`SEX`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`T-BIL` >= 1.2\n  AND p.`Diagnosis` LIKE '%SLE%'\nORDER BY p.`SEX`, p.`ID`",
+ "raw": "```sql\nSELECT DISTINCT p.`ID`, p.`SEX`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`T-BIL` >= 1.2\n  AND p.`Diagnosis` LIKE '%SLE%'\nORDER BY p.`SEX`, p.`ID`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1858,
+ "completion_tokens": 72,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "CRP",
+   "1.2"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT p.`ID`, p.`SEX`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`T-BIL` >= 1.2\n  AND p.`Diagnosis` LIKE '%SLE%'\nORDER BY p.`SEX`, p.`ID`",
+   "error": "",
+   "n_rows": 15
+  }
+ ],
+ "question_id": 441,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 15,
+ "latency_s": 19.543738133999796
+}

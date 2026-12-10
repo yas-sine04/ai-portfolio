@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(COUNT(CASE WHEN p.Score > 50 THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nORDER BY u.Reputation DESC\nLIMIT 1",
+ "raw": "I need to find the percentage of posts by the user with the highest reputation that have a score above 50.\n\nLet me think through this step by step:\n\n1. First, I need to identify the user with the highest reputation. This information is in the `users` table where I need to find the user with the maximum `Reputation`.\n\n2. Then, I need to find all posts created by that user. The posts table has a `OwnerUserId` column that links to the `users` table.\n\n3. Among those posts, I need to calculate what percentage have a score above 50. This requires:\n   - Counting the total number of posts by that user\n   - Counting how many of those posts have a score > 50\n   - Dividing the second count by the first count and multiplying by 100 to get the percentage\n\n4. The result should be rounded to two decimal places.\n\nHere's my approach:\n- Join the `posts` and `users` tables on `posts.OwnerUserId = users.Id`\n- Filter for the user with the highest reputation (using ORDER BY reputation DESC LIMIT 1)\n- Count total posts and posts with score > 50\n- Calculate the percentage\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN p.Score > 50 THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nORDER BY u.Reputation DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2754,
+ "completion_tokens": 322,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 125,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 64.73867211400002
+}

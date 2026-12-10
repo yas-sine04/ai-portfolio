@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    t.bank AS bank_code,\n    t.account AS account_number,\n    COUNT(*) AS number_of_outgoing_payments,\n    SUM(t.amount) AS total_amount_paid\nFROM `trans` t\nJOIN `account` a ON t.account_id = a.account_id\nWHERE t.type = 'VYDAJ'\n    AND t.date < '1996-01-03'\n    AND a.account_id IN (\n        SELECT DISTINCT l.account_id\n        FROM `loan` l\n        WHERE l.loan_id = 98832\n            AND l.date = '1996-01-03'\n    )\nGROUP BY t.bank, t.account\nORDER BY total_amount_paid DESC",
+ "raw": "```sql\nSELECT \n    t.bank AS bank_code,\n    t.account AS account_number,\n    COUNT(*) AS number_of_outgoing_payments,\n    SUM(t.amount) AS total_amount_paid\nFROM `trans` t\nJOIN `account` a ON t.account_id = a.account_id\nWHERE t.type = 'VYDAJ'\n    AND t.date < '1996-01-03'\n    AND a.account_id IN (\n        SELECT DISTINCT l.account_id\n        FROM `loan` l\n        WHERE l.loan_id = 98832\n            AND l.date = '1996-01-03'\n    )\nGROUP BY t.bank, t.account\nORDER BY total_amount_paid DESC;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 4066,
+ "completion_tokens": 314,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    t.bank AS bank_code,\n    t.account AS account_number,\n    COUNT(*) AS number_of_outgoing_payments,\n    SUM(t.amount) AS total_amount_paid\nFROM `trans` t\nJOIN `account` a ON t.account_id = a.account_id\nWHERE t.type = 'VYDAJ'\n    AND t.date < '1996-01-03'\n    AND a.account_id IN (\n        SELECT DISTINCT l.account_id\n        FROM `loan` l\n        WHERE l.loan_id = 98832\n            AND l.date = '1996-01-03'\n    )\nGROUP BY t.bank, t.account\nORDER BY total_amount_paid DESC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    t.bank AS bank_code,\n    t.account AS account_number,\n    COUNT(*) AS number_of_outgoing_payments,\n    SUM(t.amount) AS total_amount_paid\nFROM `trans` t\nJOIN `account` a ON t.account_id = a.account_id\nWHERE t.type = 'VYDAJ'\n    AND t.date < '1996-01-03'\n    AND a.account_id IN (\n        SELECT DISTINCT l.account_id\n        FROM `loan` l\n        WHERE l.loan_id = 98832\n            AND l.date = '1996-01-03'\n    )\nGROUP BY t.bank, t.account\nORDER BY total_amount_paid DESC",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 227,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 79.81547646599938
+}

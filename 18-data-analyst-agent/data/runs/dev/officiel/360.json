@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    ROUND(AVG(s.weight_kg), 1) AS average_weight,\n    COUNT(*) AS count_of_superheroes\nFROM superhero s\nJOIN publisher p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'",
+ "raw": "I need to find the average weight of superheroes published by DC Comics, rounded to one decimal place, and the count of such superheroes.\n\nLet me think through the steps:\n\n1. I need to identify superheroes published by DC Comics. This requires joining the `superhero` table with the `publisher` table on `publisher_id`.\n\n2. I need to filter for only superheroes with a known weight (which is already handled since we're only considering superheroes with weight data).\n\n3. I need to calculate the average weight and the count of such superheroes.\n\n4. The average should be rounded to one decimal place.\n\n5. The count should be the number of superheroes that contribute to the average.\n\nLooking at the schema:\n- The `superhero` table has `weight_kg` column for weight\n- The `publisher` table has `publisher_name` column for publisher name\n- I need to join these tables on `superhero.publisher_id = publisher.id`\n\nThe query will:\n- Join `superhero` and `publisher` tables\n- Filter where `publisher_name` is 'DC Comics'\n- Calculate AVG(weight_kg) and COUNT(*) \n- Round the average to one decimal place\n\n```sql\nSELECT \n    ROUND(AVG(s.weight_kg), 1) AS average_weight,\n    COUNT(*) AS count_of_superheroes\nFROM superhero s\nJOIN publisher p ON s.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1316,
+ "completion_tokens": 297,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 360,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 68.84486234999713
+}

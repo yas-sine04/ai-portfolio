@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    m.season AS season_label,\n    COUNT(DISTINCT a.player_api_id) AS number_of_different_players\nFROM `Match` m\nJOIN `Player` a ON a.player_api_id = m.away_player_1 OR a.player_api_id = m.away_player_2 OR a.player_api_id = m.away_player_3 OR a.player_api_id = m.away_player_4 OR a.player_api_id = m.away_player_5 OR a.player_api_id = m.away_player_6 OR a.player_api_id = m.away_player_7 OR a.player_api_id = m.away_player_8 OR a.player_api_id = m.away_player_9 OR a.player_api_id = m.away_player_10 OR a.player_api_id = m.away_player_11\nWHERE m.away_team_goal < m.home_team_goal \n    AND m.home_team_goal - m.away_team_goal >= 5\n    AND m.season = '2012/2013'\nGROUP BY m.season\nORDER BY m.season",
+ "raw": "```sql\nSELECT \n    m.season AS season_label,\n    COUNT(DISTINCT a.player_api_id) AS number_of_different_players\nFROM `Match` m\nJOIN `Player` a ON a.player_api_id = m.away_player_1 OR a.player_api_id = m.away_player_2 OR a.player_api_id = m.away_player_3 OR a.player_api_id = m.away_player_4 OR a.player_api_id = m.away_player_5 OR a.player_api_id = m.away_player_6 OR a.player_api_id = m.away_player_7 OR a.player_api_id = m.away_player_8 OR a.player_api_id = m.away_player_9 OR a.player_api_id = m.away_player_10 OR a.player_api_id = m.away_player_11\nWHERE m.away_team_goal < m.home_team_goal \n    AND m.home_team_goal - m.away_team_goal >= 5\n    AND m.season = '2012/2013'\nGROUP BY m.season\nORDER BY m.season;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5101,
+ "completion_tokens": 234,
+ "attempts": 1,
+ "values": [
+  [
+   "Match",
+   "season",
+   "2012/2013"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    m.season AS season_label,\n    COUNT(DISTINCT a.player_api_id) AS number_of_different_players\nFROM `Match` m\nJOIN `Player` a ON a.player_api_id = m.away_player_1 OR a.player_api_id = m.away_player_2 OR a.player_api_id = m.away_player_3 OR a.player_api_id = m.away_player_4 OR a.player_api_id = m.away_player_5 OR a.player_api_id = m.away_player_6 OR a.player_api_id = m.away_player_7 OR a.player_api_id = m.away_player_8 OR a.player_api_id = m.away_player_9 OR a.player_api_id = m.away_player_10 OR a.player_api_id = m.away_player_11\nWHERE m.away_team_goal < m.home_team_goal \n    AND m.home_team_goal - m.away_team_goal >= 5\n    AND m.season = '2012/2013'\nGROUP BY m.season\nORDER BY m.season",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 182,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 69.72178038900006
+}

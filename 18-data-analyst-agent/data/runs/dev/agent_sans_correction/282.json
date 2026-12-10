@@ -1,0 +1,16 @@
+{
+ "question_id": 282,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "sql": "SELECT d.`surname`, r.`name`\nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nJOIN `races` r ON q.`raceId` = r.`raceId`\nWHERE q.`q2` = (\n    SELECT MIN(q2)\n    FROM `qualifying`\n    WHERE `raceId` IN (\n        SELECT `raceId`\n        FROM `races`\n        WHERE `year` = 2017\n    )\n)\nAND q.`q2` IS NOT NULL",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 3088,
+ "completion_tokens": 121,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 23,
+ "latency_s": 40.31125537600019
+}

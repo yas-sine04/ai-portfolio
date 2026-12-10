@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    SUM(CASE WHEN p.Admission = '+' THEN 1 ELSE 0 END) AS admitted_count,\n    SUM(CASE WHEN p.Admission = '-' THEN 1 ELSE 0 END) AS outpatient_count\nFROM Patient p\nJOIN Laboratory l ON p.ID = l.ID\nWHERE p.Diagnosis = 'SLE'\n  AND l.U-PRO >= 30",
+ "raw": "I need to analyze this step by step to answer the question about patients with SLE and abnormally high proteinuria.\n\nFirst, let me understand what's being asked:\n- Find patients diagnosed with SLE\n- Only those whose only diagnosis is SLE (no other diagnoses)\n- Who had abnormally high proteinuria (level of 30 or higher)\n- Count how many were admitted to hospital (+) and how many were followed at outpatient clinic (-)\n\nLooking at the schema:\n- The `Patient` table has the `Diagnosis` column and `Admission` column\n- The `Laboratory` table has the `U-PRO` column for proteinuria\n- The `Patient` table has a `Diagnosis` column that can contain multiple diagnoses (like 'RA susp.', 'PSS')\n\nKey considerations:\n1. \"Only diagnosis is SLE\" means we need to filter patients where the diagnosis is exactly 'SLE' (not 'SLE, something else')\n2. \"Abnormally high proteinuria\" means U-PRO >= 30 in the Laboratory table\n3. We need to join Patient and Laboratory tables on Patient.ID = Laboratory.ID\n4. We need to count patients based on their Admission status (either '+' or '-')\n\nLet me trace through the logic:\n- Join Patient and Laboratory tables on ID\n- Filter for patients where Diagnosis = 'SLE' (to ensure only SLE diagnosis)\n- Filter for proteinuria >= 30 (U-PRO >= 30)\n- Group by Admission status to count how many were admitted vs followed at outpatient clinic\n\n```sql\nSELECT \n    SUM(CASE WHEN p.Admission = '+' THEN 1 ELSE 0 END) AS admitted_count,\n    SUM(CASE WHEN p.Admission = '-' THEN 1 ELSE 0 END) AS outpatient_count\nFROM Patient p\nJOIN Laboratory l ON p.ID = l.ID\nWHERE p.Diagnosis = 'SLE'\n  AND l.U-PRO >= 30;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1820,
+ "completion_tokens": 413,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 420,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "no such column: l.U",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 92.67182386100103
+}

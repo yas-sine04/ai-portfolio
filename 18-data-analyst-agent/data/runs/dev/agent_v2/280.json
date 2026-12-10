@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT COUNT(DISTINCT r.raceId)\nFROM `races` r\nJOIN `results` res ON r.raceId = res.raceId\nJOIN `status` s ON res.statusId = s.statusId\nWHERE r.name = 'Canadian Grand Prix'\n  AND s.status = 'Accident'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT r.raceId)\nFROM `races` r\nJOIN `results` res ON r.raceId = res.raceId\nJOIN `status` s ON res.statusId = s.statusId\nWHERE r.name = 'Canadian Grand Prix'\n  AND s.status = 'Accident';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3187,
+ "completion_tokens": 70,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Canadian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Canadian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Canadian"
+  ],
+  [
+   "status",
+   "status",
+   "Accident"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT r.raceId)\nFROM `races` r\nJOIN `results` res ON r.raceId = res.raceId\nJOIN `status` s ON res.statusId = s.statusId\nWHERE r.name = 'Canadian Grand Prix'\n  AND s.status = 'Accident'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 280,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 22.26752931399824
+}

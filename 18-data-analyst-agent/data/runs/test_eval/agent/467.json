@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE L.`Date` >= '1981-01-01' \n  AND L.`Date` <= '1986-12-31'\n  AND P.`Birthday` IS NOT NULL\n  AND (strftime('%Y', 'now') - strftime('%Y', P.`Birthday`) - \n       (strftime('%m', 'now') * 1.0 - strftime('%m', P.`Birthday`) / 12.0) - \n       (strftime('%d', 'now') * 1.0 - strftime('%d', P.`Birthday`) / 365.25) < 50.0)\n  AND L.`PLT` BETWEEN 100 AND 400\n  AND L.`U-PRO` != '-' \n  AND L.`U-PRO` != '0' \n  AND L.`U-PRO` != 'trace'\n  AND L.`U-PRO` NOT LIKE '%%' \n  AND L.`U-PRO` IS NOT NULL",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE L.`Date` >= '1981-01-01' \n  AND L.`Date` <= '1986-12-31'\n  AND P.`Birthday` IS NOT NULL\n  AND (strftime('%Y', 'now') - strftime('%Y', P.`Birthday`) - \n       (strftime('%m', 'now') * 1.0 - strftime('%m', P.`Birthday`) / 12.0) - \n       (strftime('%d', 'now') * 1.0 - strftime('%d', P.`Birthday`) / 365.25) < 50.0)\n  AND L.`PLT` BETWEEN 100 AND 400\n  AND L.`U-PRO` != '-' \n  AND L.`U-PRO` != '0' \n  AND L.`U-PRO` != 'trace'\n  AND L.`U-PRO` NOT LIKE '%%' \n  AND L.`U-PRO` IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1843,
+ "completion_tokens": 250,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `Laboratory` L\nJOIN `Patient` P ON L.`ID` = P.`ID`\nWHERE L.`Date` >= '1981-01-01' \n  AND L.`Date` <= '1986-12-31'\n  AND P.`Birthday` IS NOT NULL\n  AND (strftime('%Y', 'now') - strftime('%Y', P.`Birthday`) - \n       (strftime('%m', 'now') * 1.0 - strftime('%m', P.`Birthday`) / 12.0) - \n       (strftime('%d', 'now') * 1.0 - strftime('%d', P.`Birthday`) / 365.25) < 50.0)\n  AND L.`PLT` BETWEEN 100 AND 400\n  AND L.`U-PRO` != '-' \n  AND L.`U-PRO` != '0' \n  AND L.`U-PRO` != 'trace'\n  AND L.`U-PRO` NOT LIKE '%%' \n  AND L.`U-PRO` IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 467,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 54.86962411100012
+}

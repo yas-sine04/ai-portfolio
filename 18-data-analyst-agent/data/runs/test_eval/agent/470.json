@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT a.`element`\nFROM `atom` a\nJOIN `molecule` m ON a.`molecule_id` = m.`molecule_id`\nWHERE m.`label` = '-'\nGROUP BY a.`element`\nORDER BY COUNT(a.`atom_id`) ASC\nLIMIT 1000",
+ "raw": "```sql\nSELECT a.`element`\nFROM `atom` a\nJOIN `molecule` m ON a.`molecule_id` = m.`molecule_id`\nWHERE m.`label` = '-'\nGROUP BY a.`element`\nORDER BY COUNT(a.`atom_id`) ASC\nLIMIT 1000\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 683,
+ "completion_tokens": 67,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT a.`element`\nFROM `atom` a\nJOIN `molecule` m ON a.`molecule_id` = m.`molecule_id`\nWHERE m.`label` = '-'\nGROUP BY a.`element`\nORDER BY COUNT(a.`atom_id`) ASC\nLIMIT 1000",
+   "error": "",
+   "n_rows": 15
+  }
+ ],
+ "question_id": 470,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 15,
+ "latency_s": 11.338160338000307
+}

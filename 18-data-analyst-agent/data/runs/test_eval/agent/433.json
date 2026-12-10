@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    p.`ID`,\n    p.`SEX`,\n    MAX(l.`RNP`) AS `Anti-Ribonuclear Protein Level`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '-'\n    AND l.`RBC` IS NOT NULL\n    AND l.`HGB` < 10\n    AND l.`RNP` IS NOT NULL\nGROUP BY \n    p.`ID`, p.`SEX`\nHAVING \n    MAX(l.`RNP`) = (\n        SELECT MAX(`RNP`)\n        FROM `Laboratory` l2\n        JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n        WHERE p2.`Admission` = '-'\n          AND l2.`HGB` < 10\n          AND l2.`RNP` IS NOT NULL\n    )",
+ "raw": "```sql\nSELECT \n    p.`ID`,\n    p.`SEX`,\n    MAX(l.`RNP`) AS `Anti-Ribonuclear Protein Level`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '-'\n    AND l.`RBC` IS NOT NULL\n    AND l.`HGB` < 10\n    AND l.`RNP` IS NOT NULL\nGROUP BY \n    p.`ID`, p.`SEX`\nHAVING \n    MAX(l.`RNP`) = (\n        SELECT MAX(`RNP`)\n        FROM `Laboratory` l2\n        JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n        WHERE p2.`Admission` = '-'\n          AND l2.`HGB` < 10\n          AND l2.`RNP` IS NOT NULL\n    )\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1806,
+ "completion_tokens": 202,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.`ID`,\n    p.`SEX`,\n    MAX(l.`RNP`) AS `Anti-Ribonuclear Protein Level`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '-'\n    AND l.`RBC` IS NOT NULL\n    AND l.`HGB` < 10\n    AND l.`RNP` IS NOT NULL\nGROUP BY \n    p.`ID`, p.`SEX`\nHAVING \n    MAX(l.`RNP`) = (\n        SELECT MAX(`RNP`)\n        FROM `Laboratory` l2\n        JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n        WHERE p2.`Admission` = '-'\n          AND l2.`HGB` < 10\n          AND l2.`RNP` IS NOT NULL\n    )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 433,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 44.91751301000022
+}

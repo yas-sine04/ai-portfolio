@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT \n    `s`.`School` AS `school_name`,\n    `s`.`EILName` AS `educational_instruction_level_name`\nFROM `schools` AS `s`\nWHERE `s`.`CDSCode` = '1612590136051'\n  AND `s`.`County` = 'Alameda'\n  AND EXISTS (\n      SELECT 1 \n      FROM `frpm` \n      WHERE `frpm`.`CDSCode` = '1612590136051'\n        AND `frpm`.`NSLP Provision Status` = 'Breakfast Provision 2'\n  )",
+ "raw": "```sql\nSELECT \n    `s`.`School` AS `school_name`,\n    `s`.`EILName` AS `educational_instruction_level_name`\nFROM `schools` AS `s`\nWHERE `s`.`CDSCode` = '1612590136051'\n  AND `s`.`County` = 'Alameda'\n  AND EXISTS (\n      SELECT 1 \n      FROM `frpm` \n      WHERE `frpm`.`CDSCode` = '1612590136051'\n        AND `frpm`.`NSLP Provision Status` = 'Breakfast Provision 2'\n  );\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6740,
+ "completion_tokens": 282,
+ "attempts": 2,
+ "values": [
+  [
+   "frpm",
+   "NSLP Provision Status",
+   "Breakfast Provision 2"
+  ],
+  [
+   "frpm",
+   "NSLP Provision Status",
+   "Provision 2"
+  ],
+  [
+   "frpm",
+   "County Name",
+   "Alameda"
+  ],
+  [
+   "satscores",
+   "cname",
+   "Alameda"
+  ],
+  [
+   "schools",
+   "County",
+   "Alameda"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    `s`.`School` AS `school_name`,\n    `s`.`EILName` AS `educational_instruction_level_name`\nFROM `schools` AS `s`\nWHERE `s`.`CDSCode` = '1612590136051'\n  AND `s`.`County` = 'Alameda'\n  AND EXISTS (\n      SELECT 1 \n      FROM `frpm` \n      WHERE `frpm`.`CDSCode` = '1612590136051'\n        AND `frpm`.`NSLP Provision Status` = 'Breakfast Provision 2'\n  )",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    `s`.`School` AS `school_name`,\n    `s`.`EILName` AS `educational_instruction_level_name`\nFROM `schools` AS `s`\nWHERE `s`.`CDSCode` = '1612590136051'\n  AND `s`.`County` = 'Alameda'\n  AND EXISTS (\n      SELECT 1 \n      FROM `frpm` \n      WHERE `frpm`.`CDSCode` = '1612590136051'\n        AND `frpm`.`NSLP Provision Status` = 'Breakfast Provision 2'\n  )",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 22,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 111.62001865300408
+}

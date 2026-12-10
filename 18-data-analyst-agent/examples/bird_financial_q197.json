@@ -1,0 +1,29 @@
+{
+ "database": "financial",
+ "question": "For the account associated with the loan dated 1993-07-05, what was the percentage increase in its recorded balance from 1993-03-22 to 1998-12-27?",
+ "sql": "SELECT \n  ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM \n  (SELECT balance, date \n   FROM `trans` \n   WHERE account_id = (SELECT account_id FROM `loan` WHERE date = '1993-07-05') \n     AND date = '1993-03-22') t1,\n  (SELECT balance, date \n   FROM `trans` \n   WHERE account_id = (SELECT account_id FROM `loan` WHERE date = '1993-07-05') \n     AND date = '1998-12-27') t2",
+ "ok": true,
+ "error": "",
+ "attempts": [
+  {
+   "sql": "SELECT \n  ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM \n  (SELECT balance, date \n   FROM `trans` \n   WHERE account_id = (SELECT account_id FROM `loan` WHERE date = '1993-07-05') \n     AND date = '1993-03-22') t1,\n  (SELECT balance, date \n   FROM `trans` \n   WHERE account_id = (SELECT account_id FROM `loan` WHERE date = '1993-07-05') \n     AND date = '1998-12-27') t2",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "values": [],
+ "llm_calls": 2,
+ "columns": [
+  "percentage_increase"
+ ],
+ "rows": [
+  [
+   430.45454545454544
+  ]
+ ],
+ "n_rows": 1,
+ "truncated": false,
+ "chart": "kpi",
+ "answer": "La croissance pourcentuelle du solde de l'compte associé au prêt daté de 1993-07-05, de 1993-03-22 à 1998-12-27, est de 430,45 %.",
+ "latency_s": 63.58
+}

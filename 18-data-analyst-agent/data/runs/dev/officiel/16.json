@@ -1,0 +1,16 @@
+{
+ "sql": "SELECT \n    s.AvgScrMath,\n    s.NumTstTakr\nFROM `satscores` s\nJOIN `schools` sc ON s.cds = sc.CDSCode\nWHERE sc.CDSCode = '1611190130609'\n    AND sc.`FundingType` = 'Directly funded'\n    AND sc.`SOCType` = 'High Schools (Public)'",
+ "raw": "I need to find the average SAT math score and number of students who took the SAT for a specific directly-funded charter high school with CDS code 1611190130609.\n\nLet me think through this step by step:\n\n1. I need to find information about a school with CDS code 1611190130609\n2. The school must be a directly-funded charter school (Charter Funding Type = 'Directly funded')\n3. The school must be a high school (School Type or SOCType should indicate high school)\n4. I need to get the average SAT math score (AvgScrMath) and number of test takers (NumTstTakr) from the satscores table\n\nLooking at the schema:\n- The `satscores` table has the SAT scores and test taker counts\n- The `schools` table has information about charter funding type and school type\n- I need to join these tables on CDSCode\n\nKey conditions:\n- CDS code must be '1611190130609'\n- Charter school must be directly funded (Charter Funding Type = 'Directly funded')\n- Must be a high school (School Type should be 'High Schools (Public)' or similar)\n\nSince the question specifically asks for a directly-funded charter high school, I need to filter for:\n- CDS code = '1611190130609'\n- Charter Funding Type = 'Directly funded' (from schools table)\n- School Type = 'High Schools (Public)' (from schools table)\n\nThe output should be:\n- AvgScrMath (average SAT math score)\n- NumTstTakr (number of students who took the SAT)\n\n```sql\nSELECT \n    s.AvgScrMath,\n    s.NumTstTakr\nFROM `satscores` s\nJOIN `schools` sc ON s.cds = sc.CDSCode\nWHERE sc.CDSCode = '1611190130609'\n    AND sc.`FundingType` = 'Directly funded'\n    AND sc.`SOCType` = 'High Schools (Public)';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3191,
+ "completion_tokens": 469,
+ "attempts": 1,
+ "values": [],
+ "question_id": 16,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 139.54051744800017
+}

@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT DISTINCT p.`ID`, p.`SEX`, p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE (l.`LDH` >= 500 OR l.`LDH` = 500)\n  AND (l.`U-PRO` = '+2(100)')\nORDER BY p.`ID`",
+ "raw": "```sql\nSELECT DISTINCT p.`ID`, p.`SEX`, p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE (l.`LDH` >= 500 OR l.`LDH` = 500)\n  AND (l.`U-PRO` = '+2(100)')\nORDER BY p.`ID`;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 6400,
+ "completion_tokens": 338,
+ "attempts": 3,
+ "values": [
+  [
+   "Laboratory",
+   "U-PRO",
+   "+2(100)"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT p.`ID`, p.`SEX`, p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE (l.`LDH` >= 500 OR l.`LDH` = 500)\n  AND (e.`U-PRO` = '+2(100)' OR e.`U-PRO` LIKE '>=100' OR e.`U-PRO` LIKE '%(100)%')\nORDER BY p.`ID`",
+   "error": "no such column: e.U-PRO",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT DISTINCT p.`ID`, p.`SEX`, p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE (l.`LDH` >= 500 OR l.`LDH` = 500)\n  AND (l.`U-PRO` = '+2(100)' OR l.`U-PRO` LIKE '>=100' OR l.`U-PRO` LIKE '%(100)%')\nORDER BY p.`ID`",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT DISTINCT p.`ID`, p.`SEX`, p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE (l.`LDH` >= 500 OR l.`LDH` = 500)\n  AND (l.`U-PRO` = '+2(100)')\nORDER BY p.`ID`",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 449,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 78.2833122940001
+}

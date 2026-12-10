@@ -1,0 +1,32 @@
+{
+ "question_id": 393,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    p.`ID`,\n    l.`RNP`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '-'\n    AND (l.`SSA` != 'negative' AND l.`SSA` != '0')\nORDER BY \n    l.`RNP` DESC\nLIMIT 100",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "prompt_tokens": 1830,
+ "completion_tokens": 94,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 14,
+ "latency_s": 47.16892248899967
+}

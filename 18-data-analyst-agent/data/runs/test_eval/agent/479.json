@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    CASE \n        WHEN b.bond_type = '-' THEN \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '+') - \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '-')\n        ELSE \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '+') - \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '-')\n    END AS difference\nFROM `molecule` m\nLEFT JOIN `connected` c ON m.`molecule_id` = c.`atom_id` \nLEFT JOIN `bond` b ON c.`bond_id` = b.`bond_id`\nGROUP BY m.`molecule_id`\nHAVING COUNT(CASE WHEN b.`bond_type` = '-' THEN 1 END) = COUNT(c.`bond_id`)",
+ "raw": "```sql\nSELECT \n    CASE \n        WHEN b.bond_type = '-' THEN \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '+') - \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '-')\n        ELSE \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '+') - \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '-')\n    END AS difference\nFROM `molecule` m\nLEFT JOIN `connected` c ON m.`molecule_id` = c.`atom_id` \nLEFT JOIN `bond` b ON c.`bond_id` = b.`bond_id`\nGROUP BY m.`molecule_id`\nHAVING COUNT(CASE WHEN b.`bond_type` = '-' THEN 1 END) = COUNT(c.`bond_id`)\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 787,
+ "completion_tokens": 184,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    CASE \n        WHEN b.bond_type = '-' THEN \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '+') - \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '-')\n        ELSE \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '+') - \n            (SELECT COUNT(*) FROM `molecule` m WHERE m.`label` = '-')\n    END AS difference\nFROM `molecule` m\nLEFT JOIN `connected` c ON m.`molecule_id` = c.`atom_id` \nLEFT JOIN `bond` b ON c.`bond_id` = b.`bond_id`\nGROUP BY m.`molecule_id`\nHAVING COUNT(CASE WHEN b.`bond_type` = '-' THEN 1 END) = COUNT(c.`bond_id`)",
+   "error": "",
+   "n_rows": 343
+  }
+ ],
+ "question_id": 479,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 343,
+ "latency_s": 35.57521146500039
+}

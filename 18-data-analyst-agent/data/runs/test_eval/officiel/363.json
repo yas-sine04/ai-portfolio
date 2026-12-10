@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT ROUND(AVG(s.weight_kg), 2)\nFROM superhero s\nJOIN gender g ON s.gender_id = g.id\nWHERE g.gender = 'Female'\n  AND s.weight_kg IS NOT NULL",
+ "raw": "I need to find the average weight in kg of female heroes, rounded to two decimal places.\n\nLet me think through the steps:\n\n1. I need to identify female heroes - this requires joining the `superhero` table with the `gender` table where `gender` = 'Female'\n2. I need to filter out heroes with unknown weight (where `weight_kg` is NULL)\n3. I need to calculate the average of the `weight_kg` column\n4. I need to round the result to two decimal places\n\nThe query will:\n- Join `superhero` with `gender` on `superhero.gender_id = gender.id`\n- Filter for gender = 'Female'\n- Filter for non-NULL weight values\n- Calculate AVG(weight_kg)\n- Round to 2 decimal places\n\n```sql\nSELECT ROUND(AVG(s.weight_kg), 2)\nFROM superhero s\nJOIN gender g ON s.gender_id = g.id\nWHERE g.gender = 'Female'\n  AND s.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1277,
+ "completion_tokens": 214,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 363,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 29.730215947000033
+}

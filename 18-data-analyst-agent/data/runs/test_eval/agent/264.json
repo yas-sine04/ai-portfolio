@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    CAST(SUM(CASE WHEN d.dob BETWEEN '1981-01-01' AND '1991-12-31' THEN 1.0 ELSE 0.0 END) AS REAL) * \n    CAST(COUNT(q3.qualifyId) AS REAL) / \n    COUNT(d.driverId) AS average_q3_lap_times\nFROM \n    `drivers` d\nLEFT JOIN \n    `qualifying` q3 \n    ON d.driverId = q3.driverId\nWHERE \n    d.dob BETWEEN '1981-01-01' AND '1991-12-31'",
+ "raw": "```sql\nSELECT \n    CAST(SUM(CASE WHEN d.dob BETWEEN '1981-01-01' AND '1991-12-31' THEN 1.0 ELSE 0.0 END) AS REAL) * \n    CAST(COUNT(q3.qualifyId) AS REAL) / \n    COUNT(d.driverId) AS average_q3_lap_times\nFROM \n    `drivers` d\nLEFT JOIN \n    `qualifying` q3 \n    ON d.driverId = q3.driverId\nWHERE \n    d.dob BETWEEN '1981-01-01' AND '1991-12-31'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3106,
+ "completion_tokens": 151,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    CAST(SUM(CASE WHEN d.dob BETWEEN '1981-01-01' AND '1991-12-31' THEN 1.0 ELSE 0.0 END) AS REAL) * \n    CAST(COUNT(q3.qualifyId) AS REAL) / \n    COUNT(d.driverId) AS average_q3_lap_times\nFROM \n    `drivers` d\nLEFT JOIN \n    `qualifying` q3 \n    ON d.driverId = q3.driverId\nWHERE \n    d.dob BETWEEN '1981-01-01' AND '1991-12-31'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 264,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 35.52148303700005
+}

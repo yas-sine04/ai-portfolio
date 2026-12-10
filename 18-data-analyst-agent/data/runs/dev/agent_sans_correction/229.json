@@ -1,0 +1,22 @@
+{
+ "question_id": 229,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN t.`amount` ELSE 0 END) - \n    SUM(CASE WHEN t.`k_symbol` != 'UROK' THEN t.`amount` ELSE 0 END) AS net_interest\nFROM `trans` t\nJOIN `account` a ON t.`account_id` = a.`account_id`\nJOIN `client` c ON a.`district_id` = c.`district_id`\nWHERE c.`client_id` = 2823\n  AND t.`date` >= '1998-01-01'\n  AND t.`date` <= '1998-12-31'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "trans",
+   "k_symbol",
+   "UROK"
+  ]
+ ],
+ "prompt_tokens": 1933,
+ "completion_tokens": 156,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 38.835557558999426
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    SUM(CASE WHEN substr(e.event_date, 1, 4) = '2019' THEN b.spent ELSE 0 END) - \n    SUM(CASE WHEN substr(e.event_date, 1, 4) = '2020' THEN b.spent ELSE 0 END) AS total_difference\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE substr(e.event_date, 1, 4) IN ('2019', '2020')",
+ "raw": "```sql\nSELECT \n    SUM(CASE WHEN substr(e.event_date, 1, 4) = '2019' THEN b.spent ELSE 0 END) - \n    SUM(CASE WHEN substr(e.event_date, 1, 4) = '2020' THEN b.spent ELSE 0 END) AS total_difference\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE substr(e.event_date, 1, 4) IN ('2019', '2020');\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2148,
+ "completion_tokens": 123,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    SUM(CASE WHEN substr(e.event_date, 1, 4) = '2019' THEN b.spent ELSE 0 END) - \n    SUM(CASE WHEN substr(e.event_date, 1, 4) = '2020' THEN b.spent ELSE 0 END) AS total_difference\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE substr(e.event_date, 1, 4) IN ('2019', '2020')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 296,
+ "db_id": "student_club",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 61.970839893000175
+}

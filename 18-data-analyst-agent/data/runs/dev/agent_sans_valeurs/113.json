@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT f.language, COUNT(*) AS printing_count\nFROM `foreign_data` f\nJOIN `cards` c ON f.uuid = c.uuid\nWHERE f.language IS NOT NULL\n  AND f.language NOT LIKE '%gimmick%'\n  AND f.language NOT LIKE '%promotional%'\nGROUP BY f.language\nORDER BY printing_count ASC\nLIMIT 1000",
+ "raw": "```sql\nSELECT f.language, COUNT(*) AS printing_count\nFROM `foreign_data` f\nJOIN `cards` c ON f.uuid = c.uuid\nWHERE f.language IS NOT NULL\n  AND f.language NOT LIKE '%gimmick%'\n  AND f.language NOT LIKE '%promotional%'\nGROUP BY f.language\nORDER BY printing_count ASC\nLIMIT 1000;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4194,
+ "completion_tokens": 80,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT f.language, COUNT(*) AS printing_count\nFROM `foreign_data` f\nJOIN `cards` c ON f.uuid = c.uuid\nWHERE f.language IS NOT NULL\n  AND f.language NOT LIKE '%gimmick%'\n  AND f.language NOT LIKE '%promotional%'\nGROUP BY f.language\nORDER BY printing_count ASC\nLIMIT 1000",
+   "error": "",
+   "n_rows": 16
+  }
+ ],
+ "question_id": 113,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 16,
+ "latency_s": 31.126959551002074
+}

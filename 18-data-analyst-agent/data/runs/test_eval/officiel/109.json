@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `set_translations` st ON c.setCode = st.setCode\nWHERE st.language = 'French'\n  AND c.type LIKE '%Creature%'\n  AND c.power >= '10'",
+ "raw": "I need to find the number of different creature cards with power 10 or greater that have at least one printing in a set whose name has a French translation.\n\nLet me break this down step by step:\n\n1. First, I need to identify sets that have a French translation. This information is in the `set_translations` table where `language = 'French'`.\n\n2. Then, I need to find cards that:\n   - Are creature cards (their type contains 'Creature')\n   - Have power >= 10\n   - Have at least one printing in a set that has a French translation\n\n3. The connection between cards and sets is through the `printings` column in the `cards` table, which contains set codes (like '10E').\n\n4. I need to count distinct cards (not just the number of cards, but different cards) that meet these criteria.\n\nHere's my approach:\n- Join the `cards` table with `set_translations` table on the set code\n- Filter for French translations\n- Filter for cards where type contains 'Creature' and power >= 10\n- Count the distinct card IDs\n\n```sql\nSELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `set_translations` st ON c.setCode = st.setCode\nWHERE st.language = 'French'\n  AND c.type LIKE '%Creature%'\n  AND c.power >= '10';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4280,
+ "completion_tokens": 297,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 109,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 63.632231966999825
+}

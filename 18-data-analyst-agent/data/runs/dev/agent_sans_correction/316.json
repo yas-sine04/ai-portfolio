@@ -1,0 +1,32 @@
+{
+ "question_id": 316,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    COUNT(CASE WHEN m.`link_to_major` IS NOT NULL AND maj.`college` = 'College of Humanities and Social Sciences' THEN 1 END) AS in_college,\n    COUNT(CASE WHEN m.`link_to_major` IS NOT NULL AND maj.`college` != 'College of Humanities and Social Sciences' THEN 1 END) AS not_in_college\nFROM `member` m\nLEFT JOIN `major` maj ON m.`link_to_major` = maj.`major_id`\nWHERE m.`position` = 'Member'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "major",
+   "college",
+   "College of Humanities and Social Sciences"
+  ],
+  [
+   "event",
+   "type",
+   "Social"
+  ],
+  [
+   "member",
+   "position",
+   "Member"
+  ]
+ ],
+ "prompt_tokens": 2285,
+ "completion_tokens": 118,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 30.274141146001057
+}

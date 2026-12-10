@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(b1.amount AS REAL) / CAST(b2.amount AS REAL) AS ratio\nFROM `budget` b1\nJOIN `event` e1 ON b1.`link_to_event` = e1.`event_id`\nJOIN `budget` b2 ON b2.`link_to_event` = e2.`event_id`\nJOIN `event` e2 ON e2.`event_id` = b2.`link_to_event`\nWHERE e1.`event_name` = 'Yearly Kickoff' \n  AND e2.`event_name` = 'October Meeting'\n  AND b1.`category` = 'Advertisement'\n  AND b2.`category` = 'Advertisement'",
+ "raw": "I need to find the ratio of the Advertisement budget for the \"Yearly Kickoff\" meeting to that for the \"October Meeting\".\n\nLet me think through this step by step:\n\n1. First, I need to identify the events mentioned:\n   - \"Yearly Kickoff meeting\" - I need to find this event in the `event` table\n   - \"October Meeting\" - I need to find this event in the `event` table\n\n2. From the `event` table, I can get the `event_id` for each meeting and then join with the `budget` table to get the advertisement budget amounts.\n\n3. The `budget` table has a `category` column that contains \"Advertisement\", and I need to filter for this category.\n\n4. I need to calculate the ratio of the advertisement budget for \"Yearly Kickoff\" to that for \"October Meeting\".\n\n5. The steps:\n   - Join `event` and `budget` tables on `event_id` and `link_to_event`\n   - Filter for events with specific names (\"Yearly Kickoff\" and \"October Meeting\")\n   - Filter for budget category = \"Advertisement\"\n   - Calculate the ratio (Advertisement budget for Yearly Kickoff / Advertisement budget for October Meeting)\n\nLet me check the event names in the schema:\n- The event table has `event_name` column with examples like \"March Meeting\", \"Officers meeting - January\"\n- I need to find events with names like \"Yearly Kickoff\" and \"October Meeting\"\n\n```sql\nSELECT \n    CAST(b1.amount AS REAL) / CAST(b2.amount AS REAL) AS ratio\nFROM `budget` b1\nJOIN `event` e1 ON b1.`link_to_event` = e1.`event_id`\nJOIN `budget` b2 ON b2.`link_to_event` = e2.`event_id`\nJOIN `event` e2 ON e2.`event_id` = b2.`link_to_event`\nWHERE e1.`event_name` = 'Yearly Kickoff' \n  AND e2.`event_name` = 'October Meeting'\n  AND b1.`category` = 'Advertisement'\n  AND b2.`category` = 'Advertisement';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2211,
+ "completion_tokens": 455,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 298,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 76.64941738400012
+}

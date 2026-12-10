@@ -1,0 +1,140 @@
+{
+ "dev": {
+  "coupees_a_1500": 4,
+  "justes_avec_budget_max": 0,
+  "encore_coupees": 0,
+  "ex_reference_1500": 8,
+  "ex_reference_si_budget_max": 8,
+  "details": [
+   {
+    "question_id": 233,
+    "budget": 6109,
+    "completion_tokens": 1003,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": "no such column: c.account_id"
+   },
+   {
+    "question_id": 234,
+    "budget": 5814,
+    "completion_tokens": 1637,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 265,
+    "budget": 4950,
+    "completion_tokens": 1734,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 497,
+    "budget": 7248,
+    "completion_tokens": 1082,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   }
+  ]
+ },
+ "test_eval": {
+  "coupees_a_1500": 11,
+  "justes_avec_budget_max": 1,
+  "encore_coupees": 2,
+  "ex_reference_1500": 18,
+  "ex_reference_si_budget_max": 19,
+  "details": [
+   {
+    "question_id": 12,
+    "budget": 4954,
+    "completion_tokens": 4954,
+    "finish_reason": "length",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 20,
+    "budget": 4874,
+    "completion_tokens": 2138,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 27,
+    "budget": 4841,
+    "completion_tokens": 4071,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 40,
+    "budget": 4732,
+    "completion_tokens": 2560,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": "no such column: s.Enroll12"
+   },
+   {
+    "question_id": 150,
+    "budget": 7293,
+    "completion_tokens": 5913,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 206,
+    "budget": 6113,
+    "completion_tokens": 2435,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 230,
+    "budget": 5994,
+    "completion_tokens": 5994,
+    "finish_reason": "length",
+    "correct": false,
+    "error": "SQL syntax error: Expected TYPE after CAST. Line 193, Col: 46."
+   },
+   {
+    "question_id": 235,
+    "budget": 6068,
+    "completion_tokens": 548,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": "no such column: c.client_id"
+   },
+   {
+    "question_id": 392,
+    "budget": 6216,
+    "completion_tokens": 1550,
+    "finish_reason": "stop",
+    "correct": true,
+    "error": ""
+   },
+   {
+    "question_id": 449,
+    "budget": 6127,
+    "completion_tokens": 2248,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   },
+   {
+    "question_id": 479,
+    "budget": 7273,
+    "completion_tokens": 4436,
+    "finish_reason": "stop",
+    "correct": false,
+    "error": ""
+   }
+  ]
+ }
+}

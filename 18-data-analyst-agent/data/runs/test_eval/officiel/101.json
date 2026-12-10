@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT s.name, s.releaseDate\nFROM sets s\nWHERE s.type = (\n    SELECT type \n    FROM sets \n    WHERE name = 'From the Vault: Lore'\n)\nAND s.code NOT IN (\n    SELECT st.setCode \n    FROM set_translations st\n)\nORDER BY s.releaseDate ASC",
+ "raw": "I need to break down this question step by step:\n\n1. First, I need to find the expansion type of \"From the Vault: Lore\" set\n2. Then find all sets that have the same expansion type\n3. Among those sets, find which ones never received a name in any foreign language\n4. For those sets, return the set name and release date, ordered by release date from earliest to latest\n\nLet me trace through the schema:\n- The `sets` table has the `type` column which represents the expansion type (core, masters, etc.)\n- The `set_translations` table contains translations of sets in different languages\n- A set that never received a name in any foreign language would have no entries in `set_translations` for that set code\n\nSteps:\n1. Find the expansion type of \"From the Vault: Lore\" by looking up its code in the `sets` table\n2. Find all sets with that same expansion type\n3. Filter out sets that have any foreign language translations (i.e., have entries in `set_translations`)\n4. Return the name and release date of those sets, ordered by release date\n\nFirst, I need to find the code for \"From the Vault: Lore\". Looking at the schema, the `sets` table has a `name` column. I need to find the set where `name` = 'From the Vault: Lore'.\n\nThen, I need to find all sets with the same `type` as this set, and exclude any sets that have translations in the `set_translations` table.\n\n```sql\nSELECT s.name, s.releaseDate\nFROM sets s\nWHERE s.type = (\n    SELECT type \n    FROM sets \n    WHERE name = 'From the Vault: Lore'\n)\nAND s.code NOT IN (\n    SELECT st.setCode \n    FROM set_translations st\n)\nORDER BY s.releaseDate ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4277,
+ "completion_tokens": 393,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 101,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 3,
+ "latency_s": 84.89812404099939
+}

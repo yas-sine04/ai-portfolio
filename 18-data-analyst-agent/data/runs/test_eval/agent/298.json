@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT \n    CAST(b1.spent AS REAL) / CAST(b2.spent AS REAL) AS ratio\nFROM \n    `budget` b1\nJOIN \n    `event` e1 ON b1.`link_to_event` = e1.`event_id`\nJOIN \n    `budget` b2\nJOIN \n    `event` e2 ON b2.`link_to_event` = e2.`event_id`\nWHERE \n    e1.`event_name` = 'Yearly Kickoff' \n    AND e2.`event_name` = 'October Meeting'\n    AND b1.`category` = 'Advertisement'\n    AND b2.`category` = 'Advertisement'",
+ "raw": "```sql\nSELECT \n    CAST(b1.spent AS REAL) / CAST(b2.spent AS REAL) AS ratio\nFROM \n    `budget` b1\nJOIN \n    `event` e1 ON b1.`link_to_event` = e1.`event_id`\nJOIN \n    `budget` b2\nJOIN \n    `event` e2 ON b2.`link_to_event` = e2.`event_id`\nWHERE \n    e1.`event_name` = 'Yearly Kickoff' \n    AND e2.`event_name` = 'October Meeting'\n    AND b1.`category` = 'Advertisement'\n    AND b2.`category` = 'Advertisement';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2197,
+ "completion_tokens": 144,
+ "attempts": 1,
+ "values": [
+  [
+   "event",
+   "event_name",
+   "Yearly Kickoff"
+  ],
+  [
+   "event",
+   "event_name",
+   "October Meeting"
+  ],
+  [
+   "budget",
+   "category",
+   "Advertisement"
+  ],
+  [
+   "event",
+   "type",
+   "Budget"
+  ],
+  [
+   "event",
+   "type",
+   "Meeting"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    CAST(b1.spent AS REAL) / CAST(b2.spent AS REAL) AS ratio\nFROM \n    `budget` b1\nJOIN \n    `event` e1 ON b1.`link_to_event` = e1.`event_id`\nJOIN \n    `budget` b2\nJOIN \n    `event` e2 ON b2.`link_to_event` = e2.`event_id`\nWHERE \n    e1.`event_name` = 'Yearly Kickoff' \n    AND e2.`event_name` = 'October Meeting'\n    AND b1.`category` = 'Advertisement'\n    AND b2.`category` = 'Advertisement'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 298,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 40.78449484199973
+}

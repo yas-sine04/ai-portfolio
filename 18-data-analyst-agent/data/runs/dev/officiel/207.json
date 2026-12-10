@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `district` d ON a.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'North Bohemia'\n  AND t.bank = 'AB'",
+ "raw": "I need to find the count of customer accounts based in North Bohemia as of the end of 1995 that have had at least one transaction with partner bank AB.\n\nLet me break this down step by step:\n\n1. First, I need to identify which district is in North Bohemia. Looking at the schema, the `A3` column in the `district` table contains the region information (e.g., 'Prague', 'central Bohemia'). Since the question mentions \"North Bohemia\", I need to find districts where A3 = 'North Bohemia' or similar.\n\n2. The question asks for accounts based in North Bohemia as of the end of 1995. This means I need to filter accounts that are associated with districts in North Bohemia.\n\n3. I need to find accounts that have had at least one transaction with partner bank AB. This information is in the `trans` table where `bank` = 'AB'.\n\n4. I need to join the `account` table with the `district` table to get the district information for each account.\n\n5. The transaction history can be from any time, so I don't need to filter by date - any transaction with bank 'AB' counts.\n\n6. I need to count the distinct accounts that meet both criteria: being in North Bohemia and having at least one transaction with bank AB.\n\nLooking at the schema more carefully, the `A3` column in the `district` table contains region information. Since the question specifically mentions \"North Bohemia\", I'll assume A3 = 'North Bohemia' is what we're looking for.\n\n```sql\nSELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `district` d ON a.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'North Bohemia'\n  AND t.bank = 'AB';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1929,
+ "completion_tokens": 401,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 207,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 93.57863566500055
+}

@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    AVG(CAST(s.`NumTstTakr` AS REAL)) \nFROM \n    `satscores` s\nJOIN \n    `schools` sc ON s.`cds` = sc.`CDSCode`\nWHERE \n    sc.`County` = 'Los Angeles'\n    AND sc.`OpenDate` LIKE '2007-%'\n    AND sc.`SOCType` IN ('K-12 Schools (Public)', 'High Schools (Public)')\n    AND sc.`Charter` = 0",
+ "raw": "```sql\nSELECT \n    AVG(CAST(s.`NumTstTakr` AS REAL)) \nFROM \n    `satscores` s\nJOIN \n    `schools` sc ON s.`cds` = sc.`CDSCode`\nWHERE \n    sc.`County` = 'Los Angeles'\n    AND sc.`OpenDate` LIKE '2007-%'\n    AND sc.`SOCType` IN ('K-12 Schools (Public)', 'High Schools (Public)')\n    AND sc.`Charter` = 0\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3205,
+ "completion_tokens": 115,
+ "attempts": 1,
+ "values": [
+  [
+   "frpm",
+   "County Name",
+   "Los Angeles"
+  ],
+  [
+   "satscores",
+   "cname",
+   "Los Angeles"
+  ],
+  [
+   "schools",
+   "County",
+   "Los Angeles"
+  ],
+  [
+   "schools",
+   "AdmFName3",
+   "Drew"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    AVG(CAST(s.`NumTstTakr` AS REAL)) \nFROM \n    `satscores` s\nJOIN \n    `schools` sc ON s.`cds` = sc.`CDSCode`\nWHERE \n    sc.`County` = 'Los Angeles'\n    AND sc.`OpenDate` LIKE '2007-%'\n    AND sc.`SOCType` IN ('K-12 Schools (Public)', 'High Schools (Public)')\n    AND sc.`Charter` = 0",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 25,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 40.06124760399689
+}

@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE l.format = 'modern'\n  AND c.`isTextless` = 0\n  AND c.`frameVersion` >= '2015'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE l.format = 'modern'\n  AND c.`isTextless` = 0\n  AND c.`frameVersion` >= '2015';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4192,
+ "completion_tokens": 65,
+ "attempts": 1,
+ "values": [
+  [
+   "legalities",
+   "format",
+   "modern"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `legalities` l ON c.uuid = l.uuid\nWHERE l.format = 'modern'\n  AND c.`isTextless` = 0\n  AND c.`frameVersion` >= '2015'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 96,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.11311574299907
+}

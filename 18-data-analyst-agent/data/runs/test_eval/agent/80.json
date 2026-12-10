@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `cards`.`power` IS NOT NULL \n  AND `cards`.`power` < '3' \n  AND `cards`.`hasFoil` = 0 \n  AND `cards`.`setCode` IN (\n    SELECT DISTINCT s.`code` \n    FROM `sets` s \n    WHERE s.`type` = 'duel_deck'\n  )\n  AND EXISTS (\n    SELECT 1 \n    FROM `legalities` \n    WHERE `legalities`.`format` = 'duel' \n      AND `legalities`.`uuid` = `cards`.`uuid`\n  )",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `cards` \nWHERE `cards`.`power` IS NOT NULL \n  AND `cards`.`power` < '3' \n  AND `cards`.`hasFoil` = 0 \n  AND `cards`.`setCode` IN (\n    SELECT DISTINCT s.`code` \n    FROM `sets` s \n    WHERE s.`type` = 'duel_deck'\n  )\n  AND EXISTS (\n    SELECT 1 \n    FROM `legalities` \n    WHERE `legalities`.`format` = 'duel' \n      AND `legalities`.`uuid` = `cards`.`uuid`\n  );\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 8616,
+ "completion_tokens": 300,
+ "attempts": 2,
+ "values": [
+  [
+   "sets",
+   "type",
+   "duel_deck"
+  ],
+  [
+   "legalities",
+   "format",
+   "duel"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `cards`.`power` IS NOT NULL \n  AND `cards`.`power` NOT LIKE '%3%' \n  AND `cards`.`power` < '3' \n  AND `cards`.`hasFoil` = 0 \n  AND EXISTS (\n    SELECT 1 \n    FROM `legalities` \n    WHERE `legalities`.`format` = 'duel' \n      AND `legalities`.`uuid` = `cards`.`uuid`\n  )\n  AND EXISTS (\n    SELECT 1 \n    FROM `sets` \n    WHERE `sets`.`code` IN (SELECT DISTINCT split_part(`cards`.`setCode`, ',', 1) FROM `cards`) \n      AND `sets`.`type` = 'duel_deck'\n  )",
+   "error": "no such function: split_part",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `cards`.`power` IS NOT NULL \n  AND `cards`.`power` < '3' \n  AND `cards`.`hasFoil` = 0 \n  AND `cards`.`setCode` IN (\n    SELECT DISTINCT s.`code` \n    FROM `sets` s \n    WHERE s.`type` = 'duel_deck'\n  )\n  AND EXISTS (\n    SELECT 1 \n    FROM `legalities` \n    WHERE `legalities`.`format` = 'duel' \n      AND `legalities`.`uuid` = `cards`.`uuid`\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 80,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 70.93743119899591
+}

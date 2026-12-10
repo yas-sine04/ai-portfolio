@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(`frpm`.`Percent (%) Eligible FRPM (K-12)` * 1.0, 6) AS `Percent (%) Eligible FRPM (K-12)`\nFROM \n    `frpm`\nJOIN \n    `schools` ON `frpm`.`CDSCode` = `schools`.`CDSCode`\nWHERE \n    `schools`.`SOC` = '66'\nORDER BY \n    `frpm`.`FRPM Count (K-12)` DESC\nLIMIT 5",
+ "raw": "```sql\nSELECT \n    ROUND(`frpm`.`Percent (%) Eligible FRPM (K-12)` * 1.0, 6) AS `Percent (%) Eligible FRPM (K-12)`\nFROM \n    `frpm`\nJOIN \n    `schools` ON `frpm`.`CDSCode` = `schools`.`CDSCode`\nWHERE \n    `schools`.`SOC` = '66'\nORDER BY \n    `frpm`.`FRPM Count (K-12)` DESC\nLIMIT 5;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3040,
+ "completion_tokens": 114,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(`frpm`.`Percent (%) Eligible FRPM (K-12)` * 1.0, 6) AS `Percent (%) Eligible FRPM (K-12)`\nFROM \n    `frpm`\nJOIN \n    `schools` ON `frpm`.`CDSCode` = `schools`.`CDSCode`\nWHERE \n    `schools`.`SOC` = '66'\nORDER BY \n    `frpm`.`FRPM Count (K-12)` DESC\nLIMIT 5",
+   "error": "",
+   "n_rows": 5
+  }
+ ],
+ "question_id": 2,
+ "db_id": "california_schools",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": true,
+ "n_rows": 5,
+ "latency_s": 40.42510160200254
+}

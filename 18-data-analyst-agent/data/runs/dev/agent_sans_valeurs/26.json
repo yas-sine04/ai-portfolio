@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END AS `Funding Category`,\n    COUNT(*) AS `Number of Charter Schools`,\n    SUM(`Enrollment (K-12)`) AS `Total K-12 Enrollment`,\n    ROUND(AVG(`Percent (%) Eligible FRPM (K-12)`) * 1.0, 2) AS `Average % Eligible FRPM`,\n    ROUND(AVG(CASE \n        WHEN `AvgScrRead` IS NOT NULL AND `AvgScrMath` IS NOT NULL AND `AvgScrWrite` IS NOT NULL \n        THEN `AvgScrRead` + `AvgScrMath` + `AvgScrWrite` \n        ELSE NULL \n    END) * 1.0, 2) AS `Average Combined SAT Score`\nFROM `frpm` \nLEFT JOIN `satscores` ON `frpm`.`School Code` = `satscores`.`cds` \nLEFT JOIN `schools` ON `frpm`.`School Code` = `schools`.`CDSCode`\nWHERE `frpm`.`Charter School (Y/N)` = 1 \n    AND `frpm`.`Academic Year` = '2014-2015'\n    AND `schools`.`StatusType` = 'Active'\n    AND `schools`.`Charter` = 1\nGROUP BY \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END\nORDER BY `Funding Category`",
+ "raw": "```sql\nSELECT \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END AS `Funding Category`,\n    COUNT(*) AS `Number of Charter Schools`,\n    SUM(`Enrollment (K-12)`) AS `Total K-12 Enrollment`,\n    ROUND(AVG(`Percent (%) Eligible FRPM (K-12)`) * 1.0, 2) AS `Average % Eligible FRPM`,\n    ROUND(AVG(CASE \n        WHEN `AvgScrRead` IS NOT NULL AND `AvgScrMath` IS NOT NULL AND `AvgScrWrite` IS NOT NULL \n        THEN `AvgScrRead` + `AvgScrMath` + `AvgScrWrite` \n        ELSE NULL \n    END) * 1.0, 2) AS `Average Combined SAT Score`\nFROM `frpm` \nLEFT JOIN `satscores` ON `frpm`.`School Code` = `satscores`.`cds` \nLEFT JOIN `schools` ON `frpm`.`School Code` = `schools`.`CDSCode`\nWHERE `frpm`.`Charter School (Y/N)` = 1 \n    AND `frpm`.`Academic Year` = '2014-2015'\n    AND `schools`.`StatusType` = 'Active'\n    AND `schools`.`Charter` = 1\nGROUP BY \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END\nORDER BY `Funding Category`;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 10833,
+ "completion_tokens": 1038,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END AS `Funding Category`,\n    COUNT(*) AS `Number of Charter Schools`,\n    SUM(`Enrollment (K-12)`) AS `Total K-12 Enrollment`,\n    ROUND(AVG(`Percent (%) Eligible FRPM (K-12)`) * 1.0, 2) AS `Average % Eligible FRPM`,\n    ROUND(AVG(CASE \n        WHEN `AvgScrRead` IS NOT NULL AND `AvgScrMath` IS NOT NULL AND `AvgScrWrite` IS NOT NULL \n        THEN `AvgScrRead` + `AvgScrMath` + `AvgScrWrite` \n        ELSE NULL \n    END) * 1.0, 2) AS `Average Combined SAT Score`\nFROM `frpm` \nLEFT JOIN `satscores` ON `frpm`.`School Code` = `satscores`.`cds` \nWHERE `frpm`.`Charter School (Y/N)` = 1 \n    AND `frpm`.`Academic Year` = '2014-2015'\n    AND `frpm`.`County Name` = `schools`.`County`\n    AND `schools`.`StatusType` = 'Active'\n    AND `schools`.`Charter` = 1\nGROUP BY \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END\nORDER BY `Funding Category`",
+   "error": "no such column: schools.County",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END AS `Funding Category`,\n    COUNT(*) AS `Number of Charter Schools`,\n    SUM(`Enrollment (K-12)`) AS `Total K-12 Enrollment`,\n    ROUND(AVG(`Percent (%) Eligible FRPM (K-12)`) * 1.0, 2) AS `Average % Eligible FRPM`,\n    ROUND(AVG(CASE \n        WHEN `AvgScrRead` IS NOT NULL AND `AvgScrMath` IS NOT NULL AND `AvgScrWrite` IS NOT NULL \n        THEN `AvgScrRead` + `AvgScrMath` + `AvgScrWrite` \n        ELSE NULL \n    END) * 1.0, 2) AS `Average Combined SAT Score`\nFROM `frpm` \nLEFT JOIN `satscores` ON `frpm`.`School Code` = `satscores`.`cds` \nLEFT JOIN `schools` ON `frpm`.`School Code` = `schools`.`CDSCode`\nWHERE `frpm`.`Charter School (Y/N)` = 1 \n    AND `frpm`.`Academic Year` = '2014-2015'\n    AND `schools`.`StatusType` = 'Active'\n    AND `schools`.`Charter` = 1\nGROUP BY \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END\nORDER BY `Funding Category`",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END AS `Funding Category`,\n    COUNT(*) AS `Number of Charter Schools`,\n    SUM(`Enrollment (K-12)`) AS `Total K-12 Enrollment`,\n    ROUND(AVG(`Percent (%) Eligible FRPM (K-12)`) * 1.0, 2) AS `Average % Eligible FRPM`,\n    ROUND(AVG(CASE \n        WHEN `AvgScrRead` IS NOT NULL AND `AvgScrMath` IS NOT NULL AND `AvgScrWrite` IS NOT NULL \n        THEN `AvgScrRead` + `AvgScrMath` + `AvgScrWrite` \n        ELSE NULL \n    END) * 1.0, 2) AS `Average Combined SAT Score`\nFROM `frpm` \nLEFT JOIN `satscores` ON `frpm`.`School Code` = `satscores`.`cds` \nLEFT JOIN `schools` ON `frpm`.`School Code` = `schools`.`CDSCode`\nWHERE `frpm`.`Charter School (Y/N)` = 1 \n    AND `frpm`.`Academic Year` = '2014-2015'\n    AND `schools`.`StatusType` = 'Active'\n    AND `schools`.`Charter` = 1\nGROUP BY \n    CASE \n        WHEN `Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END\nORDER BY `Funding Category`",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 26,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 346.07437800700063
+}

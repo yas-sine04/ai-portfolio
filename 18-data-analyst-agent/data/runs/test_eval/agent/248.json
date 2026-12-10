@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT d.forename, d.surname\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nJOIN `circuits` c ON q.raceId IN (SELECT raceId FROM `races` WHERE year = 2008 AND c.circuitRef = 'marina_bay' AND c.name = 'Marina Bay Street Circuit')\nWHERE q.q3 IS NOT NULL\nORDER BY q.q3 ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT d.forename, d.surname\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nJOIN `circuits` c ON q.raceId IN (SELECT raceId FROM `races` WHERE year = 2008 AND c.circuitRef = 'marina_bay' AND c.name = 'Marina Bay Street Circuit')\nWHERE q.q3 IS NOT NULL\nORDER BY q.q3 ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3064,
+ "completion_tokens": 105,
+ "attempts": 1,
+ "values": [
+  [
+   "circuits",
+   "name",
+   "Marina Bay Street Circuit"
+  ],
+  [
+   "circuits",
+   "circuitRef",
+   "marina_bay"
+  ],
+  [
+   "circuits",
+   "location",
+   "Marina Bay"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT d.forename, d.surname\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nJOIN `circuits` c ON q.raceId IN (SELECT raceId FROM `races` WHERE year = 2008 AND c.circuitRef = 'marina_bay' AND c.name = 'Marina Bay Street Circuit')\nWHERE q.q3 IS NOT NULL\nORDER BY q.q3 ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 248,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 28.104055675999916
+}

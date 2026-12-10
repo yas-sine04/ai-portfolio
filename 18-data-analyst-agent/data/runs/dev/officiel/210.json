@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    AVG(loan_count) \nFROM (\n    SELECT \n        a.account_id,\n        COUNT(l.loan_id) AS loan_count\n    FROM `account` a\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `client` c ON d.client_id = c.client_id\n    JOIN `loan` l ON a.account_id = l.account_id\n    WHERE d.type = 'OWNER' \n      AND c.birth_date < '1950-01-01'\n    GROUP BY a.account_id\n) AS loan_counts",
+ "raw": "I need to find the average number of loans per account for accounts where the owner was born before January 1, 1950.\n\nLet me break down the steps:\n\n1. First, I need to identify which clients are owners of accounts. The `disp` table has a `type` column where 'OWNER' indicates the owner.\n\n2. I need to filter clients born before January 1, 1950. This information is in the `client` table with the `birth_date` column.\n\n3. I need to count the number of loans for each account. The `loan` table has a `loan_id` and references `account_id`.\n\n4. I need to join the tables to connect accounts to their owners and then count loans per account.\n\n5. Finally, I need to calculate the average number of loans per account (using AVG) and round to two decimal places.\n\nThe joins needed:\n- `client` → `disp` on `client.client_id = disp.client_id` to get the disposition type\n- `disp` → `account` (not directly needed since we're counting loans on accounts)\n- `loan` → `account` on `loan.account_id = account.account_id` to count loans per account\n\nActually, I don't need to join with the account table directly since I'm counting loans by account_id. I just need to:\n1. Find accounts where the owner (in disp table with type='OWNER') was born before 1950\n2. Count loans for each such account\n3. Calculate the average\n\n```sql\nSELECT \n    AVG(loan_count) \nFROM (\n    SELECT \n        a.account_id,\n        COUNT(l.loan_id) AS loan_count\n    FROM `account` a\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `client` c ON d.client_id = c.client_id\n    JOIN `loan` l ON a.account_id = l.account_id\n    WHERE d.type = 'OWNER' \n      AND c.birth_date < '1950-01-01'\n    GROUP BY a.account_id\n) AS loan_counts;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1973,
+ "completion_tokens": 449,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 210,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 98.94925418799903
+}

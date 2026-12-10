@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT AVG(`aCL IgM`) \nFROM `Examination` \nWHERE `ID` IN (\n    SELECT `ID` \n    FROM `Patient` \n    WHERE `Diagnosis` = 'SJS susp'\n)\nAND `aCL IgM` > 0",
+ "raw": "```sql\nSELECT AVG(`aCL IgM`) \nFROM `Examination` \nWHERE `ID` IN (\n    SELECT `ID` \n    FROM `Patient` \n    WHERE `Diagnosis` = 'SJS susp'\n)\nAND `aCL IgM` > 0;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1886,
+ "completion_tokens": 62,
+ "attempts": 1,
+ "values": [
+  [
+   "Examination",
+   "Diagnosis",
+   "SjS susp"
+  ],
+  [
+   "Patient",
+   "Diagnosis",
+   "SJS susp"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(`aCL IgM`) \nFROM `Examination` \nWHERE `ID` IN (\n    SELECT `ID` \n    FROM `Patient` \n    WHERE `Diagnosis` = 'SJS susp'\n)\nAND `aCL IgM` > 0",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 459,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.943009537000762
+}

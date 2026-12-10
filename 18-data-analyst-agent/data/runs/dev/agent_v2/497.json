@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    a.`element` AS element_symbol,\n    COUNT(a.`atom_id`) AS atom_count\nFROM `atom` a\nJOIN `connected` c ON a.`atom_id` = c.`atom_id`\nJOIN `bond` b ON c.`bond_id` = b.`bond_id`\nWHERE b.`bond_type` = '-'\nGROUP BY a.`element`\nORDER BY a.`element`",
+ "raw": "```sql\nSELECT \n    a.`element` AS element_symbol,\n    COUNT(a.`atom_id`) AS atom_count\nFROM `atom` a\nJOIN `connected` c ON a.`atom_id` = c.`atom_id`\nJOIN `bond` b ON c.`bond_id` = b.`bond_id`\nWHERE b.`bond_type` = '-'\nGROUP BY a.`element`\nORDER BY a.`element`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 881,
+ "completion_tokens": 88,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    a.`element` AS element_symbol,\n    COUNT(a.`atom_id`) AS atom_count\nFROM `atom` a\nJOIN `connected` c ON a.`atom_id` = c.`atom_id`\nJOIN `bond` b ON c.`bond_id` = b.`bond_id`\nWHERE b.`bond_type` = '-'\nGROUP BY a.`element`\nORDER BY a.`element`",
+   "error": "",
+   "n_rows": 13
+  }
+ ],
+ "question_id": 497,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 13,
+ "latency_s": 16.534254520003742
+}

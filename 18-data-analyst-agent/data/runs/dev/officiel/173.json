@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(COUNT(CASE WHEN pa.defensive_work_rate = 'high' THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS share_percentage\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE p.birthday >= '1991-01-01'\n  AND pa.defensive_work_rate IS NOT NULL",
+ "raw": "I need to find the share (percentage) of players born after 1990 who have a defensive work rate rating that is \"high\".\n\nLet me think through this step by step:\n\n1. First, I need to identify players born after 1990 (born in 1991 or later)\n2. I need to check their defensive work rate in the Player_Attributes table\n3. A player is considered \"rated high\" if they have a defensive work rate rating of \"high\" at any point in their career\n4. I need to calculate the percentage of such players who have a \"high\" defensive work rate\n\nLooking at the schema:\n- The `Player` table has the `birthday` column to determine birth year\n- The `Player_Attributes` table has the `defensive_work_rate` column which contains values like 'low', 'medium', 'high'\n\nSteps:\n1. Join Player and Player_Attributes tables on player_api_id\n2. Filter players born after 1990 (birthday >= '1991-01-01')\n3. Filter for players who have a defensive work rate of 'high' (at any point)\n4. Calculate the percentage of such players who have a defensive work rate of 'high'\n\nWait, I need to be careful. The question asks for \"what share are rated high?\" meaning among players born after 1990 who have a defensive work rate rating, what percentage are rated high.\n\nSo I need:\n- Total count of players born after 1990 who have a defensive work rate rating\n- Count of those who have a defensive work rate of 'high'\n- Calculate the percentage\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN pa.defensive_work_rate = 'high' THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS share_percentage\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE p.birthday >= '1991-01-01'\n  AND pa.defensive_work_rate IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5154,
+ "completion_tokens": 448,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 173,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 195.8143055970013
+}

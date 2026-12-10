@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.CustomerID)\nFROM `customers` c\nJOIN `yearmonth` ym ON c.CustomerID = ym.CustomerID\nWHERE c.Currency = 'EUR'\n  AND ym.Date LIKE '2012%'\n  AND EXISTS (\n    SELECT 1\n    FROM `yearmonth` ym2\n    WHERE ym2.CustomerID = c.CustomerID\n      AND ym2.Date LIKE '2013%'\n  )",
+ "raw": "```sql\nSELECT COUNT(DISTINCT c.CustomerID)\nFROM `customers` c\nJOIN `yearmonth` ym ON c.CustomerID = ym.CustomerID\nWHERE c.Currency = 'EUR'\n  AND ym.Date LIKE '2012%'\n  AND EXISTS (\n    SELECT 1\n    FROM `yearmonth` ym2\n    WHERE ym2.CustomerID = c.CustomerID\n      AND ym2.Date LIKE '2013%'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 776,
+ "completion_tokens": 102,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT c.CustomerID)\nFROM `customers` c\nJOIN `yearmonth` ym ON c.CustomerID = ym.CustomerID\nWHERE c.Currency = 'EUR'\n  AND ym.Date LIKE '2012%'\n  AND EXISTS (\n    SELECT 1\n    FROM `yearmonth` ym2\n    WHERE ym2.CustomerID = c.CustomerID\n      AND ym2.Date LIKE '2013%'\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 152,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 12.696711810000124
+}

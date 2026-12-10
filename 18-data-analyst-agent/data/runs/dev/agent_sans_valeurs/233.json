@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    a.account_id,\n    d.A2 AS district_name,\n    d.A3 AS region,\n    COALESCE(SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END), 0) AS total_amount_received,\n    COALESCE(SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END), 0) AS total_amount_withdrawn,\n    COALESCE(COUNT(l.loan_id), 0) AS number_of_loans,\n    COALESCE(COUNT(t.trans_id), 0) AS number_of_external_counterparties\nFROM \n    `account` a\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `card` c ON d.client_id = c.client_id\n    JOIN `district` d2 ON a.district_id = d2.district_id\nWHERE \n    c.type = 'gold'\nGROUP BY \n    a.account_id, d2.A2, d2.A3\nORDER BY \n    number_of_external_counterparties ASC",
+ "raw": "```sql\nSELECT \n    a.account_id,\n    d.A2 AS district_name,\n    d.A3 AS region,\n    COALESCE(SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END), 0) AS total_amount_received,\n    COALESCE(SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END), 0) AS total_amount_withdrawn,\n    COALESCE(COUNT(l.loan_id), 0) AS number_of_loans,\n    COALESCE(COUNT(t.trans_id), 0) AS number_of_external_counterparties\nFROM \n    `account` a\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `card` c ON d.client_id = c.client_id\n    JOIN `district` d2 ON a.district_id = d2.district_id\nWHERE \n    c.type = 'gold'\nGROUP BY \n    a.account_id, d2.A2, d2.A3\nORDER BY \n    number_of_external_counterparties ASC;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 6721,
+ "completion_tokens": 731,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    a.account_id,\n    d.A2 AS district_name,\n    d.A3 AS region,\n    COALESCE(SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END), 0) AS total_amount_received,\n    COALESCE(SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END), 0) AS total_amount_withdrawn,\n    COALESCE(COUNT(l.loan_id), 0) AS number_of_loans,\n    COALESCE(COUNT(t.trans_id), 0) AS number_of_external_counterparties\nFROM \n    `account` a\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `card` c ON d.client_id = c.client_id\n    JOIN `district` d2 ON a.district_id = d2.district_id\n    LEFT JOIN `trans` t ON a.account_id = t.account_id\n    LEFT JOIN `loan` l ON a.account_id = l.account_id\nWHERE \n    c.type = 'gold'\nGROUP BY \n    a.account_id, d2.A2, d2.A3\nORDER BY \n    number_of_external_counterparties ASC",
+   "error": "no such column: d.A2",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    a.account_id,\n    d.A2 AS district_name,\n    d.A3 AS region,\n    COALESCE(SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END), 0) AS total_amount_received,\n    COALESCE(SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END), 0) AS total_amount_withdrawn,\n    COALESCE(COUNT(l.loan_id), 0) AS number_of_loans,\n    COALESCE(COUNT(t.trans_id), 0) AS number_of_external_counterparties\nFROM \n    `account` a\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `card` c ON d.client_id = c.client_id\n    JOIN `district` d2 ON a.district_id = d2.district_id\nWHERE \n    c.type = 'gold'\nGROUP BY \n    a.account_id, d2.A2, d2.A3\nORDER BY \n    number_of_external_counterparties ASC",
+   "error": "no such column: d.A2",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    a.account_id,\n    d.A2 AS district_name,\n    d.A3 AS region,\n    COALESCE(SUM(CASE WHEN t.type = 'PRIJEM' THEN t.amount ELSE 0 END), 0) AS total_amount_received,\n    COALESCE(SUM(CASE WHEN t.type = 'VYDAJ' THEN t.amount ELSE 0 END), 0) AS total_amount_withdrawn,\n    COALESCE(COUNT(l.loan_id), 0) AS number_of_loans,\n    COALESCE(COUNT(t.trans_id), 0) AS number_of_external_counterparties\nFROM \n    `account` a\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `card` c ON d.client_id = c.client_id\n    JOIN `district` d2 ON a.district_id = d2.district_id\nWHERE \n    c.type = 'gold'\nGROUP BY \n    a.account_id, d2.A2, d2.A3\nORDER BY \n    number_of_external_counterparties ASC",
+   "error": "no such column: d.A2",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 233,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "no such column: d.A2",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 178.25210886100103
+}

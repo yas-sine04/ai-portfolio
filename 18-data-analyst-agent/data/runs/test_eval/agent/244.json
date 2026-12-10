@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE \n            WHEN r.laps = r2.laps THEN 1 \n        END) / COUNT(*) * 100, 2\n    ) AS percentage\nFROM \n    `drivers` d\nJOIN \n    `results` r ON d.`driverId` = r.`driverId`\nJOIN \n    `races` ra ON r.`raceId` = ra.`raceId`\nJOIN \n    `results` r2 ON r2.`raceId` = r.`raceId` AND r2.`position` = 1\nWHERE \n    d.`nationality` = 'Japanese' \n    AND ra.`year` BETWEEN 2007 AND 2009",
+ "raw": "```sql\nSELECT \n    ROUND(\n        1.0 * COUNT(CASE \n            WHEN r.laps = r2.laps THEN 1 \n        END) / COUNT(*) * 100, 2\n    ) AS percentage\nFROM \n    `drivers` d\nJOIN \n    `results` r ON d.`driverId` = r.`driverId`\nJOIN \n    `races` ra ON r.`raceId` = ra.`raceId`\nJOIN \n    `results` r2 ON r2.`raceId` = r.`raceId` AND r2.`position` = 1\nWHERE \n    d.`nationality` = 'Japanese' \n    AND ra.`year` BETWEEN 2007 AND 2009;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3054,
+ "completion_tokens": 164,
+ "attempts": 1,
+ "values": [
+  [
+   "constructors",
+   "nationality",
+   "Japanese"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Japanese"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE \n            WHEN r.laps = r2.laps THEN 1 \n        END) / COUNT(*) * 100, 2\n    ) AS percentage\nFROM \n    `drivers` d\nJOIN \n    `results` r ON d.`driverId` = r.`driverId`\nJOIN \n    `races` ra ON r.`raceId` = ra.`raceId`\nJOIN \n    `results` r2 ON r2.`raceId` = r.`raceId` AND r2.`position` = 1\nWHERE \n    d.`nationality` = 'Japanese' \n    AND ra.`year` BETWEEN 2007 AND 2009",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 244,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 82.3786690689999
+}

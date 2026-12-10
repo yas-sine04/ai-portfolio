@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(SUM(CASE WHEN a.element = 'cl' THEN 1 ELSE 0 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM `atom` a\nJOIN `bond` b ON a.molecule_id = b.molecule_id\nWHERE b.bond_type = '-'",
+ "raw": "I need to find the percentage of chlorine atoms among all atoms in molecules that contain at least one single bond.\n\nLet me think through this step by step:\n\n1. First, I need to identify molecules that contain at least one single bond (bond_type = '-')\n2. For those molecules, I need to count all atoms and the number of chlorine atoms\n3. Calculate the percentage of chlorine atoms\n\nThe steps:\n- Join the `atom` table with the `bond` table to find atoms in molecules with single bonds\n- Filter for bond_type = '-'\n- Count total atoms and chlorine atoms in those molecules\n- Calculate the percentage\n\nSince we need to consider all atoms in molecules containing at least one single bond, I need to:\n1. Find all molecules that have at least one bond with type '-'\n2. For those molecules, get all their atoms\n3. Among those atoms, count how many have element = 'cl'\n\nThe query structure:\n- Join `atom` with `bond` on molecule_id (through the foreign key relationships)\n- Filter for bond_type = '-'\n- Group by molecule_id to ensure we're considering each molecule only once\n- Count total atoms and chlorine atoms per molecule\n- Sum these across all such molecules\n- Calculate percentage\n\n```sql\nSELECT \n    CAST(SUM(CASE WHEN a.element = 'cl' THEN 1 ELSE 0 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM `atom` a\nJOIN `bond` b ON a.molecule_id = b.molecule_id\nWHERE b.bond_type = '-'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 748,
+ "completion_tokens": 332,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 477,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 52.25275483799851
+}

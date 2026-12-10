@@ -1,0 +1,59 @@
+{
+ "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN pa.attacking_work_rate = 'low' THEN 1 END) * 100.0 / COUNT(*), 1\n    ) AS percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE pa.preferred_foot = 'left'\n  AND pa.attacking_work_rate IS NOT NULL",
+ "raw": "```sql\nSELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN pa.attacking_work_rate = 'low' THEN 1 END) * 100.0 / COUNT(*), 1\n    ) AS percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE pa.preferred_foot = 'left'\n  AND pa.attacking_work_rate IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5163,
+ "completion_tokens": 97,
+ "attempts": 1,
+ "values": [
+  [
+   "Player_Attributes",
+   "preferred_foot",
+   "left"
+  ],
+  [
+   "Player_Attributes",
+   "attacking_work_rate",
+   "medium"
+  ],
+  [
+   "Player_Attributes",
+   "defensive_work_rate",
+   "medium"
+  ],
+  [
+   "Team_Attributes",
+   "defencePressureClass",
+   "Medium"
+  ],
+  [
+   "Player_Attributes",
+   "attacking_work_rate",
+   "high"
+  ],
+  [
+   "Player_Attributes",
+   "defensive_work_rate",
+   "high"
+  ],
+  [
+   "Team_Attributes",
+   "defencePressureClass",
+   "High"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN pa.attacking_work_rate = 'low' THEN 1 END) * 100.0 / COUNT(*), 1\n    ) AS percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE pa.preferred_foot = 'left'\n  AND pa.attacking_work_rate IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 189,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 36.79771850100008
+}

@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nWHERE p.`Birthday` > '1960-01-01'\n  AND p.`ID` NOT IN (\n    SELECT l.`ID`\n    FROM `Laboratory` l\n    WHERE l.`RNP` = 'negative'\n      AND l.`RNP` IS NOT NULL\n  )\n  AND p.`ID` NOT IN (\n    SELECT l.`ID`\n    FROM `Laboratory` l\n    WHERE CAST(l.`RNP` AS REAL) > 10\n  )",
+ "raw": "```sql\nSELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nWHERE p.`Birthday` > '1960-01-01'\n  AND p.`ID` NOT IN (\n    SELECT l.`ID`\n    FROM `Laboratory` l\n    WHERE l.`RNP` = 'negative'\n      AND l.`RNP` IS NOT NULL\n  )\n  AND p.`ID` NOT IN (\n    SELECT l.`ID`\n    FROM `Laboratory` l\n    WHERE CAST(l.`RNP` AS REAL) > 10\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1884,
+ "completion_tokens": 128,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nWHERE p.`Birthday` > '1960-01-01'\n  AND p.`ID` NOT IN (\n    SELECT l.`ID`\n    FROM `Laboratory` l\n    WHERE l.`RNP` = 'negative'\n      AND l.`RNP` IS NOT NULL\n  )\n  AND p.`ID` NOT IN (\n    SELECT l.`ID`\n    FROM `Laboratory` l\n    WHERE CAST(l.`RNP` AS REAL) > 10\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 392,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 30.090984494999702
+}

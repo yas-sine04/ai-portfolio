@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT t.language, COUNT(DISTINCT c.uuid) AS printing_count\nFROM set_translations t\nJOIN cards c ON t.setCode = (SELECT code FROM sets WHERE code = t.setCode)\nWHERE t.translation = 'Magic: Истоки'\nGROUP BY t.language\nORDER BY printing_count ASC",
+ "raw": "```sql\nSELECT t.language, COUNT(DISTINCT c.uuid) AS printing_count\nFROM set_translations t\nJOIN cards c ON t.setCode = (SELECT code FROM sets WHERE code = t.setCode)\nWHERE t.translation = 'Magic: Истоки'\nGROUP BY t.language\nORDER BY printing_count ASC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4292,
+ "completion_tokens": 69,
+ "attempts": 1,
+ "values": [
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT t.language, COUNT(DISTINCT c.uuid) AS printing_count\nFROM set_translations t\nJOIN cards c ON t.setCode = (SELECT code FROM sets WHERE code = t.setCode)\nWHERE t.translation = 'Magic: Истоки'\nGROUP BY t.language\nORDER BY printing_count ASC",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 113,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 23.668396577995736
+}

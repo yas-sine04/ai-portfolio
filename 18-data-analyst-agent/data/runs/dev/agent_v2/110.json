@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT AVG(c.`convertedManaCost`) \nFROM `cards` c\nJOIN `legalities` l ON c.`uuid` = l.`uuid`\nWHERE l.`format` = 'commander'\n  AND l.`status` = 'Banned'\n  AND c.`types` LIKE '%Creature%'\n  AND c.`edhrecRank` BETWEEN 1 AND 1000",
+ "raw": "```sql\nSELECT AVG(c.`convertedManaCost`) \nFROM `cards` c\nJOIN `legalities` l ON c.`uuid` = l.`uuid`\nWHERE l.`format` = 'commander'\n  AND l.`status` = 'Banned'\n  AND c.`types` LIKE '%Creature%'\n  AND c.`edhrecRank` BETWEEN 1 AND 1000;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4376,
+ "completion_tokens": 86,
+ "attempts": 1,
+ "values": [
+  [
+   "legalities",
+   "format",
+   "commander"
+  ],
+  [
+   "sets",
+   "block",
+   "Commander"
+  ],
+  [
+   "sets",
+   "type",
+   "commander"
+  ],
+  [
+   "legalities",
+   "status",
+   "Banned"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ],
+  [
+   "cards",
+   "faceName",
+   "Give"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(c.`convertedManaCost`) \nFROM `cards` c\nJOIN `legalities` l ON c.`uuid` = l.`uuid`\nWHERE l.`format` = 'commander'\n  AND l.`status` = 'Banned'\n  AND c.`types` LIKE '%Creature%'\n  AND c.`edhrecRank` BETWEEN 1 AND 1000",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 110,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.144499639995047
+}

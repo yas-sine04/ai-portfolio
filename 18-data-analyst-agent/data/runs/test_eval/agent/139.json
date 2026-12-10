@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `users` u\nJOIN `badges` b ON u.`Id` = b.`UserId`\nWHERE u.`Location` LIKE 'india' OR u.`Location` LIKE 'INDIA' OR u.`Location` LIKE 'India'\n  AND b.`Name` = 'Yearling'\n  AND b.`Date` < '2014-01-01 00:00:00'",
+ "raw": "```sql\nSELECT COUNT(*)\nFROM `users` u\nJOIN `badges` b ON u.`Id` = b.`UserId`\nWHERE u.`Location` LIKE 'india' OR u.`Location` LIKE 'INDIA' OR u.`Location` LIKE 'India'\n  AND b.`Name` = 'Yearling'\n  AND b.`Date` < '2014-01-01 00:00:00';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2797,
+ "completion_tokens": 99,
+ "attempts": 1,
+ "values": [
+  [
+   "users",
+   "Location",
+   "India"
+  ],
+  [
+   "users",
+   "Location",
+   "INDIA"
+  ],
+  [
+   "users",
+   "Location",
+   "india"
+  ],
+  [
+   "badges",
+   "Name",
+   "Yearling"
+  ],
+  [
+   "badges",
+   "Name",
+   "mean"
+  ],
+  [
+   "posts",
+   "OwnerDisplayName",
+   "January"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*)\nFROM `users` u\nJOIN `badges` b ON u.`Id` = b.`UserId`\nWHERE u.`Location` LIKE 'india' OR u.`Location` LIKE 'INDIA' OR u.`Location` LIKE 'India'\n  AND b.`Name` = 'Yearling'\n  AND b.`Date` < '2014-01-01 00:00:00'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 139,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.61378184500063
+}

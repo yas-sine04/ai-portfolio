@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT 'F' AS `Sex`, COUNT(*) AS `Number` \nFROM `Patient` \nWHERE `SEX` = 'F' \n  AND EXISTS (SELECT 1 FROM `Laboratory` WHERE `Laboratory`.`ID` = `Patient`.`ID`)\n\nUNION ALL\n\nSELECT 'M' AS `Sex`, COUNT(*) AS `Number` \nFROM `Patient` \nWHERE `SEX` = 'M' \n  AND EXISTS (SELECT 1 FROM `Laboratory` WHERE `Laboratory`.`ID` = `Patient`.`ID`)",
+ "raw": "```sql\nSELECT 'F' AS `Sex`, COUNT(*) AS `Number` \nFROM `Patient` \nWHERE `SEX` = 'F' \n  AND EXISTS (SELECT 1 FROM `Laboratory` WHERE `Laboratory`.`ID` = `Patient`.`ID`)\n\nUNION ALL\n\nSELECT 'M' AS `Sex`, COUNT(*) AS `Number` \nFROM `Patient` \nWHERE `SEX` = 'M' \n  AND EXISTS (SELECT 1 FROM `Laboratory` WHERE `Laboratory`.`ID` = `Patient`.`ID`);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1778,
+ "completion_tokens": 118,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT 'F' AS `Sex`, COUNT(*) AS `Number` \nFROM `Patient` \nWHERE `SEX` = 'F' \n  AND EXISTS (SELECT 1 FROM `Laboratory` WHERE `Laboratory`.`ID` = `Patient`.`ID`)\n\nUNION ALL\n\nSELECT 'M' AS `Sex`, COUNT(*) AS `Number` \nFROM `Patient` \nWHERE `SEX` = 'M' \n  AND EXISTS (SELECT 1 FROM `Laboratory` WHERE `Laboratory`.`ID` = `Patient`.`ID`)",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 458,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 2,
+ "latency_s": 33.040238927002065
+}

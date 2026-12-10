@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT MIN(CAST(SUBSTR(`GSserved`, 1, INSTR(`GSserved`, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM `schools`\nWHERE `NCESDist` = '0632640'",
+ "raw": "```sql\nSELECT MIN(CAST(SUBSTR(`GSserved`, 1, INSTR(`GSserved`, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM `schools`\nWHERE `NCESDist` = '0632640';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3060,
+ "completion_tokens": 59,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT MIN(CAST(SUBSTR(`GSserved`, 1, INSTR(`GSserved`, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM `schools`\nWHERE `NCESDist` = '0632640'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 19,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 22.73412166900016
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN p.Score > 50 THEN 1 END) * 100.0 / COUNT(*), 2) AS percentage\nFROM `posts` p\nJOIN `users` u ON p.OwnerUserId = u.Id\nORDER BY u.Reputation DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    ROUND(1.0 * COUNT(CASE WHEN p.Score > 50 THEN 1 END) * 100.0 / COUNT(*), 2) AS percentage\nFROM `posts` p\nJOIN `users` u ON p.OwnerUserId = u.Id\nORDER BY u.Reputation DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2684,
+ "completion_tokens": 76,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(1.0 * COUNT(CASE WHEN p.Score > 50 THEN 1 END) * 100.0 / COUNT(*), 2) AS percentage\nFROM `posts` p\nJOIN `users` u ON p.OwnerUserId = u.Id\nORDER BY u.Reputation DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 125,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 15.172027535998495
+}

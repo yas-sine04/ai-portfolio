@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(total_home_goals) AS average_total_home_goals\nFROM (\n    SELECT \n        p.player_api_id,\n        SUM(m.home_team_goal) AS total_home_goals\n    FROM `Player` p\n    JOIN `Match` m \n        ON p.player_api_id = m.home_player_X3\n    GROUP BY p.player_api_id\n) AS player_goals",
+ "raw": "```sql\nSELECT AVG(total_home_goals) AS average_total_home_goals\nFROM (\n    SELECT \n        p.player_api_id,\n        SUM(m.home_team_goal) AS total_home_goals\n    FROM `Player` p\n    JOIN `Match` m \n        ON p.player_api_id = m.home_player_X3\n    GROUP BY p.player_api_id\n) AS player_goals\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5099,
+ "completion_tokens": 80,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(total_home_goals) AS average_total_home_goals\nFROM (\n    SELECT \n        p.player_api_id,\n        SUM(m.home_team_goal) AS total_home_goals\n    FROM `Player` p\n    JOIN `Match` m \n        ON p.player_api_id = m.home_player_X3\n    GROUP BY p.player_api_id\n) AS player_goals",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 186,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 32.76674007199995
+}

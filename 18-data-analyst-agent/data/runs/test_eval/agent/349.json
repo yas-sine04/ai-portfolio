@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    g.`gender` AS gender,\n    COUNT(s.`id`) AS count\nFROM `superhero` s\nJOIN `colour` c ON s.`hair_colour_id` = c.`id`\nJOIN `gender` g ON s.`gender_id` = g.`id`\nWHERE c.`colour` = 'Blue'\n  AND s.`id` IN (\n    SELECT hp.`hero_id`\n    FROM `hero_power` hp\n    GROUP BY hp.`hero_id`\n    HAVING COUNT(hp.`power_id`) >= 10\n  )\nGROUP BY g.`gender`",
+ "raw": "```sql\nSELECT \n    g.`gender` AS gender,\n    COUNT(s.`id`) AS count\nFROM `superhero` s\nJOIN `colour` c ON s.`hair_colour_id` = c.`id`\nJOIN `gender` g ON s.`gender_id` = g.`id`\nWHERE c.`colour` = 'Blue'\n  AND s.`id` IN (\n    SELECT hp.`hero_id`\n    FROM `hero_power` hp\n    GROUP BY hp.`hero_id`\n    HAVING COUNT(hp.`power_id`) >= 10\n  )\nGROUP BY g.`gender`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1271,
+ "completion_tokens": 127,
+ "attempts": 1,
+ "values": [
+  [
+   "colour",
+   "colour",
+   "Blue"
+  ],
+  [
+   "gender",
+   "gender",
+   "Male"
+  ],
+  [
+   "gender",
+   "gender",
+   "Female"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    g.`gender` AS gender,\n    COUNT(s.`id`) AS count\nFROM `superhero` s\nJOIN `colour` c ON s.`hair_colour_id` = c.`id`\nJOIN `gender` g ON s.`gender_id` = g.`id`\nWHERE c.`colour` = 'Blue'\n  AND s.`id` IN (\n    SELECT hp.`hero_id`\n    FROM `hero_power` hp\n    GROUP BY hp.`hero_id`\n    HAVING COUNT(hp.`power_id`) >= 10\n  )\nGROUP BY g.`gender`",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 349,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.89562387299975
+}

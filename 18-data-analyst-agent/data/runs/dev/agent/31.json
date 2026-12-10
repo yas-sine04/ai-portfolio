@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `schools` \nWHERE `EILName` = 'High School' \n  AND `StatusType` = 'Active'\n  AND `CDSCode` NOT IN (\n    SELECT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  )",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `schools` \nWHERE `EILName` = 'High School' \n  AND `StatusType` = 'Active'\n  AND `CDSCode` NOT IN (\n    SELECT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  );\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6471,
+ "completion_tokens": 153,
+ "attempts": 2,
+ "values": [
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Active"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Closed"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Merged"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `schools` \nWHERE `EILName` = 'High School' \n  AND `StatusType` = 'Active'\n  AND `cds` NOT IN (\n    SELECT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  )",
+   "error": "no such column: cds",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(*) \nFROM `schools` \nWHERE `EILName` = 'High School' \n  AND `StatusType` = 'Active'\n  AND `CDSCode` NOT IN (\n    SELECT `cds` \n    FROM `satscores` \n    WHERE `NumTstTakr` > 0\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 31,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 57.509829383998294
+}

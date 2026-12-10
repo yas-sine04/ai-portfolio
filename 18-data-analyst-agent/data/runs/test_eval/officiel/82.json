@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `cards`\nWHERE hasContentWarning = 1\n  AND availability LIKE '%paper%'\n  AND (mtgoId IS NULL OR mtgoId = '')",
+ "raw": "I need to find the count of cards that meet these criteria:\n1. Have a sensitive content warning (hasContentWarning = 1)\n2. Are available in paper form (availability includes 'paper')\n3. Have never been available on MTGO (mtgoId is NULL or empty)\n\nLet me think through this step by step:\n\n1. The cards table has the relevant columns:\n   - `hasContentWarning` to check for sensitive content warnings\n   - `availability` to check if paper form is available (contains 'paper')\n   - `mtgoId` to check if the card is available on MTGO (if NULL or empty, it means not available)\n\n2. For the availability check, I need to see if 'paper' is in the availability string. Since availability is stored as a text field with comma-separated values, I'll use LIKE or IN with a substring check.\n\n3. For MTGO availability, I need to check if mtgoId is NULL or empty (empty string). Since the example shows mtgoId as text, I'll check for NULL or empty string.\n\n4. I need to count the distinct cards that meet all three conditions.\n\n```sql\nSELECT COUNT(*) \nFROM `cards`\nWHERE hasContentWarning = 1\n  AND availability LIKE '%paper%'\n  AND (mtgoId IS NULL OR mtgoId = '');\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4275,
+ "completion_tokens": 281,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 82,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 61.35136989300008
+}

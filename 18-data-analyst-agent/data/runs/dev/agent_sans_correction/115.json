@@ -1,0 +1,37 @@
+{
+ "question_id": 115,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    s.`id`,\n    s.`name`,\n    COUNT(DISTINCT st.`language`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`type` = 'expansion' \n    AND s.`block` = 'Commander'\n    AND s.`releaseDate` LIKE '2020-%'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "legalities",
+   "format",
+   "commander"
+  ],
+  [
+   "sets",
+   "block",
+   "Commander"
+  ],
+  [
+   "sets",
+   "type",
+   "commander"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": null
+}

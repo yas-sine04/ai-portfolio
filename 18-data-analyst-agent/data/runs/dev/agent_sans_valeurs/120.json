@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    (1.0 * (\n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2010-%')\n        - \n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2011-%')\n    ) * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges b \n     JOIN users u ON b.UserId = u.Id \n     WHERE b.Name = 'Student') AS difference_percentage",
+ "raw": "```sql\nSELECT \n    (1.0 * (\n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2010-%')\n        - \n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2011-%')\n    ) * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges b \n     JOIN users u ON b.UserId = u.Id \n     WHERE b.Name = 'Student') AS difference_percentage\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 8695,
+ "completion_tokens": 436,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    (1.0 * (SELECT COUNT(*) FROM badges b \n            JOIN users u ON b.UserId = u.Id \n            WHERE u.CreationDate LIKE '2010-%' AND b.Name = 'Student') \n     - \n     SELECT COUNT(*) FROM badges b \n     JOIN users u ON b.UserId = u.Id \n     WHERE u.CreationDate LIKE '2011-%' AND b.Name = 'Student') \n    * 100.0 / \n    (SELECT COUNT(*) FROM badges b \n     JOIN users u ON b.UserId = u.Id \n     WHERE b.Name = 'Student') AS difference_percentage",
+   "error": "SQL syntax error: Required keyword: 'expression' missing for <class 'sqlglot.expressions.core.Sub'>. Line 6, Col: 11.",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    (1.0 * (\n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2010-%')\n        - \n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2011-%')\n    ) * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges b \n     JOIN users u ON b.UserId = u.Id \n     WHERE b.Name = 'Student') AS difference_percentage",
+   "error": "SQL syntax error: Expecting ). Line 16, Col: 55.",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    (1.0 * (\n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2010-%')\n        - \n        (SELECT COUNT(*) \n         FROM badges b \n         JOIN users u ON b.UserId = u.Id \n         WHERE b.Name = 'Student' AND u.CreationDate LIKE '2011-%')\n    ) * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges b \n     JOIN users u ON b.UserId = u.Id \n     WHERE b.Name = 'Student') AS difference_percentage",
+   "error": "SQL syntax error: Expecting ). Line 16, Col: 55.",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 120,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "SQL syntax error: Expecting ). Line 16, Col: 55.",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 127.04703213900211
+}

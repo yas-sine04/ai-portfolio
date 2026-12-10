@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE d.code IS NULL\n  AND d.forename IN (\n    SELECT forename \n    FROM drivers \n    WHERE driverId != d.driverId\n  )\n  AND q.q1 > '02:00:00'",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE d.code IS NULL\n  AND d.forename IN (\n    SELECT forename \n    FROM drivers \n    WHERE driverId != d.driverId\n  )\n  AND q.q1 > '02:00:00';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6331,
+ "completion_tokens": 156,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE d.forename = ANY (\n    SELECT forename \n    FROM drivers \n    WHERE driverId != d.driverId\n)\nAND d.code IS NULL\nAND q.q1 > '02:00:00'",
+   "error": "near \"SELECT\": syntax error",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(*) \nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE d.code IS NULL\n  AND d.forename IN (\n    SELECT forename \n    FROM drivers \n    WHERE driverId != d.driverId\n  )\n  AND q.q1 > '02:00:00'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 265,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 51.10944132200166
+}

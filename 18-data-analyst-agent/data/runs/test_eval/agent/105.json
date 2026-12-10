@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT AVG(0.0) AS average_languages\nFROM sets\nWHERE releaseDate LIKE '2016-%'",
+ "raw": "```sql\nSELECT AVG(0.0) AS average_languages\nFROM sets\nWHERE releaseDate LIKE '2016-%';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4281,
+ "completion_tokens": 30,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "promoTypes",
+   "release"
+  ],
+  [
+   "cards",
+   "faceName",
+   "What"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(0.0) AS average_languages\nFROM sets\nWHERE releaseDate LIKE '2016-%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 105,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 11.602461148002476
+}

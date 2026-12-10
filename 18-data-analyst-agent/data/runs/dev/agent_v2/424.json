@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `Patient` p\nWHERE p.`SEX` = 'F'\n  AND EXISTS (\n    SELECT 1 \n    FROM `Laboratory` l \n    WHERE l.`ID` = p.`ID` \n      AND l.`DNA-II` IS NOT NULL \n      AND l.`DNA-II` < 8\n  )",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `Patient` p\nWHERE p.`SEX` = 'F'\n  AND EXISTS (\n    SELECT 1 \n    FROM `Laboratory` l \n    WHERE l.`ID` = p.`ID` \n      AND l.`DNA-II` IS NOT NULL \n      AND l.`DNA-II` < 8\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1808,
+ "completion_tokens": 77,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `Patient` p\nWHERE p.`SEX` = 'F'\n  AND EXISTS (\n    SELECT 1 \n    FROM `Laboratory` l \n    WHERE l.`ID` = p.`ID` \n      AND l.`DNA-II` IS NOT NULL \n      AND l.`DNA-II` < 8\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 424,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 22.42163846299809
+}

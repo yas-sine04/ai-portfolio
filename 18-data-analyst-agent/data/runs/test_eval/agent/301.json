@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT DISTINCT m.first_name, m.last_name, m.phone\nFROM `member` m\nJOIN `expense` e ON m.member_id = e.link_to_member\nWHERE e.cost > (SELECT AVG(cost) FROM `expense`)",
+ "raw": "```sql\nSELECT DISTINCT m.first_name, m.last_name, m.phone\nFROM `member` m\nJOIN `expense` e ON m.member_id = e.link_to_member\nWHERE e.cost > (SELECT AVG(cost) FROM `expense`)\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2172,
+ "completion_tokens": 52,
+ "attempts": 1,
+ "values": [
+  [
+   "member",
+   "position",
+   "Member"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT m.first_name, m.last_name, m.phone\nFROM `member` m\nJOIN `expense` e ON m.member_id = e.link_to_member\nWHERE e.cost > (SELECT AVG(cost) FROM `expense`)",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 301,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 3,
+ "latency_s": 14.92773332500019
+}

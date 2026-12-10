@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    c.colour,\n    COUNT(s.id) AS hero_count,\n    RANK() OVER (ORDER BY COUNT(s.id) DESC, c.colour ASC) AS rank\nFROM superhero s\nJOIN colour c ON s.eye_colour_id = c.id\nWHERE s.eye_colour_id IS NOT NULL\nGROUP BY c.colour\nORDER BY hero_count DESC, c.colour ASC",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Eye colours (from the superhero table)\n2. Count of superheroes for each eye colour\n3. Rank of each eye colour by frequency (most common first)\n4. Break ties alphabetically in display order\n\nSteps to write the query:\n\n1. First, I need to get the eye colours from the superhero table. The eye colour is stored in the `eye_colour_id` foreign key that references the `colour` table's `id`.\n\n2. I need to join the `superhero` table with the `colour` table on `eye_colour_id = colour.id` to get the actual eye colour names.\n\n3. Group by eye colour to count how many superheroes have each eye colour.\n\n4. Order by:\n   - Count of superheroes (descending) for most common first\n   - Eye colour name (ascending) for tie-breaking alphabetically\n\n5. Assign a rank to each eye colour based on the count (most common gets rank 1).\n\n```sql\nSELECT \n    c.colour,\n    COUNT(s.id) AS hero_count,\n    RANK() OVER (ORDER BY COUNT(s.id) DESC, c.colour ASC) AS rank\nFROM superhero s\nJOIN colour c ON s.eye_colour_id = c.id\nWHERE s.eye_colour_id IS NOT NULL\nGROUP BY c.colour\nORDER BY hero_count DESC, c.colour ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1277,
+ "completion_tokens": 294,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 332,
+ "db_id": "superhero",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 21,
+ "latency_s": 53.12102306399993
+}

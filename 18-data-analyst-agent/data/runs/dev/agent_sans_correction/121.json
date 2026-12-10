@@ -1,0 +1,16 @@
+{
+ "question_id": 121,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN t.TagName = 'r' THEN 1 END) / COUNT(p.Id) * 100, 2\n    ) AS percentage\nFROM `posts` p\nJOIN `tags` t ON p.Id = t.ExcerptPostId\nWHERE p.OwnerUserId = (SELECT Id FROM `users` WHERE DisplayName = 'Community')",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 2675,
+ "completion_tokens": 90,
+ "derived_from": "agent",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 29.51289571400048
+}

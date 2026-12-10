@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM cards c\nJOIN legalities l ON c.uuid = l.uuid\nWHERE c.isPromo = 1\n  AND l.format = 'brawl'\n  AND c.type LIKE '%Creature%'",
+ "raw": "I need to find the number of different creature cards that have a promotional printing and can serve as a Brawl commander.\n\nLet me break down the requirements:\n1. The card must be a creature card\n2. The card must have a promotional printing (isPromo = 1)\n3. The card must be legal as a Brawl commander\n\nLooking at the schema:\n- The `cards` table has the `isPromo` column to identify promotional printings\n- The `cards` table has the `type` column which contains the card type (including supertypes and subtypes)\n- The `legalities` table has the `format` column where I can check for \"brawl\"\n- The `legalities` table has the `uuid` column that links to the `cards` table\n\nSteps to write the query:\n1. Join the `cards` and `legalities` tables on `uuid`\n2. Filter for cards where `isPromo = 1` (promotional printing)\n3. Filter for cards where `format = 'brawl'` (can serve as Brawl commander)\n4. Filter for cards where the `type` contains \"Creature\" (since we want creature cards)\n5. Count the distinct cards that meet all these criteria\n\nNote: The `type` column in the cards table contains the full type including supertypes and subtypes. I need to check if \"Creature\" is part of it.\n\n```sql\nSELECT COUNT(*)\nFROM cards c\nJOIN legalities l ON c.uuid = l.uuid\nWHERE c.isPromo = 1\n  AND l.format = 'brawl'\n  AND c.type LIKE '%Creature%';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4265,
+ "completion_tokens": 350,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 62,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 89.47003237099852
+}

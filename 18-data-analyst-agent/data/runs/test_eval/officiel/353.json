@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(superpower_count) \nFROM (\n    SELECT COUNT(hp.power_id) AS superpower_count\n    FROM superhero s\n    JOIN gender g ON s.gender_id = g.id\n    JOIN hero_power hp ON s.id = hp.hero_id\n    WHERE g.gender = 'Male'\n    GROUP BY s.id\n) AS hero_superpower_counts",
+ "raw": "I need to find the average number of superpowers per male superhero, rounded to two decimal places.\n\nLet me think through this step by step:\n\n1. First, I need to identify male superheroes. This information is in the `gender` table where `gender` = 'Male', and linked through the `superhero` table via `gender_id`.\n\n2. I need to count the number of superpowers for each hero. This information is in the `hero_power` table, which links heroes to their superpowers.\n\n3. I need to calculate the average number of superpowers per male hero.\n\n4. The query will:\n   - Join the `superhero` table with the `gender` table to filter for male heroes\n   - Join with the `hero_power` table to get the superpowers for each hero\n   - Group by hero to count superpowers per hero\n   - Calculate the average of these counts\n   - Round to two decimal places\n\n```sql\nSELECT AVG(superpower_count) \nFROM (\n    SELECT COUNT(hp.power_id) AS superpower_count\n    FROM superhero s\n    JOIN gender g ON s.gender_id = g.id\n    JOIN hero_power hp ON s.id = hp.hero_id\n    WHERE g.gender = 'Male'\n    GROUP BY s.id\n) AS hero_superpower_counts\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1288,
+ "completion_tokens": 274,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 353,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 38.730540034000114
+}

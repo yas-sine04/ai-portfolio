@@ -1,0 +1,22 @@
+{
+ "question_id": 127,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "sql": "SELECT SUM(u.Reputation) AS total_reputation\nFROM `users` u\nJOIN `posts` p ON u.Id = p.OwnerUserId\nWHERE u.Location = 'United Kingdom'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "users",
+   "Location",
+   "United Kingdom"
+  ]
+ ],
+ "prompt_tokens": 2786,
+ "completion_tokens": 43,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 17.640229323998938
+}

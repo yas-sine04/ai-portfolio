@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    a.account_id,\n    a.date AS account_opened,\n    c.gender,\n    CAST((31 - strftime('%m', c.birth_date) * 100 + strftime('%d', c.birth_date)) / 365.25 AS INTEGER) AS age_at_1996,\n    COUNT(DISTINCT card.card_id) AS number_of_credit_cards,\n    COUNT(DISTINCT loan.loan_id) AS number_of_loans,\n    CASE \n        WHEN COUNT(DISTINCT loan.loan_id) = 0 THEN 'no loan'\n        WHEN MAX(loan.status) = 'B' THEN 'defaulted'\n        WHEN MAX(loan.status) IN ('C', 'D') THEN 'repaying'\n        ELSE 'paid off'\n    END AS loan_standing_label,\n    COUNT(trans.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN trans.type = 'PRIJEM' THEN trans.amount ELSE 0 END) AS total_money_in,\n    SUM(CASE WHEN trans.type IN ('PREVOD Z UCTU', 'PRIJEM') THEN trans.amount ELSE 0 END) AS total_money_out,\n    MAX(trans.balance) AS peak_balance,\n    RANK() OVER (ORDER BY MAX(trans.balance) DESC) AS peak_balance_rank\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    LEFT JOIN `disp` d ON a.account_id = d.account_id AND d.type = 'OWNER'\n    LEFT JOIN `card` ON d.disp_id = card.disp_id AND card.issued <= '1996-12-31'\n    LEFT JOIN `loan` ON a.account_id = loan.account_id AND loan.date <= '1996-12-31'\n    LEFT JOIN `trans` ON a.account_id = trans.account_id AND trans.date >= '1997-01-01' AND trans.date <= '1997-12-31'\nWHERE \n    a.district_id IN (SELECT district_id FROM `district` WHERE A2 = 'Tabor')\n    AND a.date <= '1996-12-31'\nGROUP BY \n    a.account_id, a.date, c.gender, c.birth_date\nORDER BY \n    a.account_id ASC",
+ "raw": "```sql\nSELECT \n    a.account_id,\n    a.date AS account_opened,\n    c.gender,\n    CAST((31 - strftime('%m', c.birth_date) * 100 + strftime('%d', c.birth_date)) / 365.25 AS INTEGER) AS age_at_1996,\n    COUNT(DISTINCT card.card_id) AS number_of_credit_cards,\n    COUNT(DISTINCT loan.loan_id) AS number_of_loans,\n    CASE \n        WHEN COUNT(DISTINCT loan.loan_id) = 0 THEN 'no loan'\n        WHEN MAX(loan.status) = 'B' THEN 'defaulted'\n        WHEN MAX(loan.status) IN ('C', 'D') THEN 'repaying'\n        ELSE 'paid off'\n    END AS loan_standing_label,\n    COUNT(trans.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN trans.type = 'PRIJEM' THEN trans.amount ELSE 0 END) AS total_money_in,\n    SUM(CASE WHEN trans.type IN ('PREVOD Z UCTU', 'PRIJEM') THEN trans.amount ELSE 0 END) AS total_money_out,\n    MAX(trans.balance) AS peak_balance,\n    RANK() OVER (ORDER BY MAX(trans.balance) DESC) AS peak_balance_rank\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    LEFT JOIN `disp` d ON a.account_id = d.account_id AND d.type = 'OWNER'\n    LEFT JOIN `card` ON d.disp_id = card.disp_id AND card.issued <= '1996-12-31'\n    LEFT JOIN `loan` ON a.account_id = loan.account_id AND loan.date <= '1996-12-31'\n    LEFT JOIN `trans` ON a.account_id = trans.account_id AND trans.date >= '1997-01-01' AND trans.date <= '1997-12-31'\nWHERE \n    a.district_id IN (SELECT district_id FROM `district` WHERE A2 = 'Tabor')\n    AND a.date <= '1996-12-31'\nGROUP BY \n    a.account_id, a.date, c.gender, c.birth_date\nORDER BY \n    a.account_id ASC;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 5203,
+ "completion_tokens": 966,
+ "attempts": 2,
+ "values": [
+  [
+   "district",
+   "A2",
+   "Tabor"
+  ],
+  [
+   "disp",
+   "type",
+   "OWNER"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    a.account_id,\n    a.date AS account_opened,\n    c.gender,\n    CAST((31 - strftime('%m', c.birth_date) * 100 + strftime('%d', c.birth_date)) / 365.25 AS INTEGER) AS age_at_1996,\n    COUNT(DISTINCT card.card_id) AS number_of_credit_cards,\n    COUNT(DISTINCT loan.loan_id) AS number_of_loans,\n    CASE \n        WHEN COUNT(DISTINCT loan.loan_id) = 0 THEN 'no loan'\n        WHEN MAX(loan.status) = 'B' THEN 'defaulted'\n        WHEN MAX(loan.status) IN ('C', 'D') THEN 'repaying'\n        ELSE 'paid off'\n    END AS loan_standing_label,\n    COUNT(trans.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN trans.type = 'PRIJEM' THEN trans.amount ELSE 0 END) AS total_money_in,\n    SUM(CASE WHEN trans.type IN ('PREVOD Z UCTU', 'PRIJEM') THEN trans.amount ELSE 0 END) AS total_money_out,\n    MAX(trans.balance) AS peak_balance,\n    RANK() OVER (ORDER BY MAX(trans.balance) DESC) AS peak_balance_rank\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    LEFT JOIN `disp` d ON a.account_id = d.account_id AND d.type = 'OWNER'\n    LEFT JOIN `card` ON a.account_id = card.disp_id\n    LEFT JOIN `loan` ON a.account_id = loan.account_id\n    LEFT JOIN `trans` ON a.account_id = trans.account_id\nWHERE \n    a.district_id IN (SELECT district_id FROM `district` WHERE A2 = 'Tabor')\n    AND a.date <= '1996-12-31'\n    AND trans.date >= '1997-01-01' AND trans.date <= '1997-12-31'\nGROUP BY \n    a.account_id, a.date, c.gender, c.birth_date\nORDER BY \n    a.account_id ASC",
+   "error": "query timed out after 20 s (simplify it or add filters)",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    a.account_id,\n    a.date AS account_opened,\n    c.gender,\n    CAST((31 - strftime('%m', c.birth_date) * 100 + strftime('%d', c.birth_date)) / 365.25 AS INTEGER) AS age_at_1996,\n    COUNT(DISTINCT card.card_id) AS number_of_credit_cards,\n    COUNT(DISTINCT loan.loan_id) AS number_of_loans,\n    CASE \n        WHEN COUNT(DISTINCT loan.loan_id) = 0 THEN 'no loan'\n        WHEN MAX(loan.status) = 'B' THEN 'defaulted'\n        WHEN MAX(loan.status) IN ('C', 'D') THEN 'repaying'\n        ELSE 'paid off'\n    END AS loan_standing_label,\n    COUNT(trans.trans_id) AS number_of_transactions,\n    SUM(CASE WHEN trans.type = 'PRIJEM' THEN trans.amount ELSE 0 END) AS total_money_in,\n    SUM(CASE WHEN trans.type IN ('PREVOD Z UCTU', 'PRIJEM') THEN trans.amount ELSE 0 END) AS total_money_out,\n    MAX(trans.balance) AS peak_balance,\n    RANK() OVER (ORDER BY MAX(trans.balance) DESC) AS peak_balance_rank\nFROM \n    `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    LEFT JOIN `disp` d ON a.account_id = d.account_id AND d.type = 'OWNER'\n    LEFT JOIN `card` ON d.disp_id = card.disp_id AND card.issued <= '1996-12-31'\n    LEFT JOIN `loan` ON a.account_id = loan.account_id AND loan.date <= '1996-12-31'\n    LEFT JOIN `trans` ON a.account_id = trans.account_id AND trans.date >= '1997-01-01' AND trans.date <= '1997-12-31'\nWHERE \n    a.district_id IN (SELECT district_id FROM `district` WHERE A2 = 'Tabor')\n    AND a.date <= '1996-12-31'\nGROUP BY \n    a.account_id, a.date, c.gender, c.birth_date\nORDER BY \n    a.account_id ASC",
+   "error": "",
+   "n_rows": 1000
+  }
+ ],
+ "question_id": 234,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2072,
+ "latency_s": 227.44861908400344
+}

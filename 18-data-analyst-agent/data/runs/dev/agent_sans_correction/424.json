@@ -1,0 +1,16 @@
+{
+ "question_id": 424,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(DISTINCT p.`ID`) \nFROM `Patient` p \nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F' \n  AND l.`DNA-II` IS NOT NULL \n  AND l.`DNA-II` < 8",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 1739,
+ "completion_tokens": 69,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.132010173001618
+}

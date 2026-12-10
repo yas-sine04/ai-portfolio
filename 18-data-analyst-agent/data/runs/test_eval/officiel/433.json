@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    p.ID,\n    p.SEX,\n    l.RNP\nFROM \n    Patient p\n    JOIN Laboratory l ON p.ID = l.ID\nWHERE \n    p.Admission = '-'\n    AND l.HGB < 10\n    AND l.RNP = (\n        SELECT MAX(l2.RNP)\n        FROM Patient p2\n        JOIN Laboratory l2 ON p2.ID = l2.ID\n        WHERE p2.Admission = '-'\n          AND l2.HGB < 10\n    )",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n- Patients who were followed as outpatients (Admission = '-')\n- Patients who had hemoglobin value below 10 on any lab test\n- Among these patients, those with the strongest anti-ribonuclear protein antibody response (highest ever recorded)\n- Return: patient ID, patient's sex, and the highest-ever recorded anti-ribonuclear protein antibody level\n\nLet me break down the schema:\n- Patient table has: ID, SEX, Admission (to check outpatient status)\n- Laboratory table has: ID, various lab values including HGB (hemoglobin) and RNP (anti-ribonuclear protein)\n- The anti-ribonuclear protein antibody is stored in the RNP column of the Laboratory table\n\nSteps to write the query:\n1. Join Patient and Laboratory tables on ID\n2. Filter for patients where Admission = '-' (outpatients)\n3. Filter for patients where HGB < 10 (anemia)\n4. Find the maximum RNP value for each patient\n5. Only include patients whose maximum RNP value is equal to the overall maximum RNP value among all qualifying patients\n\nSince the question asks for \"the strongest anti-ribonuclear protein antibody response\" and \"list all of them if several share that highest level\", I need to:\n- First find the maximum RNP value among all qualifying patients\n- Then find all patients who have that maximum RNP value\n\n```sql\nSELECT \n    p.ID,\n    p.SEX,\n    l.RNP\nFROM \n    Patient p\n    JOIN Laboratory l ON p.ID = l.ID\nWHERE \n    p.Admission = '-'\n    AND l.HGB < 10\n    AND l.RNP = (\n        SELECT MAX(l2.RNP)\n        FROM Patient p2\n        JOIN Laboratory l2 ON p2.ID = l2.ID\n        WHERE p2.Admission = '-'\n          AND l2.HGB < 10\n    );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1874,
+ "completion_tokens": 416,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 433,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 66.78884328000095
+}

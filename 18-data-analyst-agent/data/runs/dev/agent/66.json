@@ -1,0 +1,59 @@
+{
+ "sql": "SELECT \n    s.`type` AS `set_type`,\n    COUNT(st.`translation`) AS `number_of_translated_sets`,\n    SUM(s.`totalSetSize`) AS `total_cards_in_translated_sets`\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IN ('Chinese Traditional', 'Italian')\nGROUP BY s.`type`\nORDER BY s.`type` ASC",
+ "raw": "```sql\nSELECT \n    s.`type` AS `set_type`,\n    COUNT(st.`translation`) AS `number_of_translated_sets`,\n    SUM(s.`totalSetSize`) AS `total_cards_in_translated_sets`\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IN ('Chinese Traditional', 'Italian')\nGROUP BY s.`type`\nORDER BY s.`type` ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4310,
+ "completion_tokens": 100,
+ "attempts": 1,
+ "values": [
+  [
+   "foreign_data",
+   "language",
+   "Chinese Traditional"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Chinese Traditional"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ],
+  [
+   "sets",
+   "type",
+   "core"
+  ],
+  [
+   "sets",
+   "type",
+   "promo"
+  ],
+  [
+   "foreign_data",
+   "language",
+   "Italian"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Italian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`type` AS `set_type`,\n    COUNT(st.`translation`) AS `number_of_translated_sets`,\n    SUM(s.`totalSetSize`) AS `total_cards_in_translated_sets`\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IN ('Chinese Traditional', 'Italian')\nGROUP BY s.`type`\nORDER BY s.`type` ASC",
+   "error": "",
+   "n_rows": 20
+  }
+ ],
+ "question_id": 66,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 20,
+ "latency_s": 45.068760490001296
+}

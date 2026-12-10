@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    d.driverRef\nFROM \n    `qualifying` q\nJOIN \n    `drivers` d ON q.driverId = d.driverId\nWHERE \n    q.raceId = (\n        SELECT raceId \n        FROM races \n        WHERE name = 'Italian Grand Prix' AND year = 2017\n    )\n    AND q.q1 IS NOT NULL \n    AND q.q2 IS NULL\nORDER BY \n    q.q1 DESC, \n    d.driverId ASC",
+ "raw": "```sql\nSELECT \n    d.driverRef\nFROM \n    `qualifying` q\nJOIN \n    `drivers` d ON q.driverId = d.driverId\nWHERE \n    q.raceId = (\n        SELECT raceId \n        FROM races \n        WHERE name = 'Italian Grand Prix' AND year = 2017\n    )\n    AND q.q1 IS NOT NULL \n    AND q.q2 IS NULL\nORDER BY \n    q.q1 DESC, \n    d.driverId ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3088,
+ "completion_tokens": 108,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.driverRef\nFROM \n    `qualifying` q\nJOIN \n    `drivers` d ON q.driverId = d.driverId\nWHERE \n    q.raceId = (\n        SELECT raceId \n        FROM races \n        WHERE name = 'Italian Grand Prix' AND year = 2017\n    )\n    AND q.q1 IS NOT NULL \n    AND q.q2 IS NULL\nORDER BY \n    q.q1 DESC, \n    d.driverId ASC",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 292,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 32.8788984290004
+}

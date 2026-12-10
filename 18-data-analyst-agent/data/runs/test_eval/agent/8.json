@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT DISTINCT s.`AdmEmail1`\nFROM `schools` s\nJOIN `frpm` f ON s.`CDSCode` = f.`CDSCode`\nWHERE s.`County` = 'San Bernardino'\n  AND s.`GSserved` LIKE '6-8%' OR s.`GSserved` LIKE '7-8%' OR s.`GSserved` LIKE '5-8%' \n  AND s.`DOCType` = 'Unified School District'\n  AND s.`OpenDate` LIKE '2009-%' OR s.`OpenDate` LIKE '2010-%'",
+ "raw": "```sql\nSELECT DISTINCT s.`AdmEmail1`\nFROM `schools` s\nJOIN `frpm` f ON s.`CDSCode` = f.`CDSCode`\nWHERE s.`County` = 'San Bernardino'\n  AND s.`GSserved` LIKE '6-8%' OR s.`GSserved` LIKE '7-8%' OR s.`GSserved` LIKE '5-8%' \n  AND s.`DOCType` = 'Unified School District'\n  AND s.`OpenDate` LIKE '2009-%' OR s.`OpenDate` LIKE '2010-%';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3107,
+ "completion_tokens": 133,
+ "attempts": 1,
+ "values": [
+  [
+   "frpm",
+   "District Type",
+   "Unified School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Unified School District"
+  ],
+  [
+   "frpm",
+   "County Name",
+   "San Bernardino"
+  ],
+  [
+   "satscores",
+   "cname",
+   "San Bernardino"
+  ],
+  [
+   "schools",
+   "County",
+   "San Bernardino"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT s.`AdmEmail1`\nFROM `schools` s\nJOIN `frpm` f ON s.`CDSCode` = f.`CDSCode`\nWHERE s.`County` = 'San Bernardino'\n  AND s.`GSserved` LIKE '6-8%' OR s.`GSserved` LIKE '7-8%' OR s.`GSserved` LIKE '5-8%' \n  AND s.`DOCType` = 'Unified School District'\n  AND s.`OpenDate` LIKE '2009-%' OR s.`OpenDate` LIKE '2010-%'",
+   "error": "",
+   "n_rows": 535
+  }
+ ],
+ "question_id": 8,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 535,
+ "latency_s": 35.86721101400326
+}

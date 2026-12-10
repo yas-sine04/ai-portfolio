@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT sp.`power_name`, COUNT(*) AS count\nFROM `superhero` s\nJOIN `hero_power` hp ON s.`id` = hp.`hero_id`\nJOIN `superpower` sp ON hp.`power_id` = sp.`id`\nWHERE s.`full_name` IS NOT NULL\nGROUP BY sp.`power_name`\nORDER BY count DESC",
+ "raw": "```sql\nSELECT sp.`power_name`, COUNT(*) AS count\nFROM `superhero` s\nJOIN `hero_power` hp ON s.`id` = hp.`hero_id`\nJOIN `superpower` sp ON hp.`power_id` = sp.`id`\nWHERE s.`full_name` IS NOT NULL\nGROUP BY sp.`power_name`\nORDER BY count DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1247,
+ "completion_tokens": 79,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT sp.`power_name`, COUNT(*) AS count\nFROM `superhero` s\nJOIN `hero_power` hp ON s.`id` = hp.`hero_id`\nJOIN `superpower` sp ON hp.`power_id` = sp.`id`\nWHERE s.`full_name` IS NOT NULL\nGROUP BY sp.`power_name`\nORDER BY count DESC",
+   "error": "",
+   "n_rows": 165
+  }
+ ],
+ "question_id": 347,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 165,
+ "latency_s": 16.659907772002043
+}

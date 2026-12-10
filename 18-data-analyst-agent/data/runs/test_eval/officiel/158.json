@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    ROUND(MAX(CASE WHEN SUBSTR(Date, 1, 4) = '2013' THEN Consumption ELSE 0 END) - \n         MAX(CASE WHEN SUBSTR(Date, 1, 4) = '2012' THEN Consumption ELSE 0 END))\nFROM `yearmonth`\nWHERE SUBSTR(Date, 1, 4) IN ('2012', '2013')",
+ "raw": "I need to find the difference between the peak monthly total consumption in 2013 and 2012, rounded to the nearest whole number.\n\nLet me think through this step by step:\n\n1. First, I need to identify the peak monthly consumption for each year (2012 and 2013)\n2. The peak monthly consumption is the highest consumption value for any month in that year\n3. I need to extract the month from the Date column in the yearmonth table\n4. I need to filter for only 2012 and 2013\n5. For each year, find the maximum consumption value (the peak)\n6. Calculate the difference between the peak of 2013 and the peak of 2012\n7. Round the result to the nearest whole number\n\nThe Date column in the yearmonth table is in format 'YYYYMM' (e.g., '201207' for July 2012). I can extract the year by taking the first 4 characters.\n\nSteps in SQL:\n1. Filter records where Date starts with '2012' or '2013'\n2. Group by year (extracted from Date) to get total consumption per year\n3. Find the maximum consumption for each year\n4. Calculate the difference between max consumption in 2013 and 2012\n5. Round to nearest whole number\n\n```sql\nSELECT \n    ROUND(MAX(CASE WHEN SUBSTR(Date, 1, 4) = '2013' THEN Consumption ELSE 0 END) - \n         MAX(CASE WHEN SUBSTR(Date, 1, 4) = '2012' THEN Consumption ELSE 0 END))\nFROM `yearmonth`\nWHERE SUBSTR(Date, 1, 4) IN ('2012', '2013');\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 877,
+ "completion_tokens": 401,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 158,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 59.32533318500009
+}

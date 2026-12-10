@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT c.id\nFROM `cards` c\nWHERE c.`borderColor` = 'borderless'\n  AND (c.`cardKingdomId` IS NULL OR c.`cardKingdomFoilId` IS NULL)",
+ "raw": "```sql\nSELECT c.id\nFROM `cards` c\nWHERE c.`borderColor` = 'borderless'\n  AND (c.`cardKingdomId` IS NULL OR c.`cardKingdomFoilId` IS NULL);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4151,
+ "completion_tokens": 51,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "borderColor",
+   "borderless"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT c.id\nFROM `cards` c\nWHERE c.`borderColor` = 'borderless'\n  AND (c.`cardKingdomId` IS NULL OR c.`cardKingdomFoilId` IS NULL)",
+   "error": "",
+   "n_rows": 72
+  }
+ ],
+ "question_id": 49,
+ "db_id": "card_games",
+ "difficulty": "simple",
+ "error": "",
+ "correct": true,
+ "n_rows": 72,
+ "latency_s": 16.492809485993348
+}

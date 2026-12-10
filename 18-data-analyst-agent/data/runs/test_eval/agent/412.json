@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT ROUND(AVG(JULIANDAY(e.`Examination Date`) - JULIANDAY(p.`First Date`)), 0) AS average_delay_days\nFROM `Patient` p\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '+'",
+ "raw": "```sql\nSELECT ROUND(AVG(JULIANDAY(e.`Examination Date`) - JULIANDAY(p.`First Date`)), 0) AS average_delay_days\nFROM `Patient` p\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '+';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1738,
+ "completion_tokens": 70,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT ROUND(AVG(JULIANDAY(e.`Examination Date`) - JULIANDAY(p.`First Date`)), 0) AS average_delay_days\nFROM `Patient` p\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '+'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 412,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.131632686000557
+}

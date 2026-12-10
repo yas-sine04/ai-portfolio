@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) AS total_rulings\nFROM `rulings` r\nJOIN `cards` c ON r.uuid = c.uuid\nWHERE c.name = 'Fireball'",
+ "raw": "```sql\nSELECT COUNT(*) AS total_rulings\nFROM `rulings` r\nJOIN `cards` c ON r.uuid = c.uuid\nWHERE c.name = 'Fireball';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4166,
+ "completion_tokens": 40,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) AS total_rulings\nFROM `rulings` r\nJOIN `cards` c ON r.uuid = c.uuid\nWHERE c.name = 'Fireball'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 87,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.77855088600336
+}

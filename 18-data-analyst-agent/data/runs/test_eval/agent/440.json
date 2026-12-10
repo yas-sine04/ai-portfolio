@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    (julianday(p.`First Date`) - julianday(p.`Birthday`) ) / 365.25 AS `Age in completed years`,\n    p.`Diagnosis`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '+'\n    AND l.`DNA` IS NOT NULL\nORDER BY \n    CAST(l.`DNA` AS REAL) DESC, \n    l.`Date` ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    (julianday(p.`First Date`) - julianday(p.`Birthday`) ) / 365.25 AS `Age in completed years`,\n    p.`Diagnosis`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '+'\n    AND l.`DNA` IS NOT NULL\nORDER BY \n    CAST(l.`DNA` AS REAL) DESC, \n    l.`Date` ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1783,
+ "completion_tokens": 122,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    (julianday(p.`First Date`) - julianday(p.`Birthday`) ) / 365.25 AS `Age in completed years`,\n    p.`Diagnosis`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '+'\n    AND l.`DNA` IS NOT NULL\nORDER BY \n    CAST(l.`DNA` AS REAL) DESC, \n    l.`Date` ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 440,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.687877449000553
+}

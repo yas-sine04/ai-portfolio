@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `client` c ON a.district_id = c.district_id\nJOIN `district` d ON c.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'North Bohemia'\n  AND t.bank = 'AB'\n  AND a.date <= '1995-12-31'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `client` c ON a.district_id = c.district_id\nJOIN `district` d ON c.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'North Bohemia'\n  AND t.bank = 'AB'\n  AND a.date <= '1995-12-31';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1861,
+ "completion_tokens": 101,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `client` c ON a.district_id = c.district_id\nJOIN `district` d ON c.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'North Bohemia'\n  AND t.bank = 'AB'\n  AND a.date <= '1995-12-31'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 207,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 25.950292320994777
+}

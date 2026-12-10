@@ -1,0 +1,16 @@
+{
+ "question_id": 474,
+ "db_id": "toxicology",
+ "difficulty": "moderate",
+ "sql": "SELECT DISTINCT b.`bond_id`\nFROM `bond` b\nJOIN `connected` c ON b.`bond_id` = c.`bond_id`\nJOIN `atom` a1 ON c.`atom_id` = a1.`atom_id`\nJOIN `atom` a2 ON c.`atom_id2` = a2.`atom_id`\nWHERE a1.`element` = 'p' OR a2.`element` = 'p'\n  AND (a1.`element` = 'n' OR a2.`element` = 'n')",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 659,
+ "completion_tokens": 116,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 91,
+ "latency_s": 21.53336696200131
+}

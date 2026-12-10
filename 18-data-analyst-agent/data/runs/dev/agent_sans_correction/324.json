@@ -1,0 +1,32 @@
+{
+ "question_id": 324,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "sql": "SELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed' \n  AND b.event_status = 'Closed'\nGROUP BY e.event_id, e.event_name\nORDER BY \n    (SELECT COUNT(*) \n     FROM `expense` exp \n     WHERE exp.link_to_budget = b.budget_id) DESC,\n    e.event_id ASC\nLIMIT 1",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "event",
+   "status",
+   "Closed"
+  ],
+  [
+   "budget",
+   "event_status",
+   "Closed"
+  ],
+  [
+   "event",
+   "type",
+   "Budget"
+  ]
+ ],
+ "prompt_tokens": 2283,
+ "completion_tokens": 98,
+ "derived_from": "agent",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 27.220901699001843
+}

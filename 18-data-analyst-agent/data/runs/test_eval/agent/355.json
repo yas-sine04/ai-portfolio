@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT ROUND(AVG(h.weight_kg)) AS average_weight\nFROM `superhero` h\nJOIN `publisher` p ON h.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND h.eye_colour_id IN (\n    SELECT c.id\n    FROM `colour` c\n    JOIN `superhero` h2 ON c.id = h2.eye_colour_id\n    JOIN `publisher` p2 ON h2.publisher_id = p2.id\n    WHERE p2.publisher_name = 'Marvel Comics'\n  )\n  AND h.weight_kg IS NOT NULL",
+ "raw": "```sql\nSELECT ROUND(AVG(h.weight_kg)) AS average_weight\nFROM `superhero` h\nJOIN `publisher` p ON h.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND h.eye_colour_id IN (\n    SELECT c.id\n    FROM `colour` c\n    JOIN `superhero` h2 ON c.id = h2.eye_colour_id\n    JOIN `publisher` p2 ON h2.publisher_id = p2.id\n    WHERE p2.publisher_name = 'Marvel Comics'\n  )\n  AND h.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1276,
+ "completion_tokens": 125,
+ "attempts": 1,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "DC Comics"
+  ],
+  [
+   "publisher",
+   "publisher_name",
+   "Marvel Comics"
+  ],
+  [
+   "colour",
+   "colour",
+   "No Colour"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT ROUND(AVG(h.weight_kg)) AS average_weight\nFROM `superhero` h\nJOIN `publisher` p ON h.publisher_id = p.id\nWHERE p.publisher_name = 'DC Comics'\n  AND h.eye_colour_id IN (\n    SELECT c.id\n    FROM `colour` c\n    JOIN `superhero` h2 ON c.id = h2.eye_colour_id\n    JOIN `publisher` p2 ON h2.publisher_id = p2.id\n    WHERE p2.publisher_name = 'Marvel Comics'\n  )\n  AND h.weight_kg IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 355,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 23.432234324999627
+}

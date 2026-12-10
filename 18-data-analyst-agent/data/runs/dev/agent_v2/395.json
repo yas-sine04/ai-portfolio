@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    p.`SEX`,\n    AVG(CAST(COUNT(l.`Date`) AS REAL)) AS average_laboratory_dates\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE NOT EXISTS (\n    SELECT 1 \n    FROM `Examination` e \n    WHERE e.`ID` = p.`ID`\n)\nGROUP BY p.`SEX`\nORDER BY p.`SEX`",
+ "raw": "```sql\nSELECT \n    p.`SEX`,\n    AVG(CAST(COUNT(l.`Date`) AS REAL)) AS average_laboratory_dates\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE NOT EXISTS (\n    SELECT 1 \n    FROM `Examination` e \n    WHERE e.`ID` = p.`ID`\n)\nGROUP BY p.`SEX`\nORDER BY p.`SEX`;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 5915,
+ "completion_tokens": 273,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.`SEX`,\n    AVG(COUNT(l.`Date`) * 1.0) AS average_laboratory_dates\nFROM `Patient` p\nWHERE NOT EXISTS (\n    SELECT 1 \n    FROM `Examination` e \n    WHERE e.`ID` = p.`ID`\n)\nGROUP BY p.`SEX`\nORDER BY p.`SEX`",
+   "error": "no such column: l.Date",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    p.`SEX`,\n    AVG(COUNT(l.`Date`) * 1.0) AS average_laboratory_dates\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE NOT EXISTS (\n    SELECT 1 \n    FROM `Examination` e \n    WHERE e.`ID` = p.`ID`\n)\nGROUP BY p.`SEX`\nORDER BY p.`SEX`",
+   "error": "misuse of aggregate function COUNT()",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    p.`SEX`,\n    AVG(CAST(COUNT(l.`Date`) AS REAL)) AS average_laboratory_dates\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE NOT EXISTS (\n    SELECT 1 \n    FROM `Examination` e \n    WHERE e.`ID` = p.`ID`\n)\nGROUP BY p.`SEX`\nORDER BY p.`SEX`",
+   "error": "misuse of aggregate function COUNT()",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 395,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "misuse of aggregate function COUNT()",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 76.1702664839977
+}

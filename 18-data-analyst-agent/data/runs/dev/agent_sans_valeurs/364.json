@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT ROUND(AVG(ha.attribute_value), 1)\nFROM `superhero` s\nJOIN `hero_power` hp ON s.id = hp.hero_id\nJOIN `superpower` sp ON hp.power_id = sp.id\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nWHERE sp.power_name IN ('Super Speed', 'Death Touch')\n  AND ha.attribute_id = (SELECT id FROM `attribute` WHERE attribute_name = 'Intelligence')",
+ "raw": "```sql\nSELECT ROUND(AVG(ha.attribute_value), 1)\nFROM `superhero` s\nJOIN `hero_power` hp ON s.id = hp.hero_id\nJOIN `superpower` sp ON hp.power_id = sp.id\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nWHERE sp.power_name IN ('Super Speed', 'Death Touch')\n  AND ha.attribute_id = (SELECT id FROM `attribute` WHERE attribute_name = 'Intelligence');\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 2646,
+ "completion_tokens": 200,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT ROUND(AVG(ha.attribute_value), 1)\nFROM `superhero` s\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nJOIN `superpower` sp ON s.id = (SELECT h.id FROM `hero_power` h WHERE h.power_id = sp.id)\nWHERE sp.power_name IN ('Super Speed', 'Death Touch')\n  AND ha.attribute_id = (SELECT id FROM `attribute` WHERE attribute_name = 'Intelligence')",
+   "error": "no such column: h.id",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT ROUND(AVG(ha.attribute_value), 1)\nFROM `superhero` s\nJOIN `hero_power` hp ON s.id = hp.hero_id\nJOIN `superpower` sp ON hp.power_id = sp.id\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nWHERE sp.power_name IN ('Super Speed', 'Death Touch')\n  AND ha.attribute_id = (SELECT id FROM `attribute` WHERE attribute_name = 'Intelligence')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 364,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 40.760552528001426
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `superhero` s\nJOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE p.`publisher_name` = 'A-Bomb'\n  AND s.`race_id` IS NULL",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `superhero` s\nJOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE p.`publisher_name` = 'A-Bomb'\n  AND s.`race_id` IS NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1228,
+ "completion_tokens": 54,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `superhero` s\nJOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE p.`publisher_name` = 'A-Bomb'\n  AND s.`race_id` IS NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 352,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 10.906603886003722
+}

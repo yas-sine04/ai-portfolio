@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(AVG(m.id), 2) AS average_matches\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nJOIN `Match` m ON p.player_api_id = m.home_player_1 OR p.player_api_id = m.home_player_2 OR p.player_api_id = m.home_player_3 OR p.player_api_id = m.home_player_4 OR p.player_api_id = m.home_player_5 OR p.player_api_id = m.home_player_6 OR p.player_api_id = m.home_player_7 OR p.player_api_id = m.home_player_8 OR p.player_api_id = m.home_player_9 OR p.player_api_id = m.home_player_10 OR p.player_api_id = m.home_player_11\n    OR p.player_api_id = m.away_player_1 OR p.player_api_id = m.away_player_2 OR p.player_api_id = m.away_player_3 OR p.player_api_id = m.away_player_4 OR p.player_api_id = m.away_player_5 OR p.player_api_id = m.away_player_6 OR p.player_api_id = m.away_player_7 OR p.player_api_id = m.away_player_8 OR p.player_api_id = m.away_player_9 OR p.player_api_id = m.away_player_10 OR p.player_api_id = m.away_player_11\nWHERE pa.`date` LIKE '2010-12-31%' \n    AND pa.`overall_rating` > 80\n    AND m.`season` = '2010/2011'",
+ "raw": "```sql\nSELECT \n    ROUND(AVG(m.id), 2) AS average_matches\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nJOIN `Match` m ON p.player_api_id = m.home_player_1 OR p.player_api_id = m.home_player_2 OR p.player_api_id = m.home_player_3 OR p.player_api_id = m.home_player_4 OR p.player_api_id = m.home_player_5 OR p.player_api_id = m.home_player_6 OR p.player_api_id = m.home_player_7 OR p.player_api_id = m.home_player_8 OR p.player_api_id = m.home_player_9 OR p.player_api_id = m.home_player_10 OR p.player_api_id = m.home_player_11\n    OR p.player_api_id = m.away_player_1 OR p.player_api_id = m.away_player_2 OR p.player_api_id = m.away_player_3 OR p.player_api_id = m.away_player_4 OR p.player_api_id = m.away_player_5 OR p.player_api_id = m.away_player_6 OR p.player_api_id = m.away_player_7 OR p.player_api_id = m.away_player_8 OR p.player_api_id = m.away_player_9 OR p.player_api_id = m.away_player_10 OR p.player_api_id = m.away_player_11\nWHERE pa.`date` LIKE '2010-12-31%' \n    AND pa.`overall_rating` > 80\n    AND m.`season` = '2010/2011';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5049,
+ "completion_tokens": 359,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(AVG(m.id), 2) AS average_matches\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nJOIN `Match` m ON p.player_api_id = m.home_player_1 OR p.player_api_id = m.home_player_2 OR p.player_api_id = m.home_player_3 OR p.player_api_id = m.home_player_4 OR p.player_api_id = m.home_player_5 OR p.player_api_id = m.home_player_6 OR p.player_api_id = m.home_player_7 OR p.player_api_id = m.home_player_8 OR p.player_api_id = m.home_player_9 OR p.player_api_id = m.home_player_10 OR p.player_api_id = m.home_player_11\n    OR p.player_api_id = m.away_player_1 OR p.player_api_id = m.away_player_2 OR p.player_api_id = m.away_player_3 OR p.player_api_id = m.away_player_4 OR p.player_api_id = m.away_player_5 OR p.player_api_id = m.away_player_6 OR p.player_api_id = m.away_player_7 OR p.player_api_id = m.away_player_8 OR p.player_api_id = m.away_player_9 OR p.player_api_id = m.away_player_10 OR p.player_api_id = m.away_player_11\nWHERE pa.`date` LIKE '2010-12-31%' \n    AND pa.`overall_rating` > 80\n    AND m.`season` = '2010/2011'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 174,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 141.5455271999963
+}

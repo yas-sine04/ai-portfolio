@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `Player_Attributes`\nWHERE `jumping` >= 80 \n  AND `date` >= '2007-02-22' \n  AND `date` <= '2007-08-30'",
+ "raw": "I need to find the number of players who had a jumping score of 80 or higher in fitness assessments between February 22, 2007 and August 30, 2007.\n\nLet me think through the steps:\n\n1. The jumping score is stored in the `Player_Attributes` table under the `jumping` column\n2. I need to filter players with jumping score >= 80\n3. I need to filter by date range: between February 22, 2007 and August 30, 2007 (inclusive)\n4. The date column in `Player_Attributes` is named `date`\n5. I need to count the number of such players\n\nThe query will:\n- SELECT COUNT(*) to get the number of players\n- FROM Player_Attributes table\n- WHERE jumping >= 80\n- AND date is between '2007-02-22' and '2007-08-30'\n\n```sql\nSELECT COUNT(*) \nFROM `Player_Attributes`\nWHERE `jumping` >= 80 \n  AND `date` >= '2007-02-22' \n  AND `date` <= '2007-08-30';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5139,
+ "completion_tokens": 275,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 191,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 70.93131470799995
+}

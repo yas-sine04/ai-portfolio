@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `sets` s ON s.`code` IN (\n    SELECT DISTINCT t.`setCode`\n    FROM `set_translations` t\n    WHERE t.`language` = 'French'\n)\nWHERE c.`types` LIKE '%Creature%'\n  AND c.`power` >= '10'\n  AND c.`power` IS NOT NULL\n  AND EXISTS (\n    SELECT 1\n    FROM `cards` c2\n    JOIN `sets` s2 ON s2.`code` = ANY(\n        SELECT DISTINCT t.`setCode`\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n    )\n    WHERE c2.`id` = c.`id`\n      AND s2.`code` IN (\n        SELECT DISTINCT t.`setCode`\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n      )\n  )",
+ "raw": "```sql\nSELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `sets` s ON s.`code` IN (\n    SELECT DISTINCT t.`setCode`\n    FROM `set_translations` t\n    WHERE t.`language` = 'French'\n)\nWHERE c.`types` LIKE '%Creature%'\n  AND c.`power` >= '10'\n  AND c.`power` IS NOT NULL\n  AND EXISTS (\n    SELECT 1\n    FROM `cards` c2\n    JOIN `sets` s2 ON s2.`code` = ANY(\n        SELECT DISTINCT t.`setCode`\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n    )\n    WHERE c2.`id` = c.`id`\n      AND s2.`code` IN (\n        SELECT DISTINCT t.`setCode`\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n      )\n  );\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 13440,
+ "completion_tokens": 605,
+ "attempts": 3,
+ "values": [
+  [
+   "foreign_data",
+   "language",
+   "French"
+  ],
+  [
+   "set_translations",
+   "language",
+   "French"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `sets` s ON s.code IN (SELECT DISTINCT split_part(t.translation, ' ', 1) FROM `set_translations` t WHERE t.language = 'French')\nWHERE c.`types` LIKE '%Creature%'\n  AND c.`power` >= '10'\n  AND c.`power` IS NOT NULL\n  AND c.`id` IN (\n    SELECT DISTINCT c2.id\n    FROM `cards` c2\n    JOIN `printings` p ON c2.`id` = p.`id`\n    WHERE p.`printings` LIKE '%' || s.`code` || '%'\n  )",
+   "error": "unknown table(s): printings. Available tables: cards, foreign_data, legalities, rulings, set_translations, sets",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `sets` s ON s.`code` IN (\n    SELECT DISTINCT t.`translation`\n    FROM `set_translations` t\n    WHERE t.`language` = 'French'\n)\nWHERE c.`types` LIKE '%Creature%'\n  AND c.`power` >= '10'\n  AND c.`power` IS NOT NULL\n  AND c.`id` IN (\n    SELECT DISTINCT c2.`id`\n    FROM `cards` c2\n    JOIN `sets` s2 ON s2.`code` = ANY(\n        SELECT DISTINCT split_part(t.`translation`, ' ', 1)\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n    )\n    WHERE s2.`code` IN (\n        SELECT DISTINCT split_part(t.`translation`, ' ', 1)\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n    )\n    AND c2.`id` IN (\n        SELECT c3.`id`\n        FROM `cards` c3\n        WHERE c3.`types` LIKE '%Creature%'\n          AND c3.`power` >= '10'\n    )\n)",
+   "error": "near \"SELECT\": syntax error",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(DISTINCT c.id)\nFROM `cards` c\nJOIN `sets` s ON s.`code` IN (\n    SELECT DISTINCT t.`setCode`\n    FROM `set_translations` t\n    WHERE t.`language` = 'French'\n)\nWHERE c.`types` LIKE '%Creature%'\n  AND c.`power` >= '10'\n  AND c.`power` IS NOT NULL\n  AND EXISTS (\n    SELECT 1\n    FROM `cards` c2\n    JOIN `sets` s2 ON s2.`code` = ANY(\n        SELECT DISTINCT t.`setCode`\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n    )\n    WHERE c2.`id` = c.`id`\n      AND s2.`code` IN (\n        SELECT DISTINCT t.`setCode`\n        FROM `set_translations` t\n        WHERE t.`language` = 'French'\n      )\n  )",
+   "error": "near \"SELECT\": syntax error",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 109,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "near \"SELECT\": syntax error",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 141.05732785700093
+}

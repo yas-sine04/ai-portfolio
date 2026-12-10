@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(p.height) \nFROM `Player` p\nJOIN (\n    SELECT pa.player_api_id, pa.defensive_work_rate\n    FROM `Player_Attributes` pa\n    WHERE pa.defensive_work_rate = 'medium'\n    ORDER BY pa.date DESC\n) pa ON p.player_api_id = pa.player_api_id\nWHERE strftime('%Y', p.birthday) BETWEEN '1990' AND '1995'",
+ "raw": "I need to find the average height of players born between 1990 and 1995 whose defensive work rating is medium.\n\nLet me think through the steps:\n\n1. First, I need to identify which table contains defensive work rating information. Looking at the schema, the `Player_Attributes` table has a `defensive_work_rate` column (though it's actually called `defensive_work_rate` in the schema, not `defensive work rating`).\n\n2. The `Player` table has the `height` and `birthday` columns that I need.\n\n3. I need to join `Player` and `Player_Attributes` tables on `player_api_id` to get both the player's height and their defensive work rate.\n\n4. Filter for defensive work rate = 'medium' (as specified in the question).\n\n5. Filter for players born between 1990 and 1995 inclusive. The birthday column is in `YYYY-MM-DD` format, so I can extract the year and filter.\n\n6. Calculate the average height and round it to two decimal places.\n\n7. The question asks for \"current medium-defensive-work players from the 1990-1995 birth cohort\", so I need to consider the most recent record for each player.\n\nSince the question specifies \"the grade on their most recent record\", I need to ensure I'm using the most recent defensive work rate record for each player.\n\n```sql\nSELECT AVG(p.height) \nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE pa.defensive_work_rate = 'medium'\n  AND strftime('%Y', p.birthday) BETWEEN '1990' AND '1995'\nORDER BY p.height DESC\nLIMIT 1;\n```\n\nWait, I need to reconsider. The question asks for the average height, not the maximum height. Also, I need to ensure I'm getting the most recent record for each player.\n\nActually, since the question says \"the grade on their most recent record\", I need to ensure I'm selecting the most recent defensive work rate for each player. However, the schema doesn't have a clear way to identify \"most recent\" without a date column.\n\nLooking at the schema, `Player_Attributes` has a `date` column. So I should join on the most recent date for each player.\n\n```sql\nSELECT AVG(p.height) \nFROM `Player` p\nJOIN (\n    SELECT pa.player_api_id, pa.defensive_work_rate\n    FROM `Player_Attributes` pa\n    WHERE pa.defensive_work_rate = 'medium'\n    ORDER BY pa.date DESC\n) pa ON p.player_api_id = pa.player_api_id\nWHERE strftime('%Y', p.birthday) BETWEEN '1990' AND '1995';\n```\n\nThis query gets the most recent defensive work rate for each player and filters for those born between 1990-1995, then calculates the average height.\n\n```sql\nSELECT AVG(p.height) \nFROM `Player` p\nJOIN (\n    SELECT pa.player_api_id, pa.defensive_work_rate\n    FROM `Player_Attributes` pa\n    WHERE pa.defensive_work_rate = 'medium'\n    ORDER BY pa.date DESC\n) pa ON p.player_api_id = pa.player_api_id\nWHERE strftime('%Y', p.birthday) BETWEEN '1990' AND '1995';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5148,
+ "completion_tokens": 722,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 177,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 183.054183576
+}

@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    s.superhero_name,\n    s.full_name\nFROM \n    superhero s\nJOIN \n    hero_attribute ha ON s.id = ha.hero_id\nJOIN \n    attribute a ON ha.attribute_id = a.id\nWHERE \n    a.attribute_name = 'Speed'\n    AND s.full_name IS NOT NULL\nORDER BY \n    ha.attribute_value DESC",
+ "raw": "```sql\nSELECT \n    s.superhero_name,\n    s.full_name\nFROM \n    superhero s\nJOIN \n    hero_attribute ha ON s.id = ha.hero_id\nJOIN \n    attribute a ON ha.attribute_id = a.id\nWHERE \n    a.attribute_name = 'Speed'\n    AND s.full_name IS NOT NULL\nORDER BY \n    ha.attribute_value DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1266,
+ "completion_tokens": 79,
+ "attempts": 1,
+ "values": [
+  [
+   "attribute",
+   "attribute_name",
+   "Speed"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.superhero_name,\n    s.full_name\nFROM \n    superhero s\nJOIN \n    hero_attribute ha ON s.id = ha.hero_id\nJOIN \n    attribute a ON ha.attribute_id = a.id\nWHERE \n    a.attribute_name = 'Speed'\n    AND s.full_name IS NOT NULL\nORDER BY \n    ha.attribute_value DESC",
+   "error": "",
+   "n_rows": 623
+  }
+ ],
+ "question_id": 376,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 623,
+ "latency_s": 15.269886323000264
+}

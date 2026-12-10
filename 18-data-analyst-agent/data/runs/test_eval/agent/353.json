@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT AVG(hp.hero_id_count) AS average_superpowers\nFROM (\n    SELECT h.id AS hero_id, COUNT(hp.power_id) AS hero_id_count\n    FROM superhero h\n    JOIN hero_power hp ON h.id = hp.hero_id\n    JOIN race r ON h.race_id = r.id\n    WHERE r.race = 'God / Eternal' \n      AND h.gender_id = (SELECT id FROM gender WHERE gender = 'Male')\n    GROUP BY h.id\n) hp",
+ "raw": "```sql\nSELECT AVG(hp.hero_id_count) AS average_superpowers\nFROM (\n    SELECT h.id AS hero_id, COUNT(hp.power_id) AS hero_id_count\n    FROM superhero h\n    JOIN hero_power hp ON h.id = hp.hero_id\n    JOIN race r ON h.race_id = r.id\n    WHERE r.race = 'God / Eternal' \n      AND h.gender_id = (SELECT id FROM gender WHERE gender = 'Male')\n    GROUP BY h.id\n) hp\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 2680,
+ "completion_tokens": 215,
+ "attempts": 2,
+ "values": [
+  [
+   "race",
+   "race",
+   "God / Eternal"
+  ],
+  [
+   "race",
+   "race",
+   "Eternal"
+  ],
+  [
+   "gender",
+   "gender",
+   "Male"
+  ],
+  [
+   "attribute",
+   "attribute_name",
+   "Power"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(hp.hero_id_count) AS average_superpowers\nFROM (\n    SELECT h.hero_id, COUNT(hp.power_id) AS hero_id_count\n    FROM superhero h\n    JOIN hero_power hp ON h.id = hp.hero_id\n    JOIN race r ON h.race_id = r.id\n    WHERE r.race = 'God / Eternal' \n      AND h.gender_id = (SELECT id FROM gender WHERE gender = 'Male')\n    GROUP BY h.hero_id\n) hp",
+   "error": "no such column: h.hero_id",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT AVG(hp.hero_id_count) AS average_superpowers\nFROM (\n    SELECT h.id AS hero_id, COUNT(hp.power_id) AS hero_id_count\n    FROM superhero h\n    JOIN hero_power hp ON h.id = hp.hero_id\n    JOIN race r ON h.race_id = r.id\n    WHERE r.race = 'God / Eternal' \n      AND h.gender_id = (SELECT id FROM gender WHERE gender = 'Male')\n    GROUP BY h.id\n) hp",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 353,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 44.28067745599992
+}

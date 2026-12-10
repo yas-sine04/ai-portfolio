@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT l.name\nFROM `Match` m\nJOIN `League` l ON m.league_id = l.id\nWHERE m.season = '2009/2010'\nGROUP BY l.id, l.name\nHAVING AVG(m.home_team_goal) > AVG(m.away_team_goal)",
+ "raw": "I need to find the names of leagues where the average goals by the home team is higher than the average goals by the away team in the 2009/2010 season.\n\nLet me think through this step by step:\n\n1. I need to get league names from the `League` table\n2. I need to analyze match data from the `Match` table for the 2009/2010 season (where `season` = '2009/2010')\n3. I need to calculate the average home team goals and average away team goals\n4. I need to filter for leagues where average home goals > average away goals\n5. I need to join the `Match` table with the `League` table using the `league_id` foreign key\n\nThe steps:\n- Join `Match` and `League` tables on `Match.league_id = League.id`\n- Filter matches where `season` = '2009/2010'\n- Group by league to get average goals for home and away teams\n- Use a HAVING clause to filter where average home goals > average away goals\n- Select only the league name\n\n```sql\nSELECT l.name\nFROM `Match` m\nJOIN `League` l ON m.league_id = l.id\nWHERE m.season = '2009/2010'\nGROUP BY l.id, l.name\nHAVING AVG(m.home_team_goal) > AVG(m.away_team_goal);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5082,
+ "completion_tokens": 317,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 166,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 11,
+ "latency_s": 232.066110021
+}

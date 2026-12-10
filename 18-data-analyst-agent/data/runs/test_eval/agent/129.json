@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `badges` b\nJOIN `users` u ON b.`UserId` = u.`Id`\nWHERE b.`Name` = 'Organizer'\n  AND u.`Location` LIKE 'Germany'\n  AND (\n    SELECT COUNT(*)\n    FROM `badges` b2\n    WHERE b2.`UserId` = b.`UserId`\n      AND b2.`Date` < b.`Date`\n  ) >= 5",
+ "raw": "```sql\nSELECT COUNT(*)\nFROM `badges` b\nJOIN `users` u ON b.`UserId` = u.`Id`\nWHERE b.`Name` = 'Organizer'\n  AND u.`Location` LIKE 'Germany'\n  AND (\n    SELECT COUNT(*)\n    FROM `badges` b2\n    WHERE b2.`UserId` = b.`UserId`\n      AND b2.`Date` < b.`Date`\n  ) >= 5;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2797,
+ "completion_tokens": 98,
+ "attempts": 1,
+ "values": [
+  [
+   "badges",
+   "Name",
+   "Organizer"
+  ],
+  [
+   "users",
+   "Location",
+   "Germany"
+  ],
+  [
+   "users",
+   "Location",
+   "germany"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*)\nFROM `badges` b\nJOIN `users` u ON b.`UserId` = u.`Id`\nWHERE b.`Name` = 'Organizer'\n  AND u.`Location` LIKE 'Germany'\n  AND (\n    SELECT COUNT(*)\n    FROM `badges` b2\n    WHERE b2.`UserId` = b.`UserId`\n      AND b2.`Date` < b.`Date`\n  ) >= 5",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 129,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 23.765522959998634
+}

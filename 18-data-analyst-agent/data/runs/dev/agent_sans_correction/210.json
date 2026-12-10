@@ -1,0 +1,27 @@
+{
+ "question_id": 210,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "sql": "SELECT ROUND(AVG(l.loan_id) * 1.0, 2) AS average_loans_per_account\nFROM `account` a\nJOIN `disp` d ON a.account_id = d.account_id\nJOIN `client` c ON d.client_id = c.client_id\nLEFT JOIN `loan` l ON a.account_id = l.account_id\nWHERE d.type = 'OWNER'\n  AND c.birth_date < '1950-01-01'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "disp",
+   "type",
+   "OWNER"
+  ],
+  [
+   "disp",
+   "type",
+   "DISPONENT"
+  ]
+ ],
+ "prompt_tokens": 1936,
+ "completion_tokens": 104,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 25.161432826000237
+}

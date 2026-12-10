@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    SUM(CASE WHEN SUBSTR(e.event_date, 1, 4) = '2019' THEN b.spent ELSE 0 END) - \n    SUM(CASE WHEN SUBSTR(e.event_date, 1, 4) = '2020' THEN b.spent ELSE 0 END) AS total_difference\nFROM budget b\nJOIN event e ON b.link_to_event = e.event_id\nWHERE SUBSTR(e.event_date, 1, 4) IN ('2019', '2020')",
+ "raw": "I need to find the total amount spent on Student Club events in 2019 minus the total spent on events in 2020.\n\nLet me think through this step by step:\n\n1. First, I need to identify where the spending data is stored - it's in the `budget` table with the `spent` column.\n\n2. I need to filter by events that occurred in 2019 and 2020. The event dates are stored in the `event` table in the `event_date` column, which is in TEXT format (like '2020-03-10T12:00:00').\n\n3. I need to join the `budget` table with the `event` table to get the event dates.\n\n4. I need to filter events where the year is 2019 and where the year is 2020.\n\n5. I need to sum the `spent` amounts for each year and then subtract the 2020 total from the 2019 total.\n\n6. The question specifically asks for \"Student Club events\" - looking at the schema, there's no explicit \"Student Club\" category. However, since the question asks about \"Student Club events\" and the budget table has a `category` column, I need to check if \"Student Club\" is one of the categories.\n\nLooking at the schema, the `budget` table has a `category` column with examples like 'Advertisement', 'Food'. There's no mention of \"Student Club\" as a category. \n\nGiven that the question specifically mentions \"Student Club events\" and there's no such category in the schema, I'll assume this might be a misstatement or that we should consider all events. However, since the question specifically says \"Student Club events\", and there's no such category, I'll proceed with the assumption that we're looking at all events, as there's no way to filter by \"Student Club\" in the schema.\n\nSo, I'll:\n- Join budget with event on event_id\n- Filter by year 2019 and 2020 from the event_date\n- Sum the spent amounts for each year\n- Subtract 2020 total from 2019 total\n\n```sql\nSELECT \n    SUM(CASE WHEN SUBSTR(e.event_date, 1, 4) = '2019' THEN b.spent ELSE 0 END) - \n    SUM(CASE WHEN SUBSTR(e.event_date, 1, 4) = '2020' THEN b.spent ELSE 0 END) AS total_difference\nFROM budget b\nJOIN event e ON b.link_to_event = e.event_id\nWHERE SUBSTR(e.event_date, 1, 4) IN ('2019', '2020');\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2218,
+ "completion_tokens": 597,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 296,
+ "db_id": "student_club",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 124.77702574000068
+}

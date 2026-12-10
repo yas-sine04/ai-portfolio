@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT b.`bond_type`, \n       CASE WHEN m.`label` = '+' THEN 'YES' ELSE 'NO' END AS is_carcinogenic\nFROM `bond` b\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nWHERE b.`molecule_id` = 'TR010'\nGROUP BY b.`bond_type`, m.`label`\nORDER BY COUNT(b.`bond_id`) DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT b.`bond_type`, \n       CASE WHEN m.`label` = '+' THEN 'YES' ELSE 'NO' END AS is_carcinogenic\nFROM `bond` b\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nWHERE b.`molecule_id` = 'TR010'\nGROUP BY b.`bond_type`, m.`label`\nORDER BY COUNT(b.`bond_id`) DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 815,
+ "completion_tokens": 102,
+ "attempts": 1,
+ "values": [
+  [
+   "atom",
+   "molecule_id",
+   "TR010"
+  ],
+  [
+   "bond",
+   "molecule_id",
+   "TR010"
+  ],
+  [
+   "molecule",
+   "molecule_id",
+   "TR010"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT b.`bond_type`, \n       CASE WHEN m.`label` = '+' THEN 'YES' ELSE 'NO' END AS is_carcinogenic\nFROM `bond` b\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nWHERE b.`molecule_id` = 'TR010'\nGROUP BY b.`bond_type`, m.`label`\nORDER BY COUNT(b.`bond_id`) DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 473,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 19.60130644900346
+}

@@ -1,0 +1,16 @@
+{
+ "question_id": 245,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    AVG(CAST(r.time AS REAL) * 1.0) AS mean_winner_time_seconds\nFROM \n    `races` r\nJOIN \n    `results` res ON r.`raceId` = res.`raceId`\nJOIN \n    `status` s ON res.`statusId` = s.`statusId`\nWHERE \n    r.`year` < 1975 \n    AND s.`status` = 'Finished'\n    AND res.`position` = 1\nORDER BY \n    r.`year`",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 3037,
+ "completion_tokens": 117,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 36.11039516500023
+}

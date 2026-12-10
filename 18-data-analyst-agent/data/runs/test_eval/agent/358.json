@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(DISTINCT s.publisher_id) AS publisher_count\nFROM `superhero` s\nWHERE s.height_cm > 200",
+ "raw": "```sql\nSELECT COUNT(DISTINCT s.publisher_id) AS publisher_count\nFROM `superhero` s\nWHERE s.height_cm > 200;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1267,
+ "completion_tokens": 35,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT s.publisher_id) AS publisher_count\nFROM `superhero` s\nWHERE s.height_cm > 200",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 358,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 10.131003613999837
+}

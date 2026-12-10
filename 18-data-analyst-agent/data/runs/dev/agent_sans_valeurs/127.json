@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT SUM(u.Reputation) AS total_reputation\nFROM `users` u\nJOIN `posts` p ON u.Id = p.OwnerUserId\nWHERE u.Location LIKE '%United Kingdom%'",
+ "raw": "```sql\nSELECT SUM(u.Reputation) AS total_reputation\nFROM `users` u\nJOIN `posts` p ON u.Id = p.OwnerUserId\nWHERE u.Location LIKE '%United Kingdom%'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2763,
+ "completion_tokens": 43,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT SUM(u.Reputation) AS total_reputation\nFROM `users` u\nJOIN `posts` p ON u.Id = p.OwnerUserId\nWHERE u.Location LIKE '%United Kingdom%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 127,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 15.909284914996533
+}

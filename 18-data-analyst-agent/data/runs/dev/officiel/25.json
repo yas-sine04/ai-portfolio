@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(COALESCE(s.NumTstTakr, 0)) AS avg_test_takers\nFROM schools s\nLEFT JOIN satscores ss ON s.CDSCode = ss.cds\nWHERE s.County = 'Los Angeles' \n  AND strftime('%Y', s.OpenDate) = '2007'",
+ "raw": "I need to find the average number of SAT test takers per school across Los Angeles County schools that opened during 2007 and are run by a school district.\n\nLet me break down the requirements:\n1. Find schools in Los Angeles County\n2. Schools that opened during 2007 (OpenDate falls in 2007)\n3. Schools run by a school district (not just charter schools or other types)\n4. Calculate the average number of SAT test takers (NumTstTakr)\n5. Round to two decimal places\n\nLooking at the schema:\n- The `schools` table has the `County` field and `OpenDate` field\n- The `satscores` table has the `NumTstTakr` field (number of test takers)\n- The `schools` table has a `District` field which represents the school district\n- The `County` field in `schools` table can be used to filter for Los Angeles County\n\nImportant note: The question specifies \"run by a school district\" and mentions that a county office of education counts as a school district. This means we need to include schools where the district is a school district (not just charter or other types).\n\nSteps:\n1. Join `schools` and `satscores` tables on `CDSCode`\n2. Filter for schools where `County` is 'Los Angeles'\n3. Filter for schools where `OpenDate` is in 2007 (year 2007)\n4. Include schools with no SAT record as 0 test takers (this is already handled by the join - if no record, it will be NULL, so we need to handle that)\n5. Calculate the average of `NumTstTakr`, treating NULLs as 0\n\nSince the question says \"a school with no SAT record counts as zero test takers\", I need to ensure that schools without SAT records are treated as having 0 test takers.\n\n```sql\nSELECT AVG(COALESCE(s.NumTstTakr, 0)) AS avg_test_takers\nFROM schools s\nLEFT JOIN satscores ss ON s.CDSCode = ss.cds\nWHERE s.County = 'Los Angeles' \n  AND strftime('%Y', s.OpenDate) = '2007';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3215,
+ "completion_tokens": 487,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 25,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "no such column: s.NumTstTakr",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 138.5365713350002
+}

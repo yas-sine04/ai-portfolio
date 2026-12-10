@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    ROUND(\n        (p1.`overall_rating` - p2.`overall_rating`) * 100.0 / p2.`overall_rating`, 2\n    ) AS percentage_difference\nFROM `Player_Attributes` p1\nJOIN `Player` pl1 ON p1.`player_api_id` = pl1.`player_api_id`\nJOIN `Player_Attributes` p2 ON p2.`player_api_id` = (\n    SELECT player_api_id \n    FROM `Player` \n    WHERE `player_name` = 'Paulin Puel'\n)\nJOIN `Player` pl2 ON p2.`player_api_id` = pl2.`player_api_id`\nWHERE pl1.`player_name` = 'Ariel Borysiuk'\nORDER BY p1.`date` DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    ROUND(\n        (p1.`overall_rating` - p2.`overall_rating`) * 100.0 / p2.`overall_rating`, 2\n    ) AS percentage_difference\nFROM `Player_Attributes` p1\nJOIN `Player` pl1 ON p1.`player_api_id` = pl1.`player_api_id`\nJOIN `Player_Attributes` p2 ON p2.`player_api_id` = (\n    SELECT player_api_id \n    FROM `Player` \n    WHERE `player_name` = 'Paulin Puel'\n)\nJOIN `Player` pl2 ON p2.`player_api_id` = pl2.`player_api_id`\nWHERE pl1.`player_name` = 'Ariel Borysiuk'\nORDER BY p1.`date` DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5050,
+ "completion_tokens": 174,
+ "attempts": 1,
+ "values": [
+  [
+   "Player",
+   "player_name",
+   "Ariel Borysiuk"
+  ],
+  [
+   "Player",
+   "player_name",
+   "Paulin Puel"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        (p1.`overall_rating` - p2.`overall_rating`) * 100.0 / p2.`overall_rating`, 2\n    ) AS percentage_difference\nFROM `Player_Attributes` p1\nJOIN `Player` pl1 ON p1.`player_api_id` = pl1.`player_api_id`\nJOIN `Player_Attributes` p2 ON p2.`player_api_id` = (\n    SELECT player_api_id \n    FROM `Player` \n    WHERE `player_name` = 'Paulin Puel'\n)\nJOIN `Player` pl2 ON p2.`player_api_id` = pl2.`player_api_id`\nWHERE pl1.`player_name` = 'Ariel Borysiuk'\nORDER BY p1.`date` DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 169,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 169.65428516400002
+}

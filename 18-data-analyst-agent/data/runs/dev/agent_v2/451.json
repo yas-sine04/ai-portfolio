@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `Patient` \nWHERE `SEX` = 'F' \n  AND `First Date` >= '1998-01-01' \n  AND `First Date` <= '1998-12-31' \n  AND `Admission` = '+'",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `Patient` \nWHERE `SEX` = 'F' \n  AND `First Date` >= '1998-01-01' \n  AND `First Date` <= '1998-12-31' \n  AND `Admission` = '+';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1828,
+ "completion_tokens": 72,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `Patient` \nWHERE `SEX` = 'F' \n  AND `First Date` >= '1998-01-01' \n  AND `First Date` <= '1998-12-31' \n  AND `Admission` = '+'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 451,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.224688418995356
+}

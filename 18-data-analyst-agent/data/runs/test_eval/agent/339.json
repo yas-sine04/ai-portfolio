@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    s.superhero_name,\n    p.publisher_name\nFROM \n    `superhero` s\nJOIN \n    `colour` c_eye ON s.eye_colour_id = c_eye.id\nJOIN \n    `colour` c_hair ON s.hair_colour_id = c_hair.id\nJOIN \n    `colour` c_skin ON s.skin_colour_id = c_skin.id\nJOIN \n    `publisher` p ON s.publisher_id = p.id\nWHERE \n    c_eye.colour = c_hair.colour \n    AND c_hair.colour = c_skin.colour",
+ "raw": "```sql\nSELECT \n    s.superhero_name,\n    p.publisher_name\nFROM \n    `superhero` s\nJOIN \n    `colour` c_eye ON s.eye_colour_id = c_eye.id\nJOIN \n    `colour` c_hair ON s.hair_colour_id = c_hair.id\nJOIN \n    `colour` c_skin ON s.skin_colour_id = c_skin.id\nJOIN \n    `publisher` p ON s.publisher_id = p.id\nWHERE \n    c_eye.colour = c_hair.colour \n    AND c_hair.colour = c_skin.colour;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1187,
+ "completion_tokens": 126,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.superhero_name,\n    p.publisher_name\nFROM \n    `superhero` s\nJOIN \n    `colour` c_eye ON s.eye_colour_id = c_eye.id\nJOIN \n    `colour` c_hair ON s.hair_colour_id = c_hair.id\nJOIN \n    `colour` c_skin ON s.skin_colour_id = c_skin.id\nJOIN \n    `publisher` p ON s.publisher_id = p.id\nWHERE \n    c_eye.colour = c_hair.colour \n    AND c_hair.colour = c_skin.colour",
+   "error": "",
+   "n_rows": 157
+  }
+ ],
+ "question_id": 339,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 157,
+ "latency_s": 20.8254212490001
+}

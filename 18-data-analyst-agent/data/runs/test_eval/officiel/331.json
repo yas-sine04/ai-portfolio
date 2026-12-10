@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(DISTINCT m.major_name)\nFROM member me\nJOIN major m ON me.link_to_major = m.major_id\nWHERE m.department = 'Political Science Department'",
+ "raw": "I need to find the number of different fields of study (majors) represented by members from the Political Science Department.\n\nLet me think through this step by step:\n\n1. I need to identify members who are from the Political Science Department\n2. The department information is stored in the `major` table in the `department` column\n3. The member's major information is stored in the `member` table through the `link_to_major` foreign key\n4. I need to count the distinct majors (different fields of study) from members whose department is \"Political Science\"\n\nSteps:\n- Join the `member` table with the `major` table on `member.link_to_major = major.major_id`\n- Filter for records where the `department` is \"Political Science Department\"\n- Count the distinct `major_name` values (different fields of study)\n\nNote: The department name in the schema example shows \"School of Applied Sciences, Technology and Education\" etc., so I need to check if \"Political Science Department\" is exactly in the data. Since the question specifically asks for \"Political Science Department\", I'll assume this is the exact name.\n\n```sql\nSELECT COUNT(DISTINCT m.major_name)\nFROM member me\nJOIN major m ON me.link_to_major = m.major_id\nWHERE m.department = 'Political Science Department';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2256,
+ "completion_tokens": 272,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 331,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 46.64887437299967
+}

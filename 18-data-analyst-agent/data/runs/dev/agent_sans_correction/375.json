@@ -1,0 +1,22 @@
+{
+ "question_id": 375,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(*) \nFROM `superhero` \nWHERE `alignment_id` IN (SELECT `id` FROM `alignment` WHERE `alignment` = 'Neutral') \n  AND `full_name` IS NOT NULL",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "alignment",
+   "alignment",
+   "Neutral"
+  ]
+ ],
+ "prompt_tokens": 1241,
+ "completion_tokens": 49,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 11.58598254699973
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(`HCT`) AS average_hematocrit\nFROM `Laboratory`\nWHERE `Date` LIKE '1991-%'\n  AND `U-PRO` >= '300'\n  AND `HCT` IS NOT NULL",
+ "raw": "```sql\nSELECT AVG(`HCT`) AS average_hematocrit\nFROM `Laboratory`\nWHERE `Date` LIKE '1991-%'\n  AND `U-PRO` >= '300'\n  AND `HCT` IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1804,
+ "completion_tokens": 58,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(`HCT`) AS average_hematocrit\nFROM `Laboratory`\nWHERE `Date` LIKE '1991-%'\n  AND `U-PRO` >= '300'\n  AND `HCT` IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 419,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.997407322000072
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    AVG(translation_count) \nFROM (\n    SELECT \n        COUNT(st.language) AS translation_count\n    FROM sets s\n    LEFT JOIN set_translations st ON s.code = st.setCode\n    WHERE s.releaseDate LIKE '2016-%'\n    GROUP BY s.code\n) AS counts",
+ "raw": "I need to find the average number of languages in which sets released in 2016 had their names translated.\n\nLet me think through this step by step:\n\n1. I need to identify sets released in 2016 - this information is in the `sets` table with the `releaseDate` column.\n\n2. I need to find the translations of set names - this information is in the `set_translations` table, which has a `setCode` that references the `code` in the `sets` table.\n\n3. For each set released in 2016, I need to count how many languages it has translations for.\n\n4. Then calculate the average of these counts across all sets released in 2016.\n\n5. The question asks for the average rounded to two decimals.\n\nThe approach:\n- Join the `sets` table with `set_translations` on `sets.code = set_translations.setCode`\n- Filter for sets where `releaseDate` is in 2016\n- Group by set (to count translations per set)\n- Count the number of translations for each set\n- Calculate the average of these counts\n\n```sql\nSELECT \n    AVG(translation_count) \nFROM (\n    SELECT \n        COUNT(st.language) AS translation_count\n    FROM sets s\n    LEFT JOIN set_translations st ON s.code = st.setCode\n    WHERE s.releaseDate LIKE '2016-%'\n    GROUP BY s.code\n) AS counts;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4317,
+ "completion_tokens": 311,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 105,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 68.11595111599854
+}

@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    SUM(CASE WHEN u.Location LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_germany_editors,\n    SUM(CASE WHEN u.Location NOT LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_other_posts,\n    COUNT(DISTINCT CASE WHEN u.Location LIKE 'Germany' THEN p.LastEditorUserId END) AS germany_editor_count,\n    SUM(u.Reputation) AS combined_reputation_of_germany_editors\nFROM \n    `posts` p\n    JOIN `users` u ON p.LastEditorUserId = u.Id\nWHERE \n    p.CreaionDate LIKE '2012-%'\n    AND (u.Location LIKE 'Germany' OR u.Location LIKE 'germany')",
+ "raw": "```sql\nSELECT \n    SUM(CASE WHEN u.Location LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_germany_editors,\n    SUM(CASE WHEN u.Location NOT LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_other_posts,\n    COUNT(DISTINCT CASE WHEN u.Location LIKE 'Germany' THEN p.LastEditorUserId END) AS germany_editor_count,\n    SUM(u.Reputation) AS combined_reputation_of_germany_editors\nFROM \n    `posts` p\n    JOIN `users` u ON p.LastEditorUserId = u.Id\nWHERE \n    p.CreaionDate LIKE '2012-%'\n    AND (u.Location LIKE 'Germany' OR u.Location LIKE 'germany');\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 5885,
+ "completion_tokens": 338,
+ "attempts": 2,
+ "values": [
+  [
+   "users",
+   "Location",
+   "Germany"
+  ],
+  [
+   "users",
+   "Location",
+   "germany"
+  ],
+  [
+   "badges",
+   "Name",
+   "Editor"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    SUM(CASE WHEN u.Location LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_germany_editors,\n    SUM(CASE WHEN u.Location NOT LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_other_posts,\n    COUNT(DISTINCT CASE WHEN u.Location LIKE 'Germany' THEN l.LastEditorUserId END) AS germany_editor_count,\n    SUM(u.Reputation) AS combined_reputation_of_germany_editors\nFROM \n    `posts` p\n    JOIN `users` u ON p.LastEditorUserId = u.Id\n    LEFT JOIN `postLinks` l ON p.Id = l.PostId\nWHERE \n    p.CreaionDate LIKE '2012-%'\n    AND (u.Location LIKE 'Germany' OR u.Location LIKE 'germany')",
+   "error": "no such column: l.LastEditorUserId",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    SUM(CASE WHEN u.Location LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_germany_editors,\n    SUM(CASE WHEN u.Location NOT LIKE 'Germany' THEN p.Score ELSE 0 END) AS total_score_for_other_posts,\n    COUNT(DISTINCT CASE WHEN u.Location LIKE 'Germany' THEN p.LastEditorUserId END) AS germany_editor_count,\n    SUM(u.Reputation) AS combined_reputation_of_germany_editors\nFROM \n    `posts` p\n    JOIN `users` u ON p.LastEditorUserId = u.Id\nWHERE \n    p.CreaionDate LIKE '2012-%'\n    AND (u.Location LIKE 'Germany' OR u.Location LIKE 'germany')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 132,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 64.47114606100513
+}

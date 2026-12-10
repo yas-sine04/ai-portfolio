@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    `frpm`.`School Name` AS `school_name`,\n    `schools`.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm`\nJOIN \n    `schools` ON `frpm`.`CDSCode` = `schools`.`CDSCode`\nWHERE \n    `frpm`.`CDSCode` = '1612590136051'",
+ "raw": "```sql\nSELECT \n    `frpm`.`School Name` AS `school_name`,\n    `schools`.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm`\nJOIN \n    `schools` ON `frpm`.`CDSCode` = `schools`.`CDSCode`\nWHERE \n    `frpm`.`CDSCode` = '1612590136051';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6400,
+ "completion_tokens": 186,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    `frpm`.`School Name` AS `school_name`,\n    `schools`.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm`\nJOIN \n    `schools` ON `frpm`.`CDSCode` = `schools`.`CDSCode`\nWHERE \n    `frpm`.`CDSCode` = '1612590136051'",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    `frpm`.`School Name` AS `school_name`,\n    `schools`.`EILName` AS `educational_instruction_level_name`\nFROM \n    `frpm`\nJOIN \n    `schools` ON `frpm`.`CDSCode` = `schools`.`CDSCode`\nWHERE \n    `frpm`.`CDSCode` = '1612590136051'",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 22,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 68.93264619299953
+}

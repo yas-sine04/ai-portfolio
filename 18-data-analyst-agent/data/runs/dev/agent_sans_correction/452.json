@@ -1,0 +1,16 @@
+{
+ "question_id": 452,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    e.`Symptoms`,\n    p.`Diagnosis`\nFROM `Examination` e\nJOIN `Patient` p ON e.`ID` = p.`ID`\nWHERE e.`Diagnosis` LIKE '%SLE%'\n    AND e.`Symptoms` IS NOT NULL\nORDER BY p.`Birthday` ASC, p.`ID` ASC, e.`Examination Date` DESC\nLIMIT 1",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 1802,
+ "completion_tokens": 89,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.27663532599763
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    COALESCE(SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN t.`amount` ELSE 0 END), 0) - \n    COALESCE(SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN -t.`amount` ELSE 0 END), 0) AS net_interest\nFROM `trans` t\nJOIN `account` a ON t.`account_id` = a.`account_id`\nJOIN `client` c ON a.`district_id` = c.`district_id`\nWHERE c.`client_id` = 2823\n  AND t.`date` >= '1998-01-01'\n  AND t.`date` <= '1998-12-31'\n  AND t.`k_symbol` IN ('UROK', 'UROK')",
+ "raw": "```sql\nSELECT \n    COALESCE(SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN t.`amount` ELSE 0 END), 0) - \n    COALESCE(SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN -t.`amount` ELSE 0 END), 0) AS net_interest\nFROM `trans` t\nJOIN `account` a ON t.`account_id` = a.`account_id`\nJOIN `client` c ON a.`district_id` = c.`district_id`\nWHERE c.`client_id` = 2823\n  AND t.`date` >= '1998-01-01'\n  AND t.`date` <= '1998-12-31'\n  AND t.`k_symbol` IN ('UROK', 'UROK')\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1908,
+ "completion_tokens": 189,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    COALESCE(SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN t.`amount` ELSE 0 END), 0) - \n    COALESCE(SUM(CASE WHEN t.`k_symbol` = 'UROK' THEN -t.`amount` ELSE 0 END), 0) AS net_interest\nFROM `trans` t\nJOIN `account` a ON t.`account_id` = a.`account_id`\nJOIN `client` c ON a.`district_id` = c.`district_id`\nWHERE c.`client_id` = 2823\n  AND t.`date` >= '1998-01-01'\n  AND t.`date` <= '1998-12-31'\n  AND t.`k_symbol` IN ('UROK', 'UROK')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 229,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 48.88374104000104
+}

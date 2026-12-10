@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `borderColor` = 'black' \n  AND `power` >= '10' \n  AND `availability` LIKE '%mtgo%'",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `cards` \nWHERE `borderColor` = 'black' \n  AND `power` >= '10' \n  AND `availability` LIKE '%mtgo%'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4225,
+ "completion_tokens": 45,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "borderColor",
+   "black"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "legalities",
+   "status",
+   "Legal"
+  ],
+  [
+   "cards",
+   "borderColor",
+   "silver"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `borderColor` = 'black' \n  AND `power` >= '10' \n  AND `availability` LIKE '%mtgo%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 64,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 14.381391251001332
+}

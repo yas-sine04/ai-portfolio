@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    s.`type` AS `set_type`,\n    COUNT(st.`id`) AS `number_of_translated_sets`,\n    SUM(s.`totalSetSize`) AS `total_cards_in_translated_sets`\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IS NOT NULL\nGROUP BY s.`type`\nORDER BY s.`type` ASC",
+ "raw": "```sql\nSELECT \n    s.`type` AS `set_type`,\n    COUNT(st.`id`) AS `number_of_translated_sets`,\n    SUM(s.`totalSetSize`) AS `total_cards_in_translated_sets`\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IS NOT NULL\nGROUP BY s.`type`\nORDER BY s.`type` ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4237,
+ "completion_tokens": 96,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`type` AS `set_type`,\n    COUNT(st.`id`) AS `number_of_translated_sets`,\n    SUM(s.`totalSetSize`) AS `total_cards_in_translated_sets`\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IS NOT NULL\nGROUP BY s.`type`\nORDER BY s.`type` ASC",
+   "error": "",
+   "n_rows": 20
+  }
+ ],
+ "question_id": 66,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 20,
+ "latency_s": 38.52480668800126
+}

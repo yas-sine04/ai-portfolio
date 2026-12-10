@@ -1,0 +1,27 @@
+{
+ "question_id": 240,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    ROUND(\n        ((r1.fastestLapSpeed - r2.fastestLapSpeed) / r2.fastestLapSpeed) * 100.0, 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `results` r2 ON r1.driverId = r2.driverId\nJOIN `drivers` d ON r1.driverId = d.driverId\nWHERE d.surname = 'di Resta' \n    AND d.forename = 'Paul'\n    AND r1.raceId = 853\n    AND r2.raceId = 854",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "drivers",
+   "surname",
+   "di Resta"
+  ],
+  [
+   "drivers",
+   "forename",
+   "Paul"
+  ]
+ ],
+ "prompt_tokens": 3066,
+ "completion_tokens": 138,
+ "derived_from": "agent",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 84.360253887
+}

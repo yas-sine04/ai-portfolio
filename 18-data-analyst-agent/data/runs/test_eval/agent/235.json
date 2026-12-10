@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    d.`A2` AS district_name,\n    COUNT(DISTINCT c.`client_id`) AS number_of_clients_with_classic_card,\n    COALESCE(SUM(t.`amount`), 0) AS total_outgoing_payment_amount,\n    COALESCE(COUNT(t.`trans_id`), 0) AS number_of_external_accounts_paid_to\nFROM \n    `district` d\n    LEFT JOIN `client` c ON d.`district_id` = c.`district_id`\n    LEFT JOIN `disp` disp ON c.`client_id` = disp.`client_id`\n    LEFT JOIN `card` card ON disp.`account_id` = card.`card_id` AND card.`type` = 'classic'\n    LEFT JOIN `trans` t ON disp.`account_id` = t.`account_id` \n        AND t.`type` = 'VYDAJ'\n        AND t.`account` > 0\n        AND t.`bank` IS NOT NULL\n        AND t.`account` IS NOT NULL\nWHERE \n    card.`type` = 'classic'\n    AND disp.`type` = 'OWNER'\nGROUP BY \n    d.`district_id`, d.`A2`\nORDER BY \n    total_outgoing_payment_amount DESC,\n    d.`A2` ASC",
+ "raw": "```sql\nSELECT \n    d.`A2` AS district_name,\n    COUNT(DISTINCT c.`client_id`) AS number_of_clients_with_classic_card,\n    COALESCE(SUM(t.`amount`), 0) AS total_outgoing_payment_amount,\n    COALESCE(COUNT(t.`trans_id`), 0) AS number_of_external_accounts_paid_to\nFROM \n    `district` d\n    LEFT JOIN `client` c ON d.`district_id` = c.`district_id`\n    LEFT JOIN `disp` disp ON c.`client_id` = disp.`client_id`\n    LEFT JOIN `card` card ON disp.`account_id` = card.`card_id` AND card.`type` = 'classic'\n    LEFT JOIN `trans` t ON disp.`account_id` = t.`account_id` \n        AND t.`type` = 'VYDAJ'\n        AND t.`account` > 0\n        AND t.`bank` IS NOT NULL\n        AND t.`account` IS NOT NULL\nWHERE \n    card.`type` = 'classic'\n    AND disp.`type` = 'OWNER'\nGROUP BY \n    d.`district_id`, d.`A2`\nORDER BY \n    total_outgoing_payment_amount DESC,\n    d.`A2` ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2031,
+ "completion_tokens": 271,
+ "attempts": 1,
+ "values": [
+  [
+   "card",
+   "type",
+   "classic"
+  ],
+  [
+   "disp",
+   "type",
+   "OWNER"
+  ],
+  [
+   "trans",
+   "type",
+   "VYDAJ"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.`A2` AS district_name,\n    COUNT(DISTINCT c.`client_id`) AS number_of_clients_with_classic_card,\n    COALESCE(SUM(t.`amount`), 0) AS total_outgoing_payment_amount,\n    COALESCE(COUNT(t.`trans_id`), 0) AS number_of_external_accounts_paid_to\nFROM \n    `district` d\n    LEFT JOIN `client` c ON d.`district_id` = c.`district_id`\n    LEFT JOIN `disp` disp ON c.`client_id` = disp.`client_id`\n    LEFT JOIN `card` card ON disp.`account_id` = card.`card_id` AND card.`type` = 'classic'\n    LEFT JOIN `trans` t ON disp.`account_id` = t.`account_id` \n        AND t.`type` = 'VYDAJ'\n        AND t.`account` > 0\n        AND t.`bank` IS NOT NULL\n        AND t.`account` IS NOT NULL\nWHERE \n    card.`type` = 'classic'\n    AND disp.`type` = 'OWNER'\nGROUP BY \n    d.`district_id`, d.`A2`\nORDER BY \n    total_outgoing_payment_amount DESC,\n    d.`A2` ASC",
+   "error": "",
+   "n_rows": 77
+  }
+ ],
+ "question_id": 235,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 77,
+ "latency_s": 58.77198191899993
+}

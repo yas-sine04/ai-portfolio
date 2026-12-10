@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    s.`block` AS block_name,\n    COUNT(st.`id`) AS sets_with_translation,\n    SUM(s.`baseSetSize`) AS total_base_set_cards\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IS NOT NULL\nWHERE s.`block` IN ('Masques', 'Mirage')\nGROUP BY s.`block`",
+ "raw": "```sql\nSELECT \n    s.`block` AS block_name,\n    COUNT(st.`id`) AS sets_with_translation,\n    SUM(s.`baseSetSize`) AS total_base_set_cards\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IS NOT NULL\nWHERE s.`block` IN ('Masques', 'Mirage')\nGROUP BY s.`block`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4242,
+ "completion_tokens": 95,
+ "attempts": 1,
+ "values": [
+  [
+   "sets",
+   "block",
+   "Masques"
+  ],
+  [
+   "sets",
+   "block",
+   "Mirage"
+  ],
+  [
+   "sets",
+   "mcmName",
+   "Mirage"
+  ],
+  [
+   "sets",
+   "name",
+   "Mirage"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`block` AS block_name,\n    COUNT(st.`id`) AS sets_with_translation,\n    SUM(s.`baseSetSize`) AS total_base_set_cards\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` IS NOT NULL\nWHERE s.`block` IN ('Masques', 'Mirage')\nGROUP BY s.`block`",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 106,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 23.83237618199928
+}

@@ -1,0 +1,59 @@
+{
+ "dev": {
+  "officiel": {
+   "n": 99,
+   "faux_par_forme": {
+    "même nb de lignes, autres valeurs": 50,
+    "nb de lignes différent": 19,
+    "écart d'arrondi seulement": 1
+   },
+   "tokens_generes_moyen": 579,
+   "tokens_prompt_moyen": 2627,
+   "latence_mediane_s": 125.5,
+   "latence_moyenne_s": 163.3,
+   "latence_totale_h": 4.49
+  },
+  "agent": {
+   "n": 99,
+   "faux_par_forme": {
+    "nb de lignes différent": 19,
+    "même nb de lignes, autres valeurs": 51,
+    "nb de colonnes différent": 1
+   },
+   "tokens_generes_moyen": 202,
+   "tokens_prompt_moyen": 3692,
+   "latence_mediane_s": 36.0,
+   "latence_moyenne_s": 68.0,
+   "latence_totale_h": 1.87
+  }
+ },
+ "test_eval": {
+  "officiel": {
+   "n": 160,
+   "faux_par_forme": {
+    "même nb de lignes, autres valeurs": 86,
+    "nb de lignes différent": 25,
+    "nb de colonnes différent": 3,
+    "écart d'arrondi seulement": 2
+   },
+   "tokens_generes_moyen": 618,
+   "tokens_prompt_moyen": 2622,
+   "latence_mediane_s": 96.2,
+   "latence_moyenne_s": 122.4,
+   "latence_totale_h": 5.44
+  },
+  "agent": {
+   "n": 160,
+   "faux_par_forme": {
+    "même nb de lignes, autres valeurs": 94,
+    "nb de lignes différent": 33,
+    "nb de colonnes différent": 3
+   },
+   "tokens_generes_moyen": 186,
+   "tokens_prompt_moyen": 3461,
+   "latence_mediane_s": 28.4,
+   "latence_moyenne_s": 48.6,
+   "latence_totale_h": 2.16
+  }
+ }
+}

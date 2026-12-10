@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END AS `Care Setting`,\n    COUNT(*) AS `Number of Patients`\nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE l.`RNP` IS NOT NULL \n  AND CAST(l.`RNP` AS REAL) > 16\nGROUP BY \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END\nORDER BY `Care Setting`",
+ "raw": "```sql\nSELECT \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END AS `Care Setting`,\n    COUNT(*) AS `Number of Patients`\nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE l.`RNP` IS NOT NULL \n  AND CAST(l.`RNP` AS REAL) > 16\nGROUP BY \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END\nORDER BY `Care Setting`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1743,
+ "completion_tokens": 121,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END AS `Care Setting`,\n    COUNT(*) AS `Number of Patients`\nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE l.`RNP` IS NOT NULL \n  AND CAST(l.`RNP` AS REAL) > 16\nGROUP BY \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END\nORDER BY `Care Setting`",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 397,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 31.65317681200031
+}

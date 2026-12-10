@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT p.player_name\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE p.height = (\n    SELECT MAX(height) FROM `Player`\n)\nOR p.height = (\n    SELECT MIN(height) FROM `Player`\n)\nGROUP BY p.player_name\nORDER BY AVG(pa.finishing) DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT p.player_name\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE p.height = (\n    SELECT MAX(height) FROM `Player`\n)\nOR p.height = (\n    SELECT MIN(height) FROM `Player`\n)\nGROUP BY p.player_name\nORDER BY AVG(pa.finishing) DESC\nLIMIT 1;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 10117,
+ "completion_tokens": 160,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT p.player_name\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE p.height = (\n    SELECT MAX(height) FROM `Player`\n)\nOR p.height = (\n    SELECT MIN(height) FROM `Player`\n)\nORDER BY AVG(pa.finishing) DESC\nLIMIT 1",
+   "error": "misuse of aggregate: AVG()",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT p.player_name\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.player_api_id = pa.player_api_id\nWHERE p.height = (\n    SELECT MAX(height) FROM `Player`\n)\nOR p.height = (\n    SELECT MIN(height) FROM `Player`\n)\nGROUP BY p.player_name\nORDER BY AVG(pa.finishing) DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 167,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 43.85466852800164
+}

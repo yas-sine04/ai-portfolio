@@ -1,0 +1,59 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `foreign_data` \nJOIN `cards` ON `foreign_data`.`uuid` = `cards`.`uuid` \nJOIN `sets` ON `cards`.`setCode` = `sets`.`code` \nWHERE `sets`.`name` = 'Coldsnap' \n  AND `foreign_data`.`language` = 'Italian'",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `foreign_data` \nJOIN `cards` ON `foreign_data`.`uuid` = `cards`.`uuid` \nJOIN `sets` ON `cards`.`setCode` = `sets`.`code` \nWHERE `sets`.`name` = 'Coldsnap' \n  AND `foreign_data`.`language` = 'Italian';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 8608,
+ "completion_tokens": 134,
+ "attempts": 2,
+ "values": [
+  [
+   "sets",
+   "mcmName",
+   "Coldsnap"
+  ],
+  [
+   "sets",
+   "name",
+   "Coldsnap"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Coldsnap"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ],
+  [
+   "foreign_data",
+   "language",
+   "Italian"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Italian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `foreign_data` \nJOIN `sets` ON `foreign_data`.`uuid` = `sets`.`uuid` \nWHERE `sets`.`name` = 'Coldsnap' \n  AND `foreign_data`.`language` = 'Italian'",
+   "error": "no such column: sets.uuid",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(*) \nFROM `foreign_data` \nJOIN `cards` ON `foreign_data`.`uuid` = `cards`.`uuid` \nJOIN `sets` ON `cards`.`setCode` = `sets`.`code` \nWHERE `sets`.`name` = 'Coldsnap' \n  AND `foreign_data`.`language` = 'Italian'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 114,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 36.16072105800413
+}

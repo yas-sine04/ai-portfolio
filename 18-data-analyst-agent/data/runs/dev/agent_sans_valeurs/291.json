@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    d.`forename`,\n    d.`surname`\nFROM `drivers` d\nJOIN `results` r ON d.`driverId` = r.`driverId`\nWHERE d.`dob` LIKE '198%' \nORDER BY \n    CAST(r.`fastestLapSpeed` AS REAL) DESC,\n    CAST(SUBSTR(d.`dob`, 1, 4) AS INTEGER) ASC,\n    d.`surname` ASC\nLIMIT 3",
+ "raw": "```sql\nSELECT \n    d.`forename`,\n    d.`surname`\nFROM `drivers` d\nJOIN `results` r ON d.`driverId` = r.`driverId`\nWHERE d.`dob` LIKE '198%' \nORDER BY \n    CAST(r.`fastestLapSpeed` AS REAL) DESC,\n    CAST(SUBSTR(d.`dob`, 1, 4) AS INTEGER) ASC,\n    d.`surname` ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3149,
+ "completion_tokens": 102,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.`forename`,\n    d.`surname`\nFROM `drivers` d\nJOIN `results` r ON d.`driverId` = r.`driverId`\nWHERE d.`dob` LIKE '198%' \nORDER BY \n    CAST(r.`fastestLapSpeed` AS REAL) DESC,\n    CAST(SUBSTR(d.`dob`, 1, 4) AS INTEGER) ASC,\n    d.`surname` ASC\nLIMIT 3",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 291,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 3,
+ "latency_s": 32.980154493001464
+}

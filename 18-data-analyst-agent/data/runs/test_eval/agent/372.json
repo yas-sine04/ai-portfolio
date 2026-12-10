@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(DISTINCT hp.power_id) AS superpower_count\nFROM `superhero` s\nJOIN `hero_power` hp ON s.id = hp.hero_id\nWHERE s.gender_id = (SELECT id FROM `gender` WHERE `gender` = 'Male')\n  AND s.weight_kg < 70",
+ "raw": "```sql\nSELECT COUNT(DISTINCT hp.power_id) AS superpower_count\nFROM `superhero` s\nJOIN `hero_power` hp ON s.id = hp.hero_id\nWHERE s.gender_id = (SELECT id FROM `gender` WHERE `gender` = 'Male')\n  AND s.weight_kg < 70;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1235,
+ "completion_tokens": 71,
+ "attempts": 1,
+ "values": [
+  [
+   "gender",
+   "gender",
+   "Male"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT hp.power_id) AS superpower_count\nFROM `superhero` s\nJOIN `hero_power` hp ON s.id = hp.hero_id\nWHERE s.gender_id = (SELECT id FROM `gender` WHERE `gender` = 'Male')\n  AND s.weight_kg < 70",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 372,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 13.199463531999754
+}

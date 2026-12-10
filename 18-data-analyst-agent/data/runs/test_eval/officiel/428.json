@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    ID, \n    Date, \n    RNP \nFROM \n    Laboratory \nWHERE \n    GOT >= 60 \n    AND RNP = (\n        SELECT MAX(RNP) \n        FROM Laboratory \n        WHERE GOT >= 60\n    )",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Patient identification\n2. Date of the laboratory test\n3. Anti-ribonuclear protein reading (RNP)\n\nWith the condition that:\n- The AST (GOT) value is 60 or higher (above normal range)\n- Among these tests, I want the one(s) with the highest anti-ribonuclear protein reading\n- If there are ties, list all of them\n\nLet me trace through the schema:\n- The `Laboratory` table contains all the required information\n- It has `ID` (patient identification), `Date` (date of test), and `RNP` (anti-ribonuclear protein reading)\n- It also has `GOT` (AST glutamic oxaloacetic transaminase)\n\nSteps to write the query:\n1. Filter laboratory tests where GOT >= 60\n2. Among these filtered tests, find the ones with the highest RNP value\n3. Since ties should be included, I need to use ORDER BY RNP DESC and include all rows with the maximum RNP value\n4. Select the patient ID, date, and RNP value\n\nTo get the maximum RNP value among the filtered tests, I can:\n- Order by RNP in descending order\n- Limit to the top result, but since ties might exist, I need to be careful\n\nActually, the question says \"if several tests tie for the highest anti-ribonuclear protein reading, list every one of them\". This means I need to include ALL tests that have the maximum RNP value among the GOT >= 60 tests.\n\nSo I need to:\n1. Filter for GOT >= 60\n2. Find the maximum RNP value among these filtered tests\n3. Select all records that have RNP equal to this maximum value\n\nI can do this by:\n- Using a subquery to find the maximum RNP value for GOT >= 60\n- Then selecting all records where RNP equals that maximum value\n\n```sql\nSELECT \n    ID, \n    Date, \n    RNP \nFROM \n    Laboratory \nWHERE \n    GOT >= 60 \n    AND RNP = (\n        SELECT MAX(RNP) \n        FROM Laboratory \n        WHERE GOT >= 60\n    );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1872,
+ "completion_tokens": 481,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 428,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 77.40840608899998
+}

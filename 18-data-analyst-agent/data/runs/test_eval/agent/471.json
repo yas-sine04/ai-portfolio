@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    COUNT(DISTINCT a1.atom_id) AS distinct_iodine_atoms,\n    COUNT(DISTINCT a2.atom_id) AS distinct_sulfur_atoms\nFROM `atom` a1\nJOIN `connected` c ON a1.atom_id = c.atom_id\nJOIN `bond` b ON c.bond_id = b.bond_id\nJOIN `atom` a2 ON c.atom_id2 = a2.atom_id\nWHERE a1.element = 'i' \n   OR a1.element = 's'\n   AND b.bond_type = '-'",
+ "raw": "```sql\nSELECT \n    COUNT(DISTINCT a1.atom_id) AS distinct_iodine_atoms,\n    COUNT(DISTINCT a2.atom_id) AS distinct_sulfur_atoms\nFROM `atom` a1\nJOIN `connected` c ON a1.atom_id = c.atom_id\nJOIN `bond` b ON c.bond_id = b.bond_id\nJOIN `atom` a2 ON c.atom_id2 = a2.atom_id\nWHERE a1.element = 'i' \n   OR a1.element = 's'\n   AND b.bond_type = '-'\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 1537,
+ "completion_tokens": 262,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    COUNT(DISTINCT a1.atom_id) AS distinct_iodine_atoms,\n    COUNT(DISTINCT a2.atom_id) AS distinct_sulfur_atoms\nFROM `atom` a1\nJOIN `connected` c ON a1.atom_id = c.atom_id\nJOIN `bond` b ON c.bond_id = b.bond_id\nJOIN `atom` a2 ON c.atom_id2 = a2.atom_id\nJOIN `element` e ON a1.element = e.element_id\nWHERE e.element_name = 'iodine'\n   OR e.element_name = 'sulfur'\n   AND b.bond_type = '-'",
+   "error": "unknown table(s): element. Available tables: atom, bond, connected, molecule",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    COUNT(DISTINCT a1.atom_id) AS distinct_iodine_atoms,\n    COUNT(DISTINCT a2.atom_id) AS distinct_sulfur_atoms\nFROM `atom` a1\nJOIN `connected` c ON a1.atom_id = c.atom_id\nJOIN `bond` b ON c.bond_id = b.bond_id\nJOIN `atom` a2 ON c.atom_id2 = a2.atom_id\nWHERE a1.element = 'i' \n   OR a1.element = 's'\n   AND b.bond_type = '-'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 471,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 45.129903832999844
+}

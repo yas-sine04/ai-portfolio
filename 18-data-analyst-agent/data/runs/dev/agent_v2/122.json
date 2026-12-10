@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT p.`Id`, u.`DisplayName`\nFROM `posts` p\nJOIN `users` u ON p.`OwnerUserId` = u.`Id`\nWHERE strftime('%Y', p.`CreaionDate`) = '2010'\nORDER BY p.`FavoriteCount` DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT p.`Id`, u.`DisplayName`\nFROM `posts` p\nJOIN `users` u ON p.`OwnerUserId` = u.`Id`\nWHERE strftime('%Y', p.`CreaionDate`) = '2010'\nORDER BY p.`FavoriteCount` DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2751,
+ "completion_tokens": 68,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT p.`Id`, u.`DisplayName`\nFROM `posts` p\nJOIN `users` u ON p.`OwnerUserId` = u.`Id`\nWHERE strftime('%Y', p.`CreaionDate`) = '2010'\nORDER BY p.`FavoriteCount` DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 122,
+ "db_id": "codebase_community",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 17.336664951995772
+}

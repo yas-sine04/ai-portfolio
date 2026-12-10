@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT COUNT(DISTINCT s.`School`) AS school_count\nFROM `schools` s\nJOIN `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE s.`GSserved` = 'K-12'\n  AND s.`School` NOT LIKE '%County Office of Education%'\n  AND s.`School` NOT LIKE '%District%'\n  AND s.`School` NOT LIKE '%Office of Education%'\n  AND ss.`NumTstTakr` = 0\n  AND (s.`GSserved` LIKE 'K-8' OR s.`GSserved` LIKE '8-12')",
+ "raw": "```sql\nSELECT COUNT(DISTINCT s.`School`) AS school_count\nFROM `schools` s\nJOIN `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE s.`GSserved` = 'K-12'\n  AND s.`School` NOT LIKE '%County Office of Education%'\n  AND s.`School` NOT LIKE '%District%'\n  AND s.`School` NOT LIKE '%Office of Education%'\n  AND ss.`NumTstTakr` = 0\n  AND (s.`GSserved` LIKE 'K-8' OR s.`GSserved` LIKE '8-12')\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 10308,
+ "completion_tokens": 559,
+ "attempts": 3,
+ "values": [
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT s.`School`) AS school_count\nFROM `schools` s\nJOIN `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE s.`GSserved` = 'K-12'\n  AND s.`GSserved` LIKE 'K-%'\n  AND s.`GSserved` NOT LIKE '%-%'\n  AND s.`School` NOT LIKE '%County Office of Education%'\n  AND s.`School` NOT LIKE '%District%'\n  AND s.`School` NOT LIKE '%Office of Education%'\n  AND ss.`NumTstTakr` = 0\n  AND s.`Enroll12` > 500\n  AND (s.`GSserved` LIKE 'K-8' OR s.`GSserved` LIKE 'K-12' OR s.`GSserved` LIKE '9-12' OR s.`GSserved` LIKE '8-12')\n  AND (s.`GSserved` LIKE 'K-8' OR s.`GSserved` LIKE '8-12')",
+   "error": "no such column: s.Enroll12",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(DISTINCT s.`School`) AS school_count\nFROM `schools` s\nJOIN `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE s.`GSserved` = 'K-12'\n  AND s.`GSserved` LIKE 'K-%'\n  AND s.`GSserved` NOT LIKE '%-%'\n  AND s.`School` NOT LIKE '%County Office of Education%'\n  AND s.`School` NOT LIKE '%District%'\n  AND s.`School` NOT LIKE '%Office of Education%'\n  AND ss.`NumTstTakr` = 0\n  AND s.`Enroll12` > 500\n  AND (s.`GSserved` LIKE 'K-8' OR s.`GSserved` LIKE '8-12')",
+   "error": "no such column: s.Enroll12",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT COUNT(DISTINCT s.`School`) AS school_count\nFROM `schools` s\nJOIN `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE s.`GSserved` = 'K-12'\n  AND s.`School` NOT LIKE '%County Office of Education%'\n  AND s.`School` NOT LIKE '%District%'\n  AND s.`School` NOT LIKE '%Office of Education%'\n  AND ss.`NumTstTakr` = 0\n  AND (s.`GSserved` LIKE 'K-8' OR s.`GSserved` LIKE '8-12')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 28,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 141.34820445100195
+}

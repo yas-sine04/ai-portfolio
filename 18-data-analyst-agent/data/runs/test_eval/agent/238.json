@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(d.A11) AS average_district_salary\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nJOIN `client` c ON a.district_id = c.district_id\nJOIN `district` d ON c.district_id = d.district_id\nWHERE l.amount < 100000 \n  AND l.status = 'A'",
+ "raw": "```sql\nSELECT AVG(d.A11) AS average_district_salary\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nJOIN `client` c ON a.district_id = c.district_id\nJOIN `district` d ON c.district_id = d.district_id\nWHERE l.amount < 100000 \n  AND l.status = 'A';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1863,
+ "completion_tokens": 89,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(d.A11) AS average_district_salary\nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nJOIN `client` c ON a.district_id = c.district_id\nJOIN `district` d ON c.district_id = d.district_id\nWHERE l.amount < 100000 \n  AND l.status = 'A'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 238,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.54321615999993
+}

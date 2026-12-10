@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT SUM(s.totalSetSize) AS total_card_count\nFROM `sets` s\nWHERE s.block = 'Core Set'\n  AND s.type IN ('core', 'expansion')\n  AND s.code IN (\n    SELECT st.`setCode`\n    FROM `set_translations` st\n    WHERE st.`language` = 'French'\n    GROUP BY st.`setCode`\n    HAVING COUNT(st.`translation`) < 5\n  )",
+ "raw": "```sql\nSELECT SUM(s.totalSetSize) AS total_card_count\nFROM `sets` s\nWHERE s.block = 'Core Set'\n  AND s.type IN ('core', 'expansion')\n  AND s.code IN (\n    SELECT st.`setCode`\n    FROM `set_translations` st\n    WHERE st.`language` = 'French'\n    GROUP BY st.`setCode`\n    HAVING COUNT(st.`translation`) < 5\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4402,
+ "completion_tokens": 97,
+ "attempts": 1,
+ "values": [
+  [
+   "sets",
+   "block",
+   "Core Set"
+  ],
+  [
+   "cards",
+   "promoTypes",
+   "release"
+  ],
+  [
+   "sets",
+   "type",
+   "core"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ],
+  [
+   "foreign_data",
+   "language",
+   "French"
+  ],
+  [
+   "set_translations",
+   "language",
+   "French"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT SUM(s.totalSetSize) AS total_card_count\nFROM `sets` s\nWHERE s.block = 'Core Set'\n  AND s.type IN ('core', 'expansion')\n  AND s.code IN (\n    SELECT st.`setCode`\n    FROM `set_translations` st\n    WHERE st.`language` = 'French'\n    GROUP BY st.`setCode`\n    HAVING COUNT(st.`translation`) < 5\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 65,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 33.48882536200108
+}

@@ -1,0 +1,27 @@
+{
+ "question_id": 180,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "sql": "SELECT ta.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` ta\nJOIN `Team` t ON ta.`team_api_id` = t.`team_api_id`\nJOIN `Match` m ON ta.`team_api_id` = m.`home_team_api_id` OR ta.`team_api_id` = m.`away_team_api_id`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND t.`team_short_name` = 'POR'\n  AND ta.`date` = '2015-09-10'\n  AND ta.`buildUpPlayPassingClass` = 'Short'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "Country",
+   "name",
+   "England"
+  ],
+  [
+   "Team_Attributes",
+   "buildUpPlayPassingClass",
+   "Short"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": null
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nJOIN `expense` ex ON b.budget_id = ex.link_to_budget\nWHERE b.event_status = 'Closed'\nGROUP BY e.event_id\nHAVING SUM(ex.cost) <= SUM(b.amount)\nORDER BY COUNT(ex.expense_id) DESC, e.event_id ASC\nLIMIT 1",
+ "raw": "I need to find the event name for the closed event that had the most purchases (expenses), among those that stayed within budget.\n\nLet me break down the steps:\n\n1. First, I need to identify closed events that stayed within budget:\n   - Closed events: `event_status = 'Closed'` in the budget table\n   - Stayed within budget: total spending ≤ total budget for each event\n\n2. For each such event, I need to count the number of purchases (expenses):\n   - Each expense record represents a purchase\n   - I need to count expenses linked to each event\n\n3. Among events with the most purchases, return only the one with the alphabetically first event ID in case of a tie.\n\n4. The question asks specifically for the event name, not the event ID.\n\nLet me trace through the relationships:\n- Budget table has `link_to_event` that references `event_id`\n- Expense table has `link_to_budget` that references `budget_id`\n- So I need to join expense and budget tables through the budget_id and link_to_event\n\nSteps in SQL:\n1. Join expense and budget tables on expense.link_to_budget = budget.budget_id\n2. Filter for closed events (event_status = 'Closed')\n3. Filter for events where total spending ≤ total budget (sum(spent) ≤ sum(amount))\n4. Group by event_id to get total purchases per event\n5. Order by purchase count descending, then by event_id ascending (for tie-breaking)\n6. Limit to 1 to get the event with most purchases\n\n```sql\nSELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nJOIN `expense` ex ON b.budget_id = ex.link_to_budget\nWHERE b.event_status = 'Closed'\nGROUP BY e.event_id\nHAVING SUM(ex.cost) <= SUM(b.amount)\nORDER BY COUNT(ex.expense_id) DESC, e.event_id ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2314,
+ "completion_tokens": 410,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 324,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 107.51686875800078
+}

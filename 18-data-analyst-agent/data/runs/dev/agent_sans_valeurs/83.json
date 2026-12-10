@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    s.`type` AS expansion_type,\n    COUNT(st.`id`) AS count\nFROM \n    `sets` s\n    LEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` = 'Japanese'\nGROUP BY \n    s.`type`\nORDER BY \n    expansion_type ASC",
+ "raw": "```sql\nSELECT \n    s.`type` AS expansion_type,\n    COUNT(st.`id`) AS count\nFROM \n    `sets` s\n    LEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` = 'Japanese'\nGROUP BY \n    s.`type`\nORDER BY \n    expansion_type ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4258,
+ "completion_tokens": 78,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`type` AS expansion_type,\n    COUNT(st.`id`) AS count\nFROM \n    `sets` s\n    LEFT JOIN `set_translations` st ON s.`code` = st.`setCode` AND st.`language` = 'Japanese'\nGROUP BY \n    s.`type`\nORDER BY \n    expansion_type ASC",
+   "error": "",
+   "n_rows": 20
+  }
+ ],
+ "question_id": 83,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 20,
+ "latency_s": 34.8393747959999
+}

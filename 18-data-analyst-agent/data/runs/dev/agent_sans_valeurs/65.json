@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT SUM(s.totalSetSize) AS total_cards\nFROM `sets` s\nWHERE s.code IN (\n    SELECT st.`setCode`\n    FROM `set_translations` st\n    GROUP BY st.`setCode`\n    HAVING COUNT(st.`translation`) < 5\n)",
+ "raw": "```sql\nSELECT SUM(s.totalSetSize) AS total_cards\nFROM `sets` s\nWHERE s.code IN (\n    SELECT st.`setCode`\n    FROM `set_translations` st\n    GROUP BY st.`setCode`\n    HAVING COUNT(st.`translation`) < 5\n);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4269,
+ "completion_tokens": 64,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT SUM(s.totalSetSize) AS total_cards\nFROM `sets` s\nWHERE s.code IN (\n    SELECT st.`setCode`\n    FROM `set_translations` st\n    GROUP BY st.`setCode`\n    HAVING COUNT(st.`translation`) < 5\n)",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 65,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 29.014267070997448
+}

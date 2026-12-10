@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(DISTINCT l.`ID`) \nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE p.`Admission` = '-'\n  AND l.`RNP` = 'negative'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT l.`ID`) \nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE p.`Admission` = '-'\n  AND l.`RNP` = 'negative';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1784,
+ "completion_tokens": 57,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT l.`ID`) \nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE p.`Admission` = '-'\n  AND l.`RNP` = 'negative'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 461,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 14.646615199000735
+}

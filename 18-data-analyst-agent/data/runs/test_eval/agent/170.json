@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT m.date\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nJOIN `Match` m ON p.player_api_id = m.home_player_1 OR p.player_api_id = m.home_player_2 OR p.player_api_id = m.home_player_3 OR p.player_api_id = m.home_player_4 OR p.player_api_id = m.home_player_5 OR p.player_api_id = m.home_player_6 OR p.player_api_id = m.home_player_7 OR p.player_api_id = m.home_player_8 OR p.player_api_id = m.home_player_9 OR p.player_api_id = m.home_player_10 OR p.player_api_id = m.home_player_11\n    OR p.player_api_id = m.away_player_1 OR p.player_api_id = m.away_player_2 OR p.player_api_id = m.away_player_3 OR p.player_api_id = m.away_player_4 OR p.player_api_id = m.away_player_5 OR p.player_api_id = m.away_player_6 OR p.player_api_id = m.away_player_7 OR p.player_api_id = m.away_player_8 OR p.player_api_id = m.away_player_9 OR p.player_api_id = m.away_player_10 OR p.player_api_id = m.away_player_11\nWHERE p.player_name = 'Kevin Constant'\nORDER BY pa.crossing DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT m.date\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nJOIN `Match` m ON p.player_api_id = m.home_player_1 OR p.player_api_id = m.home_player_2 OR p.player_api_id = m.home_player_3 OR p.player_api_id = m.home_player_4 OR p.player_api_id = m.home_player_5 OR p.player_api_id = m.home_player_6 OR p.player_api_id = m.home_player_7 OR p.player_api_id = m.home_player_8 OR p.player_api_id = m.home_player_9 OR p.player_api_id = m.home_player_10 OR p.player_api_id = m.home_player_11\n    OR p.player_api_id = m.away_player_1 OR p.player_api_id = m.away_player_2 OR p.player_api_id = m.away_player_3 OR p.player_api_id = m.away_player_4 OR p.player_api_id = m.away_player_5 OR p.player_api_id = m.away_player_6 OR p.player_api_id = m.away_player_7 OR p.player_api_id = m.away_player_8 OR p.player_api_id = m.away_player_9 OR p.player_api_id = m.away_player_10 OR p.player_api_id = m.away_player_11\nWHERE p.player_name = 'Kevin Constant'\nORDER BY pa.crossing DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5015,
+ "completion_tokens": 318,
+ "attempts": 1,
+ "values": [
+  [
+   "Player",
+   "player_name",
+   "Kevin Constant"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT m.date\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nJOIN `Match` m ON p.player_api_id = m.home_player_1 OR p.player_api_id = m.home_player_2 OR p.player_api_id = m.home_player_3 OR p.player_api_id = m.home_player_4 OR p.player_api_id = m.home_player_5 OR p.player_api_id = m.home_player_6 OR p.player_api_id = m.home_player_7 OR p.player_api_id = m.home_player_8 OR p.player_api_id = m.home_player_9 OR p.player_api_id = m.home_player_10 OR p.player_api_id = m.home_player_11\n    OR p.player_api_id = m.away_player_1 OR p.player_api_id = m.away_player_2 OR p.player_api_id = m.away_player_3 OR p.player_api_id = m.away_player_4 OR p.player_api_id = m.away_player_5 OR p.player_api_id = m.away_player_6 OR p.player_api_id = m.away_player_7 OR p.player_api_id = m.away_player_8 OR p.player_api_id = m.away_player_9 OR p.player_api_id = m.away_player_10 OR p.player_api_id = m.away_player_11\nWHERE p.player_name = 'Kevin Constant'\nORDER BY pa.crossing DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 170,
+ "db_id": "european_football_2",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 125.188110166
+}

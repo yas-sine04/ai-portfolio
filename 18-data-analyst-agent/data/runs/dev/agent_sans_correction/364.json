@@ -1,0 +1,47 @@
+{
+ "question_id": 364,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT ROUND(AVG(ha.attribute_value), 1)\nFROM `superhero` s\nJOIN `hero_power` hp ON s.id = hp.hero_id\nJOIN `superpower` sp ON hp.power_id = sp.id\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nWHERE sp.power_name IN ('Super Speed', 'Death Touch')\n  AND ha.attribute_id = (SELECT id FROM `attribute` WHERE `attribute_name` = 'Intelligence')",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "superpower",
+   "power_name",
+   "Super Speed"
+  ],
+  [
+   "superpower",
+   "power_name",
+   "Death Touch"
+  ],
+  [
+   "attribute",
+   "attribute_name",
+   "Power"
+  ],
+  [
+   "attribute",
+   "attribute_name",
+   "Speed"
+  ],
+  [
+   "attribute",
+   "attribute_name",
+   "Intelligence"
+  ],
+  [
+   "superpower",
+   "power_name",
+   "Intelligence"
+  ]
+ ],
+ "prompt_tokens": 1326,
+ "completion_tokens": 102,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 23.26603956100007
+}

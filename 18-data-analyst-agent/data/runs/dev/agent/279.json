@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    d.forename || ' ' || d.surname AS full_name,\n    d.nationality,\n    r.name AS race_name,\n    r.date AS race_date,\n    COUNT(r2.raceId) AS total_races_started\nFROM \n    `drivers` d\n    JOIN `results` res ON d.driverId = res.driverId\n    JOIN `races` r ON res.raceId = r.raceId\n    LEFT JOIN `results` r2 ON d.driverId = r2.driverId\nWHERE \n    res.position = 1\n    AND d.dob = (\n        SELECT MIN(d2.dob)\n        FROM `drivers` d2\n        JOIN `results` res2 ON d2.driverId = res2.driverId\n        WHERE res2.position = 1\n    )\nORDER BY \n    d.dob ASC, \n    d.forename ASC, \n    d.surname ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    d.forename || ' ' || d.surname AS full_name,\n    d.nationality,\n    r.name AS race_name,\n    r.date AS race_date,\n    COUNT(r2.raceId) AS total_races_started\nFROM \n    `drivers` d\n    JOIN `results` res ON d.driverId = res.driverId\n    JOIN `races` r ON res.raceId = r.raceId\n    LEFT JOIN `results` r2 ON d.driverId = r2.driverId\nWHERE \n    res.position = 1\n    AND d.dob = (\n        SELECT MIN(d2.dob)\n        FROM `drivers` d2\n        JOIN `results` res2 ON d2.driverId = res2.driverId\n        WHERE res2.position = 1\n    )\nORDER BY \n    d.dob ASC, \n    d.forename ASC, \n    d.surname ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3173,
+ "completion_tokens": 201,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.forename || ' ' || d.surname AS full_name,\n    d.nationality,\n    r.name AS race_name,\n    r.date AS race_date,\n    COUNT(r2.raceId) AS total_races_started\nFROM \n    `drivers` d\n    JOIN `results` res ON d.driverId = res.driverId\n    JOIN `races` r ON res.raceId = r.raceId\n    LEFT JOIN `results` r2 ON d.driverId = r2.driverId\nWHERE \n    res.position = 1\n    AND d.dob = (\n        SELECT MIN(d2.dob)\n        FROM `drivers` d2\n        JOIN `results` res2 ON d2.driverId = res2.driverId\n        WHERE res2.position = 1\n    )\nORDER BY \n    d.dob ASC, \n    d.forename ASC, \n    d.surname ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 279,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 68.62601309200181
+}

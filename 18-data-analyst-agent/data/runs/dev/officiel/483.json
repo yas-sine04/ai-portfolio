@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    b.bond_type,\n    COUNT(*) AS count\nFROM `molecule` m\nJOIN `bond` b ON m.molecule_id = b.molecule_id\nJOIN `connected` c ON b.bond_id = c.bond_id\nJOIN `atom` a1 ON c.atom_id = a1.atom_id\nJOIN `atom` a2 ON c.atom_id2 = a2.atom_id\nWHERE m.label = '+'\n  AND a1.element = 'c'\n  AND a2.element = 'c'\nGROUP BY b.bond_type\nORDER BY b.bond_type",
+ "raw": "I need to find the number of carbon-carbon bonds of each bond type (single, double, triple) for carcinogenic molecules.\n\nLet me think through this step by step:\n\n1. First, I need to identify carcinogenic molecules - these are molecules with label '+' in the `molecule` table.\n\n2. For carbon-carbon bonds, I need to:\n   - Find bonds where both connected atoms are carbon atoms\n   - The element of an atom is stored in the `atom` table under the `element` column\n\n3. I need to join the tables:\n   - `molecule` to filter for carcinogenic molecules (label = '+')\n   - `bond` to get bond information\n   - `connected` to link bonds to atoms\n   - `atom` to get the element of each atom involved in the bond\n\n4. For each bond, I need to check if both atoms connected by the bond are carbon (element = 'c')\n\n5. Group by bond type to count how many carbon-carbon bonds of each type exist\n\n6. Return the bond type and the count\n\n```sql\nSELECT \n    b.bond_type,\n    COUNT(*) AS count\nFROM `molecule` m\nJOIN `bond` b ON m.molecule_id = b.molecule_id\nJOIN `connected` c ON b.bond_id = c.bond_id\nJOIN `atom` a1 ON c.atom_id = a1.atom_id\nJOIN `atom` a2 ON c.atom_id2 = a2.atom_id\nWHERE m.label = '+'\n  AND a1.element = 'c'\n  AND a2.element = 'c'\nGROUP BY b.bond_type\nORDER BY b.bond_type;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 804,
+ "completion_tokens": 355,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 483,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 64.16683323300094
+}

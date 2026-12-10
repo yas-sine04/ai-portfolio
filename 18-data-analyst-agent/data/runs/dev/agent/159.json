@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(Consumption) AS average_consumption\nFROM `yearmonth`\nWHERE `CustomerID` = 15621\n  AND `Date` LIKE '2013%'",
+ "raw": "```sql\nSELECT AVG(Consumption) AS average_consumption\nFROM `yearmonth`\nWHERE `CustomerID` = 15621\n  AND `Date` LIKE '2013%'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 762,
+ "completion_tokens": 46,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(Consumption) AS average_consumption\nFROM `yearmonth`\nWHERE `CustomerID` = 15621\n  AND `Date` LIKE '2013%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 159,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 10.797673459997895
+}

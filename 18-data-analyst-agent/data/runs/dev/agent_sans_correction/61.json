@@ -1,0 +1,27 @@
+{
+ "question_id": 61,
+ "db_id": "card_games",
+ "difficulty": "moderate",
+ "sql": "SELECT \n    l.format,\n    DISTINCT c.name\nFROM \n    legalities l\nJOIN \n    cards c ON l.uuid = c.uuid\nWHERE \n    l.status = 'Banned'\nGROUP BY \n    l.format\nORDER BY \n    COUNT(l.uuid) DESC\nLIMIT 1",
+ "error": "SQL syntax error: Invalid expression / Unexpected token. Line 3, Col: 12.",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "legalities",
+   "status",
+   "Banned"
+  ],
+  [
+   "cards",
+   "faceName",
+   "Give"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

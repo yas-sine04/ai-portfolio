@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    sp.`power_name`,\n    COUNT(*) AS count\nFROM \n    `superhero` s\n    JOIN `hero_power` hp ON s.`id` = hp.`hero_id`\n    JOIN `superpower` sp ON hp.`power_id` = sp.`id`\n    JOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE \n    s.`full_name` = 'Richard Milhouse Jones'\n    AND p.`publisher_name` = 'Marvel Comics'\nGROUP BY \n    sp.`power_name`\nORDER BY \n    count DESC",
+ "raw": "```sql\nSELECT \n    sp.`power_name`,\n    COUNT(*) AS count\nFROM \n    `superhero` s\n    JOIN `hero_power` hp ON s.`id` = hp.`hero_id`\n    JOIN `superpower` sp ON hp.`power_id` = sp.`id`\n    JOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE \n    s.`full_name` = 'Richard Milhouse Jones'\n    AND p.`publisher_name` = 'Marvel Comics'\nGROUP BY \n    sp.`power_name`\nORDER BY \n    count DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1351,
+ "completion_tokens": 124,
+ "attempts": 1,
+ "values": [
+  [
+   "superhero",
+   "full_name",
+   "Richard Milhouse Jones"
+  ],
+  [
+   "publisher",
+   "publisher_name",
+   "Marvel Comics"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    sp.`power_name`,\n    COUNT(*) AS count\nFROM \n    `superhero` s\n    JOIN `hero_power` hp ON s.`id` = hp.`hero_id`\n    JOIN `superpower` sp ON hp.`power_id` = sp.`id`\n    JOIN `publisher` p ON s.`publisher_id` = p.`id`\nWHERE \n    s.`full_name` = 'Richard Milhouse Jones'\n    AND p.`publisher_name` = 'Marvel Comics'\nGROUP BY \n    sp.`power_name`\nORDER BY \n    count DESC",
+   "error": "",
+   "n_rows": 7
+  }
+ ],
+ "question_id": 347,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 7,
+ "latency_s": 27.77951139200013
+}

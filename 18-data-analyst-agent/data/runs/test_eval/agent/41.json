@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    s.`School` AS `name`,\n    s.`Street` AS `street address`\nFROM `schools` s\nJOIN `frpm` f ON s.`CDSCode` = f.`CDSCode`\nWHERE f.`Enrollment (K-12)` > f.`Enrollment (Ages 5-17)`\n  AND f.`Enrollment (K-12)` - f.`Enrollment (Ages 5-17)` > 30\n  AND s.`GSserved` LIKE 'K-8'\n  AND s.`EILName` = 'Elementary'",
+ "raw": "```sql\nSELECT \n    s.`School` AS `name`,\n    s.`Street` AS `street address`\nFROM `schools` s\nWHERE s.`GSoffered` = 'K-12'\n  AND s.`GSserved` = 'K-12'\n  AND s.`EILName` = 'Elementary'\n  AND s.`GSserved` LIKE 'K-8'\n  AND (s.`enroll12` - s.`enroll12` > 30) -- This condition is logically flawed; need to fix\n```\n\nWait — there's a logical error in the query above. The condition `s.enroll12 - s.enroll12 > 30` is always false. The actual data for enrollment is not directly in the `schools` table for \"K-12 enrollment\" and \"enrollment of students aged 5-17\".\n\nLooking at the schema:\n\n- The `frpm` table has:\n  - `Enrollment (K-12)`\n  - `Enrollment (Ages 5-17)`\n\n- The `schools` table has:\n  - `GSserved` (grade span served)\n  - `EILName` (educational instruction level name)\n\nWe need:\n- Schools where K-12 enrollment > (enrollment of ages 5-17) by more than 30 students\n- Highest grade of enrollment is grade 8 or below → `GSserved` should be 'K-8' or 'K-12' but only if max grade ≤ 8\n- School must be elementary (EILName = 'Elementary')\n\nBut note: `GSserved` is defined as \"lowest and highest grade of student enrollment\". So if `GSserved = 'K-8'`, then highest grade is 8. If `GSserved = 'K-12'`, highest grade is 12 — which violates the \"grade 8 or below\" rule.\n\nSo we must filter on `GSserved` to be 'K-8' or 'K-12' but only if highest grade ≤ 8 → so only `GSserved = 'K-8'`.\n\nAlso, we need to join `schools` with `frpm` to get the enrollment numbers.\n\nFinal query:\n\n```sql\nSELECT \n    s.`School` AS `name`,\n    s.`Street` AS `street address`\nFROM `schools` s\nJOIN `frpm` f ON s.`CDSCode` = f.`CDSCode`\nWHERE f.`Enrollment (K-12)` > f.`Enrollment (Ages 5-17)`\n  AND f.`Enrollment (K-12)` - f.`Enrollment (Ages 5-17)` > 30\n  AND s.`GSserved` LIKE 'K-8'\n  AND s.`EILName` = 'Elementary';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3208,
+ "completion_tokens": 627,
+ "attempts": 1,
+ "values": [
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ],
+  [
+   "schools",
+   "EILName",
+   "Elementary"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School` AS `name`,\n    s.`Street` AS `street address`\nFROM `schools` s\nJOIN `frpm` f ON s.`CDSCode` = f.`CDSCode`\nWHERE f.`Enrollment (K-12)` > f.`Enrollment (Ages 5-17)`\n  AND f.`Enrollment (K-12)` - f.`Enrollment (Ages 5-17)` > 30\n  AND s.`GSserved` LIKE 'K-8'\n  AND s.`EILName` = 'Elementary'",
+   "error": "",
+   "n_rows": 5
+  }
+ ],
+ "question_id": 41,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 5,
+ "latency_s": 166.35193781999988
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    p.`ID`,\n    p.`Diagnosis`,\n    l.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\nORDER BY \n    l.`DNA-II` DESC",
+ "raw": "```sql\nSELECT \n    p.`ID`,\n    p.`Diagnosis`,\n    l.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\nORDER BY \n    l.`DNA-II` DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1842,
+ "completion_tokens": 74,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.`ID`,\n    p.`Diagnosis`,\n    l.`DNA-II`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Diagnosis` = 'SLE'\nORDER BY \n    l.`DNA-II` DESC",
+   "error": "",
+   "n_rows": 1000
+  }
+ ],
+ "question_id": 444,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3349,
+ "latency_s": 19.97092250100104
+}

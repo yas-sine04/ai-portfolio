@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    c.nationality,\n    COUNT(DISTINCT cr.constructorId) AS constructor_count\nFROM `constructors` c\nLEFT JOIN `results` r ON r.constructorId = c.constructorId\n    AND r.fastestLap IS NOT NULL\n    AND r.fastestLap > 0\nLEFT JOIN `constructorResults` cr ON cr.constructorId = c.constructorId\nWHERE c.nationality IS NOT NULL\nGROUP BY c.nationality\nORDER BY c.nationality",
+ "raw": "```sql\nSELECT \n    c.nationality,\n    COUNT(DISTINCT cr.constructorId) AS constructor_count\nFROM `constructors` c\nLEFT JOIN `results` r ON r.constructorId = c.constructorId\n    AND r.fastestLap IS NOT NULL\n    AND r.fastestLap > 0\nLEFT JOIN `constructorResults` cr ON cr.constructorId = c.constructorId\nWHERE c.nationality IS NOT NULL\nGROUP BY c.nationality\nORDER BY c.nationality;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3169,
+ "completion_tokens": 109,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.nationality,\n    COUNT(DISTINCT cr.constructorId) AS constructor_count\nFROM `constructors` c\nLEFT JOIN `results` r ON r.constructorId = c.constructorId\n    AND r.fastestLap IS NOT NULL\n    AND r.fastestLap > 0\nLEFT JOIN `constructorResults` cr ON cr.constructorId = c.constructorId\nWHERE c.nationality IS NOT NULL\nGROUP BY c.nationality\nORDER BY c.nationality",
+   "error": "",
+   "n_rows": 24
+  }
+ ],
+ "question_id": 275,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 24,
+ "latency_s": 31.926953449001303
+}

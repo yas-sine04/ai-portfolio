@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    s.`School` AS `school_name`,\n    s.`District` AS `district`,\n    s.`County` AS `county`,\n    ss.`AvgScrWrite` AS `average_sat_writing_score`\nFROM \n    `schools` s\nJOIN \n    `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE \n    s.`StatusType` = 'Closed'\n    AND ss.`AvgScrWrite` IS NOT NULL\nORDER BY \n    ss.`AvgScrWrite` DESC\nLIMIT 1 OFFSET 1",
+ "raw": "```sql\nSELECT \n    s.`School` AS `school_name`,\n    s.`District` AS `district`,\n    s.`County` AS `county`,\n    ss.`AvgScrWrite` AS `average_sat_writing_score`\nFROM \n    `schools` s\nJOIN \n    `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE \n    s.`StatusType` = 'Closed'\n    AND ss.`AvgScrWrite` IS NOT NULL\nORDER BY \n    ss.`AvgScrWrite` DESC\nLIMIT 1 OFFSET 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3247,
+ "completion_tokens": 123,
+ "attempts": 1,
+ "values": [
+  [
+   "schools",
+   "StatusType",
+   "Closed"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Active"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Merged"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Pending"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School` AS `school_name`,\n    s.`District` AS `district`,\n    s.`County` AS `county`,\n    ss.`AvgScrWrite` AS `average_sat_writing_score`\nFROM \n    `schools` s\nJOIN \n    `satscores` ss ON s.`CDSCode` = ss.`cds`\nWHERE \n    s.`StatusType` = 'Closed'\n    AND ss.`AvgScrWrite` IS NOT NULL\nORDER BY \n    ss.`AvgScrWrite` DESC\nLIMIT 1 OFFSET 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 30,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 37.16644805599935
+}

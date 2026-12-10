@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed'\n  AND (b.spent / b.amount) = (\n    SELECT MAX(b2.spent / b2.amount)\n    FROM `budget` b2\n    JOIN `event` e2 ON b2.link_to_event = e2.event_id\n    WHERE e2.status = 'Closed'\n  )",
+ "raw": "I need to find closed events that are tied for the highest ratio of total spending to total budget amount.\n\nLet me think through this step by step:\n\n1. First, I need to identify closed events - these are events where `status` = 'Closed' in the `event` table.\n\n2. I need to calculate the ratio of total spending to total budget amount for each event. This ratio will be calculated from the `budget` table, where:\n   - `spent` is the total amount spent\n   - `amount` is the total budget amount\n   - The ratio = `spent` / `amount`\n\n3. Since I need events tied for the highest ratio, I need to:\n   - Calculate the ratio for each event\n   - Find the maximum ratio\n   - Return events that have this maximum ratio\n\n4. The query will join the `event` and `budget` tables on `event_id` and `link_to_event` respectively.\n\n5. Filter for events with status 'Closed'.\n\n6. Calculate the ratio and find the maximum ratio.\n\n7. Return only the event names (since the question asks \"which closed events\").\n\n```sql\nSELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed'\nORDER BY (b.spent / b.amount) DESC\nLIMIT 1;\n```\n\nWait, this only returns the event with the highest ratio, not events tied for the highest ratio. Let me correct this:\n\n```sql\nSELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed'\n  AND (b.spent / b.amount) = (\n    SELECT MAX(b2.spent / b2.amount)\n    FROM `budget` b2\n    JOIN `event` e2 ON b2.link_to_event = e2.event_id\n    WHERE e2.status = 'Closed'\n  );\n```\n\nThis query will return all closed events that have the maximum ratio of spending to budget amount.",
+ "llm_calls": 1,
+ "prompt_tokens": 2206,
+ "completion_tokens": 432,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 299,
+ "db_id": "student_club",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 125.80178674899798
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT p.ViewCount, p.LastEditorDisplayName\nFROM posts p\nWHERE p.Title = 'Computer game datasets'",
+ "raw": "I need to find the view count of a post titled 'Computer game datasets' and the display name of its last editor.\n\nLet me think through this step by step:\n\n1. I need to find a post with the title 'Computer game datasets'\n2. From the posts table, I can get the view count (ViewCount column) and the last editor's display name (LastEditorDisplayName column)\n3. The posts table has a Title column that contains the post title\n4. The posts table has a LastEditorDisplayName column that contains the display name of the last editor\n\nSo I need to:\n- SELECT the ViewCount and LastEditorDisplayName columns\n- FROM the posts table\n- WHERE the Title is 'Computer game datasets'\n\n```sql\nSELECT p.ViewCount, p.LastEditorDisplayName\nFROM posts p\nWHERE p.Title = 'Computer game datasets';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2749,
+ "completion_tokens": 177,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 123,
+ "db_id": "codebase_community",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 38.68906522999998
+}

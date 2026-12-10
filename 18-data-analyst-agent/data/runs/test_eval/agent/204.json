@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `trans` t\nJOIN `client` c ON t.account_id = (SELECT a.account_id FROM `account` a WHERE a.district_id = c.district_id)\nWHERE c.gender = 'M' \n  AND strftime('%Y', c.birth_date) BETWEEN '1974' AND '1976'\n  AND t.k_symbol IS NULL",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `trans` t\nJOIN `client` c ON t.account_id = (SELECT a.account_id FROM `account` a WHERE a.district_id = c.district_id)\nWHERE c.gender = 'M' \n  AND strftime('%Y', c.birth_date) BETWEEN '1974' AND '1976'\n  AND t.k_symbol IS NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1872,
+ "completion_tokens": 86,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `trans` t\nJOIN `client` c ON t.account_id = (SELECT a.account_id FROM `account` a WHERE a.district_id = c.district_id)\nWHERE c.gender = 'M' \n  AND strftime('%Y', c.birth_date) BETWEEN '1974' AND '1976'\n  AND t.k_symbol IS NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 204,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.355072943000096
+}

@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `set_translations` \nWHERE `language` = 'Italian' \n  AND `setCode` IN (\n    SELECT `code` \n    FROM `sets` \n    WHERE `block` = 'Ice Age' \n      AND `mcmName` = 'Ice Age' \n      AND `name` = 'Ice Age'\n  )",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `set_translations` \nWHERE `language` = 'Italian' \n  AND `setCode` IN (\n    SELECT `code` \n    FROM `sets` \n    WHERE `block` = 'Ice Age' \n      AND `mcmName` = 'Ice Age' \n      AND `name` = 'Ice Age'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4181,
+ "completion_tokens": 81,
+ "attempts": 1,
+ "values": [
+  [
+   "sets",
+   "block",
+   "Ice Age"
+  ],
+  [
+   "sets",
+   "mcmName",
+   "Ice Age"
+  ],
+  [
+   "sets",
+   "name",
+   "Ice Age"
+  ],
+  [
+   "foreign_data",
+   "language",
+   "Italian"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Italian"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `set_translations` \nWHERE `language` = 'Italian' \n  AND `setCode` IN (\n    SELECT `code` \n    FROM `sets` \n    WHERE `block` = 'Ice Age' \n      AND `mcmName` = 'Ice Age' \n      AND `name` = 'Ice Age'\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 59,
+ "db_id": "card_games",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 22.245581666000362
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    COUNT(l.`Date`) AS total_laboratory_tests,\n    COUNT(CASE WHEN l.`Date` IS NULL THEN 1 END) AS patients_with_no_laboratory_tests\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Diagnosis` = 'PSS'",
+ "raw": "```sql\nSELECT \n    COUNT(l.`Date`) AS total_laboratory_tests,\n    COUNT(CASE WHEN l.`Date` IS NULL THEN 1 END) AS patients_with_no_laboratory_tests\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Diagnosis` = 'PSS'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1744,
+ "completion_tokens": 79,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    COUNT(l.`Date`) AS total_laboratory_tests,\n    COUNT(CASE WHEN l.`Date` IS NULL THEN 1 END) AS patients_with_no_laboratory_tests\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`Diagnosis` = 'PSS'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 408,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.799734781998268
+}

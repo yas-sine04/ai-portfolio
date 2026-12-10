@@ -1,0 +1,22 @@
+{
+ "question_id": 457,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    p.`Admission` AS `Care Setting`,\n    COUNT(p.`ID`) AS `Patient Count`,\n    ROUND(AVG(JULIANDAY('2026-10-09') - JULIANDAY(p.`Birthday`)) / 365.25, 1) AS `Average Completed Age`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    l.`RBC` < 3.5\nGROUP BY \n    p.`Admission`",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "Laboratory",
+   "CRP",
+   "3.5"
+  ]
+ ],
+ "prompt_tokens": 1808,
+ "completion_tokens": 127,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 33.65416828000161
+}

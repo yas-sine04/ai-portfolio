@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    ROUND(\n        ((r1.`fastestLapSpeed` - r2.`fastestLapSpeed`) * 100.0 / r2.`fastestLapSpeed`), 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `results` r2 ON r1.`raceId` = 853 AND r2.`raceId` = 854\nWHERE r1.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta')\n  AND r2.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta')",
+ "raw": "```sql\nSELECT \n    ROUND(\n        ((r1.`fastestLapSpeed` - r2.`fastestLapSpeed`) * 100.0 / r2.`fastestLapSpeed`), 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `results` r2 ON r1.`raceId` = 853 AND r2.`raceId` = 854\nWHERE r1.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta')\n  AND r2.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta');\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6282,
+ "completion_tokens": 310,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        ((r1.`fastestLapSpeed` - r2.`fastestLapSpeed`) * 100.0 / r2.`fastestLapSpeed`), 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `results` r2 ON r1.`raceId` = 853 AND r2.`raceId` = 854\nWHERE r1.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta')\n  AND r2.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta')",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    ROUND(\n        ((r1.`fastestLapSpeed` - r2.`fastestLapSpeed`) * 100.0 / r2.`fastestLapSpeed`), 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `results` r2 ON r1.`raceId` = 853 AND r2.`raceId` = 854\nWHERE r1.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta')\n  AND r2.`driverId` = (SELECT `driverId` FROM `drivers` WHERE `driverRef` = 'di_resta')",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 240,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 85.38714915700257
+}

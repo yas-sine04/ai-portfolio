@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    s.`School` AS `school_name`,\n    s.`Phone` AS `phone_number`\nFROM \n    `satscores` ss\nJOIN \n    `schools` s ON ss.`cds` = s.`CDSCode`\nWHERE \n    s.`DOCType` = 'Statewide Benefit Charter'\nORDER BY \n    ss.`NumGE1500` DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    s.`School` AS `school_name`,\n    s.`Phone` AS `phone_number`\nFROM \n    `satscores` ss\nJOIN \n    `schools` s ON ss.`cds` = s.`CDSCode`\nWHERE \n    s.`DOCType` = 'Statewide Benefit Charter'\nORDER BY \n    ss.`NumGE1500` DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3182,
+ "completion_tokens": 91,
+ "attempts": 1,
+ "values": [
+  [
+   "frpm",
+   "District Type",
+   "State Board of Education"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "State Board of Education"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "Statewide Benefit Charter"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Statewide Benefit Charter"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School` AS `school_name`,\n    s.`Phone` AS `phone_number`\nFROM \n    `satscores` ss\nJOIN \n    `schools` s ON ss.`cds` = s.`CDSCode`\nWHERE \n    s.`DOCType` = 'Statewide Benefit Charter'\nORDER BY \n    ss.`NumGE1500` DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 15,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 28.230068018005113
+}

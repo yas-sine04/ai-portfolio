@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `types` LIKE '%Creature%' \n  AND `power` IS NOT NULL \n  AND CAST(`power` AS INTEGER) > 3 \n  AND CAST(`power` AS INTEGER) <= 10",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `cards` \nWHERE `types` LIKE '%Creature%' \n  AND `power` IS NOT NULL \n  AND CAST(`power` AS INTEGER) > 3 \n  AND CAST(`power` AS INTEGER) <= 10;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4232,
+ "completion_tokens": 59,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "types",
+   "Creature"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `types` LIKE '%Creature%' \n  AND `power` IS NOT NULL \n  AND CAST(`power` AS INTEGER) > 3 \n  AND CAST(`power` AS INTEGER) <= 10",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 111,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 16.69502741400356
+}

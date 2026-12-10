@@ -1,0 +1,47 @@
+{
+ "question_id": 110,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT AVG(c.`convertedManaCost`) AS average_mana_value\nFROM `cards` c\nJOIN `legalities` l ON c.`uuid` = l.`uuid`\nWHERE l.`format` = 'commander'\n  AND l.`status` = 'Banned'\n  AND c.`types` LIKE '%Creature%'\n  AND c.`edhrecRank` BETWEEN 1 AND 1000",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "legalities",
+   "format",
+   "commander"
+  ],
+  [
+   "sets",
+   "block",
+   "Commander"
+  ],
+  [
+   "sets",
+   "type",
+   "commander"
+  ],
+  [
+   "legalities",
+   "status",
+   "Banned"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ],
+  [
+   "cards",
+   "faceName",
+   "Give"
+  ]
+ ],
+ "prompt_tokens": 4307,
+ "completion_tokens": 91,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 38.85580905500319
+}

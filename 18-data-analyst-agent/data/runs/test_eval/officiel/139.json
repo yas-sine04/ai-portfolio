@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `badges` b\nJOIN `users` u ON b.`UserId` = u.`Id`\nWHERE b.`Name` = 'Yearling'\n  AND u.`Location` LIKE '%India%'\n  AND b.`Date` < '2014-01-01 00:00:00'",
+ "raw": "I need to find the count of users located in India who earned a 'Yearling' badge before January 1, 2014.\n\nLet me think through the steps:\n\n1. The 'Yearling' badge is stored in the `badges` table with a `Name` column that contains the badge name\n2. Users are stored in the `users` table with a `Location` column that contains their location\n3. I need to join these two tables on `UserId` to connect users with their badges\n4. Filter for badges where `Name` = 'Yearling'\n5. Filter for users where `Location` = 'India' (or 'India' in the location field)\n6. Filter for badges obtained before January 1, 2014 (using the `Date` column in the badges table)\n7. Count the number of such users\n\nNote: The location field in the users table is stored as text, so I need to check if it contains \"India\".\n\n```sql\nSELECT COUNT(*)\nFROM `badges` b\nJOIN `users` u ON b.`UserId` = u.`Id`\nWHERE b.`Name` = 'Yearling'\n  AND u.`Location` LIKE '%India%'\n  AND b.`Date` < '2014-01-01 00:00:00';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2804,
+ "completion_tokens": 286,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 139,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 59.038695123000025
+}

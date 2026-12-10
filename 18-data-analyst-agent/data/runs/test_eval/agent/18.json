@@ -1,0 +1,84 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `satscores` s\nJOIN `schools` sc ON s.cds = sc.CDSCode\nWHERE sc.`County` = 'San Francisco'\n  AND sc.`MailCity` = 'San Francisco'\n  AND sc.`DOCType` IN ('Unified School District', 'High School District', 'Elementary School District', 'County Office of Education (COE)')\n  AND (s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`) >= 1500",
+ "raw": "```sql\nSELECT COUNT(*)\nFROM `satscores` s\nJOIN `schools` sc ON s.cds = sc.CDSCode\nWHERE sc.`County` = 'San Francisco'\n  AND sc.`MailCity` = 'San Francisco'\n  AND sc.`DOCType` IN ('Unified School District', 'High School District', 'Elementary School District', 'County Office of Education (COE)')\n  AND (s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`) >= 1500;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3277,
+ "completion_tokens": 117,
+ "attempts": 1,
+ "values": [
+  [
+   "frpm",
+   "District Type",
+   "County Office of Education (COE)"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "County Office of Education (COE)"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "Unified School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Unified School District"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "High School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "High School District"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "Elementary School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Elementary School District"
+  ],
+  [
+   "frpm",
+   "County Name",
+   "San Francisco"
+  ],
+  [
+   "satscores",
+   "cname",
+   "San Francisco"
+  ],
+  [
+   "schools",
+   "County",
+   "San Francisco"
+  ],
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*)\nFROM `satscores` s\nJOIN `schools` sc ON s.cds = sc.CDSCode\nWHERE sc.`County` = 'San Francisco'\n  AND sc.`MailCity` = 'San Francisco'\n  AND sc.`DOCType` IN ('Unified School District', 'High School District', 'Elementary School District', 'County Office of Education (COE)')\n  AND (s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`) >= 1500",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 18,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 33.79556938099995
+}

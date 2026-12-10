@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    sp.power_name,\n    COUNT(*) AS count\nFROM superhero s\nJOIN hero_power hp ON s.id = hp.hero_id\nJOIN superpower sp ON hp.power_id = sp.id\nWHERE s.full_name IS NOT NULL\nGROUP BY sp.power_name\nHAVING COUNT(*) = (\n    SELECT MAX(power_count)\n    FROM (\n        SELECT COUNT(*) AS power_count\n        FROM superhero s2\n        JOIN hero_power hp2 ON s2.id = hp2.hero_id\n        JOIN superpower sp2 ON hp2.power_id = sp2.id\n        WHERE s2.full_name IS NOT NULL\n        GROUP BY sp2.power_name\n    )\n)",
+ "raw": "I need to find the most common superpower among Marvel superheroes with known civilian identities (full names).\n\nLet me think through this step by step:\n\n1. First, I need to identify which superheroes have known civilian identities. This is given by the `full_name` column in the `superhero` table.\n\n2. I need to find which superpowers these heroes have. This requires joining the `superhero` table with the `hero_power` table (which links heroes to their powers) and then with the `superpower` table to get the power names.\n\n3. I need to count how many heroes have each superpower.\n\n4. I need to find the superpowers that are most common (highest count), and if there are ties, include all of them.\n\n5. The output should be the superpower name(s) and their counts.\n\nThe query structure will be:\n- Join `superhero` with `hero_power` on `superhero.id = hero_power.hero_id`\n- Join with `superpower` on `hero_power.power_id = superpower.id`\n- Group by superpower name to count occurrences\n- Order by count in descending order\n- Since we want the most common (and handle ties), we need to include all superpowers with the maximum count\n\n```sql\nSELECT \n    sp.power_name,\n    COUNT(*) AS count\nFROM superhero s\nJOIN hero_power hp ON s.id = hp.hero_id\nJOIN superpower sp ON hp.power_id = sp.id\nWHERE s.full_name IS NOT NULL\nGROUP BY sp.power_name\nHAVING COUNT(*) = (\n    SELECT MAX(power_count)\n    FROM (\n        SELECT COUNT(*) AS power_count\n        FROM superhero s2\n        JOIN hero_power hp2 ON s2.id = hp2.hero_id\n        JOIN superpower sp2 ON hp2.power_id = sp2.id\n        WHERE s2.full_name IS NOT NULL\n        GROUP BY sp2.power_name\n    )\n)\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1317,
+ "completion_tokens": 402,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 347,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 85.77126666099866
+}

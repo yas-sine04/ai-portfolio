@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT id\nFROM cards\nWHERE borderColor IS NULL\n  AND (cardKingdomId IS NULL OR cardKingdomFoilId IS NULL)",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for: \"List the IDs of borderless card printings for which Card Kingdom lacks a regular-version listing or a foil-version listing.\"\n\nLet me break this down:\n\n1. \"borderless card printings\" - this means cards where `borderColor` is NULL or empty (since border color is specified in the schema)\n\n2. \"Card Kingdom lacks a regular-version listing or a foil-version listing\" - this means we need to check if Card Kingdom has either:\n   - No regular version (cardKingdomId is NULL)\n   - No foil version (cardKingdomFoilId is NULL)\n\n3. We need to return the IDs of these cards.\n\nLooking at the schema:\n- The `cards` table has `id` (primary key), `borderColor`, `cardKingdomId`, and `cardKingdomFoilId` fields\n- We need to filter for cards where `borderColor` is NULL (borderless)\n- We need to filter for cards where either `cardKingdomId` is NULL OR `cardKingdomFoilId` is NULL\n\nThe question asks for \"IDs\", so we need to select the `id` column.\n\n```sql\nSELECT id\nFROM cards\nWHERE borderColor IS NULL\n  AND (cardKingdomId IS NULL OR cardKingdomFoilId IS NULL);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4198,
+ "completion_tokens": 286,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 49,
+ "db_id": "card_games",
+ "difficulty": "simple",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 135.70371356599935
+}

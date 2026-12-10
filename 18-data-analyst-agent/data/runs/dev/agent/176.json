@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    t.`team_short_name`,\n    COUNT(DISTINCT t.`id`) AS number_of_clubs,\n    ROUND(AVG(ta.`chanceCreationPassing`), 1) AS average_chance_creation_passing_risk\nFROM \n    `Team` t\nJOIN \n    `Team_Attributes` ta ON t.`team_api_id` = ta.`team_api_id`\nWHERE \n    ta.`chanceCreationPassingClass` = 'Risky'\n    AND ta.`date` LIKE '2014-09-19%'\nGROUP BY \n    t.`team_short_name`\nHAVING \n    COUNT(DISTINCT t.`id`) > 1\nORDER BY \n    average_chance_creation_passing_risk DESC,\n    t.`team_short_name` ASC",
+ "raw": "```sql\nSELECT \n    t.`team_short_name`,\n    COUNT(DISTINCT t.`id`) AS number_of_clubs,\n    ROUND(AVG(ta.`chanceCreationPassing`), 1) AS average_chance_creation_passing_risk\nFROM \n    `Team` t\nJOIN \n    `Team_Attributes` ta ON t.`team_api_id` = ta.`team_api_id`\nWHERE \n    ta.`chanceCreationPassingClass` = 'Risky'\n    AND ta.`date` LIKE '2014-09-19%'\nGROUP BY \n    t.`team_short_name`\nHAVING \n    COUNT(DISTINCT t.`id`) > 1\nORDER BY \n    average_chance_creation_passing_risk DESC,\n    t.`team_short_name` ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5193,
+ "completion_tokens": 170,
+ "attempts": 1,
+ "values": [
+  [
+   "Team_Attributes",
+   "chanceCreationPassingClass",
+   "Risky"
+  ],
+  [
+   "Team_Attributes",
+   "buildUpPlayPassingClass",
+   "Short"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    t.`team_short_name`,\n    COUNT(DISTINCT t.`id`) AS number_of_clubs,\n    ROUND(AVG(ta.`chanceCreationPassing`), 1) AS average_chance_creation_passing_risk\nFROM \n    `Team` t\nJOIN \n    `Team_Attributes` ta ON t.`team_api_id` = ta.`team_api_id`\nWHERE \n    ta.`chanceCreationPassingClass` = 'Risky'\n    AND ta.`date` LIKE '2014-09-19%'\nGROUP BY \n    t.`team_short_name`\nHAVING \n    COUNT(DISTINCT t.`id`) > 1\nORDER BY \n    average_chance_creation_passing_risk DESC,\n    t.`team_short_name` ASC",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 176,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 63.33948754299854
+}

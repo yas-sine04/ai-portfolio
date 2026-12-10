@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    p.`ID`,\n    l.`RNP`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '-'\n    AND (l.`RNP` IS NOT NULL AND l.`RNP` != '')\n    AND (l.`SSA` IS NOT NULL AND l.`SSA` != '0' AND l.`SSA` != '-')\nORDER BY \n    l.`RNP` DESC\nLIMIT 100",
+ "raw": "```sql\nSELECT \n    p.`ID`,\n    l.`RNP`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '-'\n    AND (l.`RNP` IS NOT NULL AND l.`RNP` != '')\n    AND (l.`SSA` IS NOT NULL AND l.`SSA` != '0' AND l.`SSA` != '-')\nORDER BY \n    l.`RNP` DESC\nLIMIT 100;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1790,
+ "completion_tokens": 120,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.`ID`,\n    l.`RNP`\nFROM \n    `Patient` p\nJOIN \n    `Laboratory` l ON p.`ID` = l.`ID`\nWHERE \n    p.`Admission` = '-'\n    AND (l.`RNP` IS NOT NULL AND l.`RNP` != '')\n    AND (l.`SSA` IS NOT NULL AND l.`SSA` != '0' AND l.`SSA` != '-')\nORDER BY \n    l.`RNP` DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 14
+  }
+ ],
+ "question_id": 393,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 14,
+ "latency_s": 32.24753377500019
+}

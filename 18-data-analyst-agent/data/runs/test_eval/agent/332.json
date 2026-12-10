@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    c.colour,\n    COUNT(s.id) AS hero_count,\n    RANK() OVER (ORDER BY COUNT(s.id) DESC, c.colour ASC) AS rank\nFROM \n    `superhero` s\nJOIN \n    `colour` c ON s.eye_colour_id = c.id\nJOIN \n    `publisher` p ON s.publisher_id = p.id\nWHERE \n    p.publisher_name = 'Marvel Comics'\n    AND s.eye_colour_id IS NOT NULL\nGROUP BY \n    c.colour\nORDER BY \n    hero_count DESC, c.colour ASC",
+ "raw": "```sql\nSELECT \n    c.colour,\n    COUNT(s.id) AS hero_count,\n    RANK() OVER (ORDER BY COUNT(s.id) DESC, c.colour ASC) AS rank\nFROM \n    `superhero` s\nJOIN \n    `colour` c ON s.eye_colour_id = c.id\nJOIN \n    `publisher` p ON s.publisher_id = p.id\nWHERE \n    p.publisher_name = 'Marvel Comics'\n    AND s.eye_colour_id IS NOT NULL\nGROUP BY \n    c.colour\nORDER BY \n    hero_count DESC, c.colour ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1231,
+ "completion_tokens": 125,
+ "attempts": 1,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "Marvel Comics"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.colour,\n    COUNT(s.id) AS hero_count,\n    RANK() OVER (ORDER BY COUNT(s.id) DESC, c.colour ASC) AS rank\nFROM \n    `superhero` s\nJOIN \n    `colour` c ON s.eye_colour_id = c.id\nJOIN \n    `publisher` p ON s.publisher_id = p.id\nWHERE \n    p.publisher_name = 'Marvel Comics'\n    AND s.eye_colour_id IS NOT NULL\nGROUP BY \n    c.colour\nORDER BY \n    hero_count DESC, c.colour ASC",
+   "error": "",
+   "n_rows": 19
+  }
+ ],
+ "question_id": 332,
+ "db_id": "superhero",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 19,
+ "latency_s": 33.621961330999966
+}

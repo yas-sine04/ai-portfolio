@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT \n    s.`id`,\n    s.`name`,\n    COUNT(DISTINCT st.`language`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`type` = 'expansion' \n    AND s.`block` = 'Commander'\n    AND s.`releaseDate` LIKE '2020-%'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC",
+ "raw": "```sql\nSELECT \n    s.`id`,\n    s.`name`,\n    COUNT(DISTINCT st.`language`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`type` = 'expansion' \n    AND s.`block` = 'Commander'\n    AND s.`releaseDate` LIKE '2020-%'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 8763,
+ "completion_tokens": 236,
+ "attempts": 2,
+ "values": [
+  [
+   "legalities",
+   "format",
+   "commander"
+  ],
+  [
+   "sets",
+   "block",
+   "Commander"
+  ],
+  [
+   "sets",
+   "type",
+   "commander"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`id`,\n    s.`name`,\n    COUNT(DISTINCT st.`language`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`type` = 'expansion' \n    AND s.`block` = 'Commander'\n    AND s.`releaseDate` LIKE '2020-%'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    s.`id`,\n    s.`name`,\n    COUNT(DISTINCT st.`language`) AS language_count\nFROM `sets` s\nLEFT JOIN `set_translations` st ON s.`code` = st.`setCode`\nWHERE s.`type` = 'expansion' \n    AND s.`block` = 'Commander'\n    AND s.`releaseDate` LIKE '2020-%'\nGROUP BY s.`id`, s.`name`\nORDER BY s.`totalSetSize` DESC, s.`id` ASC",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 115,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 95.6354445049983
+}

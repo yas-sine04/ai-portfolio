@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT DISTINCT c.name\nFROM cards c\nWHERE c.isPromo = 1\n  AND c.otherFaceIds IS NOT NULL\n  AND c.frameVersion = (\n    SELECT MAX(frameVersion)\n    FROM cards\n  )",
+ "raw": "```sql\nSELECT DISTINCT c.name\nFROM cards c\nWHERE c.isPromo = 1\n  AND c.otherFaceIds IS NOT NULL\n  AND c.frameVersion = (\n    SELECT MAX(frameVersion)\n    FROM cards\n  );\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 13150,
+ "completion_tokens": 167,
+ "attempts": 3,
+ "values": [
+  [
+   "cards",
+   "frameEffects",
+   "showcase"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT c.name\nFROM cards c\nJOIN foreign_data f ON c.uuid = f.uuid\nWHERE c.isPromo = 1\n  AND c.otherFaceIds IS NOT NULL\n  AND c.frameVersion = (\n    SELECT MAX(frameVersion)\n    FROM cards\n  )",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT DISTINCT c.name\nFROM cards c\nWHERE c.isPromo = 1\n  AND c.otherFaceIds IS NOT NULL\n  AND c.frameVersion = (\n    SELECT MAX(frameVersion)\n    FROM cards\n  )",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT DISTINCT c.name\nFROM cards c\nWHERE c.isPromo = 1\n  AND c.otherFaceIds IS NOT NULL\n  AND c.frameVersion = (\n    SELECT MAX(frameVersion)\n    FROM cards\n  )",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 97,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 49.90388951100613
+}

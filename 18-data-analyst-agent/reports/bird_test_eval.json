@@ -1,0 +1,86 @@
+{
+ "split": "test_eval",
+ "n": 160,
+ "systems": {
+  "officiel": {
+   "ex": 0.1125,
+   "correct": 18,
+   "ci95": [
+    0.07235575112573997,
+    0.17081570227803536
+   ],
+   "by_difficulty": {
+    "challenging": "16/147",
+    "moderate": "1/11",
+    "simple": "1/2"
+   },
+   "by_db": {
+    "california_schools": "1/16",
+    "card_games": "5/23",
+    "codebase_community": "0/10",
+    "debit_card_specializing": "1/4",
+    "european_football_2": "0/10",
+    "financial": "0/14",
+    "formula_1": "1/17",
+    "student_club": "5/12",
+    "superhero": "0/16",
+    "thrombosis_prediction": "3/27",
+    "toxicology": "2/11"
+   },
+   "issues": {
+    "faux": 116,
+    "refus validation": 6,
+    "vide": 5,
+    "juste": 18,
+    "erreur SQL": 15
+   },
+   "latency_median_s": 96.27613343399935,
+   "llm_calls_mean": 1.0,
+   "corrected_by_retry": 0,
+   "with_values": 0
+  },
+  "agent": {
+   "ex": 0.1125,
+   "correct": 18,
+   "ci95": [
+    0.07235575112573997,
+    0.17081570227803536
+   ],
+   "by_difficulty": {
+    "challenging": "14/147",
+    "moderate": "3/11",
+    "simple": "1/2"
+   },
+   "by_db": {
+    "california_schools": "2/16",
+    "card_games": "2/23",
+    "codebase_community": "1/10",
+    "debit_card_specializing": "1/4",
+    "european_football_2": "1/10",
+    "financial": "0/14",
+    "formula_1": "3/17",
+    "student_club": "3/12",
+    "superhero": "1/16",
+    "thrombosis_prediction": "2/27",
+    "toxicology": "2/11"
+   },
+   "issues": {
+    "faux": 130,
+    "erreur SQL": 2,
+    "vide": 8,
+    "juste": 18,
+    "refus validation": 1,
+    "délai": 1
+   },
+   "latency_median_s": 28.496230190000006,
+   "llm_calls_mean": 1.26875,
+   "corrected_by_retry": 3,
+   "with_values": 109
+  }
+ },
+ "mcnemar_agent_vs_officiel": {
+  "seul_premier": 10,
+  "seul_second": 10,
+  "p": 1.0
+ }
+}

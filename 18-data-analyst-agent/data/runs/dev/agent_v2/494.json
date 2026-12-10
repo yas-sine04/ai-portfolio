@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    a.`element` AS element,\n    COUNT(c.`bond_id`) AS count\nFROM `atom` a\nJOIN `connected` c ON a.`atom_id` = c.`atom_id`\nJOIN `bond` b ON c.`bond_id` = b.`bond_id`\nJOIN `molecule` m ON a.`molecule_id` = m.`molecule_id`\nWHERE a.`element` = 'c'\n  AND b.`bond_type` IN ('=', '===')\n  AND m.`label` = '-'\nGROUP BY a.`element`",
+ "raw": "```sql\nSELECT \n    a.`element` AS element,\n    COUNT(c.`bond_id`) AS count\nFROM `atom` a\nJOIN `connected` c ON a.`atom_id` = c.`atom_id`\nJOIN `bond` b ON c.`bond_id` = b.`bond_id`\nJOIN `molecule` m ON a.`molecule_id` = m.`molecule_id`\nWHERE a.`element` = 'c'\n  AND b.`bond_type` IN ('=', '===')\n  AND m.`label` = '-'\nGROUP BY a.`element`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 794,
+ "completion_tokens": 122,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    a.`element` AS element,\n    COUNT(c.`bond_id`) AS count\nFROM `atom` a\nJOIN `connected` c ON a.`atom_id` = c.`atom_id`\nJOIN `bond` b ON c.`bond_id` = b.`bond_id`\nJOIN `molecule` m ON a.`molecule_id` = m.`molecule_id`\nWHERE a.`element` = 'c'\n  AND b.`bond_type` IN ('=', '===')\n  AND m.`label` = '-'\nGROUP BY a.`element`",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 494,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.151787249000336
+}

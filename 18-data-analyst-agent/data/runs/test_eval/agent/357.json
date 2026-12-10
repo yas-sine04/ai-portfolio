@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT AVG(h.weight_kg) \nFROM `superhero` h\nJOIN `race` r ON h.race_id = r.id\nWHERE h.weight_kg IS NOT NULL\n  AND NOT EXISTS (\n    SELECT 1 \n    FROM `superhero` h2 \n    JOIN `race` r2 ON h2.race_id = r2.id \n    JOIN `gender` g ON h2.gender_id = g.id \n    WHERE g.gender = 'Female' \n      AND r2.id = r.id\n  )",
+ "raw": "```sql\nSELECT AVG(h.weight_kg) \nFROM `superhero` h\nJOIN `race` r ON h.race_id = r.id\nWHERE h.weight_kg IS NOT NULL\n  AND NOT EXISTS (\n    SELECT 1 \n    FROM `superhero` h2 \n    JOIN `race` r2 ON h2.race_id = r2.id \n    JOIN `gender` g ON h2.gender_id = g.id \n    WHERE g.gender = 'Female' \n      AND r2.id = r.id\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1241,
+ "completion_tokens": 115,
+ "attempts": 1,
+ "values": [
+  [
+   "gender",
+   "gender",
+   "Female"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(h.weight_kg) \nFROM `superhero` h\nJOIN `race` r ON h.race_id = r.id\nWHERE h.weight_kg IS NOT NULL\n  AND NOT EXISTS (\n    SELECT 1 \n    FROM `superhero` h2 \n    JOIN `race` r2 ON h2.race_id = r2.id \n    JOIN `gender` g ON h2.gender_id = g.id \n    WHERE g.gender = 'Female' \n      AND r2.id = r.id\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 357,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 25.02496281799995
+}

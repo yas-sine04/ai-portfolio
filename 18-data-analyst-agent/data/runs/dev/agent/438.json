@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT DISTINCT p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`GPT` <= 60\n  AND l.`RNP` = '16'\nORDER BY \n    (SELECT MAX(l2.`GPT`) \n     FROM `Laboratory` l2 \n     WHERE l2.`ID` = p.`ID` \n       AND l2.`GPT` <= 60) DESC,\n    p.`ID` ASC\nLIMIT 3",
+ "raw": "```sql\nSELECT DISTINCT p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`GPT` <= 60\n  AND l.`RNP` = '16'\nORDER BY \n    (SELECT MAX(l2.`GPT`) \n     FROM `Laboratory` l2 \n     WHERE l2.`ID` = p.`ID` \n       AND l2.`GPT` <= 60) DESC,\n    p.`ID` ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1822,
+ "completion_tokens": 118,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT p.`Birthday`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`GPT` <= 60\n  AND l.`RNP` = '16'\nORDER BY \n    (SELECT MAX(l2.`GPT`) \n     FROM `Laboratory` l2 \n     WHERE l2.`ID` = p.`ID` \n       AND l2.`GPT` <= 60) DESC,\n    p.`ID` ASC\nLIMIT 3",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 438,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 34.31480230200032
+}

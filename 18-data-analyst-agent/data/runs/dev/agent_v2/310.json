@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    e.`event_name`,\n    e.`location`,\n    COUNT(DISTINCT a.`link_to_member`) AS member_count\nFROM `event` e\nJOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE e.`event_name` IN ('Fall Budget Review', 'Spring Budget Review')\n    AND e.`type` = 'Budget'\n    AND e.`event_name` LIKE '%Budget Review'\nGROUP BY e.`event_name`, e.`location`",
+ "raw": "```sql\nSELECT \n    e.`event_name`,\n    e.`location`,\n    COUNT(DISTINCT a.`link_to_member`) AS member_count\nFROM `event` e\nJOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE e.`event_name` IN ('Fall Budget Review', 'Spring Budget Review')\n    AND e.`type` = 'Budget'\n    AND e.`event_name` LIKE '%Budget Review'\nGROUP BY e.`event_name`, e.`location`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2305,
+ "completion_tokens": 107,
+ "attempts": 1,
+ "values": [
+  [
+   "event",
+   "event_name",
+   "Fall Budget Review"
+  ],
+  [
+   "event",
+   "event_name",
+   "Spring Budget Review"
+  ],
+  [
+   "event",
+   "type",
+   "Budget"
+  ],
+  [
+   "zip_code",
+   "city",
+   "Spring"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    e.`event_name`,\n    e.`location`,\n    COUNT(DISTINCT a.`link_to_member`) AS member_count\nFROM `event` e\nJOIN `attendance` a ON e.`event_id` = a.`link_to_event`\nWHERE e.`event_name` IN ('Fall Budget Review', 'Spring Budget Review')\n    AND e.`type` = 'Budget'\n    AND e.`event_name` LIKE '%Budget Review'\nGROUP BY e.`event_name`, e.`location`",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 310,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.0080441099999
+}

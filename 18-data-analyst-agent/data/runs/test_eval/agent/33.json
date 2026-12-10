@@ -1,0 +1,84 @@
+{
+ "sql": "SELECT AVG(CAST((SELECT COUNT(*) FROM schools WHERE `County` = 'San Diego' AND `OpenDate` LIKE '1980-%') AS REAL) / 12.0) AS average_schools_per_month",
+ "raw": "```sql\nSELECT AVG(CAST((SELECT COUNT(*) FROM schools WHERE `County` = 'San Diego' AND `OpenDate` LIKE '1980-%') AS REAL) / 12.0) AS average_schools_per_month\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3273,
+ "completion_tokens": 54,
+ "attempts": 1,
+ "values": [
+  [
+   "frpm",
+   "District Type",
+   "Elementary School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Elementary School District"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "High School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "High School District"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "Unified School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Unified School District"
+  ],
+  [
+   "frpm",
+   "County Name",
+   "San Diego"
+  ],
+  [
+   "satscores",
+   "cname",
+   "San Diego"
+  ],
+  [
+   "schools",
+   "County",
+   "San Diego"
+  ],
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ],
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(CAST((SELECT COUNT(*) FROM schools WHERE `County` = 'San Diego' AND `OpenDate` LIKE '1980-%') AS REAL) / 12.0) AS average_schools_per_month",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 33,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.570629301997542
+}

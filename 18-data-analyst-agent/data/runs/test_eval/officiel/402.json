@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(COUNT(CASE WHEN strftime('%Y', Birthday) >= '1960' THEN 1 END) AS REAL) * 100.0 / COUNT(*) AS percentage\nFROM `Patient`\nWHERE `Diagnosis` = 'PSS'",
+ "raw": "I need to find the percentage of patients with psoriatic arthritis who were born in 1960 or later.\n\nLet me think through this step by step:\n\n1. First, I need to identify patients with the diagnosis \"PSS\" (which stands for Psoriatic arthritis based on the example in the schema)\n2. I need to filter these patients to only those born in 1960 or later\n3. I need to calculate the percentage of these patients relative to all patients with psoriatic arthritis\n\nLooking at the schema:\n- The `Patient` table has the `Diagnosis` column where I can filter for \"PSS\" (psoriatic arthritis)\n- The `Patient` table has the `Birthday` column to check the birth year\n- I need to count patients with diagnosis \"PSS\" born in 1960 or later\n- I need to count total patients with diagnosis \"PSS\"\n- Then calculate the percentage\n\nTo get the birth year from the birthday, I can use the SUBSTR function on the DATE column to extract the year.\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN strftime('%Y', Birthday) >= '1960' THEN 1 END) AS REAL) * 100.0 / COUNT(*) AS percentage\nFROM `Patient`\nWHERE `Diagnosis` = 'PSS';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1782,
+ "completion_tokens": 287,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 402,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 46.80649430900121
+}

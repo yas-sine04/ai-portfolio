@@ -1,0 +1,22 @@
+{
+ "question_id": 76,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(*) \nFROM `cards` \nWHERE `borderColor` = 'white' \n  AND `power` IS NOT NULL \n  AND `power` < '3'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "cards",
+   "borderColor",
+   "white"
+  ]
+ ],
+ "prompt_tokens": 4201,
+ "completion_tokens": 42,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 21.36475890300062
+}

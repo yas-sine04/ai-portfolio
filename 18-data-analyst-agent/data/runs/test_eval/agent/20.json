@@ -1,0 +1,89 @@
+{
+ "sql": "SELECT \n    COALESCE(s.district, s2.district) AS `district`,\n    a.`first_name` AS `first_name`,\n    COUNT(s3.CDSCode) AS `number_of_schools`\nFROM \n    (SELECT DISTINCT `dname` AS `district` \n     FROM `satscores` \n     WHERE `cname` IN ('Amador', 'Madera') \n     UNION \n     SELECT DISTINCT `District` AS `district` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS s\nFULL OUTER JOIN \n    `schools` s2 \n    ON s2.`District` = s.`district` \n    AND s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nFULL OUTER JOIN \n    `schools` s3 \n    ON s3.`CDSCode` = s2.`CDSCode`\nFULL OUTER JOIN \n    (SELECT DISTINCT `AdmFName1` AS `first_name` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS a \n    ON 1=1\nWHERE \n    s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nGROUP BY \n    s.`district`, \n    a.`first_name`\nORDER BY \n    a.`first_name` ASC, \n    COUNT(s3.CDSCode) DESC\nLIMIT 2",
+ "raw": "```sql\nSELECT \n    COALESCE(s.district, s2.district) AS `district`,\n    a.`first_name` AS `first_name`,\n    COUNT(s3.CDSCode) AS `number_of_schools`\nFROM \n    (SELECT DISTINCT `dname` AS `district` \n     FROM `satscores` \n     WHERE `cname` IN ('Amador', 'Madera') \n     UNION \n     SELECT DISTINCT `District` AS `district` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS s\nFULL OUTER JOIN \n    `schools` s2 \n    ON s2.`District` = s.`district` \n    AND s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nFULL OUTER JOIN \n    `schools` s3 \n    ON s3.`CDSCode` = s2.`CDSCode`\nFULL OUTER JOIN \n    (SELECT DISTINCT `AdmFName1` AS `first_name` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS a \n    ON 1=1\nWHERE \n    s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nGROUP BY \n    s.`district`, \n    a.`first_name`\nORDER BY \n    a.`first_name` ASC, \n    COUNT(s3.CDSCode) DESC\nLIMIT 2;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 7141,
+ "completion_tokens": 879,
+ "attempts": 2,
+ "values": [
+  [
+   "frpm",
+   "District Type",
+   "Unified School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Unified School District"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "Elementary School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "Elementary School District"
+  ],
+  [
+   "frpm",
+   "District Type",
+   "High School District"
+  ],
+  [
+   "schools",
+   "DOCType",
+   "High School District"
+  ],
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ],
+  [
+   "frpm",
+   "County Name",
+   "Amador"
+  ],
+  [
+   "satscores",
+   "cname",
+   "Amador"
+  ],
+  [
+   "schools",
+   "County",
+   "Amador"
+  ],
+  [
+   "frpm",
+   "County Name",
+   "Madera"
+  ],
+  [
+   "satscores",
+   "cname",
+   "Madera"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    COALESCE(s.district, s2.district) AS `district`,\n    a.`first_name` AS `first_name`,\n    COUNT(s.CDSCode) AS `number_of_schools`\nFROM \n    (SELECT DISTINCT `dname` AS `district` \n     FROM `satscores` \n     WHERE `cname` IN ('Amador', 'Madera') \n     UNION \n     SELECT DISTINCT `District` AS `district` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS s\nFULL OUTER JOIN \n    `schools` s2 \n    ON s2.`District` = s.`district` \n    AND s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nFULL OUTER JOIN \n    `schools` s3 \n    ON s3.`CDSCode` = s2.`CDSCode`\nFULL OUTER JOIN \n    (SELECT DISTINCT `AdmFName1` AS `first_name` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS a \n    ON 1=1\nWHERE \n    s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nGROUP BY \n    s.`district`, \n    a.`first_name`\nORDER BY \n    a.`first_name` ASC, \n    COUNT(s2.CDSCode) DESC\nLIMIT 2",
+   "error": "no such column: s.CDSCode",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    COALESCE(s.district, s2.district) AS `district`,\n    a.`first_name` AS `first_name`,\n    COUNT(s3.CDSCode) AS `number_of_schools`\nFROM \n    (SELECT DISTINCT `dname` AS `district` \n     FROM `satscores` \n     WHERE `cname` IN ('Amador', 'Madera') \n     UNION \n     SELECT DISTINCT `District` AS `district` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS s\nFULL OUTER JOIN \n    `schools` s2 \n    ON s2.`District` = s.`district` \n    AND s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nFULL OUTER JOIN \n    `schools` s3 \n    ON s3.`CDSCode` = s2.`CDSCode`\nFULL OUTER JOIN \n    (SELECT DISTINCT `AdmFName1` AS `first_name` \n     FROM `schools` \n     WHERE `County` IN ('Amador', 'Madera') \n       AND `DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')) AS a \n    ON 1=1\nWHERE \n    s2.`County` IN ('Amador', 'Madera') \n    AND s2.`DOCType` IN ('Unified School District', 'Elementary School District', 'High School District', 'County Office of Education (COE)')\nGROUP BY \n    s.`district`, \n    a.`first_name`\nORDER BY \n    a.`first_name` ASC, \n    COUNT(s3.CDSCode) DESC\nLIMIT 2",
+   "error": "",
+   "n_rows": 2
+  }
+ ],
+ "question_id": 20,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 211.1622331940016
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT ROUND(AVG(JULIANDAY(e.`Examination Date`) - JULIANDAY(p.`First Date`)))\nFROM `Patient` p\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '+'",
+ "raw": "I need to find the average delay in days between a patient's first hospital visit and their first examination for admitted patients.\n\nLet me think through this step by step:\n\n1. First, I need to identify admitted patients - these are patients where `Admission` = '+' in the `Patient` table.\n\n2. I need to find the first hospital visit date (which is `First Date` in the Patient table) and the first examination date (which is `Examination Date` in the Examination table).\n\n3. Since a patient might have multiple examinations, I need to find the first examination date for each patient. This means I need to join the Patient and Examination tables on `ID`, and then get the earliest examination date for each patient.\n\n4. The delay is calculated as: (Examination Date - First Date) in days.\n\n5. I need to calculate the average of these delays across all admitted patients.\n\n6. The result should be rounded to the nearest whole number.\n\nHere's my approach:\n- Join Patient and Examination tables on ID\n- Filter for patients where Admission = '+'\n- For each patient, find the earliest examination date (using MIN since we want the first examination)\n- Calculate the difference in days between the first examination date and first hospital visit date\n- Average these differences and round to nearest whole number\n\n```sql\nSELECT ROUND(AVG(JULIANDAY(e.`Examination Date`) - JULIANDAY(p.`First Date`)))\nFROM `Patient` p\nJOIN `Examination` e ON p.`ID` = e.`ID`\nWHERE p.`Admission` = '+';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1808,
+ "completion_tokens": 331,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 412,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 50.76874325499921
+}

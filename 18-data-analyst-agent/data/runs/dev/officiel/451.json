@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM Patient \nWHERE SEX = 'F' \n  AND `First Date` >= '1998-01-01' \n  AND `First Date` <= '1998-12-31' \n  AND Admission = '+'",
+ "raw": "I need to find the number of female patients whose first visit to the hospital fell in 1998 and who were admitted to the hospital.\n\nLet me break down the requirements:\n1. Patients must be female (SEX = 'F')\n2. Their first visit (First Date) must be in 1998 (between '1998-01-01' and '1998-12-31')\n3. They must have been admitted to the hospital (Admission = '+')\n4. Only count patients where sex is recorded as female (if no sex entry, don't count)\n\nThe relevant table is `Patient` with columns:\n- `SEX` for gender\n- `First Date` for when the patient first visited\n- `Admission` for whether they were admitted or followed as outpatient\n\nSteps to write the query:\n1. SELECT COUNT(*) to get the number of patients\n2. FROM Patient table\n3. WHERE SEX = 'F' (only female patients)\n4. AND First Date is between '1998-01-01' and '1998-12-31'\n5. AND Admission = '+' (admitted to hospital)\n\n```sql\nSELECT COUNT(*) \nFROM Patient \nWHERE SEX = 'F' \n  AND `First Date` >= '1998-01-01' \n  AND `First Date` <= '1998-12-31' \n  AND Admission = '+';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1827,
+ "completion_tokens": 320,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 451,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 73.93667243000164
+}

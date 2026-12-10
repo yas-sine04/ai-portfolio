@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    m.college AS college, \n    COUNT(m.major_id) AS number_of_majors\nFROM \n    `member` AS mem\nJOIN \n    `major` AS m ON mem.`link_to_major` = m.`major_id`\nGROUP BY \n    m.college\nORDER BY \n    college ASC",
+ "raw": "```sql\nSELECT \n    m.college AS college, \n    COUNT(m.major_id) AS number_of_majors\nFROM \n    `member` AS mem\nJOIN \n    `major` AS m ON mem.`link_to_major` = m.`major_id`\nGROUP BY \n    m.college\nORDER BY \n    college ASC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2257,
+ "completion_tokens": 73,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    m.college AS college, \n    COUNT(m.major_id) AS number_of_majors\nFROM \n    `member` AS mem\nJOIN \n    `major` AS m ON mem.`link_to_major` = m.`major_id`\nGROUP BY \n    m.college\nORDER BY \n    college ASC",
+   "error": "",
+   "n_rows": 8
+  }
+ ],
+ "question_id": 320,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 8,
+ "latency_s": 19.49057690000018
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    s.superhero_name,\n    p.publisher_name\nFROM superhero s\nJOIN colour c_eye ON s.eye_colour_id = c_eye.id\nJOIN colour c_hair ON s.hair_colour_id = c_hair.id\nJOIN colour c_skin ON s.skin_colour_id = c_skin.id\nJOIN publisher p ON s.publisher_id = p.id\nWHERE s.eye_colour_id = s.hair_colour_id \n  AND s.hair_colour_id = s.skin_colour_id",
+ "raw": "I need to find superheroes whose known eye, hair, and skin colours are all the same, along with their publisher names.\n\nLet me think through this step by step:\n\n1. I need to join the `superhero` table with the `colour` table to get eye, hair, and skin colours\n2. The superhero table has foreign keys for eye_colour_id, hair_colour_id, and skin_colour_id that reference the colour table\n3. I need to find superheroes where eye_colour_id = hair_colour_id = skin_colour_id (all the same colour)\n4. I also need to include the publisher name, which is in the publisher table and linked through publisher_id in the superhero table\n\nThe query structure:\n- Start with the superhero table\n- Join with colour table for eye colour (using eye_colour_id)\n- Join with colour table for hair colour (using hair_colour_id) \n- Join with colour table for skin colour (using skin_colour_id)\n- Join with publisher table (using publisher_id)\n- Filter where eye_colour_id = hair_colour_id = skin_colour_id\n- Select superhero name and publisher name\n\n```sql\nSELECT \n    s.superhero_name,\n    p.publisher_name\nFROM superhero s\nJOIN colour c_eye ON s.eye_colour_id = c_eye.id\nJOIN colour c_hair ON s.hair_colour_id = c_hair.id\nJOIN colour c_skin ON s.skin_colour_id = c_skin.id\nJOIN publisher p ON s.publisher_id = p.id\nWHERE s.eye_colour_id = s.hair_colour_id \n  AND s.hair_colour_id = s.skin_colour_id;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1257,
+ "completion_tokens": 331,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 339,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 157,
+ "latency_s": 45.80588159099989
+}

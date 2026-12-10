@@ -1,0 +1,16 @@
+{
+ "question_id": 477,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN a.element = 'cl' THEN 1 END) / COUNT(*) * 100.0, \n        4\n    ) AS percentage\nFROM `atom` a\nJOIN `molecule` m ON a.molecule_id = m.molecule_id\nJOIN `bond` b ON m.molecule_id = b.molecule_id\nWHERE b.bond_type = '-'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 680,
+ "completion_tokens": 99,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.143381440000667
+}

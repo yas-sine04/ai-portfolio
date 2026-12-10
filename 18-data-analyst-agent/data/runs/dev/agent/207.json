@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `district` d ON a.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'north Bohemia'\n  AND t.bank = 'AB'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `district` d ON a.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'north Bohemia'\n  AND t.bank = 'AB';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1886,
+ "completion_tokens": 68,
+ "attempts": 1,
+ "values": [
+  [
+   "district",
+   "A3",
+   "north Bohemia"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT a.account_id)\nFROM `account` a\nJOIN `district` d ON a.district_id = d.district_id\nJOIN `trans` t ON a.account_id = t.account_id\nWHERE d.A3 = 'north Bohemia'\n  AND t.bank = 'AB'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 207,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 17.584831077998388
+}

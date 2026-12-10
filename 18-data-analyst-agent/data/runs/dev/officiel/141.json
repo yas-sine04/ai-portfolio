@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT p.Title, COUNT(pl.RelatedPostId) AS related_post_count\nFROM posts p\nJOIN postLinks pl ON p.Id = pl.PostId\nWHERE p.Title LIKE '%principal component scores%'\nGROUP BY p.Title\nHAVING COUNT(pl.RelatedPostId) = (\n    SELECT MAX(related_count)\n    FROM (\n        SELECT COUNT(pl2.RelatedPostId) AS related_count\n        FROM posts p2\n        JOIN postLinks pl2 ON p2.Id = pl2.PostId\n        WHERE p2.Title LIKE '%principal component scores%'\n        GROUP BY p2.Id\n    ) AS counts\n)",
+ "raw": "I need to find posts with titles containing \"principal component scores\" that have the most related posts linked to them.\n\nLet me think through this step by step:\n\n1. First, I need to identify posts whose titles contain \"principal component scores\". This information is in the `posts` table in the `Title` column.\n\n2. I need to find related posts for each of these posts. The relationship between posts is stored in the `postLinks` table, where `PostId` is the original post and `RelatedPostId` is the related post.\n\n3. For each post that matches the title condition, I need to count how many related posts are linked to it.\n\n4. I need to find the post with the maximum count of related posts, and if there are ties, include all of them.\n\n5. The output should include the post title and the count of related posts.\n\nHere's my approach:\n- Join the `posts` table with the `postLinks` table on `posts.Id = postLinks.PostId`\n- Filter posts where `Title` contains 'principal component scores'\n- Group by the post title to count related posts\n- Order by the count in descending order\n- Use LIMIT and OFFSET or a subquery to get only the posts with the maximum count (and include ties)\n\n```sql\nSELECT p.Title, COUNT(pl.RelatedPostId) AS related_post_count\nFROM posts p\nJOIN postLinks pl ON p.Id = pl.PostId\nWHERE p.Title LIKE '%principal component scores%'\nGROUP BY p.Title\nHAVING COUNT(pl.RelatedPostId) = (\n    SELECT MAX(related_count)\n    FROM (\n        SELECT COUNT(pl2.RelatedPostId) AS related_count\n        FROM posts p2\n        JOIN postLinks pl2 ON p2.Id = pl2.PostId\n        WHERE p2.Title LIKE '%principal component scores%'\n        GROUP BY p2.Id\n    ) AS counts\n)\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2816,
+ "completion_tokens": 397,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 141,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 111.89257301299949
+}

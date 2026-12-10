@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    ROUND(\n        ((r1.fastestLapSpeed - r2.fastestLapSpeed) / r2.fastestLapSpeed) * 100.0, 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `drivers` d ON r1.driverId = d.driverId\nJOIN `results` r2 ON r2.driverId = d.driverId\nWHERE d.surname = 'di Resta' \n    AND d.forename = 'Paul'\n    AND r1.raceId = 853\n    AND r2.raceId = 854",
+ "raw": "```sql\nSELECT \n    ROUND(\n        ((r1.fastestLapSpeed - r2.fastestLapSpeed) / r2.fastestLapSpeed) * 100.0, 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `drivers` d ON r1.driverId = d.driverId\nJOIN `results` r2 ON r2.driverId = d.driverId\nWHERE d.surname = 'di Resta' \n    AND d.forename = 'Paul'\n    AND r1.raceId = 853\n    AND r2.raceId = 854;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3135,
+ "completion_tokens": 137,
+ "attempts": 1,
+ "values": [
+  [
+   "drivers",
+   "surname",
+   "di Resta"
+  ],
+  [
+   "drivers",
+   "forename",
+   "Paul"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        ((r1.fastestLapSpeed - r2.fastestLapSpeed) / r2.fastestLapSpeed) * 100.0, 2\n    ) AS percentage_increase\nFROM `results` r1\nJOIN `drivers` d ON r1.driverId = d.driverId\nJOIN `results` r2 ON r2.driverId = d.driverId\nWHERE d.surname = 'di Resta' \n    AND d.forename = 'Paul'\n    AND r1.raceId = 853\n    AND r2.raceId = 854",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 240,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 34.1733049100003
+}

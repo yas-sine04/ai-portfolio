@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM Patient p\nJOIN Laboratory l ON p.ID = l.ID\nWHERE p.SEX = 'F'\n  AND CAST(l.RNP AS REAL) > 64\n  AND l.CPK < 250\n  AND l.Date = (\n      SELECT MAX(l2.Date)\n      FROM Laboratory l2\n      WHERE l2.ID = p.ID\n  )",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n- The number of female patients\n- Where the most recent anti-ribonuclear protein (RNP) measurement was above 64\n- And whose CPK was below 250 in the same laboratory record\n\nLet me break down the requirements:\n\n1. I need to identify female patients (SEX = 'F' in the Patient table)\n2. I need to find the most recent (latest) laboratory test for each patient\n3. I need to check if RNP > 64 and CPK < 250 in that most recent record\n\nKey points:\n- Anti-ribonuclear protein is stored in the Laboratory table as `RNP` (text field)\n- CPK is stored in the Laboratory table as `CPK` (integer field)\n- The Laboratory table has a `Date` column to determine the most recent measurement\n- I need to join Patient and Laboratory tables on ID\n\nSteps to write the query:\n1. Join Patient and Laboratory tables on ID\n2. Filter for female patients (Patient.SEX = 'F')\n3. For each patient, find the most recent laboratory record (latest Date)\n4. Check if RNP > 64 and CPK < 250 in that record\n5. Count the number of such patients\n\nSince we want the most recent measurement for each patient, I'll use a subquery or window function to get the latest date for each patient, then filter based on the conditions.\n\n```sql\nSELECT COUNT(*) \nFROM (\n    SELECT p.ID, l.RNP, l.CPK\n    FROM Patient p\n    JOIN Laboratory l ON p.ID = l.ID\n    WHERE p.SEX = 'F'\n      AND l.RNP > '64' \n      AND l.CPK < 250\n      AND l.Date = (\n          SELECT MAX(l2.Date)\n          FROM Laboratory l2\n          WHERE l2.ID = p.ID\n      )\n) AS filtered_patients;\n```\n\nWait, I need to be more careful about the RNP field. The RNP field is TEXT, and I need to compare it numerically. Also, the condition \"above 64\" means strictly greater than 64.\n\nLet me revise:\n\n```sql\nSELECT COUNT(*) \nFROM Patient p\nJOIN Laboratory l ON p.ID = l.ID\nWHERE p.SEX = 'F'\n  AND CAST(l.RNP AS REAL) > 64\n  AND l.CPK < 250\n  AND l.Date = (\n      SELECT MAX(l2.Date)\n      FROM Laboratory l2\n      WHERE l2.ID = p.ID\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1870,
+ "completion_tokens": 561,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 447,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 88.30509789100142
+}

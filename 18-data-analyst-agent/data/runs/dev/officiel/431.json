@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    COUNT(CASE WHEN l.`T-BIL` IS NOT NULL THEN 1 END) AS patients_with_lab_results,\n    COUNT(CASE WHEN l.`T-BIL` IS NOT NULL AND l.`T-BIL` >= 2.0 THEN 1 END) AS patients_with_elevated_bilirubin\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` IS NULL",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Count of patients whose sex is not recorded (sex is NULL)\n2. Among those patients, count how many have at least one laboratory result on file\n3. Among those patients who have at least one laboratory result, count how many have at least one laboratory result showing elevated total bilirubin (total bilirubin ≥ 2.0)\n\nLet me trace through the schema:\n- Patient table has `SEX` column where NULL means sex is not recorded\n- Laboratory table has `T-BIL` column for total bilirubin\n- Both tables are linked by `ID`\n\nSteps:\n1. First, I need to identify patients where sex is not recorded (SEX IS NULL)\n2. Join Patient and Laboratory tables on ID\n3. Count patients with no lab results (where Laboratory is NULL)\n4. Count patients with lab results where T-BIL ≥ 2.0\n\nSince the question asks for two counts:\n- Count of patients with unrecorded sex AND at least one lab result\n- Count of those patients with unrecorded sex AND at least one lab result showing elevated bilirubin\n\nI need to use a subquery or conditional aggregation to get both counts.\n\n```sql\nSELECT \n    COUNT(CASE WHEN l.`T-BIL` IS NOT NULL THEN 1 END) AS patients_with_lab_results,\n    COUNT(CASE WHEN l.`T-BIL` IS NOT NULL AND l.`T-BIL` >= 2.0 THEN 1 END) AS patients_with_elevated_bilirubin\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` IS NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1820,
+ "completion_tokens": 367,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 431,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 85.27686261800045
+}

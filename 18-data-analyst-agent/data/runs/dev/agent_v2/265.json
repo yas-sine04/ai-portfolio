@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nWHERE d.`forename` IN (\n    SELECT forename \n    FROM `drivers` \n    GROUP BY forename \n    HAVING COUNT(*) > 1\n)\nAND d.`code` IS NULL\nAND q.`q1` IS NOT NULL\nAND CAST(SUBSTR(q.`q1`, 1, 2) AS REAL) > 120.0",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nWHERE d.`forename` IN (\n    SELECT forename \n    FROM `drivers` \n    GROUP BY forename \n    HAVING COUNT(*) > 1\n)\nAND d.`code` IS NULL\nAND q.`q1` IS NOT NULL\nAND CAST(SUBSTR(q.`q1`, 1, 2) AS REAL) > 120.0\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3179,
+ "completion_tokens": 113,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `qualifying` q\nJOIN `drivers` d ON q.`driverId` = d.`driverId`\nWHERE d.`forename` IN (\n    SELECT forename \n    FROM `drivers` \n    GROUP BY forename \n    HAVING COUNT(*) > 1\n)\nAND d.`code` IS NULL\nAND q.`q1` IS NOT NULL\nAND CAST(SUBSTR(q.`q1`, 1, 2) AS REAL) > 120.0",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 265,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 31.4606610990013
+}

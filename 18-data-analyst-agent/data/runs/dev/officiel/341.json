@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM superhero s\nJOIN gender g ON s.gender_id = g.id\nJOIN publisher p ON s.publisher_id = p.id\nWHERE g.gender = 'Female'",
+ "raw": "I need to find the percentage of female superheroes published by Marvel Comics.\n\nLet me think through this step by step:\n\n1. First, I need to identify female superheroes. This requires joining the `superhero` table with the `gender` table where `gender` = 'Female'.\n\n2. I need to find which publisher is Marvel Comics. Looking at the `publisher` table, I need to find the publisher with `publisher_name` = 'Marvel Comics'.\n\n3. I need to count:\n   - Total number of female superheroes\n   - Number of female superheroes published by Marvel Comics\n\n4. Then calculate the percentage: (count of female Marvel superheroes / total count of female superheroes) * 100\n\n5. Round to two decimal places.\n\nThe steps:\n- Join `superhero` with `gender` on `superhero.gender_id = gender.id` where `gender.gender = 'Female'`\n- Join with `publisher` on `superhero.publisher_id = publisher.id` where `publisher.publisher_name = 'Marvel Comics'`\n- Count the total female superheroes\n- Count female superheroes published by Marvel\n- Calculate percentage\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) AS FLOAT) * 100.0 / COUNT(*) AS percentage\nFROM superhero s\nJOIN gender g ON s.gender_id = g.id\nJOIN publisher p ON s.publisher_id = p.id\nWHERE g.gender = 'Female';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1254,
+ "completion_tokens": 307,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 341,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 57.784086192998075
+}

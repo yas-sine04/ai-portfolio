@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nJOIN `Examination` e ON p.ID = e.ID\nWHERE p.`SEX` = 'F'\n  AND l.`SC170` = 'negative'\n  AND e.`Symptoms` IS NULL OR e.`Symptoms` = ''",
+ "raw": "```sql\nSELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nJOIN `Examination` e ON p.ID = e.ID\nWHERE p.`SEX` = 'F'\n  AND l.`SC170` = 'negative'\n  AND e.`Symptoms` IS NULL OR e.`Symptoms` = '';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1742,
+ "completion_tokens": 87,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "RNP",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SM",
+   "negative"
+  ],
+  [
+   "Laboratory",
+   "SC170",
+   "negative"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT p.ID) AS count\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nJOIN `Examination` e ON p.ID = e.ID\nWHERE p.`SEX` = 'F'\n  AND l.`SC170` = 'negative'\n  AND e.`Symptoms` IS NULL OR e.`Symptoms` = ''",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 389,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.79533553100009
+}

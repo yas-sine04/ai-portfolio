@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT d.forename, COUNT(*) AS runner_up_count\nFROM `results` r\nJOIN `drivers` d ON r.driverId = d.driverId\nJOIN `races` ra ON r.raceId = ra.raceId\nWHERE ra.name = 'Italian Grand Prix'\n  AND r.position = 2\n  AND d.nationality = 'Italian'\n  AND r.statusId = (SELECT statusId FROM `status` WHERE status = 'Finished')\nGROUP BY d.forename\nHAVING COUNT(*) >= 2\nORDER BY runner_up_count DESC, d.forename ASC",
+ "raw": "```sql\nSELECT d.forename, COUNT(*) AS runner_up_count\nFROM `results` r\nJOIN `drivers` d ON r.driverId = d.driverId\nJOIN `races` ra ON r.raceId = ra.raceId\nWHERE ra.name = 'Italian Grand Prix'\n  AND r.position = 2\n  AND d.nationality = 'Italian'\n  AND r.statusId = (SELECT statusId FROM `status` WHERE status = 'Finished')\nGROUP BY d.forename\nHAVING COUNT(*) >= 2\nORDER BY runner_up_count DESC, d.forename ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3166,
+ "completion_tokens": 127,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Italian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Italian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Italian"
+  ],
+  [
+   "status",
+   "status",
+   "Finished"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT d.forename, COUNT(*) AS runner_up_count\nFROM `results` r\nJOIN `drivers` d ON r.driverId = d.driverId\nJOIN `races` ra ON r.raceId = ra.raceId\nWHERE ra.name = 'Italian Grand Prix'\n  AND r.position = 2\n  AND d.nationality = 'Italian'\n  AND r.statusId = (SELECT statusId FROM `status` WHERE status = 'Finished')\nGROUP BY d.forename\nHAVING COUNT(*) >= 2\nORDER BY runner_up_count DESC, d.forename ASC",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 258,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 35.14394408099997
+}

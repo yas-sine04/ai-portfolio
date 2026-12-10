@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(DISTINCT t.CustomerID)\nFROM `transactions_1k` t\nJOIN `customers` c ON t.CustomerID = c.CustomerID\nWHERE c.Segment = 'SME'\n  AND t.Date LIKE '2013-02%'\n  AND t.ProductID IN (\n    SELECT p.ProductID\n    FROM `products` p\n    WHERE p.Description LIKE '%Nafta%' OR p.Description LIKE '%gasoline%'\n  )",
+ "raw": "```sql\nSELECT COUNT(DISTINCT t.CustomerID)\nFROM `transactions_1k` t\nJOIN `customers` c ON t.CustomerID = c.CustomerID\nWHERE c.Segment = 'SME'\n  AND t.Date LIKE '2013-02%'\n  AND t.ProductID IN (\n    SELECT p.ProductID\n    FROM `products` p\n    WHERE p.Description LIKE '%Nafta%' OR p.Description LIKE '%gasoline%'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 793,
+ "completion_tokens": 100,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT t.CustomerID)\nFROM `transactions_1k` t\nJOIN `customers` c ON t.CustomerID = c.CustomerID\nWHERE c.Segment = 'SME'\n  AND t.Date LIKE '2013-02%'\n  AND t.ProductID IN (\n    SELECT p.ProductID\n    FROM `products` p\n    WHERE p.Description LIKE '%Nafta%' OR p.Description LIKE '%gasoline%'\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 162,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 20.64070798299872
+}

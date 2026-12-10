@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(s.height_cm)\nFROM superhero s\nWHERE s.publisher_id IN (\n    SELECT p.id \n    FROM publisher p \n    WHERE p.publisher_name = 'Marvel'\n)\nAND s.id IN (\n    SELECT hp.hero_id \n    FROM hero_power hp\n    JOIN superpower sp ON hp.power_id = sp.id\n    WHERE NOT EXISTS (\n        SELECT 1 \n        FROM superhero s2\n        JOIN hero_power hp2 ON s2.id = hp2.hero_id\n        JOIN superpower sp2 ON hp2.power_id = sp2.id\n        JOIN publisher p2 ON s2.publisher_id = p2.id\n        WHERE p2.publisher_name = 'DC'\n          AND sp2.id = sp.id\n    )\n)",
+ "raw": "I need to find the average height of Marvel Comics characters who have at least one power that no DC Comics character has.\n\nLet me break this down step by step:\n\n1. First, I need to identify which characters belong to Marvel Comics. This can be determined by checking the publisher information.\n\n2. I need to find powers that are unique to Marvel (i.e., powers that no DC character has).\n\n3. I need to find Marvel characters who have at least one of these unique powers.\n\n4. Finally, I need to calculate the average height of these characters.\n\nLooking at the schema:\n- The `publisher` table has publisher names\n- The `superhero` table links to publishers via `publisher_id`\n- The `hero_power` table links heroes to their powers via `hero_id` and `power_id`\n- The `superpower` table contains the power names\n\nTo solve this:\n1. I need to identify Marvel characters (publisher_name = 'Marvel')\n2. I need to find powers that are only used by Marvel characters (not used by DC characters)\n3. I need to find Marvel characters who have these unique powers\n4. Calculate the average height of these characters\n\nThe key insight is that I need to find powers that are not present in DC characters. Since DC characters would have publisher_name = 'DC', I can:\n- Get all powers used by Marvel characters\n- Get all powers used by DC characters\n- Find powers that are only in Marvel (not in DC)\n- Find Marvel characters who have these powers\n- Calculate average height\n\n```sql\nSELECT AVG(s.height_cm)\nFROM superhero s\nWHERE s.publisher_id IN (\n    SELECT p.id \n    FROM publisher p \n    WHERE p.publisher_name = 'Marvel'\n)\nAND s.id IN (\n    SELECT hp.hero_id \n    FROM hero_power hp\n    JOIN superpower sp ON hp.power_id = sp.id\n    WHERE NOT EXISTS (\n        SELECT 1 \n        FROM superhero s2\n        JOIN hero_power hp2 ON s2.id = hp2.hero_id\n        JOIN superpower sp2 ON hp2.power_id = sp2.id\n        JOIN publisher p2 ON s2.publisher_id = p2.id\n        WHERE p2.publisher_name = 'DC'\n          AND sp2.id = sp.id\n    )\n)\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1313,
+ "completion_tokens": 475,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 343,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 69.01852860100007
+}

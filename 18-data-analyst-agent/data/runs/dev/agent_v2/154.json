@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT c.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nWHERE \n    EXISTS (\n        SELECT 1 \n        FROM `yearmonth` ym \n        WHERE ym.`CustomerID` = c.`CustomerID` \n          AND substr(ym.`Date`, 1, 4) = '2013'\n    )\nGROUP BY \n    c.`Segment`",
+ "raw": "```sql\nSELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT c.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nWHERE \n    EXISTS (\n        SELECT 1 \n        FROM `yearmonth` ym \n        WHERE ym.`CustomerID` = c.`CustomerID` \n          AND substr(ym.`Date`, 1, 4) = '2013'\n    )\nGROUP BY \n    c.`Segment`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 904,
+ "completion_tokens": 107,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT c.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nWHERE \n    EXISTS (\n        SELECT 1 \n        FROM `yearmonth` ym \n        WHERE ym.`CustomerID` = c.`CustomerID` \n          AND substr(ym.`Date`, 1, 4) = '2013'\n    )\nGROUP BY \n    c.`Segment`",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 154,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 17.780370120999578
+}

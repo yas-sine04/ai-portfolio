@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    CASE \n        WHEN COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) > COUNT(CASE WHEN p.publisher_name = 'DC Comics' THEN 1 END) \n        THEN 'Marvel Comics' \n        ELSE 'DC Comics' \n    END AS publisher_with_more_superheroes,\n    ABS(COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) - COUNT(CASE WHEN p.publisher_name = 'DC Comics' THEN 1 END)) AS difference\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name IN ('Marvel Comics', 'DC Comics')",
+ "raw": "```sql\nSELECT \n    CASE \n        WHEN COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) > COUNT(CASE WHEN p.publisher_name = 'DC Comics' THEN 1 END) \n        THEN 'Marvel Comics' \n        ELSE 'DC Comics' \n    END AS publisher_with_more_superheroes,\n    ABS(COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) - COUNT(CASE WHEN p.publisher_name = 'DC Comics' THEN 1 END)) AS difference\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name IN ('Marvel Comics', 'DC Comics');\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1216,
+ "completion_tokens": 145,
+ "attempts": 1,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "Marvel Comics"
+  ],
+  [
+   "publisher",
+   "publisher_name",
+   "DC Comics"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    CASE \n        WHEN COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) > COUNT(CASE WHEN p.publisher_name = 'DC Comics' THEN 1 END) \n        THEN 'Marvel Comics' \n        ELSE 'DC Comics' \n    END AS publisher_with_more_superheroes,\n    ABS(COUNT(CASE WHEN p.publisher_name = 'Marvel Comics' THEN 1 END) - COUNT(CASE WHEN p.publisher_name = 'DC Comics' THEN 1 END)) AS difference\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nWHERE p.publisher_name IN ('Marvel Comics', 'DC Comics')",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 335,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 24.709143106999818
+}

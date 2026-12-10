@@ -1,0 +1,22 @@
+{
+ "question_id": 315,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    e.event_name,\n    ROUND(CAST(COALESCE(SUM(b.spent), 0) AS REAL) / COUNT(a.link_to_member), 2) AS amount_per_attendee\nFROM \n    `event` e\nLEFT JOIN \n    `attendance` a ON e.event_id = a.link_to_event\nLEFT JOIN \n    `budget` b ON e.event_id = b.link_to_event\nLEFT JOIN \n    `expense` ex ON b.budget_id = ex.link_to_budget\nWHERE \n    ex.expense_description LIKE '%water%' \n    OR ex.expense_description LIKE '%bottled%'\nGROUP BY \n    e.event_name, e.event_id\nORDER BY \n    e.event_name",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "major",
+   "major_name",
+   "History"
+  ]
+ ],
+ "prompt_tokens": 2257,
+ "completion_tokens": 156,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 10,
+ "latency_s": 42.18484184300178
+}

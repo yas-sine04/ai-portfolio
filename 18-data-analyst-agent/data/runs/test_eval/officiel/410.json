@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT Symptoms\nFROM `Examination` e\nJOIN `Patient` p ON e.ID = p.ID\nWHERE p.Diagnosis LIKE '%SLE%'\n  AND e.Thrombosis = 1\nGROUP BY Symptoms\nORDER BY COUNT(*) DESC, Symptoms ASC\nLIMIT 1",
+ "raw": "I need to find the most frequently occurring symptom among SLE patients who have recorded thrombotic episodes.\n\nLet me think through this step by step:\n\n1. First, I need to identify patients diagnosed with SLE. The diagnosis is stored in the `Patient` table in the `Diagnosis` column.\n\n2. I need to find thrombotic episodes - this is stored in the `Examination` table in the `Thrombosis` column (which appears to be a binary value, 1 for thrombosis, 0 for no thrombosis).\n\n3. The symptoms are stored in the `Examination` table in the `Symptoms` column.\n\n4. I need to filter for patients where:\n   - The diagnosis includes \"SLE\" (since SLE is an autoimmune disease)\n   - The patient has thrombosis (Thrombosis = 1)\n\n5. I need to count how many times each symptom appears among these patients.\n\n6. Among the symptoms with the highest frequency, if there's a tie, I need to return the one that comes first alphabetically.\n\n7. The question asks specifically for the symptom name, so I only need to return the symptom name.\n\nHere's my approach:\n- Join the Patient and Examination tables on ID\n- Filter for patients where Diagnosis contains 'SLE' and Thrombosis = 1\n- Group by Symptoms to count occurrences\n- Order by count (descending) and then by symptom name (ascending) to handle ties\n- Limit to 1 to get the most frequent symptom\n\n```sql\nSELECT Symptoms\nFROM `Examination` e\nJOIN `Patient` p ON e.ID = p.ID\nWHERE p.Diagnosis LIKE '%SLE%'\n  AND e.Thrombosis = 1\nGROUP BY Symptoms\nORDER BY COUNT(*) DESC, Symptoms ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1849,
+ "completion_tokens": 385,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 410,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 60.79535309700077
+}

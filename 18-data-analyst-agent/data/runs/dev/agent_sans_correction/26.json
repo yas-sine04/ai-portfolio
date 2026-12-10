@@ -1,0 +1,72 @@
+{
+ "question_id": 26,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    CASE \n        WHEN f.`Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END AS `Funding Category`,\n    COUNT(s.`CDSCode`) AS `Number of Charter Schools`,\n    SUM(f.`Enrollment (K-12)`) AS `Total 2014-2015 K-12 Enrollment`,\n    ROUND(AVG(f.`Percent (%) Eligible FRPM (K-12)`), 2) AS `Average Percentage Eligible for Free or Reduced-Price Meals`,\n    ROUND(AVG(CAST(s.`AvgScrRead` AS REAL) + CAST(s.`AvgScrMath` AS REAL) + CAST(s.`AvgScrWrite` AS REAL)), 2) AS `Average Combined SAT Score`\nFROM \n    `frpm` f\n    INNER JOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`Academic Year` = '2014-2015'\n    AND s.`GSoffered` = 'K-12'\n    AND s.`GSserved` = 'K-12'\n    AND s.`StatusType` = 'Active'\n    AND (f.`Charter Funding Type` = 'Directly funded' OR f.`Charter Funding Type` = 'Locally funded')\nGROUP BY \n    CASE \n        WHEN f.`Charter Funding Type` = 'Directly funded' THEN 'Directly funded'\n        ELSE 'Locally funded'\n    END\nORDER BY \n    `Funding Category`",
+ "error": "no such column: s.AvgScrRead",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "frpm",
+   "Charter Funding Type",
+   "Directly funded"
+  ],
+  [
+   "schools",
+   "FundingType",
+   "Directly funded"
+  ],
+  [
+   "frpm",
+   "Charter Funding Type",
+   "Locally funded"
+  ],
+  [
+   "schools",
+   "FundingType",
+   "Locally funded"
+  ],
+  [
+   "frpm",
+   "Academic Year",
+   "2014-2015"
+  ],
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Active"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Closed"
+  ],
+  [
+   "schools",
+   "StatusType",
+   "Merged"
+  ],
+  [
+   "schools",
+   "AdmLName1",
+   "Free"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

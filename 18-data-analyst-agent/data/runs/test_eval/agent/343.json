@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT AVG(s.height_cm)\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nJOIN `attribute` a ON ha.attribute_id = a.id\nWHERE p.publisher_name = 'Marvel Comics'\n  AND a.attribute_name = 'Power'\n  AND NOT EXISTS (\n    SELECT 1\n    FROM `superhero` s2\n    JOIN `publisher` p2 ON s2.publisher_id = p2.id\n    JOIN `hero_attribute` ha2 ON s2.id = ha2.hero_id\n    JOIN `attribute` a2 ON ha2.attribute_id = a2.id\n    WHERE p2.publisher_name = 'DC Comics'\n      AND a2.attribute_name = 'Power'\n      AND ha.attribute_value = ha2.attribute_value\n  )",
+ "raw": "```sql\nSELECT AVG(s.height_cm)\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nJOIN `attribute` a ON ha.attribute_id = a.id\nWHERE p.publisher_name = 'Marvel Comics'\n  AND a.attribute_name = 'Power'\n  AND NOT EXISTS (\n    SELECT 1\n    FROM `superhero` s2\n    JOIN `publisher` p2 ON s2.publisher_id = p2.id\n    JOIN `hero_attribute` ha2 ON s2.id = ha2.hero_id\n    JOIN `attribute` a2 ON ha2.attribute_id = a2.id\n    WHERE p2.publisher_name = 'DC Comics'\n      AND a2.attribute_name = 'Power'\n      AND ha.attribute_value = ha2.attribute_value\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1286,
+ "completion_tokens": 181,
+ "attempts": 1,
+ "values": [
+  [
+   "publisher",
+   "publisher_name",
+   "Marvel Comics"
+  ],
+  [
+   "publisher",
+   "publisher_name",
+   "DC Comics"
+  ],
+  [
+   "attribute",
+   "attribute_name",
+   "Power"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(s.height_cm)\nFROM `superhero` s\nJOIN `publisher` p ON s.publisher_id = p.id\nJOIN `hero_attribute` ha ON s.id = ha.hero_id\nJOIN `attribute` a ON ha.attribute_id = a.id\nWHERE p.publisher_name = 'Marvel Comics'\n  AND a.attribute_name = 'Power'\n  AND NOT EXISTS (\n    SELECT 1\n    FROM `superhero` s2\n    JOIN `publisher` p2 ON s2.publisher_id = p2.id\n    JOIN `hero_attribute` ha2 ON s2.id = ha2.hero_id\n    JOIN `attribute` a2 ON ha2.attribute_id = a2.id\n    WHERE p2.publisher_name = 'DC Comics'\n      AND a2.attribute_name = 'Power'\n      AND ha.attribute_value = ha2.attribute_value\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 343,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 33.696623100000124
+}

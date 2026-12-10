@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    f.`Percent (%) Eligible Free (K-12)`,\n    f.`District Code`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`AdmFName1` = 'Alusine' \n   OR s.`AdmFName2` = 'Alusine' \n   OR s.`AdmFName3` = 'Alusine'",
+ "raw": "I need to find the Percent (%) Eligible Free (K-12) for a school administered by an administrator whose first name is Alusine, and also list the district code of that school.\n\nLet me think through this step by step:\n\n1. The question asks for \"Percent (%) Eligible Free (K-12)\" which is a column in the `frpm` table (it's called `Percent (%) Eligible Free (K-12)`).\n\n2. I need to find the school where an administrator's first name is \"Alusine\". Looking at the schema, administrator names are stored in the `schools` table with columns `AdmFName1`, `AdmFName2`, and `AdmFName3`.\n\n3. The district code is not directly available in the schema. Looking at the `frpm` table, I see a column `District Code` which seems to be what's needed. However, I need to verify if this is the same as the district code in the `schools` table.\n\n4. The `frpm` table has a foreign key `CDSCode` that references `schools.CDSCode`, so I can join these tables on `CDSCode`.\n\n5. I need to find the administrator with first name \"Alusine\" - this could be in `AdmFName1`, `AdmFName2`, or `AdmFName3`.\n\n6. Since the question asks for the district code of the school, and the `frpm` table has a `District Code` column, I'll use that.\n\nLet me construct the query:\n- Join `frpm` and `schools` tables on `CDSCode`\n- Filter where any administrator's first name is \"Alusine\" (checking all three first name columns)\n- Select the `Percent (%) Eligible Free (K-12)` from `frpm` and the `District Code` from `frpm`\n\n```sql\nSELECT \n    f.`Percent (%) Eligible Free (K-12)`,\n    f.`District Code`\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE s.`AdmFName1` = 'Alusine' \n   OR s.`AdmFName2` = 'Alusine' \n   OR s.`AdmFName3` = 'Alusine';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3137,
+ "completion_tokens": 508,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 7,
+ "db_id": "california_schools",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 131.2075749759997
+}

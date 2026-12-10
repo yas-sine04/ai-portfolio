@@ -1,0 +1,74 @@
+{
+ "sql": "SELECT DISTINCT s.name, s.releaseDate\nFROM `sets` s\nWHERE s.type = 'from_the_vault'\n  AND s.name = 'From the Vault: Lore'\nORDER BY s.releaseDate ASC",
+ "raw": "```sql\nSELECT DISTINCT s.name, s.releaseDate\nFROM `sets` s\nWHERE s.type = 'from_the_vault'\n  AND s.name = 'From the Vault: Lore'\nORDER BY s.releaseDate ASC;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4318,
+ "completion_tokens": 49,
+ "attempts": 1,
+ "values": [
+  [
+   "sets",
+   "mcmName",
+   "From the Vault: Lore"
+  ],
+  [
+   "sets",
+   "name",
+   "From the Vault: Lore"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "From The Vault: Lore"
+  ],
+  [
+   "sets",
+   "type",
+   "from_the_vault"
+  ],
+  [
+   "cards",
+   "faceName",
+   "Find"
+  ],
+  [
+   "cards",
+   "faceName",
+   "Expansion"
+  ],
+  [
+   "sets",
+   "type",
+   "expansion"
+  ],
+  [
+   "cards",
+   "promoTypes",
+   "release"
+  ],
+  [
+   "sets",
+   "type",
+   "core"
+  ],
+  [
+   "sets",
+   "type",
+   "masters"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT s.name, s.releaseDate\nFROM `sets` s\nWHERE s.type = 'from_the_vault'\n  AND s.name = 'From the Vault: Lore'\nORDER BY s.releaseDate ASC",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 101,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 16.0149425540003
+}

@@ -1,0 +1,16 @@
+{
+ "question_id": 397,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END AS `Care Setting`,\n    COUNT(*) AS `Number of Patients`\nFROM `Laboratory` l\nJOIN `Patient` p ON l.`ID` = p.`ID`\nWHERE l.`RNP` IS NOT NULL \n  AND CAST(l.`RNP` AS REAL) > 16\nGROUP BY \n    CASE \n        WHEN p.`Admission` = '+' THEN '+' \n        ELSE '-' \n    END\nORDER BY `Care Setting`",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 1743,
+ "completion_tokens": 121,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 2,
+ "latency_s": 31.65317681200031
+}

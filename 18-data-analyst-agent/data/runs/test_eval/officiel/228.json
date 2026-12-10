@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nWHERE a.district_id = 1 \n  AND l.status IN ('C', 'D')",
+ "raw": "I need to find the number of accounts that had active loan contracts as of December 31, 1995, and were part of the branch located at district_id 1.\n\nLet me break down the requirements:\n1. The branch location is specified as district_id = 1\n2. The date is December 31, 1995 (I need to filter loans approved on or before this date)\n3. Active loan contracts are those with status 'C' or 'D' (as stated in the question)\n4. I need to count accounts that meet these criteria\n\nLooking at the schema:\n- The `loan` table has the `status` column which indicates if a loan is active (C or D) or finished (A or B)\n- The `loan` table has `account_id` which links to the account\n- The `account` table has `district_id` which tells us which branch the account belongs to\n\nSo I need to:\n1. Join the `loan` table with the `account` table on `account_id`\n2. Filter for accounts where `district_id` = 1 (branch location)\n3. Filter for loans with status 'C' or 'D' (active contracts)\n4. Count the number of such accounts\n\nNote: The question asks for accounts that were on the branch's books as of 31 December 1995. Since the loan status indicates active contracts, and the question specifies that statuses A and B are finished contracts (which should be excluded), I only include C and D.\n\n```sql\nSELECT COUNT(*) \nFROM `loan` l\nJOIN `account` a ON l.account_id = a.account_id\nWHERE a.district_id = 1 \n  AND l.status IN ('C', 'D');\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1942,
+ "completion_tokens": 373,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 228,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 58.86960312799988
+}

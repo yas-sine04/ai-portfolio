@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    SUM(CASE WHEN m.college = 'College of Humanities and Social Sciences' THEN 1 ELSE 0 END) AS in_college,\n    SUM(CASE WHEN m.college != 'College of Humanities and Social Sciences' THEN 1 ELSE 0 END) AS not_in_college\nFROM member me\nJOIN major m ON me.link_to_major = m.major_id",
+ "raw": "I need to find the number of members who major in departments of the College of Humanities and Social Sciences, and the number who don't.\n\nLet me think through the steps:\n\n1. First, I need to identify which college is \"College of Humanities and Social Sciences\" in the schema. Looking at the `major` table, it has a `college` column that contains college names.\n\n2. I need to join the `member` table with the `major` table through the `link_to_major` foreign key to get information about which college each member's major belongs to.\n\n3. I need to count members where the college is \"College of Humanities and Social Sciences\" and members where it's not.\n\n4. The question asks for two counts: one for members in the college, and one for members not in the college.\n\nLooking at the schema, I don't see \"College of Humanities and Social Sciences\" listed as a college name. However, the question states this is a college made up of certain departments, so I need to check if this college name exists in the data.\n\nSince the question specifically asks about \"College of Humanities and Social Sciences\", I'll assume this is one of the colleges in the database, and I need to count members based on whether their major's department belongs to this college.\n\nThe query will:\n- Join `member` and `major` tables on `member.link_to_major = major.major_id`\n- Filter for members where `major.college = 'College of Humanities and Social Sciences'` (count 1)\n- Count members where `major.college != 'College of Humanities and Social Sciences'` (count 2)\n\n```sql\nSELECT \n    SUM(CASE WHEN m.college = 'College of Humanities and Social Sciences' THEN 1 ELSE 0 END) AS in_college,\n    SUM(CASE WHEN m.college != 'College of Humanities and Social Sciences' THEN 1 ELSE 0 END) AS not_in_college\nFROM member me\nJOIN major m ON me.link_to_major = m.major_id;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2311,
+ "completion_tokens": 422,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 316,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 108.88109525000255
+}

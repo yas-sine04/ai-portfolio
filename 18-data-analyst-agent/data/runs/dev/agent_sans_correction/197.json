@@ -1,0 +1,16 @@
+{
+ "question_id": 197,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM \n    (SELECT balance, date \n     FROM `trans` \n     WHERE date = '1993-03-22' AND account_id IN (SELECT account_id FROM `loan` WHERE date = '1993-07-05')) t1,\n    (SELECT balance, date \n     FROM `trans` \n     WHERE date = '1998-12-27' AND account_id IN (SELECT account_id FROM `loan` WHERE date = '1993-07-05')) t2\nWHERE t1.account_id = t2.account_id",
+ "error": "no such column: t1.account_id",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

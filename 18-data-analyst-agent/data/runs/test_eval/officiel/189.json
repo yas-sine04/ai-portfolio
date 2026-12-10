@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(COUNT(CASE WHEN pa.attacking_work_rate = 'low' THEN 1 END) AS REAL) * 100.0 / COUNT(*) AS percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE p.preferred_foot = 'left'\n  AND pa.attacking_work_rate IS NOT NULL\n  AND pa.date = (\n      SELECT MAX(date)\n      FROM `Player_Attributes` pa2\n      WHERE pa2.player_api_id = pa.player_api_id\n  )",
+ "raw": "I need to find the percentage of left-footed players who have a low attacking work rate, using each player's most recent attribute record.\n\nLet me think through this step by step:\n\n1. I need to get player attributes from the `Player_Attributes` table\n2. Filter for left-footed players (preferred_foot = 'left')\n3. Find the most recent attribute record for each player (based on the date column)\n4. Filter for players who have an attacking work rate rating (not null)\n5. Count how many of these left-footed players have a low attacking work rate\n6. Calculate the percentage\n\nFor the most recent record, I need to:\n- Group by player (using player_api_id) \n- Order by date descending\n- Take only the first record (most recent)\n\nFor attacking work rate, I need to check if it's \"low\" (the question says \"low attacking work rate\").\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN pa.attacking_work_rate = 'low' THEN 1 END) AS REAL) * 100.0 / COUNT(*) AS percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE p.preferred_foot = 'left'\n  AND pa.attacking_work_rate IS NOT NULL\n  AND pa.date = (\n      SELECT MAX(date)\n      FROM `Player_Attributes` pa2\n      WHERE pa2.player_api_id = pa.player_api_id\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5133,
+ "completion_tokens": 313,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 189,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "no such column: p.preferred_foot",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 78.69368193100001
+}

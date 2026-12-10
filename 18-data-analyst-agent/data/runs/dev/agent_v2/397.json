@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    `Admission` AS `Care Setting`,\n    COUNT(*) AS `Number of Patients`\nFROM `Patient`\nWHERE EXISTS (\n    SELECT 1 \n    FROM `Laboratory` \n    WHERE `Laboratory`.`ID` = `Patient`.`ID` \n      AND `Laboratory`.`RNP` IS NOT NULL \n      AND CAST(`Laboratory`.`RNP` AS REAL) > 16\n)\nGROUP BY `Admission`\nORDER BY `Admission`",
+ "raw": "```sql\nSELECT \n    `Admission` AS `Care Setting`,\n    COUNT(*) AS `Number of Patients`\nFROM `Patient`\nWHERE EXISTS (\n    SELECT 1 \n    FROM `Laboratory` \n    WHERE `Laboratory`.`ID` = `Patient`.`ID` \n      AND `Laboratory`.`RNP` IS NOT NULL \n      AND CAST(`Laboratory`.`RNP` AS REAL) > 16\n)\nGROUP BY `Admission`\nORDER BY `Admission`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1812,
+ "completion_tokens": 104,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    `Admission` AS `Care Setting`,\n    COUNT(*) AS `Number of Patients`\nFROM `Patient`\nWHERE EXISTS (\n    SELECT 1 \n    FROM `Laboratory` \n    WHERE `Laboratory`.`ID` = `Patient`.`ID` \n      AND `Laboratory`.`RNP` IS NOT NULL \n      AND CAST(`Laboratory`.`RNP` AS REAL) > 16\n)\nGROUP BY `Admission`\nORDER BY `Admission`",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 397,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 32.325865134000196
+}

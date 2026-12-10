@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(DISTINCT s1.id)\nFROM `superhero` s1\nJOIN `publisher` p1 ON s1.publisher_id = p1.id\nWHERE p1.publisher_name = 'Blackwulf'\n  AND s1.eye_colour_id IN (\n    SELECT DISTINCT s2.eye_colour_id\n    FROM `superhero` s2\n    JOIN `publisher` p2 ON s2.publisher_id = p2.id\n    WHERE p2.publisher_name != 'Blackwulf'\n  )",
+ "raw": "```sql\nSELECT COUNT(DISTINCT s1.id)\nFROM `superhero` s1\nJOIN `publisher` p1 ON s1.publisher_id = p1.id\nWHERE p1.publisher_name = 'Blackwulf'\n  AND s1.eye_colour_id IN (\n    SELECT DISTINCT s2.eye_colour_id\n    FROM `superhero` s2\n    JOIN `publisher` p2 ON s2.publisher_id = p2.id\n    WHERE p2.publisher_name != 'Blackwulf'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1288,
+ "completion_tokens": 107,
+ "attempts": 1,
+ "values": [
+  [
+   "superhero",
+   "superhero_name",
+   "Blackwulf"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT s1.id)\nFROM `superhero` s1\nJOIN `publisher` p1 ON s1.publisher_id = p1.id\nWHERE p1.publisher_name = 'Blackwulf'\n  AND s1.eye_colour_id IN (\n    SELECT DISTINCT s2.eye_colour_id\n    FROM `superhero` s2\n    JOIN `publisher` p2 ON s2.publisher_id = p2.id\n    WHERE p2.publisher_name != 'Blackwulf'\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 361,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 21.423824472999968
+}

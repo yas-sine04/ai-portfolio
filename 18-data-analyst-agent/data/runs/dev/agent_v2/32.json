@@ -1,0 +1,74 @@
+{
+ "sql": "SELECT \n    c.`County` AS `county name`,\n    COUNT(f.`School Name`) AS `number of schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average free-meal percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average frpm percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number of charter schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number of non-charter schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average sat score`\nFROM \n    `frpm` f\n    JOIN `schools` s ON f.`School Name` = s.`School` AND f.`CDSCode` = s.`CDSCode`\n    JOIN `schools` c ON s.`County` = c.`County`\nWHERE \n    f.`School Name` = 'Fremont High'\n    AND f.`Free Meal Count (K-12)` > 500\n    AND f.`FRPM Count (K-12)` < 700\n    AND s.`GSoffered` = 'K-12'\n    AND s.`GSserved` = 'K-12'\n    AND s.`City` = 'Fremont'\n    AND s.`MailCity` = 'Fremont'\n    AND s.`AdmLName1` = 'Free'\nGROUP BY \n    c.`County`",
+ "raw": "```sql\nSELECT \n    c.`County` AS `county name`,\n    COUNT(f.`School Name`) AS `number of schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average free-meal percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average frpm percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number of charter schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number of non-charter schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average sat score`\nFROM \n    `frpm` f\n    JOIN `schools` s ON f.`School Name` = s.`School` AND f.`CDSCode` = s.`CDSCode`\n    JOIN `schools` c ON s.`County` = c.`County`\nWHERE \n    f.`School Name` = 'Fremont High'\n    AND f.`Free Meal Count (K-12)` > 500\n    AND f.`FRPM Count (K-12)` < 700\n    AND s.`GSoffered` = 'K-12'\n    AND s.`GSserved` = 'K-12'\n    AND s.`City` = 'Fremont'\n    AND s.`MailCity` = 'Fremont'\n    AND s.`AdmLName1` = 'Free'\nGROUP BY \n    c.`County`;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 11733,
+ "completion_tokens": 1156,
+ "attempts": 3,
+ "values": [
+  [
+   "frpm",
+   "School Name",
+   "Fremont High"
+  ],
+  [
+   "satscores",
+   "sname",
+   "Fremont High"
+  ],
+  [
+   "schools",
+   "School",
+   "Fremont High"
+  ],
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ],
+  [
+   "schools",
+   "City",
+   "Fremont"
+  ],
+  [
+   "schools",
+   "MailCity",
+   "Fremont"
+  ],
+  [
+   "schools",
+   "AdmLName1",
+   "Free"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.`County Name` AS `county name`,\n    COUNT(f.`School Name`) AS `number of schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average free-meal percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average frpm percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number of charter schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number of non-charter schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average sat score`\nFROM \n    `frpm` f\n    JOIN `schools` s ON f.`School Name` = s.`School` AND f.`CDSCode` = s.`CDSCode`\n    JOIN `schools` c ON s.`County` = c.`County`\nWHERE \n    f.`School Name` = 'Fremont High'\n    AND f.`Free Meal Count (K-12)` > 500\n    AND f.`FRPM Count (K-12)` < 700\n    AND s.`GSoffered` = 'K-12'\n    AND s.`GSserved` = 'K-12'\n    AND s.`City` = 'Fremont'\n    AND s.`MailCity` = 'Fremont'\n    AND s.`AdmLName1` = 'Free'\nGROUP BY \n    c.`County Name`",
+   "error": "no such column: c.County Name",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    c.`County Name` AS `county name`,\n    COUNT(f.`School Name`) AS `number of schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average free-meal percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average frpm percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number of charter schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number of non-charter schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average sat score`\nFROM \n    `frpm` f\n    JOIN `schools` s ON f.`School Name` = s.`School` AND f.`CDSCode` = s.`CDSCode`\n    JOIN `schools` c ON s.`County` = c.`County`\nWHERE \n    f.`School Name` = 'Fremont High'\n    AND f.`Free Meal Count (K-12)` > 500\n    AND f.`FRPM Count (K-12)` < 700\n    AND s.`GSoffered` = 'K-12'\n    AND s.`GSserved` = 'K-12'\n    AND s.`City` = 'Fremont'\n    AND s.`MailCity` = 'Fremont'\n    AND s.`AdmLName1` = 'Free'\nGROUP BY \n    c.`County Name`",
+   "error": "no such column: c.County Name",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    c.`County` AS `county name`,\n    COUNT(f.`School Name`) AS `number of schools`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible Free (K-12)`, 2)), 2) AS `average free-meal percentage`,\n    ROUND(AVG(ROUND(f.`Percent (%) Eligible FRPM (K-12)`, 2)), 2) AS `average frpm percentage`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 1 THEN 1 ELSE 0 END) AS `number of charter schools`,\n    SUM(CASE WHEN f.`Charter School (Y/N)` = 0 THEN 1 ELSE 0 END) AS `number of non-charter schools`,\n    ROUND(AVG(s.`AvgScrRead` + s.`AvgScrMath` + s.`AvgScrWrite`), 2) AS `average sat score`\nFROM \n    `frpm` f\n    JOIN `schools` s ON f.`School Name` = s.`School` AND f.`CDSCode` = s.`CDSCode`\n    JOIN `schools` c ON s.`County` = c.`County`\nWHERE \n    f.`School Name` = 'Fremont High'\n    AND f.`Free Meal Count (K-12)` > 500\n    AND f.`FRPM Count (K-12)` < 700\n    AND s.`GSoffered` = 'K-12'\n    AND s.`GSserved` = 'K-12'\n    AND s.`City` = 'Fremont'\n    AND s.`MailCity` = 'Fremont'\n    AND s.`AdmLName1` = 'Free'\nGROUP BY \n    c.`County`",
+   "error": "no such column: s.AvgScrRead",
+   "n_rows": -1
+  }
+ ],
+ "question_id": 32,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "no such column: s.AvgScrRead",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 382.7308924359968
+}

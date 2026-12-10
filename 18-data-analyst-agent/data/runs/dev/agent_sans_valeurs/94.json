@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    c.`watermark` AS `guild`,\n    COUNT(*) AS `card_count`\nFROM \n    `cards` c\nJOIN \n    `foreign_data` f ON c.`uuid` = f.`uuid`\nWHERE \n    f.`language` != 'English'\n    AND c.`watermark` IN ('Azorius', 'Boros', 'Dimir', 'Golgari', 'Gruul', 'Izzet', 'Orzhov', 'Rakdos', 'Selesnya', 'Simic')\nGROUP BY \n    c.`watermark`\nORDER BY \n    card_count DESC",
+ "raw": "```sql\nSELECT \n    c.`watermark` AS `guild`,\n    COUNT(*) AS `card_count`\nFROM \n    `cards` c\nJOIN \n    `foreign_data` f ON c.`uuid` = f.`uuid`\nWHERE \n    f.`language` != 'English'\n    AND c.`watermark` IN ('Azorius', 'Boros', 'Dimir', 'Golgari', 'Gruul', 'Izzet', 'Orzhov', 'Rakdos', 'Selesnya', 'Simic')\nGROUP BY \n    c.`watermark`\nORDER BY \n    card_count DESC\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 13257,
+ "completion_tokens": 405,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    w.`watermark` AS `guild`,\n    COUNT(*) AS `card_count`\nFROM \n    `cards` c\nJOIN \n    `foreign_data` f ON c.`uuid` = f.`uuid`\nWHERE \n    f.`language` != 'English'\n    AND c.`watermark` IN ('Azorius', 'Boros', 'Dimir', 'Golgari', 'Gruul', 'Izzet', 'Orzhov', 'Rakdos', 'Selesnya', 'Simic')\nGROUP BY \n    w.`watermark`\nORDER BY \n    card_count DESC",
+   "error": "no such column: w.watermark",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    c.`watermark` AS `guild`,\n    COUNT(*) AS `card_count`\nFROM \n    `cards` c\nJOIN \n    `foreign_data` f ON c.`uuid` = f.`uuid`\nWHERE \n    f.`language` != 'English'\n    AND c.`watermark` IN ('Azorius', 'Boros', 'Dimir', 'Golgari', 'Gruul', 'Izzet', 'Orzhov', 'Rakdos', 'Selesnya', 'Simic')\nGROUP BY \n    c.`watermark`\nORDER BY \n    card_count DESC",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    c.`watermark` AS `guild`,\n    COUNT(*) AS `card_count`\nFROM \n    `cards` c\nJOIN \n    `foreign_data` f ON c.`uuid` = f.`uuid`\nWHERE \n    f.`language` != 'English'\n    AND c.`watermark` IN ('Azorius', 'Boros', 'Dimir', 'Golgari', 'Gruul', 'Izzet', 'Orzhov', 'Rakdos', 'Selesnya', 'Simic')\nGROUP BY \n    c.`watermark`\nORDER BY \n    card_count DESC",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 94,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 149.17405607100227
+}

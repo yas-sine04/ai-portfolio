@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    AVG(s.AvgScrMath) AS `average_sat_math_score`,\n    s.NumTstTakr AS `number_of_students_taking_sat`\nFROM \n    `satscores` s\nJOIN \n    `frpm` f ON s.cds = f.`CDSCode`\nWHERE \n    f.`Charter School (Y/N)` = 1\n    AND f.`Charter Funding Type` = 'Directly funded'\n    AND f.`School Name` = (\n        SELECT `School Name` \n        FROM `schools` \n        WHERE `CDSCode` = '1611190130609'\n    )\n    AND s.cds = '1611190130609'\n    AND f.`School Type` = 'High Schools (Public)'\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    AVG(s.AvgScrMath) AS `average_sat_math_score`,\n    s.NumTstTakr AS `number_of_students_taking_sat`\nFROM \n    `satscores` s\nJOIN \n    `frpm` f ON s.cds = f.`CDSCode`\nWHERE \n    f.`Charter School (Y/N)` = 1\n    AND f.`Charter Funding Type` = 'Directly funded'\n    AND f.`School Name` = (\n        SELECT `School Name` \n        FROM `schools` \n        WHERE `CDSCode` = '1611190130609'\n    )\n    AND s.cds = '1611190130609'\n    AND f.`School Type` = 'High Schools (Public)'\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3123,
+ "completion_tokens": 185,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    AVG(s.AvgScrMath) AS `average_sat_math_score`,\n    s.NumTstTakr AS `number_of_students_taking_sat`\nFROM \n    `satscores` s\nJOIN \n    `frpm` f ON s.cds = f.`CDSCode`\nWHERE \n    f.`Charter School (Y/N)` = 1\n    AND f.`Charter Funding Type` = 'Directly funded'\n    AND f.`School Name` = (\n        SELECT `School Name` \n        FROM `schools` \n        WHERE `CDSCode` = '1611190130609'\n    )\n    AND s.cds = '1611190130609'\n    AND f.`School Type` = 'High Schools (Public)'\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 16,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 66.30482142399705
+}

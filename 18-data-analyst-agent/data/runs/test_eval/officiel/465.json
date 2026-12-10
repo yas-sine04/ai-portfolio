@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`WBC` BETWEEN 3.5 AND 9.0\n  AND (l.`FG` <= 150 OR l.`FG` >= 450)\n  AND l.`RNP` > 15",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n- A single number (count)\n- Female patients\n- With laboratory records showing:\n  1. Normal white blood cell count (strictly between 3.5 and 9.0)\n  2. Abnormal fibrinogen level (at most 150 or at least 450)\n  3. Anti-ribonuclear protein (RNP) reading above 15\n\nLet me identify the relevant tables and columns:\n- Patient table: for patient ID, sex (to filter for female patients)\n- Laboratory table: for white blood cell count (WBC), fibrinogen (FG), and RNP\n\nKey conditions:\n1. Female patients: `Patient.SEX = 'F'`\n2. Normal WBC: `Laboratory.WBC BETWEEN 3.5 AND 9.0` (strictly between, so using BETWEEN)\n3. Abnormal fibrinogen: `Laboratory.FG <= 150 OR Laboratory.FG >= 450`\n4. RNP reading above 15: `Laboratory.RNP > 15`\n\nNote: The question mentions \"thrombosis prediction data\" but the schema doesn't have a thrombosis prediction table. Looking at the schema, the Examination table has a `Thrombosis` column, but the question specifically asks about laboratory records. Since the question is about laboratory records with specific conditions, I'll focus on the Laboratory table.\n\nThe query needs to:\n1. Join Patient and Laboratory tables on Patient.ID = Laboratory.ID\n2. Filter for female patients (SEX = 'F')\n3. Filter for normal WBC (3.5 to 9.0)\n4. Filter for abnormal fibrinogen (<=150 or >=450)\n5. Filter for RNP > 15\n6. Count the number of such patients\n\n```sql\nSELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`WBC` BETWEEN 3.5 AND 9.0\n  AND (l.`FG` <= 150 OR l.`FG` >= 450)\n  AND l.`RNP` > 15;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1829,
+ "completion_tokens": 495,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 465,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 76.23867630200039
+}

@@ -1,0 +1,32 @@
+{
+ "question_id": 292,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    d.driverRef\nFROM \n    `qualifying` q\nJOIN \n    `drivers` d ON q.driverId = d.driverId\nJOIN \n    `races` r ON q.raceId = r.raceId\nWHERE \n    r.name = 'Italian Grand Prix'\n    AND r.year = 2017\n    AND q.q1 IS NOT NULL\n    AND q.q2 IS NULL\nORDER BY \n    q.q1 DESC, \n    d.driverId ASC",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Italian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Italian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Italian"
+  ]
+ ],
+ "prompt_tokens": 3130,
+ "completion_tokens": 111,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 36.5642037999969
+}

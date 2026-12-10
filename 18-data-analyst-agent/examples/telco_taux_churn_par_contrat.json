@@ -1,0 +1,39 @@
+{
+ "database": "import_telco_churn",
+ "question": "Quel est le taux de churn (en %) pour chaque type de contrat ?",
+ "sql": "SELECT \n    `Contract` AS `Contract`,\n    (SUM(CASE WHEN `Churn` = 'Yes' THEN 1 ELSE 0 END) * 100.0 / COUNT(*)) AS `ChurnRate`\nFROM \n    telco_churn\nGROUP BY \n    `Contract`\nORDER BY \n    `Contract`",
+ "ok": true,
+ "error": "",
+ "attempts": [
+  {
+   "sql": "SELECT \n    `Contract` AS `Contract`,\n    (SUM(CASE WHEN `Churn` = 'Yes' THEN 1 ELSE 0 END) * 100.0 / COUNT(*)) AS `ChurnRate`\nFROM \n    telco_churn\nGROUP BY \n    `Contract`\nORDER BY \n    `Contract`",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "values": [],
+ "llm_calls": 2,
+ "columns": [
+  "Contract",
+  "ChurnRate"
+ ],
+ "rows": [
+  [
+   "Month-to-month",
+   42.70967741935484
+  ],
+  [
+   "One year",
+   11.269517990495586
+  ],
+  [
+   "Two year",
+   2.831858407079646
+  ]
+ ],
+ "n_rows": 3,
+ "truncated": false,
+ "chart": "bar",
+ "answer": "Le taux de churn est de 42,71 % pour les contrats mensuels, de 11,27 % pour les contrats annuels et de 2,83 % pour les contrats biennaux.",
+ "latency_s": 24.57
+}

@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.id IN (\n    SELECT hp.hero_id\n    FROM `hero_power` hp\n    JOIN `superpower` sp ON hp.power_id = sp.id\n    WHERE hp.hero_id != (\n        SELECT id FROM `superhero` WHERE `superhero_name` = '3-D Man'\n    )\n    AND hp.hero_id IN (\n        SELECT hp2.hero_id\n        FROM `hero_power` hp2\n        JOIN `superhero` s2 ON hp2.hero_id = s2.id\n        WHERE s2.superhero_name = '3-D Man'\n    )\n)\nAND s.height_cm IS NOT NULL",
+ "raw": "```sql\nSELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.id IN (\n    SELECT hp.hero_id\n    FROM `hero_power` hp\n    JOIN `superpower` sp ON hp.power_id = sp.id\n    WHERE hp.hero_id != (\n        SELECT id FROM `superhero` WHERE `superhero_name` = '3-D Man'\n    )\n    AND hp.hero_id IN (\n        SELECT hp2.hero_id\n        FROM `hero_power` hp2\n        JOIN `superhero` s2 ON hp2.hero_id = s2.id\n        WHERE s2.superhero_name = '3-D Man'\n    )\n)\nAND s.height_cm IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1257,
+ "completion_tokens": 150,
+ "attempts": 1,
+ "values": [
+  [
+   "superhero",
+   "superhero_name",
+   "3-D Man"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.id IN (\n    SELECT hp.hero_id\n    FROM `hero_power` hp\n    JOIN `superpower` sp ON hp.power_id = sp.id\n    WHERE hp.hero_id != (\n        SELECT id FROM `superhero` WHERE `superhero_name` = '3-D Man'\n    )\n    AND hp.hero_id IN (\n        SELECT hp2.hero_id\n        FROM `hero_power` hp2\n        JOIN `superhero` s2 ON hp2.hero_id = s2.id\n        WHERE s2.superhero_name = '3-D Man'\n    )\n)\nAND s.height_cm IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 368,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 31.503025224999874
+}

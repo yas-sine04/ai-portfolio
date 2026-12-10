@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    s.type AS set_type,\n    COUNT(st.id) AS number_of_sets_with_translation,\n    SUM(s.totalSetSize) AS total_number_of_cards\nFROM sets s\nLEFT JOIN set_translations st ON s.code = st.setCode\nGROUP BY s.type\nORDER BY s.type",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. For every set type (like core, expansion, promo), I need:\n   - The number of sets of that type that have an officially translated name\n   - The total number of cards in those sets\n2. Include every set type, even if no sets have translations (show zero for both values)\n3. Sort alphabetically by set type\n\nLet me identify the relevant tables and columns:\n- `sets` table has the set type in the `type` column and total set size (which represents total number of cards)\n- `set_translations` table has translations for sets, which indicates whether a set has an officially translated name\n\nSteps to build the query:\n1. I need to join `sets` with `set_translations` on `sets.code = set_translations.setCode` to find sets that have translations\n2. Group by `sets.type` to get counts per set type\n3. For sets without translations, I need to include them with zero counts\n4. The total number of cards in those sets comes from the `totalSetSize` column in the `sets` table\n5. I need to ensure all set types are included, even if no translations exist\n\nTo handle sets without translations, I'll use a LEFT JOIN or a combination of a join and a subquery that includes all set types.\n\nActually, I need to be more careful. The question asks for:\n- Number of sets of that type that have an officially translated name\n- Total number of cards in those sets (for sets that have translations)\n\nSo I need to:\n1. Count sets with translations per type\n2. Sum the totalSetSize for those sets with translations per type\n3. Include all set types in the result\n\nI'll use a LEFT JOIN to ensure all set types are included, and use COALESCE to handle NULL values.\n\n```sql\nSELECT \n    s.type AS set_type,\n    COUNT(st.id) AS number_of_sets_with_translation,\n    SUM(s.totalSetSize) AS total_number_of_cards\nFROM sets s\nLEFT JOIN set_translations st ON s.code = st.setCode\nGROUP BY s.type\nORDER BY s.type;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4305,
+ "completion_tokens": 461,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 66,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 20,
+ "latency_s": 167.64034138500028
+}

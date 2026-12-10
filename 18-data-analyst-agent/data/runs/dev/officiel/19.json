@@ -1,0 +1,16 @@
+{
+ "sql": "SELECT MIN(SUBSTR(GSserved, 1, INSTR(GSserved, '-') - 1)) \nFROM schools \nWHERE NCESDist = '0632640'",
+ "raw": "I need to find the lowest grade level at which any school in our district begins serving students, where our district is NCES district ID 0632640.\n\nLet me think through this step by step:\n\n1. I need to look at the `schools` table since it contains the `NCESSchool` and `NCESDist` fields, and the `GSserved` field which contains the grade span information.\n\n2. The `GSserved` field contains the lowest grade and highest grade of student enrollment (e.g., 'K-12', '9-12').\n\n3. I need to filter schools where `NCESDist` = '0632640' (the district ID we're looking for).\n\n4. From the `GSserved` field, I need to extract the lowest grade level (the first part of the range).\n\n5. Since the question asks for the lowest grade level at which any school begins serving students, and if there are ties, just report that single grade level, I need to find the minimum value of the lowest grade.\n\n6. The `GSserved` field is stored as text like 'K-12' or '9-12', so I'll need to parse it to extract just the first part (the lowest grade).\n\nLooking at the schema, the `GSserved` field is defined as: \"It is the lowest grade and the highest grade of student enrollment as reported in the most recent certified CALPADS Fall...\"\n\nSo I need to:\n- Filter schools by NCES district ID = '0632640'\n- Extract the first part of GSserved (the lowest grade)\n- Find the minimum of those lowest grades\n\n```sql\nSELECT MIN(SUBSTR(GSserved, 1, INSTR(GSserved, '-') - 1)) \nFROM schools \nWHERE NCESDist = '0632640';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3128,
+ "completion_tokens": 408,
+ "attempts": 1,
+ "values": [],
+ "question_id": 19,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 108.59490732299855
+}

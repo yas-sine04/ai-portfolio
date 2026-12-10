@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    l.`ID`, \n    l.`Date`, \n    r.`RNP`\nFROM \n    `Laboratory` l\nJOIN \n    `Laboratory` r ON l.`ID` = r.`ID`\nWHERE \n    l.`GOT` >= 60\n    AND r.`RNP` IS NOT NULL\nORDER BY \n    r.`RNP` DESC",
+ "raw": "```sql\nSELECT \n    l.`ID`, \n    l.`Date`, \n    r.`RNP`\nFROM \n    `Laboratory` l\nJOIN \n    `Laboratory` r ON l.`ID` = r.`ID`\nWHERE \n    l.`GOT` >= 60\n    AND r.`RNP` IS NOT NULL\nORDER BY \n    r.`RNP` DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1804,
+ "completion_tokens": 87,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    l.`ID`, \n    l.`Date`, \n    r.`RNP`\nFROM \n    `Laboratory` l\nJOIN \n    `Laboratory` r ON l.`ID` = r.`ID`\nWHERE \n    l.`GOT` >= 60\n    AND r.`RNP` IS NOT NULL\nORDER BY \n    r.`RNP` DESC",
+   "error": "",
+   "n_rows": 347
+  }
+ ],
+ "question_id": 428,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 347,
+ "latency_s": 24.812218736999966
+}

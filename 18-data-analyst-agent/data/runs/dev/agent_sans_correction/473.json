@@ -1,0 +1,32 @@
+{
+ "question_id": 473,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "sql": "SELECT b.`bond_type`, \n       CASE WHEN m.`label` = '+' THEN 'YES' ELSE 'NO' END AS is_carcinogenic\nFROM `bond` b\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nWHERE b.`molecule_id` = 'TR010'\nGROUP BY b.`bond_type`, m.`label`\nORDER BY COUNT(b.`bond_id`) DESC\nLIMIT 1",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "atom",
+   "molecule_id",
+   "TR010"
+  ],
+  [
+   "bond",
+   "molecule_id",
+   "TR010"
+  ],
+  [
+   "molecule",
+   "molecule_id",
+   "TR010"
+  ]
+ ],
+ "prompt_tokens": 746,
+ "completion_tokens": 102,
+ "derived_from": "agent",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 28.1476514269998
+}

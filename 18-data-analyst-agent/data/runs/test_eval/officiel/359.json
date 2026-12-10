@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM superhero\nJOIN alignment ON superhero.alignment_id = alignment.id\nJOIN publisher ON superhero.publisher_id = publisher.id\nWHERE alignment.alignment = 'Good'\n  AND publisher.publisher_name != 'DC Comics'",
+ "raw": "I need to find the total count of superheroes who have a \"Good\" alignment and are not published by DC Comics.\n\nLet me think through this step by step:\n\n1. I need to identify superheroes with \"Good\" alignment - this requires joining the `superhero` table with the `alignment` table on `alignment_id`\n2. I need to exclude superheroes published by DC Comics - this requires joining with the `publisher` table and filtering out those where publisher_name is 'DC Comics'\n3. I need to count the total number of such superheroes\n\nThe steps:\n- Start with the `superhero` table\n- Join with `alignment` table on `superhero.alignment_id = alignment.id` to filter by alignment\n- Join with `publisher` table on `superhero.publisher_id = publisher.id` to filter by publisher\n- Filter where `alignment.alignment = 'Good'` and `publisher.publisher_name != 'DC Comics'`\n- Count the total number of rows\n\n```sql\nSELECT COUNT(*)\nFROM superhero\nJOIN alignment ON superhero.alignment_id = alignment.id\nJOIN publisher ON superhero.publisher_id = publisher.id\nWHERE alignment.alignment = 'Good'\n  AND publisher.publisher_name != 'DC Comics';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1292,
+ "completion_tokens": 248,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 359,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 33.76863148400025
+}

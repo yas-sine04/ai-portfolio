@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT Id, OwnerDisplayName\nFROM posts\nWHERE strftime('%Y', CreaionDate) = '2010'\nORDER BY FavoriteCount DESC\nLIMIT 1",
+ "raw": "I need to find the post created in 2010 that had the most favorites and return its post ID and owner's display name.\n\nLet me think through this step by step:\n\n1. I need to find posts created in 2010 - this information is in the `posts` table with the `CreaionDate` column (note: there's a typo in the schema - it should be `CreationDate`)\n\n2. I need to find the post with the most favorites - this is stored in the `FavoriteCount` column of the `posts` table\n\n3. I need to return the post ID and the owner's display name - post ID is `Id` and owner's display name is `OwnerDisplayName` in the `posts` table\n\n4. Since I need the post with the most favorites, I'll need to order by `FavoriteCount` in descending order and limit to 1 result\n\n5. The query will select `Id` and `OwnerDisplayName` from the `posts` table, filter for posts created in 2010, and order by `FavoriteCount` descending.\n\n```sql\nSELECT Id, OwnerDisplayName\nFROM posts\nWHERE strftime('%Y', CreaionDate) = '2010'\nORDER BY FavoriteCount DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2752,
+ "completion_tokens": 273,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 122,
+ "db_id": "codebase_community",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 80.26996955499999
+}

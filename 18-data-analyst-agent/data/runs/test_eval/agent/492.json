@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `bond` b\nJOIN `connected` c ON b.`bond_id` = c.`bond_id`\nJOIN `atom` a ON c.`atom_id` = a.`atom_id`\nJOIN `atom` a2 ON c.`atom_id2` = a2.`atom_id`\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nWHERE a.`element` = 'h' \n  AND m.`label` = '+' \n  AND EXISTS (\n    SELECT 1 \n    FROM `atom` a3 \n    JOIN `connected` c2 ON a3.`atom_id` = c2.`atom_id` \n    JOIN `bond` b2 ON c2.`bond_id` = b2.`bond_id` \n    WHERE b2.`molecule_id` = m.`molecule_id` \n      AND a3.`element` = 'y'\n  )",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `bond` b\nJOIN `connected` c ON b.`bond_id` = c.`bond_id`\nJOIN `atom` a ON c.`atom_id` = a.`atom_id`\nJOIN `atom` a2 ON c.`atom_id2` = a2.`atom_id`\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nWHERE a.`element` = 'h' \n  AND m.`label` = '+' \n  AND EXISTS (\n    SELECT 1 \n    FROM `atom` a3 \n    JOIN `connected` c2 ON a3.`atom_id` = c2.`atom_id` \n    JOIN `bond` b2 ON c2.`bond_id` = b2.`bond_id` \n    WHERE b2.`molecule_id` = m.`molecule_id` \n      AND a3.`element` = 'y'\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 706,
+ "completion_tokens": 199,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `bond` b\nJOIN `connected` c ON b.`bond_id` = c.`bond_id`\nJOIN `atom` a ON c.`atom_id` = a.`atom_id`\nJOIN `atom` a2 ON c.`atom_id2` = a2.`atom_id`\nJOIN `molecule` m ON b.`molecule_id` = m.`molecule_id`\nWHERE a.`element` = 'h' \n  AND m.`label` = '+' \n  AND EXISTS (\n    SELECT 1 \n    FROM `atom` a3 \n    JOIN `connected` c2 ON a3.`atom_id` = c2.`atom_id` \n    JOIN `bond` b2 ON c2.`bond_id` = b2.`bond_id` \n    WHERE b2.`molecule_id` = m.`molecule_id` \n      AND a3.`element` = 'y'\n  )",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 492,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 34.14932752100049
+}

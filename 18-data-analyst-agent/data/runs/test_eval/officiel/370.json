@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(s.weight_kg) \nFROM superhero s\nJOIN publisher p ON s.publisher_id = p.id\nJOIN hero_power hp ON s.id = hp.hero_id\nWHERE p.publisher_name = 'George Lucas'\n  AND s.weight_kg IS NOT NULL",
+ "raw": "I need to find the average weight of heroes published by George Lucas who have at least one superpower, and only count heroes whose weight is recorded.\n\nLet me think through this step by step:\n\n1. First, I need to identify which publisher \"George Lucas\" is. Looking at the schema, the publisher table has `publisher_name` column.\n\n2. I need to find heroes published by George Lucas - this requires joining the `superhero` table with the `publisher` table on `publisher_id`.\n\n3. I need to ensure these heroes have at least one superpower - this requires joining with the `hero_power` table to confirm each hero has at least one power.\n\n4. I need to filter for heroes whose weight is recorded (weight_kg is not NULL).\n\n5. I need to calculate the average of the weight_kg column, rounded to two decimal places.\n\nThe query structure will be:\n- Join superhero with publisher on publisher_id\n- Join superhero with hero_power on hero_id (to ensure heroes have at least one superpower)\n- Filter where publisher_name = 'George Lucas'\n- Filter where weight_kg is not NULL\n- Calculate AVG(weight_kg) and round to 2 decimal places\n\n```sql\nSELECT AVG(s.weight_kg) \nFROM superhero s\nJOIN publisher p ON s.publisher_id = p.id\nJOIN hero_power hp ON s.id = hp.hero_id\nWHERE p.publisher_name = 'George Lucas'\n  AND s.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1305,
+ "completion_tokens": 307,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 370,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 42.5207226399998
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT DISTINCT s.School, s.Street\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE (f.`Enrollment (K-12)` - f.`Enrollment (Ages 5-17)`) > 30\n  AND f.`High Grade` <= '8'",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. The name and street address of schools\n2. Where K-12 enrollment exceeds enrollment of students aged 5-17 by more than 30 students\n3. And the highest grade of enrollment is grade 8 or below (including kindergarten)\n\nLet me identify the relevant tables and columns:\n\nFrom the schema:\n- The `frpm` table has `Enrollment (K-12)` and `Enrollment (Ages 5-17)` columns\n- The `schools` table has `School` (name), `Street` (street address), and `GSserved` (grade span served)\n\nFor the highest grade of enrollment:\n- The `GSserved` column contains the grade span (e.g., 'K-12', '9-12')\n- I need to check if the highest grade is 8 or below\n- Since kindergarten counts as grade 8 or below, I need to find schools where the highest grade is 8 or below\n\nLooking at the GSserved values, I need to parse them to get the highest grade. For example:\n- 'K-12' has highest grade 12\n- 'K-8' has highest grade 8\n- '9-12' has highest grade 12\n\nI need to extract the highest grade from GSserved. Since the format is \"low-high\", I can split by '-' and take the second part.\n\nFor the enrollment condition:\n- K-12 enrollment > (enrollment of ages 5-17) + 30\n\nThe school name and street address come from the `schools` table.\n\nI need to join `frpm` and `schools` on `CDSCode` (which is `cds` in `satscores` and `CDSCode` in both tables).\n\nWait, I see that `frpm` has `CDSCode` and `schools` has `CDSCode`, so I can join them.\n\nSteps:\n1. Join `frpm` and `schools` on CDSCode\n2. Filter where (Enrollment (K-12) - Enrollment (Ages 5-17)) > 30\n3. Filter where the highest grade is 8 or below (from GSserved)\n4. Select school name and street address\n\nFor parsing GSserved to get highest grade:\n- If GSserved contains 'K-8', 'K-12', '9-12', etc.\n- I need to extract the highest grade part\n- Split by '-' and take the second part, then convert to integer\n\n```sql\nSELECT DISTINCT s.School, s.Street\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE (f.`Enrollment (K-12)` - f.`Enrollment (Ages 5-17)`) > 30\n  AND (\n    f.`High Grade` <= '8' \n    OR f.`High Grade` IS NULL\n  )\n  AND (\n    s.`GSserved` LIKE '%-8%' \n    OR s.`GSserved` LIKE 'K-8'\n    OR s.`GSserved` LIKE 'K-12'\n    OR s.`GSserved` LIKE '9-12'\n  )\n```\n\nWait, I need to reconsider. The question says \"highest grade of enrollment is grade 8 or below\". The `frpm` table has `High Grade` column which directly gives the highest grade.\n\nLooking at the schema, `frpm` has `High Grade` TEXT column with examples like '12', '8'.\n\nSo I can simply use `f.High Grade` and check if it's <= '8'.\n\nAlso, kindergarten counts as grade 8 or below, so if High Grade is 8 or less, it satisfies the condition.\n\nFinal query:\n\n```sql\nSELECT DISTINCT s.School, s.Street\nFROM `frpm` f\nJOIN `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE (f.`Enrollment (K-12)` - f.`Enrollment (Ages 5-17)`) > 30\n  AND f.`High Grade` <= '8'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3225,
+ "completion_tokens": 921,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 41,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1221,
+ "latency_s": 208.9080150439986
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM `trans` t1\nJOIN `loan` l ON t1.account_id = l.account_id\nJOIN `trans` t2 ON t1.account_id = t2.account_id\nWHERE l.date = '1993-07-05'\n    AND t1.date = '1993-03-22'\n    AND t2.date = '1998-12-27'",
+ "raw": "I need to find the percentage increase in balance for an account associated with a loan dated 1993-07-05, from 3/22/1993 to 12/27/1998.\n\nLet me think through this step by step:\n\n1. First, I need to identify which account is associated with the loan dated 1993-07-05. This information is in the `loan` table.\n\n2. Once I have the account_id, I need to find the balance for that account on two dates:\n   - 1993-03-22 (starting point)\n   - 1998-12-27 (ending point)\n\n3. The balance information is stored in the `trans` table, which has a `balance` column.\n\n4. To calculate the percentage increase, I'll use the formula: ((new_balance - old_balance) / old_balance) * 100\n\n5. I need to join the `loan` table with the `trans` table on `account_id` to get the balance information for the specific account.\n\n6. I need to filter for the loan with date '1993-07-05' and then find transactions on the two specific dates.\n\nLet me write the query:\n\n```sql\nSELECT \n    ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM `trans` t1\nJOIN `loan` l ON t1.account_id = l.account_id\nJOIN `trans` t2 ON t1.account_id = t2.account_id\nWHERE l.date = '1993-07-05'\n    AND t1.date = '1993-03-22'\n    AND t2.date = '1998-12-27';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1878,
+ "completion_tokens": 404,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 197,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 123.99877520799964
+}

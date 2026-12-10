@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(*) AS count\nFROM `Player_Attributes`\nWHERE `jumping` >= 80\n  AND `date` >= '2007-02-22'\n  AND `date` <= '2007-08-30'",
+ "raw": "```sql\nSELECT COUNT(*) AS count\nFROM `Player_Attributes`\nWHERE `jumping` >= 80\n  AND `date` >= '2007-02-22'\n  AND `date` <= '2007-08-30';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5070,
+ "completion_tokens": 63,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) AS count\nFROM `Player_Attributes`\nWHERE `jumping` >= 80\n  AND `date` >= '2007-02-22'\n  AND `date` <= '2007-08-30'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 191,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 29.35578916899999
+}

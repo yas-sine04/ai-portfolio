@@ -1,0 +1,33 @@
+{
+ "sql": "SELECT \n    e.event_name,\n    e.location,\n    COUNT(a.link_to_member) AS number_of_members\nFROM \n    `event` e\nJOIN \n    `attendance` a ON e.event_id = a.link_to_event\nWHERE \n    e.type = 'Budget Review'\n    AND e.status = 'Open'\nGROUP BY \n    e.event_name, e.location",
+ "raw": "```sql\nSELECT \n    e.event_name,\n    e.location,\n    COUNT(a.link_to_member) AS number_of_members\nFROM \n    `event` e\nJOIN \n    `attendance` a ON e.event_id = a.link_to_event\nWHERE \n    e.type = 'Budget Review'\n    AND e.status = 'Open'\nGROUP BY \n    e.event_name, e.location;\n```",
+ "llm_calls": 3,
+ "prompt_tokens": 6980,
+ "completion_tokens": 245,
+ "attempts": 3,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    e.event_name,\n    e.location,\n    COUNT(a.link_to_member) AS number_of_members\nFROM \n    `event` e\nJOIN \n    `attendance` a ON e.event_id = a.link_to_event\nWHERE \n    e.type = 'Budget Review'\n    AND e.status = 'Open'\nGROUP BY \n    e.event_name, e.location",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    e.event_name,\n    e.location,\n    COUNT(a.link_to_member) AS number_of_members\nFROM \n    `event` e\nJOIN \n    `attendance` a ON e.event_id = a.link_to_event\nWHERE \n    e.type = 'Budget'\n    AND e.status = 'Open'\nGROUP BY \n    e.event_name, e.location",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    e.event_name,\n    e.location,\n    COUNT(a.link_to_member) AS number_of_members\nFROM \n    `event` e\nJOIN \n    `attendance` a ON e.event_id = a.link_to_event\nWHERE \n    e.type = 'Budget Review'\n    AND e.status = 'Open'\nGROUP BY \n    e.event_name, e.location",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 310,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 65.53398262200062
+}

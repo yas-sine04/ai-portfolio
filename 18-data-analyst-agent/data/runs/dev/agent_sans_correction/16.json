@@ -1,0 +1,32 @@
+{
+ "question_id": 16,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    AVG(s.AvgScrMath) AS `average_sat_math_score`,\n    SUM(s.NumTstTakr) AS `number_of_students_taking_sat`\nFROM \n    `satscores` s\nJOIN \n    `schools` sc ON s.cds = sc.CDSCode\nWHERE \n    sc.CDSCode = '1611190130609'\n    AND sc.`EILName` = 'High School'\n    AND sc.`FundingType` = 'Directly funded'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "frpm",
+   "Charter Funding Type",
+   "Directly funded"
+  ],
+  [
+   "schools",
+   "FundingType",
+   "Directly funded"
+  ],
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ]
+ ],
+ "prompt_tokens": 3172,
+ "completion_tokens": 118,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 42.61007511000207
+}

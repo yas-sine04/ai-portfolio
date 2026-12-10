@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT \n    d.A3 AS region,\n    ROUND(AVG(d.A11) * 1.0, 2) AS average_district_salary,\n    ROUND(AVG(d.A13) * 1.0, 2) AS average_1996_unemployment_rate,\n    MIN(d.A2) AS most_populous_district_name\nFROM \n    `district` d\nJOIN \n    `client` c ON d.district_id = c.district_id\nJOIN \n    `disp` dp ON c.client_id = dp.client_id\nJOIN \n    `card` ca ON dp.account_id = ca.card_id\nJOIN \n    `loan` lo ON dp.account_id = lo.account_id\nWHERE \n    c.gender = 'F' \n    AND dp.type = 'OWNER'\nGROUP BY \n    d.A3\nORDER BY \n    d.A3",
+ "raw": "```sql\nSELECT \n    d.A3 AS region,\n    ROUND(AVG(d.A11) * 1.0, 2) AS average_district_salary,\n    ROUND(AVG(d.A13) * 1.0, 2) AS average_1996_unemployment_rate,\n    MIN(d.A2) AS most_populous_district_name\nFROM \n    `district` d\nJOIN \n    `client` c ON d.district_id = c.district_id\nJOIN \n    `disp` dp ON c.client_id = dp.client_id\nJOIN \n    `card` ca ON dp.account_id = ca.card_id\nJOIN \n    `loan` lo ON dp.account_id = lo.account_id\nWHERE \n    c.gender = 'F' \n    AND dp.type = 'OWNER'\nGROUP BY \n    d.A3\nORDER BY \n    d.A3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2013,
+ "completion_tokens": 187,
+ "attempts": 1,
+ "values": [
+  [
+   "district",
+   "A2",
+   "Most"
+  ],
+  [
+   "disp",
+   "type",
+   "OWNER"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    d.A3 AS region,\n    ROUND(AVG(d.A11) * 1.0, 2) AS average_district_salary,\n    ROUND(AVG(d.A13) * 1.0, 2) AS average_1996_unemployment_rate,\n    MIN(d.A2) AS most_populous_district_name\nFROM \n    `district` d\nJOIN \n    `client` c ON d.district_id = c.district_id\nJOIN \n    `disp` dp ON c.client_id = dp.client_id\nJOIN \n    `card` ca ON dp.account_id = ca.card_id\nJOIN \n    `loan` lo ON dp.account_id = lo.account_id\nWHERE \n    c.gender = 'F' \n    AND dp.type = 'OWNER'\nGROUP BY \n    d.A3\nORDER BY \n    d.A3",
+   "error": "",
+   "n_rows": 8
+  }
+ ],
+ "question_id": 216,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 8,
+ "latency_s": 42.86249378599996
+}

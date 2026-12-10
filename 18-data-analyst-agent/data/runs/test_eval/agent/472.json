@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN a.`element` != 'f' THEN 1 END) / COUNT(*) * 100, 2\n    ) AS percentage\nFROM `molecule` m\nJOIN `atom` a ON m.`molecule_id` = a.`molecule_id`\nWHERE m.`label` = '+'\nGROUP BY m.`molecule_id`\nHAVING COUNT(CASE WHEN a.`element` = 'f' THEN 1 END) = 0",
+ "raw": "```sql\nSELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN a.`element` != 'f' THEN 1 END) / COUNT(*) * 100, 2\n    ) AS percentage\nFROM `molecule` m\nJOIN `atom` a ON m.`molecule_id` = a.`molecule_id`\nWHERE m.`label` = '+'\nGROUP BY m.`molecule_id`\nHAVING COUNT(CASE WHEN a.`element` = 'f' THEN 1 END) = 0;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 675,
+ "completion_tokens": 115,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        1.0 * COUNT(CASE WHEN a.`element` != 'f' THEN 1 END) / COUNT(*) * 100, 2\n    ) AS percentage\nFROM `molecule` m\nJOIN `atom` a ON m.`molecule_id` = a.`molecule_id`\nWHERE m.`label` = '+'\nGROUP BY m.`molecule_id`\nHAVING COUNT(CASE WHEN a.`element` = 'f' THEN 1 END) = 0",
+   "error": "",
+   "n_rows": 151
+  }
+ ],
+ "question_id": 472,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 151,
+ "latency_s": 20.68078849199992
+}

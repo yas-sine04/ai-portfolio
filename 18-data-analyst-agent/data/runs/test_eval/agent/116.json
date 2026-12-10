@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT COUNT(DISTINCT f.language) AS foreign_language_count\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nWHERE c.originalType = 'Basic Land'\n  AND c.type = 'Basic Land'\n  AND c.subtypes = 'Swamp'",
+ "raw": "```sql\nSELECT COUNT(DISTINCT f.language) AS foreign_language_count\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nWHERE c.originalType = 'Basic Land'\n  AND c.type = 'Basic Land'\n  AND c.subtypes = 'Swamp';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4226,
+ "completion_tokens": 65,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "originalType",
+   "Basic Land"
+  ],
+  [
+   "cards",
+   "type",
+   "Basic Land"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "cards",
+   "supertypes",
+   "Basic"
+  ],
+  [
+   "cards",
+   "types",
+   "Land"
+  ],
+  [
+   "cards",
+   "subtypes",
+   "Swamp"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT f.language) AS foreign_language_count\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nWHERE c.originalType = 'Basic Land'\n  AND c.type = 'Basic Land'\n  AND c.subtypes = 'Swamp'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 116,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 18.166834616000415
+}

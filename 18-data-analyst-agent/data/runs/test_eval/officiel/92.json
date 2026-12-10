@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    `cardKingdomFoilId`,\n    `cardKingdomId`\nFROM `cards`\nWHERE `type` LIKE '%Creature%'\n    AND `cardKingdomFoilId` IS NOT NULL\n    AND `cardKingdomId` IS NOT NULL\nORDER BY \n    `cardKingdomFoilId` ASC,\n    `cardKingdomId` ASC\nLIMIT 3",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Creature cards that Card Kingdom stocks in both foil and non-foil printings\n2. One row per card with Card Kingdom Foil id and Card Kingdom id\n3. Only the three cards with the lowest Card Kingdom Foil ids (in alphabetical order, with ties broken by Card Kingdom id)\n\nLet me break down the requirements:\n\n1. First, I need to filter for creature cards. Looking at the schema, the `type` column in the `cards` table contains the card type (e.g., \"Creature — Human Cleric\"). I need to filter where this contains \"Creature\".\n\n2. I need to ensure the card has both Card Kingdom Foil id and Card Kingdom id. These are in the `cards` table as `cardKingdomFoilId` and `cardKingdomId`.\n\n3. I need to order by:\n   - First by Card Kingdom Foil id (alphabetically, which means ascending order)\n   - Then by Card Kingdom id (to break ties)\n\n4. I only need the top 3 results.\n\n5. The output should only include the two columns: Card Kingdom Foil id and Card Kingdom id.\n\n```sql\nSELECT \n    `cardKingdomFoilId`,\n    `cardKingdomId`\nFROM `cards`\nWHERE `type` LIKE '%Creature%'\n    AND `cardKingdomFoilId` IS NOT NULL\n    AND `cardKingdomId` IS NOT NULL\nORDER BY \n    `cardKingdomFoilId` ASC,\n    `cardKingdomId` ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4309,
+ "completion_tokens": 338,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 92,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 3,
+ "latency_s": 74.76487406599881
+}

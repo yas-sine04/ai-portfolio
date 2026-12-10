@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    fd.name AS japanese_card_name,\n    c.type AS english_card_type,\n    COALESCE(SUM(r.id), 0) AS total_rulings\nFROM \n    `foreign_data` fd\n    JOIN `cards` c ON fd.uuid = c.uuid\n    LEFT JOIN `rulings` r ON c.uuid = r.uuid\nWHERE \n    fd.language = 'Japanese'\n    AND c.watermark = 'boros'\nGROUP BY \n    fd.name, c.type\nORDER BY \n    fd.name, c.type",
+ "raw": "```sql\nSELECT \n    fd.name AS japanese_card_name,\n    c.type AS english_card_type,\n    COALESCE(SUM(r.id), 0) AS total_rulings\nFROM \n    `foreign_data` fd\n    JOIN `cards` c ON fd.uuid = c.uuid\n    LEFT JOIN `rulings` r ON c.uuid = r.uuid\nWHERE \n    fd.language = 'Japanese'\n    AND c.watermark = 'boros'\nGROUP BY \n    fd.name, c.type\nORDER BY \n    fd.name, c.type;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 8767,
+ "completion_tokens": 217,
+ "attempts": 2,
+ "values": [
+  [
+   "foreign_data",
+   "language",
+   "Japanese"
+  ],
+  [
+   "set_translations",
+   "language",
+   "Japanese"
+  ],
+  [
+   "cards",
+   "watermark",
+   "boros"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    fd.name AS japanese_card_name,\n    c.type AS english_card_type,\n    COALESCE(SUM(r.id), 0) AS total_rulings\nFROM \n    `foreign_data` fd\n    JOIN `cards` c ON fd.uuid = c.uuid\nWHERE \n    fd.language = 'Japanese'\n    AND c.watermark = 'boros'\nGROUP BY \n    fd.name, c.type\nORDER BY \n    fd.name, c.type",
+   "error": "no such column: r.id",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    fd.name AS japanese_card_name,\n    c.type AS english_card_type,\n    COALESCE(SUM(r.id), 0) AS total_rulings\nFROM \n    `foreign_data` fd\n    JOIN `cards` c ON fd.uuid = c.uuid\n    LEFT JOIN `rulings` r ON c.uuid = r.uuid\nWHERE \n    fd.language = 'Japanese'\n    AND c.watermark = 'boros'\nGROUP BY \n    fd.name, c.type\nORDER BY \n    fd.name, c.type",
+   "error": "",
+   "n_rows": 96
+  }
+ ],
+ "question_id": 107,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 96,
+ "latency_s": 88.91206781300207
+}

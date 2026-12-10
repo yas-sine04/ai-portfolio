@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    CAST(COUNT(CASE WHEN p.SEX = 'F' THEN 1 END) AS REAL) * 100.0 / COUNT(*) AS percentage\nFROM Patient p\nJOIN Laboratory l ON p.ID = l.ID\nWHERE p.Birthday < '1971-10-10' \n  AND l.PT >= 14",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n- Percentage of female patients among those who are older than 55 on 2026-10-09 and have at least one abnormal PT result\n- Abnormal PT means PT ≥ 14\n- We need to calculate the percentage of females in this group\n\nLet me break down the steps:\n\n1. First, I need to identify patients who are older than 55 on 2026-10-09\n   - This means their birthday is before 2026-10-09 - 55 years\n   - For a patient born in year Y, if Y + 55 < 2026, then they are older than 55 on 2026-10-09\n\n2. Among those patients, I need to find those with at least one abnormal PT result\n   - Abnormal PT means PT ≥ 14\n   - PT is in the Laboratory table\n\n3. Among those patients, calculate the percentage that are female\n   - Female patients have SEX = 'F' in the Patient table\n\n4. The result should be rounded to two decimal places\n\nImportant note: The PT column in the Laboratory table is REAL, and the question says \"PT of at least 14 is abnormal\". So I need to check where PT ≥ 14.\n\nSince a patient might have multiple laboratory tests, I need to check if they have at least one test with PT ≥ 14.\n\nI'll need to:\n- Join Patient and Laboratory tables on ID\n- Filter patients born before 2026-10-09 - 55 years\n- Filter patients who have at least one laboratory test with PT ≥ 14\n- Count total such patients and count female ones\n- Calculate percentage\n\nFor age calculation: On 2026-10-09, a patient born in year Y is older than 55 if (2026 - Y) > 55, or Y < 2026 - 55 = 1971.\n\nSo patients born before 1971 are older than 55 on 2026-10-09.\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN p.SEX = 'F' THEN 1 END) AS REAL) * 100.0 / COUNT(*) AS percentage\nFROM Patient p\nJOIN Laboratory l ON p.ID = l.ID\nWHERE p.Birthday <= '1971-12-31' \n  AND l.PT >= 14\n```\n\nWait, I need to be more precise about the age calculation. The birthday is a date, so I need to check if the patient is older than 55 on 2026-10-09.\n\nA patient born on date D is older than 55 on 2026-10-09 if (2026 - year(D)) > 55, or if (2026 - year(D)) = 55 and month(D) > 10, or (2026 - year(D)) = 55 and month(D) = 10 and day(D) <= 09.\n\nActually, simpler: if the patient's birthday is before 2026-10-09 - 55 years = 1971-10-10.\n\nSo birthday <= '1971-10-09' would make them older than 55 on 2026-10-09.\n\nLet me recalculate: 2026 - 55 = 1971. So born in 1971 or earlier, but specifically before 1971-10-10.\n\nActually, if born on 1971-10-10, age on 2026-10-09 is exactly 55, so not older than 55. So we need born before 1971-10-10.\n\nSo birthday < '1971-10-10'.\n\n```sql\nSELECT \n    CAST(COUNT(CASE WHEN p.SEX = 'F' THEN 1 END) AS REAL) * 100.0 / COUNT(*) AS percentage\nFROM Patient p\nJOIN Laboratory l ON p.ID = l.ID\nWHERE p.Birthday < '1971-10-10' \n  AND l.PT >= 14\n```\n\nThis query will give me the percentage of female patients among those older than 55 on 2026-10-09 who have at least one abnormal PT result (PT ≥ 14).",
+ "llm_calls": 1,
+ "prompt_tokens": 1780,
+ "completion_tokens": 1034,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 387,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 160.12603573900014
+}

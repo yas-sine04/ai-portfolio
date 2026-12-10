@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT c.`name`, COUNT(r.`id`) AS ruling_count\nFROM `cards` c\nJOIN `rulings` r ON c.`uuid` = r.`uuid`\nWHERE c.`originalType` LIKE 'Creature - Elf' OR c.`originalType` LIKE 'Creature — Elf' OR c.`type` LIKE 'Creature — Elf'\nGROUP BY c.`name`\nORDER BY ruling_count DESC",
+ "raw": "```sql\nSELECT c.`name`, COUNT(r.`id`) AS ruling_count\nFROM `cards` c\nJOIN `rulings` r ON c.`uuid` = r.`uuid`\nWHERE c.`originalType` LIKE 'Creature - Elf' OR c.`originalType` LIKE 'Creature — Elf' OR c.`type` LIKE 'Creature — Elf'\nGROUP BY c.`name`\nORDER BY ruling_count DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4252,
+ "completion_tokens": 88,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "originalType",
+   "Creature - Elf"
+  ],
+  [
+   "cards",
+   "originalType",
+   "Creature — Elf"
+  ],
+  [
+   "cards",
+   "type",
+   "Creature — Elf"
+  ],
+  [
+   "cards",
+   "type",
+   "Creature"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT c.`name`, COUNT(r.`id`) AS ruling_count\nFROM `cards` c\nJOIN `rulings` r ON c.`uuid` = r.`uuid`\nWHERE c.`originalType` LIKE 'Creature - Elf' OR c.`originalType` LIKE 'Creature — Elf' OR c.`type` LIKE 'Creature — Elf'\nGROUP BY c.`name`\nORDER BY ruling_count DESC",
+   "error": "",
+   "n_rows": 27
+  }
+ ],
+ "question_id": 88,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 27,
+ "latency_s": 38.71920706799938
+}

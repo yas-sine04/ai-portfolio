@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT ROUND(AVG(c.convertedManaCost), 1)\nFROM cards c\nJOIN legalities l ON c.uuid = l.uuid\nWHERE c.type LIKE '%Creature%'\n  AND l.status = 'Banned'\n  AND c.edhrecRank BETWEEN 1 AND 1000",
+ "raw": "I need to find the average mana value of creature cards that are banned in at least one play format, considering only cards ranked in EDHRec's top 1000.\n\nLet me break down the requirements:\n1. Focus on creature cards (cards where type contains 'Creature')\n2. Cards that are banned in at least one play format (this means they have a legality status with status = 'Banned')\n3. Cards ranked in EDHRec's top 1000 (edhrecRank between 1 and 1000)\n4. Calculate the average mana value (convertedManaCost)\n5. Round to one decimal place\n\nSteps:\n1. Join the `cards` table with the `legalities` table on uuid to get the legality information\n2. Filter for cards where the type contains 'Creature' (since creature cards have type like 'Creature — Human Cleric')\n3. Filter for legalities where status = 'Banned' (cards banned in at least one format)\n4. Filter for edhrecRank between 1 and 1000 (top 1000 most popular)\n5. Calculate the average of convertedManaCost\n6. Round to one decimal place\n\nNote: The question mentions \"mana value\" which in the schema is stored as `convertedManaCost` in the `cards` table.\n\n```sql\nSELECT ROUND(AVG(c.convertedManaCost), 1)\nFROM cards c\nJOIN legalities l ON c.uuid = l.uuid\nWHERE c.type LIKE '%Creature%'\n  AND l.status = 'Banned'\n  AND c.edhrecRank BETWEEN 1 AND 1000;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4311,
+ "completion_tokens": 347,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 110,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 123.61822530799873
+}

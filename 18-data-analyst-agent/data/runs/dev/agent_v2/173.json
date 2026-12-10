@@ -1,0 +1,54 @@
+{
+ "sql": "SELECT \n    CAST(SUM(CASE WHEN pa.defensive_work_rate = 'high' THEN 1 ELSE 0 END) AS FLOAT) * 100.0 / COUNT(*) AS share_percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE p.birthday LIKE '1991-%'\n    OR p.birthday LIKE '1992-%'\n    OR p.birthday LIKE '1993-%'\n    OR p.birthday LIKE '1994-%'\n    OR p.birthday LIKE '1995-%'\n    OR p.birthday LIKE '1996-%'\n    OR p.birthday LIKE '1997-%'\n    OR p.birthday LIKE '1998-%'\n    OR p.birthday LIKE '1999-%'\n    OR p.birthday LIKE '2000-%'\n    OR p.birthday LIKE '2001-%'\n    OR p.birthday LIKE '2002-%'\n    OR p.birthday LIKE '2003-%'\n    OR p.birthday LIKE '2004-%'\n    OR p.birthday LIKE '2005-%'\n    OR p.birthday LIKE '2006-%'\n    OR p.birthday LIKE '2007-%'\n    OR p.birthday LIKE '2008-%'\n    OR p.birthday LIKE '2009-%'\n    OR p.birthday LIKE '2010-%'\n    OR p.birthday LIKE '2011-%'\n    OR p.birthday LIKE '2012-%'\n    OR p.birthday LIKE '2013-%'\n    OR p.birthday LIKE '2014-%'\n    OR p.birthday LIKE '2015-%'\n    OR p.birthday LIKE '2016-%'\n    OR p.birthday LIKE '2017-%'\n    OR p.birthday LIKE '2018-%'\n    OR p.birthday LIKE '2019-%'\n    OR p.birthday LIKE '2020-%'\n    OR p.birthday LIKE '2021-%'\n    OR p.birthday LIKE '2022-%'\n    OR p.birthday LIKE '2023-%'\n    OR p.birthday LIKE '2024-%'",
+ "raw": "```sql\nSELECT \n    CAST(SUM(CASE WHEN pa.defensive_work_rate = 'high' THEN 1 ELSE 0 END) AS FLOAT) * 100.0 / COUNT(*) AS share_percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE p.birthday LIKE '1991-%'\n    OR p.birthday LIKE '1992-%'\n    OR p.birthday LIKE '1993-%'\n    OR p.birthday LIKE '1994-%'\n    OR p.birthday LIKE '1995-%'\n    OR p.birthday LIKE '1996-%'\n    OR p.birthday LIKE '1997-%'\n    OR p.birthday LIKE '1998-%'\n    OR p.birthday LIKE '1999-%'\n    OR p.birthday LIKE '2000-%'\n    OR p.birthday LIKE '2001-%'\n    OR p.birthday LIKE '2002-%'\n    OR p.birthday LIKE '2003-%'\n    OR p.birthday LIKE '2004-%'\n    OR p.birthday LIKE '2005-%'\n    OR p.birthday LIKE '2006-%'\n    OR p.birthday LIKE '2007-%'\n    OR p.birthday LIKE '2008-%'\n    OR p.birthday LIKE '2009-%'\n    OR p.birthday LIKE '2010-%'\n    OR p.birthday LIKE '2011-%'\n    OR p.birthday LIKE '2012-%'\n    OR p.birthday LIKE '2013-%'\n    OR p.birthday LIKE '2014-%'\n    OR p.birthday LIKE '2015-%'\n    OR p.birthday LIKE '2016-%'\n    OR p.birthday LIKE '2017-%'\n    OR p.birthday LIKE '2018-%'\n    OR p.birthday LIKE '2019-%'\n    OR p.birthday LIKE '2020-%'\n    OR p.birthday LIKE '2021-%'\n    OR p.birthday LIKE '2022-%'\n    OR p.birthday LIKE '2023-%'\n    OR p.birthday LIKE '2024-%'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 5241,
+ "completion_tokens": 513,
+ "attempts": 1,
+ "values": [
+  [
+   "Player_Attributes",
+   "attacking_work_rate",
+   "high"
+  ],
+  [
+   "Player_Attributes",
+   "defensive_work_rate",
+   "high"
+  ],
+  [
+   "Team_Attributes",
+   "defencePressureClass",
+   "High"
+  ],
+  [
+   "Player_Attributes",
+   "attacking_work_rate",
+   "medium"
+  ],
+  [
+   "Player_Attributes",
+   "defensive_work_rate",
+   "medium"
+  ],
+  [
+   "Team_Attributes",
+   "defencePressureClass",
+   "Medium"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    CAST(SUM(CASE WHEN pa.defensive_work_rate = 'high' THEN 1 ELSE 0 END) AS FLOAT) * 100.0 / COUNT(*) AS share_percentage\nFROM `Player_Attributes` pa\nJOIN `Player` p ON pa.player_api_id = p.player_api_id\nWHERE p.birthday LIKE '1991-%'\n    OR p.birthday LIKE '1992-%'\n    OR p.birthday LIKE '1993-%'\n    OR p.birthday LIKE '1994-%'\n    OR p.birthday LIKE '1995-%'\n    OR p.birthday LIKE '1996-%'\n    OR p.birthday LIKE '1997-%'\n    OR p.birthday LIKE '1998-%'\n    OR p.birthday LIKE '1999-%'\n    OR p.birthday LIKE '2000-%'\n    OR p.birthday LIKE '2001-%'\n    OR p.birthday LIKE '2002-%'\n    OR p.birthday LIKE '2003-%'\n    OR p.birthday LIKE '2004-%'\n    OR p.birthday LIKE '2005-%'\n    OR p.birthday LIKE '2006-%'\n    OR p.birthday LIKE '2007-%'\n    OR p.birthday LIKE '2008-%'\n    OR p.birthday LIKE '2009-%'\n    OR p.birthday LIKE '2010-%'\n    OR p.birthday LIKE '2011-%'\n    OR p.birthday LIKE '2012-%'\n    OR p.birthday LIKE '2013-%'\n    OR p.birthday LIKE '2014-%'\n    OR p.birthday LIKE '2015-%'\n    OR p.birthday LIKE '2016-%'\n    OR p.birthday LIKE '2017-%'\n    OR p.birthday LIKE '2018-%'\n    OR p.birthday LIKE '2019-%'\n    OR p.birthday LIKE '2020-%'\n    OR p.birthday LIKE '2021-%'\n    OR p.birthday LIKE '2022-%'\n    OR p.birthday LIKE '2023-%'\n    OR p.birthday LIKE '2024-%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 173,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 159.49354824200418
+}

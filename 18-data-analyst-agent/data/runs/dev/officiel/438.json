@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT DISTINCT p.Birthday\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nWHERE l.RNP IS NOT NULL \n  AND l.RNP >= 16\n  AND l.GPT IS NOT NULL \n  AND l.GPT < 60\nORDER BY \n    (SELECT MAX(l2.GPT) \n     FROM `Laboratory` l2 \n     WHERE l2.ID = p.ID \n       AND l2.GPT IS NOT NULL \n       AND l2.GPT < 60) DESC,\n    p.ID ASC\nLIMIT 3",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. Patients with elevated anti-ribonuclear protein (RNP) result of 16 or higher\n2. Among those patients, find the three whose liver enzymes (GPT) stayed in the normal range (below 60)\n3. For each patient, take their highest GPT value among tests that fall in the normal range\n4. Rank patients by their highest GPT value (descending), and by smaller patient ID if values are equal\n5. Return only the patient's Birthday\n\nLet me break down the steps:\n\n1. First, I need to identify patients with anti-ribonuclear protein ≥ 16\n2. Then, for those patients, I need to find their GPT values that are below 60 (normal range)\n3. For each patient, I need to get the maximum GPT value from their normal range tests\n4. Order by this maximum GPT value (descending), then by patient ID (ascending) for ties\n5. Limit to 3 patients\n6. Return only the Birthday column\n\nThe anti-ribonuclear protein (RNP) is in the `Laboratory` table as `RNP` column.\n\nThe GPT (glutamic pyruvic transaminase) is also in the `Laboratory` table as `GPT` column.\n\nI need to join the `Laboratory` table with itself or use subqueries to get the maximum GPT for each patient where RNP ≥ 16 and GPT < 60.\n\n```sql\nSELECT DISTINCT p.Birthday\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nWHERE l.RNP IS NOT NULL \n  AND l.RNP >= 16\n  AND l.GPT IS NOT NULL \n  AND l.GPT < 60\nORDER BY \n    (SELECT MAX(l2.GPT) \n     FROM `Laboratory` l2 \n     WHERE l2.ID = p.ID \n       AND l2.GPT IS NOT NULL \n       AND l2.GPT < 60) DESC,\n    p.ID ASC\nLIMIT 3;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1890,
+ "completion_tokens": 456,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 438,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 110.65167080899846
+}

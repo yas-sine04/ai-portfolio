@@ -1,0 +1,44 @@
+{
+ "sql": "SELECT \n    (1.0 * (\n        (SELECT COUNT(*) \n         FROM badges \n         WHERE badges.Name = 'Student' \n           AND strftime('%Y', badges.Date) = '2010') - \n        (SELECT COUNT(*) \n         FROM badges \n         WHERE badges.Name = 'Student' \n           AND strftime('%Y', badges.Date) = '2011')\n    ) * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges \n     WHERE badges.Name = 'Student' \n       AND strftime('%Y', badges.Date) = '2010' OR strftime('%Y', badges.Date) = '2011')\n) AS difference_percentage",
+ "raw": "```sql\nSELECT \n    (1.0 * (\n        (SELECT COUNT(*) \n         FROM badges \n         WHERE badges.Name = 'Student' \n           AND strftime('%Y', badges.Date) = '2010') - \n        (SELECT COUNT(*) \n         FROM badges \n         WHERE badges.Name = 'Student' \n           AND strftime('%Y', badges.Date) = '2011')\n    ) * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges \n     WHERE badges.Name = 'Student' \n       AND strftime('%Y', badges.Date) = '2010' OR strftime('%Y', badges.Date) = '2011')\n) AS difference_percentage\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 5823,
+ "completion_tokens": 298,
+ "attempts": 2,
+ "values": [
+  [
+   "badges",
+   "Name",
+   "Student"
+  ],
+  [
+   "postHistory",
+   "UserDisplayName",
+   "student"
+  ],
+  [
+   "posts",
+   "OwnerDisplayName",
+   "student"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    (1.0 * (SELECT COUNT(*) \n             FROM badges \n             WHERE badges.Name = 'Student' \n               AND strftime('%Y', badges.Date) = '2010') - \n     SELECT COUNT(*) \n             FROM badges \n             WHERE badges.Name = 'Student' \n               AND strftime('%Y', badges.Date) = '2011') * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges \n     WHERE badges.Name = 'Student' \n       AND strftime('%Y', badges.Date) = '2010' OR strftime('%Y', badges.Date) = '2011') AS difference_percentage",
+   "error": "SQL syntax error: Required keyword: 'expression' missing for <class 'sqlglot.expressions.core.Sub'>. Line 6, Col: 11.",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    (1.0 * (\n        (SELECT COUNT(*) \n         FROM badges \n         WHERE badges.Name = 'Student' \n           AND strftime('%Y', badges.Date) = '2010') - \n        (SELECT COUNT(*) \n         FROM badges \n         WHERE badges.Name = 'Student' \n           AND strftime('%Y', badges.Date) = '2011')\n    ) * 100.0 / \n    (SELECT COUNT(*) \n     FROM badges \n     WHERE badges.Name = 'Student' \n       AND strftime('%Y', badges.Date) = '2010' OR strftime('%Y', badges.Date) = '2011')\n) AS difference_percentage",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 120,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 67.54591489599989
+}

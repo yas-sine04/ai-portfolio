@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT \n    CASE WHEN p.`SEX` = 'M' THEN 'M' ELSE 'F' END AS `Sex`,\n    COUNT(l.`ID`) AS `Number of patients with creatinine out of normal range`,\n    COUNT(p.`ID`) AS `Total number of patients`,\n    ROUND(1.0 * COUNT(l.`ID`) / COUNT(p.`ID`) * 100.0, 1) AS `Percentage`\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID` AND l.`CRE` >= 1.5\nGROUP BY p.`SEX`\nORDER BY p.`SEX`",
+ "raw": "```sql\nSELECT \n    CASE WHEN p.`SEX` = 'M' THEN 'M' ELSE 'F' END AS `Sex`,\n    COUNT(l.`ID`) AS `Number of patients with creatinine out of normal range`,\n    COUNT(p.`ID`) AS `Total number of patients`,\n    ROUND(1.0 * COUNT(l.`ID`) / COUNT(p.`ID`) * 100.0, 1) AS `Percentage`\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID` AND l.`CRE` >= 1.5\nGROUP BY p.`SEX`\nORDER BY p.`SEX`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1851,
+ "completion_tokens": 142,
+ "attempts": 1,
+ "values": [
+  [
+   "Laboratory",
+   "CRP",
+   "1.5"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    CASE WHEN p.`SEX` = 'M' THEN 'M' ELSE 'F' END AS `Sex`,\n    COUNT(l.`ID`) AS `Number of patients with creatinine out of normal range`,\n    COUNT(p.`ID`) AS `Total number of patients`,\n    ROUND(1.0 * COUNT(l.`ID`) / COUNT(p.`ID`) * 100.0, 1) AS `Percentage`\nFROM `Patient` p\nLEFT JOIN `Laboratory` l ON p.`ID` = l.`ID` AND l.`CRE` >= 1.5\nGROUP BY p.`SEX`\nORDER BY p.`SEX`",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 416,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 35.119371058999604
+}

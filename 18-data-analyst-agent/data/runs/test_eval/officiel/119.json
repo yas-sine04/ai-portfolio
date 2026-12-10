@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT DISTINCT ph.UserId\nFROM `postHistory` ph\nJOIN `posts` p ON ph.PostId = p.Id\nWHERE p.ViewCount >= 1000\nGROUP BY ph.UserId\nHAVING COUNT(ph.Id) = 1",
+ "raw": "I need to find users who made exactly one history entry on at least one post that has at least 1,000 views.\n\nLet me break this down step by step:\n\n1. First, I need to identify posts with at least 1,000 views. This information is in the `posts` table where `ViewCount >= 1000`.\n\n2. Then, I need to find users who made history entries on these posts. The `postHistory` table links users to posts via the `UserId` and `PostId` columns.\n\n3. I need to find users who made exactly one history entry (count = 1) on at least one such post.\n\n4. Since I need distinct user IDs, I'll use DISTINCT or GROUP BY.\n\nThe query structure:\n- Join `postHistory` with `posts` on `PostId` to get posts with view count\n- Filter posts where `ViewCount >= 1000`\n- Group by user ID to count history entries per user\n- Filter groups where the count of history entries is exactly 1\n- Return the distinct user IDs\n\n```sql\nSELECT DISTINCT ph.UserId\nFROM `postHistory` ph\nJOIN `posts` p ON ph.PostId = p.Id\nWHERE p.ViewCount >= 1000\nGROUP BY ph.UserId\nHAVING COUNT(ph.Id) = 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2756,
+ "completion_tokens": 288,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 119,
+ "db_id": "codebase_community",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 77,
+ "latency_s": 110.53632296100001
+}

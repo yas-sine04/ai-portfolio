@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Match` m ON t.`date` = m.`date`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND tm.`team_short_name` = 'POR'\n  AND t.`buildUpPlayPassingClass` = 'Short'\n  AND t.`date` = '2015-09-10'",
+ "raw": "```sql\nSELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Match` m ON t.`date` = m.`date`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND tm.`team_short_name` = 'POR'\n  AND t.`buildUpPlayPassingClass` = 'Short'\n  AND t.`date` = '2015-09-10';\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 10458,
+ "completion_tokens": 290,
+ "attempts": 2,
+ "values": [
+  [
+   "Country",
+   "name",
+   "England"
+  ],
+  [
+   "Team_Attributes",
+   "buildUpPlayPassingClass",
+   "Short"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Match` m ON t.`date` = m.`date`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND tm.`team_short_name` = 'POR'\n  AND t.`buildUpPlayPassingClass` = 'Short'\n  AND t.`date` = '2015-09-10'",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT t.`buildUpPlayDribblingClass`\nFROM `Team_Attributes` t\nJOIN `Team` tm ON t.`team_api_id` = tm.`team_api_id`\nJOIN `Match` m ON t.`date` = m.`date`\nJOIN `League` l ON m.`league_id` = l.`id`\nJOIN `Country` c ON l.`country_id` = c.`id`\nWHERE c.`name` = 'England'\n  AND tm.`team_short_name` = 'POR'\n  AND t.`buildUpPlayPassingClass` = 'Short'\n  AND t.`date` = '2015-09-10'",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 180,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 102.61456472199643
+}

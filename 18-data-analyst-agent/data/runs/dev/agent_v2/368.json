@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.`superhero_name` != '3-D Man'\n  AND EXISTS (\n    SELECT 1\n    FROM `hero_power` hp1\n    JOIN `superhero` s1 ON hp1.`hero_id` = s1.`id`\n    WHERE s1.`superhero_name` = '3-D Man'\n      AND hp1.`power_id` = (\n        SELECT hp2.`power_id`\n        FROM `hero_power` hp2\n        JOIN `superhero` s2 ON hp2.`hero_id` = s2.`id`\n        WHERE s2.`superhero_name` = '3-D Man'\n        LIMIT 1\n      )\n  )\n  AND s.height_cm IS NOT NULL",
+ "raw": "```sql\nSELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.`superhero_name` != '3-D Man'\n  AND EXISTS (\n    SELECT 1\n    FROM `hero_power` hp1\n    JOIN `superhero` s1 ON hp1.`hero_id` = s1.`id`\n    WHERE s1.`superhero_name` = '3-D Man'\n      AND hp1.`power_id` = (\n        SELECT hp2.`power_id`\n        FROM `hero_power` hp2\n        JOIN `superhero` s2 ON hp2.`hero_id` = s2.`id`\n        WHERE s2.`superhero_name` = '3-D Man'\n        LIMIT 1\n      )\n  )\n  AND s.height_cm IS NOT NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1326,
+ "completion_tokens": 170,
+ "attempts": 1,
+ "values": [
+  [
+   "superhero",
+   "superhero_name",
+   "3-D Man"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(s.height_cm) AS average_height\nFROM `superhero` s\nWHERE s.`superhero_name` != '3-D Man'\n  AND EXISTS (\n    SELECT 1\n    FROM `hero_power` hp1\n    JOIN `superhero` s1 ON hp1.`hero_id` = s1.`id`\n    WHERE s1.`superhero_name` = '3-D Man'\n      AND hp1.`power_id` = (\n        SELECT hp2.`power_id`\n        FROM `hero_power` hp2\n        JOIN `superhero` s2 ON hp2.`hero_id` = s2.`id`\n        WHERE s2.`superhero_name` = '3-D Man'\n        LIMIT 1\n      )\n  )\n  AND s.height_cm IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 368,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 38.28017470100167
+}

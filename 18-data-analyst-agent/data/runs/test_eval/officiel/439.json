@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` < 14\n  AND CAST(l.`RNP` AS INTEGER) >= 16",
+ "raw": "I need to find the count of female patients who have both:\n1. Normal prothrombin time (below 14 seconds)\n2. Elevated anti-ribonuclear protein (level of 16 or higher)\n\nLet me think through the steps:\n\n1. The prothrombin time (PT) is in the `Laboratory` table\n2. The anti-ribonuclear protein (RNP) is in the `Laboratory` table\n3. The patient's sex (SEX) is in the `Patient` table\n4. I need to join `Patient` and `Laboratory` tables on `ID`\n5. Filter for female patients (SEX = 'F')\n6. Filter for normal prothrombin time (PT < 14)\n7. Filter for elevated anti-ribonuclear protein (RNP >= 16)\n8. Count the number of such patients\n\nNote: The schema shows that `PT` is REAL in the Laboratory table, and `RNP` is TEXT. Since the question mentions \"measured level of 16 or higher\", I'll interpret this as RNP >= 16.\n\n```sql\nSELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` < 14\n  AND CAST(l.`RNP` AS INTEGER) >= 16;\n```\n\nWait, I need to reconsider. The RNP column is TEXT and the example shows it as empty brackets \"[]\", which suggests it might be NULL or empty. The question says \"a measured level of 16 or higher\", so I need to check if RNP has a numeric value.\n\nLooking at the schema again, RNP is TEXT and the example shows \"[]\", which likely means it's not a numeric value. However, the question specifically asks for \"a measured level of 16 or higher\", so I need to interpret this as a numeric value.\n\nSince the schema shows RNP as TEXT, I'll need to cast it to integer. But I need to be careful about empty values.\n\nActually, looking at the schema more carefully, RNP is TEXT and the example shows \"[]\", which suggests it might be empty. Since the question specifies \"a measured level\", I'll assume that when RNP has a value, it's a number.\n\n```sql\nSELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` < 14\n  AND l.`RNP` >= '16';\n```\n\nThis won't work because RNP is TEXT and we can't compare TEXT with numbers directly.\n\nI need to cast RNP to integer:\n\n```sql\nSELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` < 14\n  AND CAST(l.`RNP` AS INTEGER) >= 16;\n```\n\nBut this assumes RNP contains numeric values. Given the schema and the context, I'll go with this interpretation.\n\nFinal query:\n\n```sql\nSELECT COUNT(*)\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE p.`SEX` = 'F'\n  AND l.`PT` < 14\n  AND CAST(l.`RNP` AS INTEGER) >= 16;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1844,
+ "completion_tokens": 753,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 439,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 119.0847700530012
+}

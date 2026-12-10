@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ROUND(AVG(c.Consumption), 2) AS average_consumption\nFROM \n    `yearmonth` c\nWHERE \n    c.`CustomerID` = 15621\n    AND c.`Date` LIKE '2013%'",
+ "raw": "```sql\nSELECT \n    ROUND(AVG(c.Consumption), 2) AS average_consumption\nFROM \n    `yearmonth` c\nWHERE \n    c.`CustomerID` = 15621\n    AND c.`Date` LIKE '2013%'\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 831,
+ "completion_tokens": 62,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(AVG(c.Consumption), 2) AS average_consumption\nFROM \n    `yearmonth` c\nWHERE \n    c.`CustomerID` = 15621\n    AND c.`Date` LIKE '2013%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 159,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 11.522130912999273
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT DISTINCT p.`ID`, \n       (julianday('2026-10-09') - julianday(p.`Birthday`)) / 365.25 AS completed_age\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`HCT` >= 52\nGROUP BY p.`ID`, p.`Birthday`\nHAVING COUNT(l.`Date`) >= 2",
+ "raw": "```sql\nSELECT DISTINCT p.`ID`, \n       (julianday('2026-10-09') - julianday(p.`Birthday`)) / 365.25 AS completed_age\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`HCT` >= 52\nGROUP BY p.`ID`, p.`Birthday`\nHAVING COUNT(l.`Date`) >= 2;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1695,
+ "completion_tokens": 106,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT p.`ID`, \n       (julianday('2026-10-09') - julianday(p.`Birthday`)) / 365.25 AS completed_age\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`HCT` >= 52\nGROUP BY p.`ID`, p.`Birthday`\nHAVING COUNT(l.`Date`) >= 2",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 386,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 22.454135556999972
+}

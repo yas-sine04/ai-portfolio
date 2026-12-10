@@ -1,0 +1,16 @@
+{
+ "question_id": 146,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    AVG(month_count) AS average_posts_per_month\nFROM (\n    SELECT \n        strftime('%Y-%m', p.CreaionDate) AS month,\n        COUNT(p.Id) AS month_count\n    FROM posts p\n    JOIN postLinks pl ON p.Id = pl.PostId\n    WHERE p.AnswerCount <= 2\n      AND strftime('%Y-%m', pl.CreationDate) LIKE '2010-%'\n    GROUP BY strftime('%Y-%m', p.CreaionDate)\n    UNION ALL\n    SELECT \n        strftime('%Y-%m', p.CreaionDate) AS month,\n        0 AS month_count\n    FROM posts p\n    WHERE p.AnswerCount <= 2\n      AND strftime('%Y-%m', p.CreaionDate) NOT IN (\n          SELECT DISTINCT strftime('%Y-%m', pl.CreationDate)\n          FROM postLinks pl\n          JOIN posts p ON p.Id = pl.PostId\n          WHERE p.AnswerCount <= 2\n      )\n    AND strftime('%Y-%m', p.CreaionDate) LIKE '2010-%'\n) AS monthly_counts",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 2731,
+ "completion_tokens": 245,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 72.2146590400007
+}

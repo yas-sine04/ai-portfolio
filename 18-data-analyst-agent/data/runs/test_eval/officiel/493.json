@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(bond_count)\nFROM (\n    SELECT COUNT(*) AS bond_count\n    FROM `connected` c\n    JOIN `atom` a ON c.atom_id = a.atom_id\n    WHERE a.molecule_id = 'TR397'\n    GROUP BY c.atom_id\n) AS atom_bond_counts",
+ "raw": "I need to find the average number of bonds per atom in molecule TR397.\n\nLet me think through this step by step:\n\n1. First, I need to identify which atoms belong to molecule TR397. This information is in the `atom` table, which has a `molecule_id` column.\n\n2. For each atom in molecule TR397, I need to count how many bonds it has. The connectivity information is stored in the `connected` table, which links atoms to bonds.\n\n3. The `connected` table has a primary key on (`atom_id`, `atom_id2`), meaning each row represents a connection between two atoms. Each connection corresponds to one bond.\n\n4. To find the average number of bonds per atom, I need to:\n   - Filter the `connected` table for connections where the molecule_id is TR397\n   - Count the number of connections (bonds) for each atom\n   - Calculate the average of these counts\n\n5. Since each bond connects two atoms, each bond will be counted twice in the total connections (once for each endpoint). However, since we're looking for the average number of bonds per atom, we need to count how many bonds each atom participates in.\n\n6. The query should:\n   - Join the `connected` table with the `atom` table to ensure we're only considering atoms in molecule TR397\n   - Group by atom to count bonds per atom\n   - Calculate the average of these bond counts\n\nWait, I need to reconsider. The `connected` table links atoms to bonds, and each row represents a bond between two atoms. So for each atom in molecule TR397, I need to count how many bonds it participates in.\n\nThe key insight is that each row in the `connected` table represents one bond involving two atoms. So for each atom in molecule TR397, I need to count how many such connections exist.\n\n```sql\nSELECT AVG(bond_count)\nFROM (\n    SELECT COUNT(*) AS bond_count\n    FROM `connected` c\n    JOIN `atom` a ON c.atom_id = a.atom_id\n    WHERE a.molecule_id = 'TR397'\n    GROUP BY c.atom_id\n) AS atom_bond_counts;\n```\n\nWait, this is still not quite right. The question asks for the average number of bonds an atom has, but I need to make sure I'm counting correctly.\n\nActually, let me simplify. Since each row in the `connected` table represents a bond between two atoms, and we want to know how many bonds each atom has, I need to:\n\n1. Find all atoms in molecule TR397\n2. For each atom, count how many connections it has (which equals the number of bonds it participates in)\n3. Calculate the average of these counts\n\n```sql\nSELECT AVG(bond_count)\nFROM (\n    SELECT COUNT(*) AS bond_count\n    FROM `connected` c\n    JOIN `atom` a ON c.atom_id = a.atom_id\n    WHERE a.molecule_id = 'TR397'\n    GROUP BY c.atom_id\n) AS atom_bond_counts;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 768,
+ "completion_tokens": 656,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 493,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 81.39044948900118
+}

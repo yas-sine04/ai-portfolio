@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT e.expense_description AS item_name, COUNT(*) AS record_count\nFROM `expense` e\nJOIN `budget` b ON e.`link_to_budget` = b.`budget_id`\nWHERE b.`category` = 'Food'\n  AND e.`approved` = 'true'\nGROUP BY e.expense_description\nORDER BY e.expense_description ASC, record_count DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT e.expense_description AS item_name, COUNT(*) AS record_count\nFROM `expense` e\nJOIN `budget` b ON e.`link_to_budget` = b.`budget_id`\nWHERE b.`category` = 'Food'\n  AND e.`approved` = 'true'\nGROUP BY e.expense_description\nORDER BY e.expense_description ASC, record_count DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2319,
+ "completion_tokens": 86,
+ "attempts": 1,
+ "values": [
+  [
+   "budget",
+   "category",
+   "Food"
+  ],
+  [
+   "event",
+   "type",
+   "Budget"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT e.expense_description AS item_name, COUNT(*) AS record_count\nFROM `expense` e\nJOIN `budget` b ON e.`link_to_budget` = b.`budget_id`\nWHERE b.`category` = 'Food'\n  AND e.`approved` = 'true'\nGROUP BY e.expense_description\nORDER BY e.expense_description ASC, record_count DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 326,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 25.85842121699534
+}

@@ -1,0 +1,27 @@
+{
+ "question_id": 459,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT AVG(`aCL IgM`) \nFROM `Examination` \nWHERE `ID` IN (\n    SELECT `ID` \n    FROM `Patient` \n    WHERE `Diagnosis` = 'SJS susp'\n)\nAND `aCL IgM` > 0",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "Examination",
+   "Diagnosis",
+   "SjS susp"
+  ],
+  [
+   "Patient",
+   "Diagnosis",
+   "SJS susp"
+  ]
+ ],
+ "prompt_tokens": 1886,
+ "completion_tokens": 62,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 19.943009537000762
+}

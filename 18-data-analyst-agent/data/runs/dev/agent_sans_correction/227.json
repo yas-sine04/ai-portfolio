@@ -1,0 +1,27 @@
+{
+ "question_id": 227,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    t.bank AS bank_code,\n    t.account AS account_number,\n    COUNT(*) AS number_of_outgoing_payments,\n    SUM(t.amount) AS total_amount_paid\nFROM \n    `trans` t\nWHERE \n    t.type = 'VYDAJ'\n    AND t.date < '1996-01-03'\n    AND t.account_id IN (\n        SELECT a.account_id \n        FROM `loan` l\n        JOIN `account` a ON l.account_id = a.account_id\n        WHERE l.loan_id = 98832\n        AND l.date = '1996-01-03'\n    )\nGROUP BY \n    t.bank, t.account\nORDER BY \n    total_amount_paid DESC",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "trans",
+   "type",
+   "VYDAJ"
+  ],
+  [
+   "trans",
+   "type",
+   "PRIJEM"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": null
+}

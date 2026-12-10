@@ -1,0 +1,69 @@
+{
+ "sql": "SELECT DISTINCT c.`name`\nFROM `cards` c\nJOIN `sets` s ON c.`setCode` = s.`code`\nWHERE s.`name` = 'Dark Ascension'\n  AND c.`keywords` LIKE '%Flash%'\n  AND c.`types` = 'Instant'\nORDER BY c.`convertedManaCost` DESC, c.`name` ASC",
+ "raw": "```sql\nSELECT DISTINCT c.`name`\nFROM `cards` c\nJOIN `sets` s ON c.`setCode` = s.`code`\nWHERE s.`name` = 'Dark Ascension'\n  AND c.`keywords` LIKE '%Flash%'\n  AND c.`types` = 'Instant'\nORDER BY c.`convertedManaCost` DESC, c.`name` ASC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4319,
+ "completion_tokens": 80,
+ "attempts": 1,
+ "values": [
+  [
+   "sets",
+   "mcmName",
+   "The Dark"
+  ],
+  [
+   "sets",
+   "name",
+   "The Dark"
+  ],
+  [
+   "sets",
+   "mcmName",
+   "Dark Ascension"
+  ],
+  [
+   "sets",
+   "name",
+   "Dark Ascension"
+  ],
+  [
+   "cards",
+   "frameEffects",
+   "showcase"
+  ],
+  [
+   "cards",
+   "types",
+   "Instant"
+  ],
+  [
+   "cards",
+   "types",
+   "instant"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "cards",
+   "keywords",
+   "Flash"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT c.`name`\nFROM `cards` c\nJOIN `sets` s ON c.`setCode` = s.`code`\nWHERE s.`name` = 'Dark Ascension'\n  AND c.`keywords` LIKE '%Flash%'\n  AND c.`types` = 'Instant'\nORDER BY c.`convertedManaCost` DESC, c.`name` ASC",
+   "error": "",
+   "n_rows": 6
+  }
+ ],
+ "question_id": 77,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 6,
+ "latency_s": 24.1911748479979
+}

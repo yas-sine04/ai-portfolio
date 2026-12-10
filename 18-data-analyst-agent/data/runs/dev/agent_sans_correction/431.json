@@ -1,0 +1,16 @@
+{
+ "question_id": 431,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    COUNT(CASE WHEN L.`Date` IS NOT NULL THEN 1 END) AS total_laboratory_results,\n    COUNT(CASE WHEN L.`T-BIL` >= 2.0 THEN 1 END) AS elevated_total_bilirubin_count\nFROM `Patient` P\nLEFT JOIN `Laboratory` L ON P.`ID` = L.`ID`\nWHERE P.`SEX` IS NULL",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": 1752,
+ "completion_tokens": 93,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 26.317004324002482
+}

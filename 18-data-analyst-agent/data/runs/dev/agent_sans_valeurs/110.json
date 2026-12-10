@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(c.`convertedManaCost`) AS average_mana_value\nFROM `cards` c\nJOIN `legalities` l ON c.`uuid` = l.`uuid`\nWHERE c.`edhrecRank` BETWEEN 1 AND 1000\n  AND c.`type` LIKE 'Creature%'\n  AND l.`status` = 'Banned'",
+ "raw": "```sql\nSELECT AVG(c.`convertedManaCost`) AS average_mana_value\nFROM `cards` c\nJOIN `legalities` l ON c.`uuid` = l.`uuid`\nWHERE c.`edhrecRank` BETWEEN 1 AND 1000\n  AND c.`type` LIKE 'Creature%'\n  AND l.`status` = 'Banned';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4243,
+ "completion_tokens": 80,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(c.`convertedManaCost`) AS average_mana_value\nFROM `cards` c\nJOIN `legalities` l ON c.`uuid` = l.`uuid`\nWHERE c.`edhrecRank` BETWEEN 1 AND 1000\n  AND c.`type` LIKE 'Creature%'\n  AND l.`status` = 'Banned'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 110,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 33.16759058999742
+}

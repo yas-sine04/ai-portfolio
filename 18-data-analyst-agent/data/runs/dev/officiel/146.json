@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    AVG(post_count) AS average_posts_per_month\nFROM (\n    SELECT \n        COUNT(*) AS post_count\n    FROM \n        posts p\n    JOIN \n        postLinks pl ON p.Id = pl.PostId\n    WHERE \n        p.AnswerCount <= 2\n        AND strftime('%Y', pl.CreationDate) = '2010'\n        AND strftime('%m', pl.CreationDate) BETWEEN '01' AND '12'\n    GROUP BY \n        strftime('%m', pl.CreationDate)\n) AS monthly_counts",
+ "raw": "I need to analyze this step by step.\n\nThe question asks for:\n1. For each month of 2010, count posts that have no more than two answers and received a link during that month\n2. Calculate the average across all twelve months of 2010\n3. Round to two decimals\n\nLet me break down the components:\n\n1. Posts with no more than two answers: This means `AnswerCount <= 2` in the `posts` table\n2. Posts that received a link: This means they appear in the `postLinks` table\n3. By month of 2010: I need to extract the month from the `CreationDate` in the `postLinks` table\n4. Average across all months: I need to calculate the average of the counts for each month\n\nSteps:\n1. Join `posts` and `postLinks` tables on `posts.Id = postLinks.PostId` to find posts that have links\n2. Filter posts where `AnswerCount <= 2`\n3. Extract the month from `CreationDate` in `postLinks` table (using strftime to get month)\n4. Group by month to get count per month\n5. Calculate the average of these counts across all months\n6. Round to two decimals\n\n```sql\nSELECT \n    AVG(post_count) AS average_posts_per_month\nFROM (\n    SELECT \n        strftime('%m', pl.CreationDate) AS month,\n        COUNT(*) AS post_count\n    FROM \n        posts p\n    JOIN \n        postLinks pl ON p.Id = pl.PostId\n    WHERE \n        p.AnswerCount <= 2\n        AND strftime('%Y', pl.CreationDate) = '2010'\n    GROUP BY \n        strftime('%m', pl.CreationDate)\n) AS monthly_counts\n```\n\nWait, I need to reconsider. The question asks for the average across all twelve months, and I need to ensure that months with zero counts are included.\n\nThe above query will work, but let me verify the logic:\n\n- The subquery groups by month and counts posts that have <=2 answers and have a link\n- The outer query takes the average of these counts\n- Months with no such posts will have count 0, which is handled by the GROUP BY\n\nThis should give the correct average across all twelve months of 2010, with zero counts for months with no qualifying posts.\n\n```sql\nSELECT \n    AVG(post_count) AS average_posts_per_month\nFROM (\n    SELECT \n        COUNT(*) AS post_count\n    FROM \n        posts p\n    JOIN \n        postLinks pl ON p.Id = pl.PostId\n    WHERE \n        p.AnswerCount <= 2\n        AND strftime('%Y', pl.CreationDate) = '2010'\n        AND strftime('%m', pl.CreationDate) BETWEEN '01' AND '12'\n    GROUP BY \n        strftime('%m', pl.CreationDate)\n) AS monthly_counts\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2799,
+ "completion_tokens": 624,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 146,
+ "db_id": "codebase_community",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 182.11032321399944
+}

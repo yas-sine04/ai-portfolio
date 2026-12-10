@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT raceId \n    FROM `races` \n    WHERE `name` = 'Italian Grand Prix' AND `year` = 2017\n)\nAND q.q3 = (\n    SELECT MIN(q3) \n    FROM `qualifying` q2 \n    JOIN `races` r ON q2.raceId = r.raceId \n    WHERE r.name = 'Italian Grand Prix' AND r.year = 2017\n)",
+ "raw": "```sql\nSELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT raceId \n    FROM `races` \n    WHERE `name` = 'Italian Grand Prix' AND `year` = 2017\n)\nAND q.q3 = (\n    SELECT MIN(q3) \n    FROM `qualifying` q2 \n    JOIN `races` r ON q2.raceId = r.raceId \n    WHERE r.name = 'Italian Grand Prix' AND r.year = 2017\n)\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3074,
+ "completion_tokens": 137,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT raceId \n    FROM `races` \n    WHERE `name` = 'Italian Grand Prix' AND `year` = 2017\n)\nAND q.q3 = (\n    SELECT MIN(q3) \n    FROM `qualifying` q2 \n    JOIN `races` r ON q2.raceId = r.raceId \n    WHERE r.name = 'Italian Grand Prix' AND r.year = 2017\n)",
+   "error": "",
+   "n_rows": 7
+  }
+ ],
+ "question_id": 285,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 7,
+ "latency_s": 38.8807150789944
+}

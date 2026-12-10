@@ -1,0 +1,16 @@
+{
+ "question_id": 154,
+ "db_id": "debit_card_specializing",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    c.`Segment` AS `client_segment`,\n    COUNT(DISTINCT t.`CustomerID`) AS `number_of_customers`\nFROM \n    `customers` c\nJOIN \n    `transactions_1k` t \n    ON c.`CustomerID` = t.`CustomerID`\nWHERE \n    t.`Date` LIKE '2013-%'\nGROUP BY \n    c.`Segment`",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": null
+}

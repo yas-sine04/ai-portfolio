@@ -1,0 +1,34 @@
+{
+ "sql": "SELECT ROUND(AVG(h.weight_kg), 2) \nFROM `superhero` h\nJOIN `gender` g ON h.gender_id = g.id\nWHERE g.gender = 'Female' \n  AND h.weight_kg IS NOT NULL",
+ "raw": "```sql\nSELECT ROUND(AVG(h.weight_kg), 2) \nFROM `superhero` h\nJOIN `gender` g ON h.gender_id = g.id\nWHERE g.gender = 'Female' \n  AND h.weight_kg IS NOT NULL;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 2574,
+ "completion_tokens": 122,
+ "attempts": 2,
+ "values": [
+  [
+   "gender",
+   "gender",
+   "Female"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT AVG(h.weight_kg) \nFROM `superhero` h\nJOIN `gender` g ON h.gender_id = g.id\nWHERE g.gender = 'Female' \n  AND h.weight_kg IS NOT NULL\nROUND(1.0 * AVG(h.weight_kg), 2)",
+   "error": "SQL syntax error: Invalid expression / Unexpected token. Line 6, Col: 5.",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT ROUND(AVG(h.weight_kg), 2) \nFROM `superhero` h\nJOIN `gender` g ON h.gender_id = g.id\nWHERE g.gender = 'Female' \n  AND h.weight_kg IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 363,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.524873447000118
+}

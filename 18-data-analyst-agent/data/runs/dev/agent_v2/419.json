@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT AVG(`HCT`) AS average_hematocrit\nFROM `Laboratory`\nWHERE `ID` IN (\n    SELECT DISTINCT p.`ID`\n    FROM `Patient` p\n    JOIN `Examination` e ON p.`ID` = e.`ID`\n    WHERE e.`Thrombosis` = 1\n      AND e.`Examination Date` LIKE '1991-%'\n)\n  AND `U-PRO` >= '300'\n  AND `HCT` IS NOT NULL\n  AND `Date` LIKE '1991-%'",
+ "raw": "```sql\nSELECT AVG(`HCT`) AS average_hematocrit\nFROM `Laboratory`\nWHERE `ID` IN (\n    SELECT DISTINCT p.`ID`\n    FROM `Patient` p\n    JOIN `Examination` e ON p.`ID` = e.`ID`\n    WHERE e.`Thrombosis` = 1\n      AND e.`Examination Date` LIKE '1991-%'\n)\n  AND `U-PRO` >= '300'\n  AND `HCT` IS NOT NULL\n  AND `Date` LIKE '1991-%';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1873,
+ "completion_tokens": 126,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT AVG(`HCT`) AS average_hematocrit\nFROM `Laboratory`\nWHERE `ID` IN (\n    SELECT DISTINCT p.`ID`\n    FROM `Patient` p\n    JOIN `Examination` e ON p.`ID` = e.`ID`\n    WHERE e.`Thrombosis` = 1\n      AND e.`Examination Date` LIKE '1991-%'\n)\n  AND `U-PRO` >= '300'\n  AND `HCT` IS NOT NULL\n  AND `Date` LIKE '1991-%'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 419,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 36.33528178000415
+}

@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT \n    AVG(oxygen_count) \nFROM (\n    SELECT \n        m.molecule_id,\n        COUNT(CASE WHEN a.element = 'o' THEN 1 END) AS oxygen_count\n    FROM `molecule` m\n    JOIN `bond` b ON m.molecule_id = b.molecule_id\n    JOIN `atom` a ON m.molecule_id = a.molecule_id\n    WHERE b.bond_type = '-'\n    GROUP BY m.molecule_id\n) AS molecule_oxygen_counts",
+ "raw": "I need to find the average number of oxygen atoms per molecule among molecules that contain at least one single bond.\n\nLet me think through this step by step:\n\n1. First, I need to identify molecules that have at least one single bond (bond_type = '-')\n2. For those molecules, I need to count the number of oxygen atoms (element = 'o' or 'oxygen')\n3. Then calculate the average of these oxygen atom counts\n\nThe steps:\n- Join the `atom` table with the `molecule` table to get molecule information\n- Filter for molecules that have at least one single bond (bond_type = '-')\n- Count oxygen atoms for each molecule\n- Calculate the average\n\nTo find molecules with at least one single bond, I need to:\n- Join the `bond` table with the `molecule` table on molecule_id\n- Filter where bond_type = '-'\n- Then join with the `atom` table to get atom information\n\nSince I need the average number of oxygen atoms per molecule, I'll:\n1. First identify all molecules that have at least one single bond\n2. For each such molecule, count how many oxygen atoms it has\n3. Calculate the average of these counts\n\n```sql\nSELECT \n    AVG(oxygen_count) \nFROM (\n    SELECT \n        m.molecule_id,\n        COUNT(a.element) AS oxygen_count\n    FROM `molecule` m\n    JOIN `bond` b ON m.molecule_id = b.molecule_id\n    JOIN `atom` a ON m.molecule_id = a.molecule_id\n    WHERE b.bond_type = '-'\n      AND a.element = 'o'\n    GROUP BY m.molecule_id\n) AS molecule_oxygen_counts\n```\n\nWait, this query has a problem. It only counts oxygen atoms in molecules that have single bonds, but it doesn't include molecules that have single bonds but no oxygen atoms. The question asks for \"among molecules containing at least one single bond\" and to include molecules with no oxygen.\n\nI need to modify this to include all molecules that have at least one single bond, regardless of whether they have oxygen atoms or not.\n\n```sql\nSELECT \n    AVG(oxygen_count) \nFROM (\n    SELECT \n        m.molecule_id,\n        COUNT(CASE WHEN a.element = 'o' THEN 1 END) AS oxygen_count\n    FROM `molecule` m\n    JOIN `bond` b ON m.molecule_id = b.molecule_id\n    JOIN `atom` a ON m.molecule_id = a.molecule_id\n    WHERE b.bond_type = '-'\n    GROUP BY m.molecule_id\n) AS molecule_oxygen_counts\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 756,
+ "completion_tokens": 551,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 468,
+ "db_id": "toxicology",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 73.07664959700014
+}

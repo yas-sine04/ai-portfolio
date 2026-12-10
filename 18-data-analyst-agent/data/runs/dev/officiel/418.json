@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT p.`ID`, l.`RNP`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE strftime('%Y', p.`First Date`) = '1991'\n  AND l.`RNP` IS NOT NULL\n  AND l.`RNP` = (\n    SELECT MAX(l2.`RNP`)\n    FROM `Laboratory` l2\n    JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n    WHERE strftime('%Y', p2.`First Date`) = '1991'\n      AND l2.`RNP` IS NOT NULL\n  )",
+ "raw": "I need to find patients who had their first visit in 1991 and had the highest recorded anti-ribonuclear protein (RNP) level.\n\nLet me think through this step by step:\n\n1. I need to find patients whose first visit to the hospital was in 1991. This information is in the `Patient` table in the `First Date` column.\n\n2. I need to find the anti-ribonuclear protein (RNP) level for these patients. This information is in the `Laboratory` table in the `RNP` column.\n\n3. I need to identify the patients with the strongest (highest) RNP response, meaning I need to find the maximum RNP level.\n\n4. I need to return the patient ID and the anti-RNP level for patients who have the highest recorded level.\n\n5. The question specifies \"only consider patients for whom a level was actually recorded\", so I need to filter out NULL values in the RNP column.\n\n6. Since I need to return all patients tied at the highest recorded level, I need to find the maximum RNP value and then return all patients with that value.\n\nSteps to write the query:\n- Join the Patient and Laboratory tables on Patient.ID = Laboratory.ID\n- Filter patients where the first visit date is in 1991 (extract year from First Date)\n- Filter out records where RNP is NULL\n- Find the maximum RNP value\n- Return patient ID and RNP level for all patients with that maximum value\n\n```sql\nSELECT p.`ID`, l.`RNP`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE strftime('%Y', p.`First Date`) = '1991'\n  AND l.`RNP` IS NOT NULL\n  AND l.`RNP` = (\n    SELECT MAX(l2.`RNP`)\n    FROM `Laboratory` l2\n    JOIN `Patient` p2 ON l2.`ID` = p2.`ID`\n    WHERE strftime('%Y', p2.`First Date`) = '1991'\n      AND l2.`RNP` IS NOT NULL\n  );\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1817,
+ "completion_tokens": 458,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 418,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 96.81822501200077
+}

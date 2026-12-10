@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    c.nationality,\n    COUNT(r.fastestLap) AS constructor_count\nFROM `constructors` c\nLEFT JOIN `results` r ON r.constructorId = c.constructorId\nGROUP BY c.nationality\nORDER BY c.nationality",
+ "raw": "```sql\nSELECT \n    c.nationality,\n    COUNT(r.fastestLap) AS constructor_count\nFROM `constructors` c\nLEFT JOIN `results` r ON r.constructorId = c.constructorId\nGROUP BY c.nationality\nORDER BY c.nationality;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3100,
+ "completion_tokens": 61,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    c.nationality,\n    COUNT(r.fastestLap) AS constructor_count\nFROM `constructors` c\nLEFT JOIN `results` r ON r.constructorId = c.constructorId\nGROUP BY c.nationality\nORDER BY c.nationality",
+   "error": "",
+   "n_rows": 24
+  }
+ ],
+ "question_id": 275,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 24,
+ "latency_s": 21.298653542995453
+}

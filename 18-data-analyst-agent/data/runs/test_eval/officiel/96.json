@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM cards \nWHERE frameVersion >= '2015' \n  AND isTextless = 0",
+ "raw": "I need to find the count of cards that:\n1. Have a text box (indicated by `isTextless = 0` since `isTextless` is 1 if the card has no text box)\n2. Were printed with a frame version of 2015 or later\n\nLet me think through the steps:\n\n1. The `cards` table contains the `frameVersion` column which stores the frame version (like '2003')\n2. The `isTextless` column indicates if the card has no text box - if it's 0, then the card has a text box\n3. I need to filter for frame versions that are 2015 or later\n4. I need to count the number of such cards\n\nThe query should:\n- Select COUNT(*) to get the total number of cards\n- From the `cards` table\n- Where frameVersion >= '2015' (since frameVersion is stored as text like '2003')\n- And isTextless = 0 (meaning the card has a text box)\n\n```sql\nSELECT COUNT(*) \nFROM cards \nWHERE frameVersion >= '2015' \n  AND isTextless = 0;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4237,
+ "completion_tokens": 258,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 96,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 54.72459197799981
+}

@@ -1,0 +1,32 @@
+{
+ "question_id": 19,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "sql": "SELECT MIN(CAST(SUBSTR(gserved, 1, INSTR(gserved, '-') - 1) AS INTEGER)) AS lowest_grade\nFROM schools\nWHERE `NCESDist` = '0632640'\n  AND `SOCType` = 'Preschool'\n  OR `EILName` = 'Preschool'",
+ "error": "no such column: gserved",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "frpm",
+   "School Type",
+   "Preschool"
+  ],
+  [
+   "schools",
+   "SOCType",
+   "Preschool"
+  ],
+  [
+   "schools",
+   "EILName",
+   "Preschool"
+  ]
+ ],
+ "prompt_tokens": null,
+ "completion_tokens": null,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": null
+}

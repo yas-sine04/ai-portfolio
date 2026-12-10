@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed' \n  AND b.event_status = 'Closed'\n  AND (\n    (SELECT SUM(b2.spent) \n     FROM `budget` b2 \n     WHERE b2.link_to_event = e.event_id) \n    <= \n    (SELECT SUM(b2.amount) \n     FROM `budget` b2 \n     WHERE b2.link_to_event = e.event_id)\n  )\nORDER BY \n  (SELECT COUNT(e2.expense_id) \n   FROM `expense` e2 \n   WHERE e2.link_to_budget IN (\n     SELECT budget_id \n     FROM `budget` \n     WHERE link_to_event = e.event_id\n   )\n  ) DESC,\n  e.event_id ASC\nLIMIT 1",
+ "raw": "```sql\nSELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed' \n  AND b.event_status = 'Closed'\n  AND (\n    (SELECT SUM(b2.spent) \n     FROM `budget` b2 \n     WHERE b2.link_to_event = e.event_id) \n    <= \n    (SELECT SUM(b2.amount) \n     FROM `budget` b2 \n     WHERE b2.link_to_event = e.event_id)\n  )\nORDER BY \n  (SELECT COUNT(e2.expense_id) \n   FROM `expense` e2 \n   WHERE e2.link_to_budget IN (\n     SELECT budget_id \n     FROM `budget` \n     WHERE link_to_event = e.event_id\n   )\n  ) DESC,\n  e.event_id ASC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2352,
+ "completion_tokens": 184,
+ "attempts": 1,
+ "values": [
+  [
+   "event",
+   "status",
+   "Closed"
+  ],
+  [
+   "budget",
+   "event_status",
+   "Closed"
+  ],
+  [
+   "event",
+   "type",
+   "Budget"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT e.event_name\nFROM `event` e\nJOIN `budget` b ON e.event_id = b.link_to_event\nWHERE e.status = 'Closed' \n  AND b.event_status = 'Closed'\n  AND (\n    (SELECT SUM(b2.spent) \n     FROM `budget` b2 \n     WHERE b2.link_to_event = e.event_id) \n    <= \n    (SELECT SUM(b2.amount) \n     FROM `budget` b2 \n     WHERE b2.link_to_event = e.event_id)\n  )\nORDER BY \n  (SELECT COUNT(e2.expense_id) \n   FROM `expense` e2 \n   WHERE e2.link_to_budget IN (\n     SELECT budget_id \n     FROM `budget` \n     WHERE link_to_event = e.event_id\n   )\n  ) DESC,\n  e.event_id ASC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 324,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 45.90224634500191
+}

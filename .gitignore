@@ -19,6 +19,7 @@ models_cache/
 15-object-detection/runs/
 15-object-detection/data/construction_safety.yaml
 # Projet 18 : index de valeurs (reconstruit), fichiers importés, journal d audit
+18-data-analyst-agent/data/raw/
 18-data-analyst-agent/data/value_index/
 18-data-analyst-agent/data/uploads/
 18-data-analyst-agent/data/audit.jsonl

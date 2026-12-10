@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT DISTINCT p.ID, p.SEX\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nWHERE p.Diagnosis LIKE '%SLE%'\n  AND l.`T-BIL` >= 1.2\nORDER BY p.SEX, p.ID",
+ "raw": "I need to find lupus patients with liver lab abnormalities. Let me break down the requirements step by step:\n\n1. Patients must have a confirmed diagnosis of systemic lupus erythematosus (SLE)\n2. Patients must have at least one total bilirubin (T-BIL) result at or above 1.2 mg/dL\n3. The diagnosis should be the patient's overall diagnosis (not from a single examination)\n4. Return only the ID and sex of these patients\n5. Order by sex, then by patient ID\n\nLooking at the schema:\n- The `Patient` table has the `Diagnosis` column which contains the overall diagnosis\n- The `Laboratory` table has the `T-BIL` column for total bilirubin\n- The `Patient` table has the `SEX` column for patient sex\n- The `Laboratory` table is linked to `Patient` via `ID`\n\nSteps to write the query:\n1. Join `Patient` and `Laboratory` tables on `ID`\n2. Filter for patients where `Diagnosis` contains 'SLE' (confirmed diagnosis)\n3. Filter for patients where `T-BIL` >= 1.2\n4. Select only `ID` and `SEX`\n5. Order by `SEX` first, then by `ID`\n\nNote: The question specifies that SLE counts if it's among the confirmed diagnoses, even when other diseases are present, but a suspected SLE alone doesn't count. This means we need to check for 'SLE' in the diagnosis field.\n\n```sql\nSELECT DISTINCT p.ID, p.SEX\nFROM `Patient` p\nJOIN `Laboratory` l ON p.ID = l.ID\nWHERE p.Diagnosis LIKE '%SLE%'\n  AND l.`T-BIL` >= 1.2\nORDER BY p.SEX, p.ID;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1901,
+ "completion_tokens": 390,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 441,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 15,
+ "latency_s": 61.8320902129999
+}

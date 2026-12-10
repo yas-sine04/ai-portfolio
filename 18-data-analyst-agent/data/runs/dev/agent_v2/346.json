@@ -1,0 +1,29 @@
+{
+ "sql": "SELECT COUNT(*) \nFROM `superhero` \nWHERE `alignment_id` NOT IN (\n    SELECT `id` \n    FROM `alignment` \n    WHERE `alignment` = 'Good' \n    OR `alignment` = 'Bad'\n)",
+ "raw": "```sql\nSELECT COUNT(*) \nFROM `superhero` \nWHERE `alignment_id` NOT IN (\n    SELECT `id` \n    FROM `alignment` \n    WHERE `alignment` = 'Good' \n    OR `alignment` = 'Bad'\n);\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1339,
+ "completion_tokens": 55,
+ "attempts": 1,
+ "values": [
+  [
+   "alignment",
+   "alignment",
+   "Good"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(*) \nFROM `superhero` \nWHERE `alignment_id` NOT IN (\n    SELECT `id` \n    FROM `alignment` \n    WHERE `alignment` = 'Good' \n    OR `alignment` = 'Bad'\n)",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 346,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 15.031524022000667
+}

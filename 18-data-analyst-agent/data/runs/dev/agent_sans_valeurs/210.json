@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT ROUND(AVG(loans.per_account), 2) AS average_loans_per_account\nFROM (\n    SELECT a.account_id, COUNT(l.loan_id) AS per_account\n    FROM `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `loan` l ON a.account_id = l.account_id\n    WHERE c.birth_date < '1950-01-01'\n      AND d.type = 'OWNER'\n    GROUP BY a.account_id\n) AS loans",
+ "raw": "```sql\nSELECT ROUND(AVG(loans.per_account), 2) AS average_loans_per_account\nFROM (\n    SELECT a.account_id, COUNT(l.loan_id) AS per_account\n    FROM `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `loan` l ON a.account_id = l.account_id\n    WHERE c.birth_date < '1950-01-01'\n      AND d.type = 'OWNER'\n    GROUP BY a.account_id\n) AS loans;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1905,
+ "completion_tokens": 133,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT ROUND(AVG(loans.per_account), 2) AS average_loans_per_account\nFROM (\n    SELECT a.account_id, COUNT(l.loan_id) AS per_account\n    FROM `account` a\n    JOIN `client` c ON a.district_id = c.district_id\n    JOIN `disp` d ON a.account_id = d.account_id\n    JOIN `loan` l ON a.account_id = l.account_id\n    WHERE c.birth_date < '1950-01-01'\n      AND d.type = 'OWNER'\n    GROUP BY a.account_id\n) AS loans",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 210,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 34.347578716005955
+}

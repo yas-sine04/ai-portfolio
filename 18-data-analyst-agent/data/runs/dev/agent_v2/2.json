@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    ROUND(\n        (f.`FRPM Count (K-12)` * 1.0) / f.`Enrollment (K-12)`, 6\n    ) AS `Percent (%) Eligible FRPM (K-12)`\nFROM \n    `frpm` f\nJOIN \n    `schools` s \n    ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    s.`SOC` = '66'\n    AND f.`Low Grade` = 'K' \n    AND f.`High Grade` = '12'\nORDER BY \n    f.`FRPM Count (K-12)` DESC\nLIMIT 5",
+ "raw": "```sql\nSELECT \n    ROUND(\n        (f.`FRPM Count (K-12)` * 1.0) / f.`Enrollment (K-12)`, 6\n    ) AS `Percent (%) Eligible FRPM (K-12)`\nFROM \n    `frpm` f\nJOIN \n    `schools` s \n    ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    s.`SOC` = '66'\n    AND f.`Low Grade` = 'K' \n    AND f.`High Grade` = '12'\nORDER BY \n    f.`FRPM Count (K-12)` DESC\nLIMIT 5;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6490,
+ "completion_tokens": 298,
+ "attempts": 2,
+ "values": [
+  [
+   "schools",
+   "GSoffered",
+   "K-12"
+  ],
+  [
+   "schools",
+   "GSserved",
+   "K-12"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    ROUND(\n        (s.`FRPM Count (K-12)` * 1.0) / s.`Enrollment (K-12)`, 6\n    ) AS `Percent (%) Eligible FRPM (K-12)`\nFROM \n    `frpm` f\nJOIN \n    `schools` s \n    ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    s.`SOC` = '66'\n    AND f.`Low Grade` = 'K' \n    AND f.`High Grade` = '12'\nORDER BY \n    f.`FRPM Count (K-12)` DESC\nLIMIT 5",
+   "error": "no such column: s.FRPM Count (K-12)",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    ROUND(\n        (f.`FRPM Count (K-12)` * 1.0) / f.`Enrollment (K-12)`, 6\n    ) AS `Percent (%) Eligible FRPM (K-12)`\nFROM \n    `frpm` f\nJOIN \n    `schools` s \n    ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    s.`SOC` = '66'\n    AND f.`Low Grade` = 'K' \n    AND f.`High Grade` = '12'\nORDER BY \n    f.`FRPM Count (K-12)` DESC\nLIMIT 5",
+   "error": "",
+   "n_rows": 4
+  }
+ ],
+ "question_id": 2,
+ "db_id": "california_schools",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 4,
+ "latency_s": 102.93152727900451
+}

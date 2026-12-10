@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-analyst-agent"
+version = "0.1.0"
+description = "Agent analyste : questions en langage naturel sur une base SQL, avec garde-fous et graphiques"
+requires-python = ">=3.11"
+dependencies = ["httpx", "sqlglot>=25", "fastapi>=0.110", "uvicorn", "pandas", "matplotlib", "python-multipart",
+                "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+analyst = "analyst.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

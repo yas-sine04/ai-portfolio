@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    m.`department`,\n    m.`major_name`,\n    COUNT(DISTINCT mem.`member_id`) AS member_count,\n    ROUND(1.0 * COUNT(DISTINCT mem.`member_id`) / COUNT(m.`major_name`), 2) AS avg_members_per_major\nFROM \n    `major` m\nJOIN \n    `member` mem ON m.`major_id` = mem.`link_to_major`\nWHERE \n    m.`college` = 'College of Humanities and Social Sciences'\n    AND mem.`position` = 'Member'\nGROUP BY \n    m.`department`, m.`major_name`\nORDER BY \n    m.`department`, m.`major_name`",
+ "raw": "```sql\nSELECT \n    m.`department`,\n    m.`major_name`,\n    COUNT(DISTINCT mem.`member_id`) AS member_count,\n    ROUND(1.0 * COUNT(DISTINCT mem.`member_id`) / COUNT(m.`major_name`), 2) AS avg_members_per_major\nFROM \n    `major` m\nJOIN \n    `member` mem ON m.`major_id` = mem.`link_to_major`\nWHERE \n    m.`college` = 'College of Humanities and Social Sciences'\n    AND mem.`position` = 'Member'\nGROUP BY \n    m.`department`, m.`major_name`\nORDER BY \n    m.`department`, m.`major_name`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 2287,
+ "completion_tokens": 145,
+ "attempts": 1,
+ "values": [
+  [
+   "major",
+   "college",
+   "College of Humanities and Social Sciences"
+  ],
+  [
+   "event",
+   "type",
+   "Social"
+  ],
+  [
+   "member",
+   "position",
+   "Member"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    m.`department`,\n    m.`major_name`,\n    COUNT(DISTINCT mem.`member_id`) AS member_count,\n    ROUND(1.0 * COUNT(DISTINCT mem.`member_id`) / COUNT(m.`major_name`), 2) AS avg_members_per_major\nFROM \n    `major` m\nJOIN \n    `member` mem ON m.`major_id` = mem.`link_to_major`\nWHERE \n    m.`college` = 'College of Humanities and Social Sciences'\n    AND mem.`position` = 'Member'\nGROUP BY \n    m.`department`, m.`major_name`\nORDER BY \n    m.`department`, m.`major_name`",
+   "error": "",
+   "n_rows": 4
+  }
+ ],
+ "question_id": 303,
+ "db_id": "student_club",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 4,
+ "latency_s": 31.25872712299997
+}

@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT \n    s.`School` AS `name`,\n    s.`City` AS `city`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`EILName` = 'High School'\n    AND f.`Low Grade` > '9'\nORDER BY \n    s.`School`",
+ "raw": "```sql\nSELECT \n    s.`School` AS `name`,\n    s.`City` AS `city`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`EILName` = 'High School'\n    AND f.`Low Grade` > '9'\nORDER BY \n    s.`School`;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 6406,
+ "completion_tokens": 210,
+ "attempts": 2,
+ "values": [
+  [
+   "frpm",
+   "NSLP Provision Status",
+   "Provision 2"
+  ],
+  [
+   "schools",
+   "EILName",
+   "High School"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT \n    s.`School` AS `name`,\n    s.`City` AS `city`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`EILName` = 'High School'\n    AND f.`Low Grade` > '9'\nORDER BY \n    s.`School`",
+   "error": "",
+   "n_rows": 0
+  },
+  {
+   "sql": "SELECT \n    s.`School` AS `name`,\n    s.`City` AS `city`\nFROM \n    `frpm` f\nJOIN \n    `schools` s ON f.`CDSCode` = s.`CDSCode`\nWHERE \n    f.`NSLP Provision Status` = 'Breakfast Provision 2'\n    AND s.`EILName` = 'High School'\n    AND f.`Low Grade` > '9'\nORDER BY \n    s.`School`",
+   "error": "",
+   "n_rows": 0
+  }
+ ],
+ "question_id": 14,
+ "db_id": "california_schools",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 0,
+ "latency_s": 59.86025961799896
+}

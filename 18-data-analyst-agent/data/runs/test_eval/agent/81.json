@@ -1,0 +1,49 @@
+{
+ "sql": "SELECT c.artist, COUNT(*) AS card_count\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nWHERE c.borderColor = 'black'\n  AND (c.availability LIKE '%arena%' OR c.watermark = 'arena')\n  AND c.power IS NOT NULL\n  AND c.power >= '10'\n  AND c.types LIKE '%Creature%'\nGROUP BY c.artist\nORDER BY card_count DESC",
+ "raw": "```sql\nSELECT c.artist, COUNT(*) AS card_count\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nWHERE c.borderColor = 'black'\n  AND (c.availability LIKE '%arena%' OR c.watermark = 'arena')\n  AND c.power IS NOT NULL\n  AND c.power >= '10'\n  AND c.types LIKE '%Creature%'\nGROUP BY c.artist\nORDER BY card_count DESC\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4328,
+ "completion_tokens": 95,
+ "attempts": 1,
+ "values": [
+  [
+   "cards",
+   "borderColor",
+   "black"
+  ],
+  [
+   "set_translations",
+   "translation",
+   "Magic: Истоки"
+  ],
+  [
+   "cards",
+   "availability",
+   "arena"
+  ],
+  [
+   "cards",
+   "watermark",
+   "arena"
+  ],
+  [
+   "cards",
+   "types",
+   "Creature"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT c.artist, COUNT(*) AS card_count\nFROM `cards` c\nJOIN `foreign_data` f ON c.uuid = f.uuid\nWHERE c.borderColor = 'black'\n  AND (c.availability LIKE '%arena%' OR c.watermark = 'arena')\n  AND c.power IS NOT NULL\n  AND c.power >= '10'\n  AND c.types LIKE '%Creature%'\nGROUP BY c.artist\nORDER BY card_count DESC",
+   "error": "",
+   "n_rows": 213
+  }
+ ],
+ "question_id": 81,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 213,
+ "latency_s": 27.157640402998368
+}

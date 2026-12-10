@@ -1,0 +1,37 @@
+{
+ "question_id": 280,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "sql": "SELECT COUNT(DISTINCT r.raceId)\nFROM `races` r\nJOIN `results` res ON r.raceId = res.raceId\nJOIN `status` s ON res.statusId = s.statusId\nWHERE r.name = 'Canadian Grand Prix'\n  AND s.status = 'Accident'",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Canadian Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Canadian"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Canadian"
+  ],
+  [
+   "status",
+   "status",
+   "Accident"
+  ]
+ ],
+ "prompt_tokens": 3118,
+ "completion_tokens": 70,
+ "derived_from": "agent",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 26.066145289001724
+}

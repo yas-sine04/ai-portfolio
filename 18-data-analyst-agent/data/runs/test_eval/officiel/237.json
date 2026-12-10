@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(d.A11)\nFROM `client` c\nJOIN `district` d ON c.district_id = d.district_id\nWHERE c.gender = 'F' \n  AND c.birth_date < '1950-01-01'",
+ "raw": "I need to find the average of the average salaries of districts where female clients born before 1950 live.\n\nLet me break this down step by step:\n\n1. First, I need to identify female clients born before 1950. This information is in the `client` table where `gender = 'F'` and `birth_date < '1950-01-01'`.\n\n2. The `client` table has a `district_id` that links to the `district` table, which contains the `A11` column (average salary).\n\n3. I need to join the `client` table with the `district` table on `district_id` to get the average salary for each district where these female clients live.\n\n4. Then, I need to calculate the average of these average salaries (A11) across all such districts.\n\n5. Finally, round the result to two decimal places.\n\n```sql\nSELECT AVG(d.A11)\nFROM `client` c\nJOIN `district` d ON c.district_id = d.district_id\nWHERE c.gender = 'F' \n  AND c.birth_date < '1950-01-01';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1902,
+ "completion_tokens": 253,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 237,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 40.98180362600033
+}

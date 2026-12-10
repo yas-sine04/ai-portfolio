@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(DISTINCT l.ID) AS count\nFROM `Laboratory` l\nJOIN `Patient` p ON l.ID = p.ID\nWHERE l.`CRP` LIKE '+%' \n  AND p.`Description` IS NULL",
+ "raw": "```sql\nSELECT COUNT(DISTINCT l.ID) AS count\nFROM `Laboratory` l\nJOIN `Patient` p ON l.ID = p.ID\nWHERE l.`CRP` LIKE '+%' \n  AND p.`Description` IS NULL;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1688,
+ "completion_tokens": 54,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(DISTINCT l.ID) AS count\nFROM `Laboratory` l\nJOIN `Patient` p ON l.ID = p.ID\nWHERE l.`CRP` LIKE '+%' \n  AND p.`Description` IS NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 388,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "moderate",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 11.69559336400016
+}

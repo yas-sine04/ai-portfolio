@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT d.A4 AS population\nFROM `district` d\nJOIN `account` a ON d.district_id = a.district_id\nWHERE a.date >= '1995-01-01' AND a.date < '1995-02-01'\nGROUP BY d.district_id, d.A4\nORDER BY d.A4 DESC\nLIMIT 100",
+ "raw": "```sql\nSELECT d.A4 AS population\nFROM `district` d\nJOIN `account` a ON d.district_id = a.district_id\nWHERE a.date >= '1995-01-01' AND a.date < '1995-02-01'\nGROUP BY d.district_id, d.A4\nORDER BY d.A4 DESC\nLIMIT 100;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1832,
+ "completion_tokens": 90,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT d.A4 AS population\nFROM `district` d\nJOIN `account` a ON d.district_id = a.district_id\nWHERE a.date >= '1995-01-01' AND a.date < '1995-02-01'\nGROUP BY d.district_id, d.A4\nORDER BY d.A4 DESC\nLIMIT 100",
+   "error": "",
+   "n_rows": 40
+  }
+ ],
+ "question_id": 203,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 40,
+ "latency_s": 48.042785432999835
+}

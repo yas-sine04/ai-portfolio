@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`Date` > '1997-01-01'\n  AND l.`SC170` = '0' OR l.`SC170` = 'negative'\nORDER BY p.`ID`",
+ "raw": "```sql\nSELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`Date` > '1997-01-01'\n  AND l.`SC170` = '0' OR l.`SC170` = 'negative'\nORDER BY p.`ID`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1767,
+ "completion_tokens": 82,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT p.`ID`\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`Date` > '1997-01-01'\n  AND l.`SC170` = '0' OR l.`SC170` = 'negative'\nORDER BY p.`ID`",
+   "error": "",
+   "n_rows": 11
+  }
+ ],
+ "question_id": 422,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 11,
+ "latency_s": 21.217539500001294
+}

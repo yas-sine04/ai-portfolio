@@ -1,0 +1,22 @@
+{
+ "question_id": 366,
+ "db_id": "superhero",
+ "difficulty": "challenging",
+ "sql": "SELECT \n    ROUND(AVG(s.height_cm) * 1.0, 2) AS average_height,\n    ROUND(AVG(s.weight_kg) * 1.0, 2) AS average_weight\nFROM `superhero` s\nJOIN `colour` c ON s.skin_colour_id = c.id\nJOIN `alignment` a ON s.alignment_id = a.id\nWHERE c.colour = 'Green' \n  AND a.alignment = 'Bad'\n  AND s.height_cm IS NOT NULL \n  AND s.weight_kg IS NOT NULL",
+ "error": "",
+ "attempts": 1,
+ "llm_calls": 1,
+ "values": [
+  [
+   "colour",
+   "colour",
+   "Green"
+  ]
+ ],
+ "prompt_tokens": 1337,
+ "completion_tokens": 120,
+ "derived_from": "agent",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 27.137136823999754
+}

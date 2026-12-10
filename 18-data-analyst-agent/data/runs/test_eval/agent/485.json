@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT COUNT(c.atom_id2) AS count\nFROM `atom` a\nJOIN `connected` c ON a.atom_id = c.atom_id\nJOIN `molecule` m ON a.molecule_id = m.molecule_id\nWHERE a.element = 's'\n  AND m.label = '+'",
+ "raw": "```sql\nSELECT COUNT(c.atom_id2) AS count\nFROM `atom` a\nJOIN `connected` c ON a.atom_id = c.atom_id\nJOIN `molecule` m ON a.molecule_id = m.molecule_id\nWHERE a.element = 's'\n  AND m.label = '+';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 720,
+ "completion_tokens": 66,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT COUNT(c.atom_id2) AS count\nFROM `atom` a\nJOIN `connected` c ON a.atom_id = c.atom_id\nJOIN `molecule` m ON a.molecule_id = m.molecule_id\nWHERE a.element = 's'\n  AND m.label = '+'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 485,
+ "db_id": "toxicology",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 13.78814641200006
+}

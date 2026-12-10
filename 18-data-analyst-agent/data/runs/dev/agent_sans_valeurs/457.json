@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    p.`Admission`,\n    COUNT(*) AS patient_count,\n    ROUND(AVG(JULIANDAY('2026-10-09') - JULIANDAY(p.`Birthday`)) / 365.25, 1) AS average_age\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`RBC` < 3.5\nGROUP BY p.`Admission`",
+ "raw": "```sql\nSELECT \n    p.`Admission`,\n    COUNT(*) AS patient_count,\n    ROUND(AVG(JULIANDAY('2026-10-09') - JULIANDAY(p.`Birthday`)) / 365.25, 1) AS average_age\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`RBC` < 3.5\nGROUP BY p.`Admission`;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1783,
+ "completion_tokens": 108,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    p.`Admission`,\n    COUNT(*) AS patient_count,\n    ROUND(AVG(JULIANDAY('2026-10-09') - JULIANDAY(p.`Birthday`)) / 365.25, 1) AS average_age\nFROM `Patient` p\nJOIN `Laboratory` l ON p.`ID` = l.`ID`\nWHERE l.`RBC` < 3.5\nGROUP BY p.`Admission`",
+   "error": "",
+   "n_rows": 3
+  }
+ ],
+ "question_id": 457,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 3,
+ "latency_s": 29.751975767001568
+}

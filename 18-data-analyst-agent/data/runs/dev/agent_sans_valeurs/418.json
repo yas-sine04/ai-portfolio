@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    l.`ID` AS `Patient ID`,\n    CAST(l.`RNP` AS REAL) AS `Anti-RNP Level`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    p.`First Date` LIKE '1991-%'\n    AND l.`RNP` IS NOT NULL\nORDER BY \n    CAST(l.`RNP` AS REAL) DESC\nLIMIT 1",
+ "raw": "```sql\nSELECT \n    l.`ID` AS `Patient ID`,\n    CAST(l.`RNP` AS REAL) AS `Anti-RNP Level`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    p.`First Date` LIKE '1991-%'\n    AND l.`RNP` IS NOT NULL\nORDER BY \n    CAST(l.`RNP` AS REAL) DESC\nLIMIT 1;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1749,
+ "completion_tokens": 106,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    l.`ID` AS `Patient ID`,\n    CAST(l.`RNP` AS REAL) AS `Anti-RNP Level`\nFROM \n    `Laboratory` l\nJOIN \n    `Patient` p ON l.`ID` = p.`ID`\nWHERE \n    p.`First Date` LIKE '1991-%'\n    AND l.`RNP` IS NOT NULL\nORDER BY \n    CAST(l.`RNP` AS REAL) DESC\nLIMIT 1",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 418,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 24.974763375001203
+}

@@ -1,0 +1,23 @@
+{
+ "sql": "SELECT \n    ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM \n    `trans` t1\nJOIN \n    `trans` t2 \n    ON t1.account_id = t2.account_id \n    AND t1.date = '1993-03-22' \n    AND t2.date = '1998-12-27'\nJOIN \n    `loan` l \n    ON t1.account_id = l.account_id \n    AND l.date = '1993-07-05'\nWHERE \n    t1.date = '1993-03-22' \n    AND t2.date = '1998-12-27'",
+ "raw": "```sql\nSELECT \n    ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM \n    `trans` t1\nJOIN \n    `trans` t2 \n    ON t1.account_id = t2.account_id \n    AND t1.date = '1993-03-22' \n    AND t2.date = '1998-12-27'\nJOIN \n    `loan` l \n    ON t1.account_id = l.account_id \n    AND l.date = '1993-07-05'\nWHERE \n    t1.date = '1993-03-22' \n    AND t2.date = '1998-12-27';\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1877,
+ "completion_tokens": 174,
+ "attempts": 1,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    ((t2.balance - t1.balance) * 100.0 / t1.balance) AS percentage_increase\nFROM \n    `trans` t1\nJOIN \n    `trans` t2 \n    ON t1.account_id = t2.account_id \n    AND t1.date = '1993-03-22' \n    AND t2.date = '1998-12-27'\nJOIN \n    `loan` l \n    ON t1.account_id = l.account_id \n    AND l.date = '1993-07-05'\nWHERE \n    t1.date = '1993-03-22' \n    AND t2.date = '1998-12-27'",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 197,
+ "db_id": "financial",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": true,
+ "n_rows": 1,
+ "latency_s": 41.690572455998335
+}

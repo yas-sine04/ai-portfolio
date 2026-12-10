@@ -1,0 +1,28 @@
+{
+ "sql": "SELECT \n    CAST(SUM(CASE WHEN pa.`defensive_work_rate` = 'high' THEN 1 ELSE 0 END) AS REAL) * 100.0 / COUNT(*) AS share\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.`player_api_id` = pa.`player_api_id`\nWHERE p.`birthday` LIKE '1991-%' OR p.`birthday` LIKE '1992-%' OR p.`birthday` LIKE '1993-%' \n  OR p.`birthday` LIKE '1994-%' OR p.`birthday` LIKE '1995-%' OR p.`birthday` LIKE '1996-%' \n  OR p.`birthday` LIKE '1997-%' OR p.`birthday` LIKE '1998-%' OR p.`birthday` LIKE '1999-%' \n  OR p.`birthday` LIKE '2000-%' OR p.`birthday` LIKE '2001-%' OR p.`birthday` LIKE '2002-%' \n  OR p.`birthday` LIKE '2003-%' OR p.`birthday` LIKE '2004-%' OR p.`birthday` LIKE '2005-%' \n  OR p.`birthday` LIKE '2006-%' OR p.`birthday` LIKE '2007-%' OR p.`birthday` LIKE '2008-%' \n  OR p.`birthday` LIKE '2009-%' OR p.`birthday` LIKE '2010-%' OR p.`birthday` LIKE '2011-%' \n  OR p.`birthday` LIKE '2012-%' OR p.`birthday` LIKE '2013-%' OR p.`birthday` LIKE '2014-%' \n  OR p.`birthday` LIKE '2015-%' OR p.`birthday` LIKE '2016-%' OR p.`birthday` LIKE '2017-%' \n  OR p.`birthday` LIKE '2018-%' OR p.`birthday` LIKE '2019-%' OR p.`birthday` LIKE '2020-%' \n  OR p.`birthday` LIKE '2021-%' OR p.`birthday` LIKE '2022-%' OR p.`birthday` LIKE '2023-%'\n  AND pa.`defensive_work_rate` IS NOT NULL",
+ "raw": "```sql\nSELECT \n    CAST(SUM(CASE WHEN pa.`defensive_work_rate` = 'high' THEN 1 ELSE 0 END) AS REAL) * 100.0 / COUNT(*) AS share\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.`player_api_id` = pa.`player_api_id`\nWHERE p.`birthday` LIKE '1991-%' OR p.`birthday` LIKE '1992-%' OR p.`birthday` LIKE '1993-%' \n  OR p.`birthday` LIKE '1994-%' OR p.`birthday` LIKE '1995-%' OR p.`birthday` LIKE '1996-%' \n  OR p.`birthday` LIKE '1997-%' OR p.`birthday` LIKE '1998-%' OR p.`birthday` LIKE '1999-%' \n  OR p.`birthday` LIKE '2000-%' OR p.`birthday` LIKE '2001-%' OR p.`birthday` LIKE '2002-%' \n  OR p.`birthday` LIKE '2003-%' OR p.`birthday` LIKE '2004-%' OR p.`birthday` LIKE '2005-%' \n  OR p.`birthday` LIKE '2006-%' OR p.`birthday` LIKE '2007-%' OR p.`birthday` LIKE '2008-%' \n  OR p.`birthday` LIKE '2009-%' OR p.`birthday` LIKE '2010-%' OR p.`birthday` LIKE '2011-%' \n  OR p.`birthday` LIKE '2012-%' OR p.`birthday` LIKE '2013-%' OR p.`birthday` LIKE '2014-%' \n  OR p.`birthday` LIKE '2015-%' OR p.`birthday` LIKE '2016-%' OR p.`birthday` LIKE '2017-%' \n  OR p.`birthday` LIKE '2018-%' OR p.`birthday` LIKE '2019-%' OR p.`birthday` LIKE '2020-%' \n  OR p.`birthday` LIKE '2021-%' OR p.`birthday` LIKE '2022-%' OR p.`birthday` LIKE '2023-%'\n  AND pa.`defensive_work_rate` IS NOT NULL;\n```",
+ "llm_calls": 2,
+ "prompt_tokens": 10747,
+ "completion_tokens": 1078,
+ "attempts": 2,
+ "values": [],
+ "trace": [
+  {
+   "sql": "SELECT \n    CAST(SUM(CASE WHEN p.`defensive_work_rate` = 'high' THEN 1 ELSE 0 END) AS REAL) * 100.0 / COUNT(*) AS share\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.`player_api_id` = pa.`player_api_id`\nWHERE p.`birthday` LIKE '1991-%' OR p.`birthday` LIKE '1992-%' OR p.`birthday` LIKE '1993-%' \n  OR p.`birthday` LIKE '1994-%' OR p.`birthday` LIKE '1995-%' OR p.`birthday` LIKE '1996-%' \n  OR p.`birthday` LIKE '1997-%' OR p.`birthday` LIKE '1998-%' OR p.`birthday` LIKE '1999-%' \n  OR p.`birthday` LIKE '2000-%' OR p.`birthday` LIKE '2001-%' OR p.`birthday` LIKE '2002-%' \n  OR p.`birthday` LIKE '2003-%' OR p.`birthday` LIKE '2004-%' OR p.`birthday` LIKE '2005-%' \n  OR p.`birthday` LIKE '2006-%' OR p.`birthday` LIKE '2007-%' OR p.`birthday` LIKE '2008-%' \n  OR p.`birthday` LIKE '2009-%' OR p.`birthday` LIKE '2010-%' \n  OR p.`birthday` LIKE '2011-%' OR p.`birthday` LIKE '2012-%' OR p.`birthday` LIKE '2013-%' \n  OR p.`birthday` LIKE '2014-%' OR p.`birthday` LIKE '2015-%' OR p.`birthday` LIKE '2016-%' \n  OR p.`birthday` LIKE '2017-%' OR p.`birthday` LIKE '2018-%' OR p.`birthday` LIKE '2019-%' \n  OR p.`birthday` LIKE '2020-%' OR p.`birthday` LIKE '2021-%' OR p.`birthday` LIKE '2022-%' \n  OR p.`birthday` LIKE '2023-%'\n  AND pa.`defensive_work_rate` IS NOT NULL",
+   "error": "no such column: p.defensive_work_rate",
+   "n_rows": -1
+  },
+  {
+   "sql": "SELECT \n    CAST(SUM(CASE WHEN pa.`defensive_work_rate` = 'high' THEN 1 ELSE 0 END) AS REAL) * 100.0 / COUNT(*) AS share\nFROM `Player` p\nJOIN `Player_Attributes` pa ON p.`player_api_id` = pa.`player_api_id`\nWHERE p.`birthday` LIKE '1991-%' OR p.`birthday` LIKE '1992-%' OR p.`birthday` LIKE '1993-%' \n  OR p.`birthday` LIKE '1994-%' OR p.`birthday` LIKE '1995-%' OR p.`birthday` LIKE '1996-%' \n  OR p.`birthday` LIKE '1997-%' OR p.`birthday` LIKE '1998-%' OR p.`birthday` LIKE '1999-%' \n  OR p.`birthday` LIKE '2000-%' OR p.`birthday` LIKE '2001-%' OR p.`birthday` LIKE '2002-%' \n  OR p.`birthday` LIKE '2003-%' OR p.`birthday` LIKE '2004-%' OR p.`birthday` LIKE '2005-%' \n  OR p.`birthday` LIKE '2006-%' OR p.`birthday` LIKE '2007-%' OR p.`birthday` LIKE '2008-%' \n  OR p.`birthday` LIKE '2009-%' OR p.`birthday` LIKE '2010-%' OR p.`birthday` LIKE '2011-%' \n  OR p.`birthday` LIKE '2012-%' OR p.`birthday` LIKE '2013-%' OR p.`birthday` LIKE '2014-%' \n  OR p.`birthday` LIKE '2015-%' OR p.`birthday` LIKE '2016-%' OR p.`birthday` LIKE '2017-%' \n  OR p.`birthday` LIKE '2018-%' OR p.`birthday` LIKE '2019-%' OR p.`birthday` LIKE '2020-%' \n  OR p.`birthday` LIKE '2021-%' OR p.`birthday` LIKE '2022-%' OR p.`birthday` LIKE '2023-%'\n  AND pa.`defensive_work_rate` IS NOT NULL",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 173,
+ "db_id": "european_football_2",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 453.442095143997
+}

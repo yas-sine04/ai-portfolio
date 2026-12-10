@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT COUNT(DISTINCT artist) \nFROM cards \nWHERE borderColor = 'black' \n  AND availability LIKE '%arena%' \n  AND availability NOT LIKE '%mtgo%'\n  AND power IS NOT NULL\n  AND power REGEXP '^[0-9]+$'\n  AND CAST(power AS INTEGER) >= 5",
+ "raw": "I need to analyze this step by step to find the correct SQL query.\n\nThe question asks for: \"How many artists have illustrated at least one black-bordered card that is available on Arena but never on Magic Online and has a fixed printed power of at least 5?\"\n\nLet me break down the requirements:\n\n1. **Black-bordered cards**: `borderColor = 'black'`\n2. **Available on Arena but never on Magic Online**: \n   - The card must have 'arena' in its availability list\n   - The card must NOT have 'mtgo' in its availability list\n3. **Fixed printed power of at least 5**: \n   - The power field must be a fixed number (not a range or variable)\n   - The power value must be >= 5\n4. **Count artists**: We need to count distinct artists who meet these criteria\n\nLooking at the schema:\n- The `cards` table has the relevant fields: `artist`, `borderColor`, `availability`, `power`, and `type` (which might help identify creature cards)\n- The `power` field is TEXT, so I need to check if it's a fixed number (not a range)\n- The card must be a creature (since it mentions \"big creatures\" and \"power\" which is typically for creatures)\n\nSteps to write the query:\n1. Filter cards where `borderColor = 'black'`\n2. Filter cards where `availability` contains 'arena' AND does NOT contain 'mtgo'\n3. Filter cards where `power` is a fixed number (not a range) and >= 5\n4. Count distinct artists\n\nFor the power condition, since power is stored as TEXT, I need to check if it's a simple number. The query should ensure that the power is a fixed number (not something like \"5/7\" or a range).\n\n```sql\nSELECT COUNT(DISTINCT artist) \nFROM cards \nWHERE borderColor = 'black' \n  AND availability LIKE '%arena%' \n  AND availability NOT LIKE '%mtgo%'\n  AND power IS NOT NULL\n  AND power REGEXP '^[0-9]+$'\n  AND CAST(power AS INTEGER) >= 5;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 4325,
+ "completion_tokens": 452,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 84,
+ "db_id": "card_games",
+ "difficulty": "challenging",
+ "error": "no such function: REGEXP",
+ "correct": false,
+ "n_rows": null,
+ "latency_s": 100.39965258300072
+}

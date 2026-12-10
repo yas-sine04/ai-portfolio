@@ -1,0 +1,39 @@
+{
+ "sql": "SELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT r.raceId\n    FROM `races` r\n    WHERE r.name = 'Japanese Grand Prix' AND r.year = 1995\n)\nAND q.q1 = (\n    SELECT MAX(q2.q1)\n    FROM `qualifying` q2\n    JOIN `races` r2 ON q2.raceId = r2.raceId\n    WHERE r2.name = 'Japanese Grand Prix' AND r2.year = 1995\n)",
+ "raw": "```sql\nSELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT r.raceId\n    FROM `races` r\n    WHERE r.name = 'Japanese Grand Prix' AND r.year = 1995\n)\nAND q.q1 = (\n    SELECT MAX(q2.q1)\n    FROM `qualifying` q2\n    JOIN `races` r2 ON q2.raceId = r2.raceId\n    WHERE r2.name = 'Japanese Grand Prix' AND r2.year = 1995\n)\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 3091,
+ "completion_tokens": 143,
+ "attempts": 1,
+ "values": [
+  [
+   "races",
+   "name",
+   "Japanese Grand Prix"
+  ],
+  [
+   "constructors",
+   "nationality",
+   "Japanese"
+  ],
+  [
+   "drivers",
+   "nationality",
+   "Japanese"
+  ]
+ ],
+ "trace": [
+  {
+   "sql": "SELECT DISTINCT d.nationality\nFROM `qualifying` q\nJOIN `drivers` d ON q.driverId = d.driverId\nWHERE q.raceId = (\n    SELECT r.raceId\n    FROM `races` r\n    WHERE r.name = 'Japanese Grand Prix' AND r.year = 1995\n)\nAND q.q1 = (\n    SELECT MAX(q2.q1)\n    FROM `qualifying` q2\n    JOIN `races` r2 ON q2.raceId = r2.raceId\n    WHERE r2.name = 'Japanese Grand Prix' AND r2.year = 1995\n)",
+   "error": "",
+   "n_rows": 1
+  }
+ ],
+ "question_id": 254,
+ "db_id": "formula_1",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 37.393436759
+}

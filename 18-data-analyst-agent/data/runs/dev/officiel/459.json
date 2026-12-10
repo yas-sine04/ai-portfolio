@@ -1,0 +1,17 @@
+{
+ "sql": "SELECT AVG(e.`aCL IgM`)\nFROM `Examination` e\nJOIN `Patient` p ON e.`ID` = p.`ID`\nWHERE p.`Diagnosis` LIKE 'SJS%' \n  AND p.`Diagnosis` NOT LIKE '%susp%'\n  AND e.`aCL IgM` > 0",
+ "raw": "I need to find the average anti-cardiolipin IgM concentration among patients with an established Sjögren's syndrome diagnosis.\n\nLet me break down the requirements:\n1. I need to identify patients with an established SJS diagnosis (not marked with 'susp')\n2. I need to look at the anti-cardiolipin IgM concentration from the Examination table\n3. I should exclude any records where the concentration is 0 (treat as no measurement)\n4. I need to calculate the average and round to two decimal places\n\nSteps:\n1. From the Patient table, filter for diagnoses that contain 'SJS' but don't have 'susp' in them\n2. Join with the Examination table on Patient.ID = Examination.ID\n3. Filter out records where aCL IgM = 0 (since 0 means not detected)\n4. Calculate the average of aCL IgM values\n5. Round to two decimal places\n\nLooking at the schema:\n- Patient table has a `Diagnosis` column that contains disease names\n- Examination table has `aCL IgM` column for anti-cardiolipin IgM concentration\n- I need to filter Patient.Diagnosis to only include cases where the diagnosis is 'SJS' (not 'SJS susp' or similar)\n\n```sql\nSELECT AVG(e.`aCL IgM`)\nFROM `Examination` e\nJOIN `Patient` p ON e.`ID` = p.`ID`\nWHERE p.`Diagnosis` LIKE 'SJS%' \n  AND p.`Diagnosis` NOT LIKE '%susp%'\n  AND e.`aCL IgM` > 0;\n```",
+ "llm_calls": 1,
+ "prompt_tokens": 1918,
+ "completion_tokens": 340,
+ "attempts": 1,
+ "values": [],
+ "finish_reason": "stop",
+ "question_id": 459,
+ "db_id": "thrombosis_prediction",
+ "difficulty": "challenging",
+ "error": "",
+ "correct": false,
+ "n_rows": 1,
+ "latency_s": 78.59111773399854
+}
