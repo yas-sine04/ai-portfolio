@@ -1,0 +1,37 @@
+[project]
+name = "model-ci"
+version = "1.0.0"
+description = "CI/CD d'un modèle : validation des données, entraînement, porte de promotion, image Docker, promotion"
+requires-python = ">=3.11"
+dependencies = ["taxi-eta", "mlflow>=3.0", "lightgbm>=4.0", "pandas>=2.2", "numpy", "pyarrow", "scipy"]
+
+[project.optional-dependencies]
+serve = ["fastapi", "uvicorn"]
+dev = ["pytest", "ruff", "httpx", "fastapi", "uvicorn"]
+
+[project.scripts]
+model-ci = "model_ci.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+  "ignore::DeprecationWarning:mlflow.*",
+  "ignore:.*noload.*",
+  "ignore:Operation with range is deprecated",
+  "ignore:Hint. Inferred schema contains integer",
+  "ignore:Using `httpx` with `starlette.testclient`",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]

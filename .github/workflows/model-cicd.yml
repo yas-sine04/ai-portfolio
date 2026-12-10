@@ -1,0 +1,182 @@
+# CI/CD du modèle de durée de course (projets 19 et 20).
+# qualité → modèle (contrat de données, entraînement, porte) → image (build, test de fumée) → promotion.
+# Registre : un serveur MLflow partagé si le secret MLFLOW_TRACKING_URI existe, sinon une base SQLite
+# locale au run (démonstration : le champion est alors recréé à chaque exécution).
+name: CI/CD modèle durée de course
+
+on:
+  push:
+    branches: [main]
+    paths: ["19-experiment-tracking/**", "20-model-cicd/**", ".github/workflows/model-cicd.yml"]
+  pull_request:
+    paths: ["19-experiment-tracking/**", "20-model-cicd/**", ".github/workflows/model-cicd.yml"]
+  schedule:
+    - cron: "17 6 3 * *"            # le 3 de chaque mois, quand la TLC a publié le mois précédent
+  workflow_dispatch:
+    inputs:
+      mois_candidat:
+        description: "Mois d'entraînement du candidat"
+        default: "2024-02,2024-03"
+      mois_porte:
+        description: "Mois d'évaluation de la porte (jamais vu par le candidat)"
+        default: "2024-04"
+      faute:
+        description: "Faute injectée (démonstration du blocage)"
+        type: choice
+        options: [aucune, fuseau-horaire, sans-geometrie, peu-arbres, zones-decalees]
+        default: aucune
+
+concurrency:
+  group: model-cicd-${{ github.ref }}
+  cancel-in-progress: false           # jamais deux promotions en même temps
+
+env:
+  MOIS_CANDIDAT: ${{ inputs.mois_candidat || '2024-02,2024-03' }}
+  MOIS_PORTE: ${{ inputs.mois_porte || '2024-04' }}
+  FAUTE: ${{ inputs.faute || 'aucune' }}
+  MLFLOW_TRACKING_URI: ${{ secrets.MLFLOW_TRACKING_URI }}
+  MLFLOW_DISABLE_AGENT_HINT: "1"
+
+jobs:
+  qualite:
+    name: Qualité du code
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: ${{ !env.ACT }}           # sous act, l'image du runner fournit déjà Python 3.13
+        with: {python-version: "3.13", cache: pip}
+      - name: Installation
+        run: pip install -e 19-experiment-tracking -e "20-model-cicd[dev]"
+      - name: Lint (ruff)
+        run: ruff check 20-model-cicd/src 20-model-cicd/tests 20-model-cicd/scripts
+      - name: Tests (projets 19 et 20)
+        run: |
+          (cd 19-experiment-tracking && python -m pytest -q)
+          (cd 20-model-cicd && python -m pytest -q)
+
+  modele:
+    name: Données, entraînement, porte
+    needs: qualite
+    runs-on: ubuntu-latest
+    outputs:
+      porte: ${{ steps.porte.outputs.verdict }}
+    defaults:
+      run: {working-directory: 20-model-cicd}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: ${{ !env.ACT }}
+        with: {python-version: "3.13", cache: pip}
+      - name: Installation
+        working-directory: .
+        run: pip install -e 19-experiment-tracking -e 20-model-cicd
+      - name: Registre local si aucun serveur MLflow n'est configuré
+        if: env.MLFLOW_TRACKING_URI == ''
+        run: |
+          mkdir -p ci_registry
+          echo "MLFLOW_TRACKING_URI=sqlite:///$PWD/ci_registry/mlflow.db" >> "$GITHUB_ENV"
+          echo "MODEL_CI_ARTIFACTS=$PWD/ci_registry/mlartifacts" >> "$GITHUB_ENV"
+      - name: Cache des données TLC
+        if: ${{ !env.ACT }}
+        uses: actions/cache@v4
+        with:
+          path: data/raw/nyc_taxi
+          key: tlc-2024-01-04-v1
+      - name: Téléchargement
+        working-directory: .
+        run: bash 19-experiment-tracking/scripts/get_data.sh 2024-01 2024-02 2024-03 2024-04
+      - name: Contrat de données
+        run: |
+          for m in $(echo "$MOIS_CANDIDAT,$MOIS_PORTE" | tr ',' ' '); do
+            python -m model_ci validate-data --mois "$m"
+          done
+      - name: Champion de départ (si le registre est vide)
+        run: python -m model_ci bootstrap
+      - name: Entraînement du candidat
+        run: python -m model_ci train --mois "$MOIS_CANDIDAT" --faute "$FAUTE"
+      - name: Porte de promotion
+        id: porte
+        run: |
+          if python -m model_ci gate --mois "$MOIS_PORTE"; then echo "verdict=ok" >> "$GITHUB_OUTPUT"
+          else echo "verdict=refus" >> "$GITHUB_OUTPUT"; exit 1; fi
+      - name: Export du candidat pour l'image
+        run: python -m model_ci export --alias candidat
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapports-modele
+          path: 20-model-cicd/ci_out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: modele-candidat
+          path: 20-model-cicd/serving/model/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: registre-local
+          path: 20-model-cicd/ci_registry/
+          if-no-files-found: ignore
+
+  image:
+    name: Image Docker et test de fumée
+    needs: modele
+    runs-on: ubuntu-latest
+    defaults:
+      run: {working-directory: 20-model-cicd}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: modele-candidat, path: 20-model-cicd/serving/model}
+      - name: Construction
+        run: |
+          EXTRA=""
+          # Derrière un proxy TLS d'entreprise uniquement : CA transmise en secret de build, jamais dans l'image.
+          if [ -n "${PROXY_CA_FILE:-}" ]; then
+            EXTRA="--network host --build-arg HTTPS_PROXY=$HTTPS_PROXY --secret id=proxy_ca,src=$PROXY_CA_FILE"
+          fi
+          DOCKER_BUILDKIT=1 docker build $EXTRA -f serving/Dockerfile -t "duree-course-taxi:${GITHUB_SHA::12}" .
+      - name: Démarrage
+        run: |
+          docker rm -f ci-smoke 2>/dev/null || true
+          docker run -d --name ci-smoke -p 8000:8000 "duree-course-taxi:${GITHUB_SHA::12}"
+          for i in $(seq 1 60); do
+            [ "$(docker inspect -f '{{.State.Health.Status}}' ci-smoke)" = healthy ] && exit 0; sleep 2
+          done
+          docker logs ci-smoke; exit 1
+      - name: Installation du client de test
+        working-directory: .
+        run: pip install -e 19-experiment-tracking -e 20-model-cicd
+      - name: Test de fumée
+        run: NO_PROXY=127.0.0.1,localhost python -m model_ci smoke --url http://127.0.0.1:8000
+      - name: Arrêt
+        if: always()
+        run: docker rm -f ci-smoke || true
+
+  promotion:
+    name: Promotion du candidat
+    needs: [modele, image]
+    if: github.event_name != 'pull_request' && needs.modele.outputs.porte == 'ok'
+    runs-on: ubuntu-latest
+    environment: production           # validation manuelle possible dans les réglages du dépôt
+    defaults:
+      run: {working-directory: 20-model-cicd}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: ${{ !env.ACT }}
+        with: {python-version: "3.13", cache: pip}
+      - name: Installation
+        working-directory: .
+        run: pip install -e 19-experiment-tracking -e 20-model-cicd
+      - uses: actions/download-artifact@v4
+        with: {name: rapports-modele, path: 20-model-cicd/ci_out}
+      - uses: actions/download-artifact@v4
+        if: env.MLFLOW_TRACKING_URI == ''
+        with: {name: registre-local, path: 20-model-cicd/ci_registry}
+      - name: Registre local
+        if: env.MLFLOW_TRACKING_URI == ''
+        run: |
+          echo "MLFLOW_TRACKING_URI=sqlite:///$PWD/ci_registry/mlflow.db" >> "$GITHUB_ENV"
+          echo "MODEL_CI_ARTIFACTS=$PWD/ci_registry/mlartifacts" >> "$GITHUB_ENV"
+      - name: Déplacement de l'alias « champion »
+        run: python -m model_ci promote

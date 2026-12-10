@@ -1,0 +1,70 @@
+[Qualité du code] ⭐ Run Main actions/checkout@v4
+[Qualité du code]   ✅  Success - Main actions/checkout@v4 [379.169µs]
+[Qualité du code] ⭐ Run Main Installation
+[Qualité du code]   ✅  Success - Main Installation [55.37273036s]
+[Qualité du code] ⭐ Run Main Lint (ruff)
+[Qualité du code]   ✅  Success - Main Lint (ruff) [93.856563ms]
+[Qualité du code] ⭐ Run Main Tests (projets 19 et 20)
+[Qualité du code]   ✅  Success - Main Tests (projets 19 et 20) [33.617865164s]
+[Qualité du code] 🏁  Job succeeded
+[Données, entraînement, porte] ⭐ Run Main actions/checkout@v4
+[Données, entraînement, porte]   ✅  Success - Main actions/checkout@v4 [349.104µs]
+[Données, entraînement, porte] ⭐ Run Main Installation
+[Données, entraînement, porte]   ✅  Success - Main Installation [58.212287178s]
+[Données, entraînement, porte] ⭐ Run Main Registre local si aucun serveur MLflow n'est configuré
+[Données, entraînement, porte]   ✅  Success - Main Registre local si aucun serveur MLflow n'est configuré [104.897132ms]
+[Données, entraînement, porte] ⭐ Run Main Téléchargement
+[Données, entraînement, porte]   ✅  Success - Main Téléchargement [98.730448ms]
+[Données, entraînement, porte] ⭐ Run Main Contrat de données
+[Données, entraînement, porte]   | ### Contrat de données 2024-02 : ✅ conforme
+[Données, entraînement, porte]   | ### Contrat de données 2024-03 : ✅ conforme
+[Données, entraînement, porte]   | ### Contrat de données 2024-04 : ✅ conforme
+[Données, entraînement, porte]   ✅  Success - Main Contrat de données [9.920145508s]
+[Données, entraînement, porte] ⭐ Run Main Champion de départ (si le registre est vide)
+[Données, entraînement, porte]   | ### Entraînement : version 1 sous l'alias « champion » (1 500,000 courses de 2024-01, 2024-02, 90.4 s, faute : aucune)
+[Données, entraînement, porte]   ✅  Success - Main Champion de départ (si le registre est vide) [1m38.025773338s]
+[Données, entraînement, porte] ⭐ Run Main Entraînement du candidat
+[Données, entraînement, porte]   | ### Entraînement : version 2 sous l'alias « candidat » (1 500,000 courses de 2024-02, 2024-03, 88.6 s, faute : aucune)
+[Données, entraînement, porte]   ✅  Success - Main Entraînement du candidat [1m35.310245713s]
+[Données, entraînement, porte] ⭐ Run Main Porte de promotion
+[Données, entraînement, porte]   | ### Porte de promotion : ✅ candidat accepté
+[Données, entraînement, porte]   ✅  Success - Main Porte de promotion [2m36.175021208s]
+[Données, entraînement, porte] ⭐ Run Main Export du candidat pour l'image
+[Données, entraînement, porte]   ✅  Success - Main Export du candidat pour l'image [3.237773889s]
+[Données, entraînement, porte] ⭐ Run Main actions/upload-artifact@v4
+[Données, entraînement, porte]   ✅  Success - Main actions/upload-artifact@v4 [722.479402ms]
+[Données, entraînement, porte] ⭐ Run Main actions/upload-artifact@v4
+[Données, entraînement, porte]   ✅  Success - Main actions/upload-artifact@v4 [3.277283667s]
+[Données, entraînement, porte] ⭐ Run Main actions/upload-artifact@v4
+[Données, entraînement, porte]   ✅  Success - Main actions/upload-artifact@v4 [5.763912582s]
+[Données, entraînement, porte] 🏁  Job succeeded
+[Image Docker et test de fumée] ⭐ Run Main actions/checkout@v4
+[Image Docker et test de fumée]   ✅  Success - Main actions/checkout@v4 [647.82µs]
+[Image Docker et test de fumée] ⭐ Run Main actions/download-artifact@v4
+[Image Docker et test de fumée]   ✅  Success - Main actions/download-artifact@v4 [1.188520183s]
+[Image Docker et test de fumée] ⭐ Run Main Construction
+[Image Docker et test de fumée]   ✅  Success - Main Construction [2.879286883s]
+[Image Docker et test de fumée] ⭐ Run Main Démarrage
+[Image Docker et test de fumée]   ✅  Success - Main Démarrage [6.382517846s]
+[Image Docker et test de fumée] ⭐ Run Main Installation du client de test
+[Image Docker et test de fumée]   ✅  Success - Main Installation du client de test [56.662893676s]
+[Image Docker et test de fumée] ⭐ Run Main Test de fumée
+[Image Docker et test de fumée]   | ### Test de fumée de l'image : ✅ (modèle v2)
+[Image Docker et test de fumée]   ✅  Success - Main Test de fumée [3.177982786s]
+[Image Docker et test de fumée] ⭐ Run Main Arrêt
+[Image Docker et test de fumée]   ✅  Success - Main Arrêt [630.22548ms]
+[Image Docker et test de fumée] 🏁  Job succeeded
+[Promotion du candidat] ⭐ Run Main actions/checkout@v4
+[Promotion du candidat]   ✅  Success - Main actions/checkout@v4 [305.527µs]
+[Promotion du candidat] ⭐ Run Main Installation
+[Promotion du candidat]   ✅  Success - Main Installation [1m14.713603683s]
+[Promotion du candidat] ⭐ Run Main actions/download-artifact@v4
+[Promotion du candidat]   ✅  Success - Main actions/download-artifact@v4 [690.35313ms]
+[Promotion du candidat] ⭐ Run Main actions/download-artifact@v4
+[Promotion du candidat]   ✅  Success - Main actions/download-artifact@v4 [1.5352053s]
+[Promotion du candidat] ⭐ Run Main Registre local
+[Promotion du candidat]   ✅  Success - Main Registre local [79.079357ms]
+[Promotion du candidat] ⭐ Run Main Déplacement de l'alias « champion »
+[Promotion du candidat]   | ### Promotion : la version 2 devient « champion » (la version 1 passe « ancien-champion », pour revenir en arrière)
+[Promotion du candidat]   ✅  Success - Main Déplacement de l'alias « champion » [3.312276522s]
+[Promotion du candidat] 🏁  Job succeeded

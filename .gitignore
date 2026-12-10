@@ -34,3 +34,9 @@ models_cache/
 19-experiment-tracking/mlflow.db
 19-experiment-tracking/mlartifacts/
 19-experiment-tracking/reports/*.npy
+20-model-cicd/mlflow.db
+20-model-cicd/mlartifacts/
+20-model-cicd/ci_out/
+20-model-cicd/ci_registry/
+20-model-cicd/serving/model/
+20-model-cicd/reports/scenarios/

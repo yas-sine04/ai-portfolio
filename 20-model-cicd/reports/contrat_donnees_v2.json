@@ -1,0 +1,281 @@
+[
+  {
+    "cas": "heures-arrivee-ecrasees",
+    "description": "30 % des heures d'arrivée égales à l'heure de départ (bug d'un éditeur)",
+    "attendu": "bloqué",
+    "obtenu": "bloqué",
+    "echecs": [
+      "part des durées entre 1 et 120 min"
+    ]
+  },
+  {
+    "cas": "colonne-renommee",
+    "description": "colonne renommée en minuscules par le fournisseur",
+    "attendu": "bloqué",
+    "obtenu": "bloqué",
+    "echecs": [
+      "colonnes requises présentes"
+    ]
+  },
+  {
+    "cas": "mois-tronque",
+    "description": "livraison partielle : seulement les 10 premiers jours",
+    "attendu": "bloqué",
+    "obtenu": "bloqué",
+    "echecs": [
+      "volume relatif au mois de référence"
+    ]
+  },
+  {
+    "cas": "zones-decalees",
+    "description": "identifiants de zones décalés d'un cran (tous restent valides)",
+    "attendu": "bloqué",
+    "obtenu": "bloqué",
+    "echecs": [
+      "PSI de la zone de départ",
+      "PSI de la zone d'arrivée"
+    ]
+  },
+  {
+    "cas": "vrai mois 2024-02",
+    "echantillon": "mois du projet",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.0145,
+      "volume relatif au mois de référence (plafond)": 1.0145,
+      "part des durées entre 1 et 120 min": 0.9879,
+      "part des zones connues (1 à 263)": 0.9904,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.0312,
+      "PSI de la durée (courses valides)": 0.0016,
+      "PSI de l'heure de prise en charge": 0.0029,
+      "PSI de la zone de départ": 0.0052,
+      "PSI de la zone d'arrivée": 0.0028
+    }
+  },
+  {
+    "cas": "vrai mois 2024-03",
+    "echantillon": "mois du projet",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.2085,
+      "volume relatif au mois de référence (plafond)": 1.2085,
+      "part des durées entre 1 et 120 min": 0.9877,
+      "part des zones connues (1 à 263)": 0.9901,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.0709,
+      "PSI de la durée (courses valides)": 0.0094,
+      "PSI de l'heure de prise en charge": 0.0069,
+      "PSI de la zone de départ": 0.0115,
+      "PSI de la zone d'arrivée": 0.0071
+    }
+  },
+  {
+    "cas": "vrai mois 2024-04",
+    "echantillon": "mois du projet",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.1854,
+      "volume relatif au mois de référence (plafond)": 1.1854,
+      "part des durées entre 1 et 120 min": 0.9876,
+      "part des zones connues (1 à 263)": 0.9898,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1007,
+      "PSI de la durée (courses valides)": 0.0165,
+      "PSI de l'heure de prise en charge": 0.0062,
+      "PSI de la zone de départ": 0.0093,
+      "PSI de la zone d'arrivée": 0.0051
+    }
+  },
+  {
+    "cas": "vrai mois 2024-05",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.2561,
+      "volume relatif au mois de référence (plafond)": 1.2561,
+      "part des durées entre 1 et 120 min": 0.9872,
+      "part des zones connues (1 à 263)": 0.9896,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1447,
+      "PSI de la durée (courses valides)": 0.0394,
+      "PSI de l'heure de prise en charge": 0.0044,
+      "PSI de la zone de départ": 0.0115,
+      "PSI de la zone d'arrivée": 0.006
+    }
+  },
+  {
+    "cas": "vrai mois 2024-06",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.1938,
+      "volume relatif au mois de référence (plafond)": 1.1938,
+      "part des durées entre 1 et 120 min": 0.987,
+      "part des zones connues (1 à 263)": 0.9891,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1135,
+      "PSI de la durée (courses valides)": 0.0267,
+      "PSI de l'heure de prise en charge": 0.0061,
+      "PSI de la zone de départ": 0.0189,
+      "PSI de la zone d'arrivée": 0.011
+    }
+  },
+  {
+    "cas": "vrai mois 2024-07",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.0379,
+      "volume relatif au mois de référence (plafond)": 1.0379,
+      "part des durées entre 1 et 120 min": 0.9856,
+      "part des zones connues (1 à 263)": 0.9883,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1007,
+      "PSI de la durée (courses valides)": 0.0195,
+      "PSI de l'heure de prise en charge": 0.0019,
+      "PSI de la zone de départ": 0.0228,
+      "PSI de la zone d'arrivée": 0.0199
+    }
+  },
+  {
+    "cas": "vrai mois 2024-08",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.0049,
+      "volume relatif au mois de référence (plafond)": 1.0049,
+      "part des durées entre 1 et 120 min": 0.9848,
+      "part des zones connues (1 à 263)": 0.9884,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.0993,
+      "PSI de la durée (courses valides)": 0.0219,
+      "PSI de l'heure de prise en charge": 0.0019,
+      "PSI de la zone de départ": 0.0332,
+      "PSI de la zone d'arrivée": 0.0258
+    }
+  },
+  {
+    "cas": "vrai mois 2024-09",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.2255,
+      "volume relatif au mois de référence (plafond)": 1.2255,
+      "part des durées entre 1 et 120 min": 0.9864,
+      "part des zones connues (1 à 263)": 0.9903,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1929,
+      "PSI de la durée (courses valides)": 0.063,
+      "PSI de l'heure de prise en charge": 0.0074,
+      "PSI de la zone de départ": 0.0315,
+      "PSI de la zone d'arrivée": 0.016
+    }
+  },
+  {
+    "cas": "vrai mois 2024-10",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.2932,
+      "volume relatif au mois de référence (plafond)": 1.2932,
+      "part des durées entre 1 et 120 min": 0.9871,
+      "part des zones connues (1 à 263)": 0.9889,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1915,
+      "PSI de la durée (courses valides)": 0.0557,
+      "PSI de l'heure de prise en charge": 0.0068,
+      "PSI de la zone de départ": 0.014,
+      "PSI de la zone d'arrivée": 0.0079
+    }
+  },
+  {
+    "cas": "vrai mois 2024-11",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.23,
+      "volume relatif au mois de référence (plafond)": 1.23,
+      "part des durées entre 1 et 120 min": 0.9869,
+      "part des zones connues (1 à 263)": 0.991,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1518,
+      "PSI de la durée (courses valides)": 0.0371,
+      "PSI de l'heure de prise en charge": 0.0026,
+      "PSI de la zone de départ": 0.0152,
+      "PSI de la zone d'arrivée": 0.0064
+    }
+  },
+  {
+    "cas": "vrai mois 2024-12",
+    "echantillon": "hors échantillon",
+    "attendu": "conforme",
+    "obtenu": "conforme",
+    "echecs": [],
+    "mesures": {
+      "colonnes requises présentes": "toutes",
+      "types des colonnes": "conformes",
+      "volume relatif au mois de référence": 1.2374,
+      "volume relatif au mois de référence (plafond)": 1.2374,
+      "part des durées entre 1 et 120 min": 0.9859,
+      "part des zones connues (1 à 263)": 0.9904,
+      "part des prises en charge dans le mois": 1.0,
+      "part des zones manquantes": 0.0,
+      "écart relatif de la durée médiane": 0.1872,
+      "PSI de la durée (courses valides)": 0.0633,
+      "PSI de l'heure de prise en charge": 0.0045,
+      "PSI de la zone de départ": 0.0128,
+      "PSI de la zone d'arrivée": 0.0067
+    }
+  }
+]

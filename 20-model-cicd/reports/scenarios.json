@@ -1,0 +1,1718 @@
+{
+  "donnees": [
+    {
+      "cas": "vrai mois 2024-01",
+      "attendu": "conforme",
+      "obtenu": "conforme",
+      "echecs": []
+    },
+    {
+      "cas": "vrai mois 2024-02",
+      "attendu": "conforme",
+      "obtenu": "conforme",
+      "echecs": []
+    },
+    {
+      "cas": "vrai mois 2024-03",
+      "attendu": "conforme",
+      "obtenu": "conforme",
+      "echecs": []
+    },
+    {
+      "cas": "vrai mois 2024-04",
+      "attendu": "conforme",
+      "obtenu": "conforme",
+      "echecs": []
+    },
+    {
+      "cas": "heures-arrivee-ecrasees",
+      "description": "30 % des heures d'arrivée égales à l'heure de départ (bug d'un éditeur)",
+      "attendu": "bloqué",
+      "obtenu": "bloqué",
+      "echecs": [
+        "part des durées entre 1 et 120 min"
+      ]
+    },
+    {
+      "cas": "colonne-renommee",
+      "description": "colonne renommée en minuscules par le fournisseur",
+      "attendu": "bloqué",
+      "obtenu": "bloqué",
+      "echecs": [
+        "colonnes requises présentes"
+      ]
+    },
+    {
+      "cas": "mois-tronque",
+      "description": "livraison partielle : seulement les 10 premiers jours",
+      "attendu": "bloqué",
+      "obtenu": "bloqué",
+      "echecs": [
+        "volume relatif au mois de référence"
+      ]
+    },
+    {
+      "cas": "zones-decalees",
+      "description": "identifiants de zones décalés d'un cran (tous restent valides)",
+      "attendu": "bloqué",
+      "obtenu": "conforme",
+      "echecs": []
+    }
+  ],
+  "champion": {
+    "version": 1,
+    "alias": "champion",
+    "run_id": "f47e426eba774daeb585a91903712798",
+    "mois": [
+      "2024-01",
+      "2024-02"
+    ],
+    "faute": "aucune",
+    "graine": 0,
+    "lignes": 1500000,
+    "duree_s": 123.3
+  },
+  "candidats": [
+    {
+      "cas": "reentrainement-mensuel",
+      "mois": "2024-02,2024-03",
+      "graine": 0,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 2,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 3.6032108600000003,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.1047589,
+      "comparaison_champion": {
+        "delta_mae": -0.013873253333337221,
+        "ic_bas": -0.05489304571569688,
+        "ic_haut": 0.02178926958420914,
+        "p_bootstrap": 0.484,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8767758107120868,
+          "passagers": 0.9733333333333334
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.0218,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": -0.0016,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4344,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8768,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9733,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 15.3982,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 99.8,
+      "duree_porte_s": 170.4
+    },
+    {
+      "cas": "graine-1",
+      "mois": "2024-01,2024-02",
+      "graine": 1,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 3,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 3.6108873999999997,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.006196713333332049,
+        "ic_bas": -0.011198315775949496,
+        "ic_haut": -0.001620991762024671,
+        "p_bootstrap": 0.004,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8801887646814898,
+          "passagers": 0.97
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": -0.0016,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": -0.0011,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4998,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8802,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.97,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 21.3511,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 118.5,
+      "duree_porte_s": 199.3
+    },
+    {
+      "cas": "graine-2",
+      "mois": "2024-01,2024-02",
+      "graine": 2,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 4,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 3.61604262,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.0010414933333344756,
+        "ic_bas": -0.007470500080573594,
+        "ic_haut": 0.004986860074678456,
+        "p_bootstrap": 0.783,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8747578936613979,
+          "passagers": 0.9733333333333334
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.005,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.0002,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.496,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8748,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9733,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 14.4917,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 101.9,
+      "duree_porte_s": 161.1
+    },
+    {
+      "cas": "graine-3",
+      "mois": "2024-01,2024-02",
+      "graine": 3,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 5,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 3.6135443000000005,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.003539813333337971,
+        "ic_bas": -0.007734586545619903,
+        "ic_haut": 8.725973513185542e-06,
+        "p_bootstrap": 0.051,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8752458884980644,
+          "passagers": 0.9766666666666667
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.0,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.0006,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4971,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8752,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9767,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 14.7702,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 105.5,
+      "duree_porte_s": 166.7
+    },
+    {
+      "cas": "graine-4",
+      "mois": "2024-01,2024-02",
+      "graine": 4,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 6,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 3.6091872800000004,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.007896833333336684,
+        "ic_bas": -0.015058056995411462,
+        "ic_haut": -0.001921880269347004,
+        "p_bootstrap": 0.006,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8763050183158833,
+          "passagers": 0.9666666666666667
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": -0.0019,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": -0.0019,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.5035,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8763,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9667,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 17.7585,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 111.5,
+      "duree_porte_s": 163.1
+    },
+    {
+      "cas": "graine-5",
+      "mois": "2024-01,2024-02",
+      "graine": 5,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 7,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 3.6139227266666665,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.003161386666672872,
+        "ic_bas": -0.007991292327227995,
+        "ic_haut": 0.0011737675047116273,
+        "p_bootstrap": 0.16,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8880819830054585,
+          "passagers": 0.9666666666666667
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.0012,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.0001,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4965,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8881,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9667,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 19.2343,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 101.7,
+      "duree_porte_s": 169.2
+    },
+    {
+      "cas": "faute-fuseau-horaire",
+      "mois": "2024-02,2024-03",
+      "graine": 0,
+      "faute": "fuseau-horaire",
+      "attendu": "refusé",
+      "obtenu": "refusé",
+      "version": 8,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 5.057684933333333,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.1047589,
+      "comparaison_champion": {
+        "delta_mae": 1.4406008199999945,
+        "ic_bas": 1.2786437308053342,
+        "ic_haut": 1.5965566838241076,
+        "p_bootstrap": 0.0,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 0.01,
+          "spearman": 0.8983171699801228,
+          "passagers": 0.92
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [
+        "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+        "pire variation de MAE par arrondissement de départ",
+        "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+        "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+        "1 ou 2 passagers : écart ≤ 1 min"
+      ],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 1.5966,
+          "condition": "<= 0.05 min",
+          "ok": false
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.5057,
+          "condition": "<= +10%",
+          "ok": false
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": 1.0625,
+          "condition": "< 0 min",
+          "ok": false
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 0.01,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": false
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8983,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.92,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": false
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 17.2314,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 101.7,
+      "duree_porte_s": 168.2
+    },
+    {
+      "cas": "faute-sans-geometrie",
+      "mois": "2024-02,2024-03",
+      "graine": 0,
+      "faute": "sans-geometrie",
+      "attendu": "refusé",
+      "obtenu": "refusé",
+      "version": 9,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 3.64570608,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.1047589,
+      "comparaison_champion": {
+        "delta_mae": 0.02862196666666117,
+        "ic_bas": -0.018518788368696314,
+        "ic_haut": 0.06811709432944008,
+        "p_bootstrap": 0.21,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.812487420991263,
+          "passagers": 0.9366666666666666
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [
+        "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+        "pire variation de MAE par arrondissement de départ",
+        "corrélation de rang distance → durée (20 origines × 263 destinations)",
+        "1 ou 2 passagers : écart ≤ 1 min"
+      ],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.0681,
+          "condition": "<= 0.05 min",
+          "ok": false
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.1159,
+          "condition": "<= +10%",
+          "ok": false
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.3946,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8125,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": false
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9367,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": false
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 17.6771,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 90.8,
+      "duree_porte_s": 175.8
+    },
+    {
+      "cas": "faute-peu-arbres",
+      "mois": "2024-02,2024-03",
+      "graine": 0,
+      "faute": "peu-arbres",
+      "attendu": "refusé",
+      "obtenu": "refusé",
+      "version": 10,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 4.842609400000001,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.1047589,
+      "comparaison_champion": {
+        "delta_mae": 1.2255252866666626,
+        "ic_bas": 1.0750117558453718,
+        "ic_haut": 1.3586037100253392,
+        "p_bootstrap": 0.0,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.9450471877037994,
+          "passagers": 1.0
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [
+        "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+        "pire variation de MAE par arrondissement de départ",
+        "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)"
+      ],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 1.3586,
+          "condition": "<= 0.05 min",
+          "ok": false
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.8783,
+          "condition": "<= +10%",
+          "ok": false
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": 0.8263,
+          "condition": "< 0 min",
+          "ok": false
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.945,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 1.0,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 16.0127,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 16.8,
+      "duree_porte_s": 89.5
+    },
+    {
+      "cas": "faute-zones-decalees",
+      "mois": "2024-02,2024-03",
+      "graine": 0,
+      "faute": "zones-decalees",
+      "attendu": "refusé",
+      "obtenu": "refusé",
+      "version": 11,
+      "porte": "v2",
+      "echantillon": "rejugé (a motivé la correction)",
+      "mae_candidat": 13.88050534,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.1047589,
+      "comparaison_champion": {
+        "delta_mae": 10.26342122666666,
+        "ic_bas": 9.844038572880601,
+        "ic_haut": 10.645058576694343,
+        "p_bootstrap": 0.0,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.11272060889663132,
+          "passagers": 0.36
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [
+        "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+        "pire variation de MAE par arrondissement de départ",
+        "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+        "corrélation de rang distance → durée (20 origines × 263 destinations)",
+        "1 ou 2 passagers : écart ≤ 1 min"
+      ],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 10.6451,
+          "condition": "<= 0.05 min",
+          "ok": false
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 3.1389,
+          "condition": "<= +10%",
+          "ok": false
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": 10.1637,
+          "condition": "< 0 min",
+          "ok": false
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.1127,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": false
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.36,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": false
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 16.5551,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 109.2,
+      "duree_porte_s": 154.6
+    },
+    {
+      "cas": "graine-6",
+      "mois": "2024-01,2024-02",
+      "graine": 6,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 12,
+      "porte": "v2",
+      "echantillon": "nouveau (hors échantillon)",
+      "mae_candidat": 3.6163094866666667,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.0007746266666632806,
+        "ic_bas": -0.00638758539279648,
+        "ic_haut": 0.004629407693616716,
+        "p_bootstrap": 0.799,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.878864892882684,
+          "passagers": 0.97
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.0046,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.0005,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4953,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8789,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.97,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 17.0527,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 113.1,
+      "duree_porte_s": 169.8
+    },
+    {
+      "cas": "graine-7",
+      "mois": "2024-01,2024-02",
+      "graine": 7,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 13,
+      "porte": "v2",
+      "echantillon": "nouveau (hors échantillon)",
+      "mae_candidat": 3.6154931533333334,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.0015909600000085788,
+        "ic_bas": -0.005914645191837031,
+        "ic_haut": 0.0029049548471462325,
+        "p_bootstrap": 0.49,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8787699881819815,
+          "passagers": 0.97
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.0029,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.0001,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4945,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8788,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.97,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 14.4012,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 95.3,
+      "duree_porte_s": 154.4
+    },
+    {
+      "cas": "graine-8",
+      "mois": "2024-01,2024-02",
+      "graine": 8,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 14,
+      "porte": "v2",
+      "echantillon": "nouveau (hors échantillon)",
+      "mae_candidat": 3.616537826666667,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.0005462866666672284,
+        "ic_bas": -0.0031426693767633183,
+        "ic_haut": 0.002179158799100033,
+        "p_bootstrap": 0.666,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8748526347180657,
+          "passagers": 0.9833333333333333
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.0022,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": 0.0,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4901,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8749,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9833,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 13.9204,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 95.7,
+      "duree_porte_s": 156.7
+    },
+    {
+      "cas": "graine-9",
+      "mois": "2024-01,2024-02",
+      "graine": 9,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 15,
+      "porte": "v2",
+      "echantillon": "nouveau (hors échantillon)",
+      "mae_candidat": 3.6133837133333335,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.0037004000000067094,
+        "ic_bas": -0.006896991523650709,
+        "ic_haut": -0.00037176760869605174,
+        "p_bootstrap": 0.029,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.8863797021206168,
+          "passagers": 0.9866666666666667
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": -0.0004,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": -0.0008,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4951,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8864,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.9867,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 15.5689,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 98.7,
+      "duree_porte_s": 149.6
+    },
+    {
+      "cas": "graine-10",
+      "mois": "2024-01,2024-02",
+      "graine": 10,
+      "faute": "aucune",
+      "attendu": "accepté",
+      "obtenu": "accepté",
+      "version": 16,
+      "porte": "v2",
+      "echantillon": "nouveau (hors échantillon)",
+      "mae_candidat": 3.6141308866666666,
+      "mae_champion": 3.617084113333333,
+      "mae_reference": 4.200601550000001,
+      "comparaison_champion": {
+        "delta_mae": -0.002953226666667863,
+        "ic_bas": -0.007230380662321645,
+        "ic_haut": 0.0010305321739559877,
+        "p_bootstrap": 0.144,
+        "jours": 30
+      },
+      "comportement": {
+        "candidat": {
+          "pointe": 1.0,
+          "spearman": 0.88316062166999,
+          "passagers": 0.97
+        },
+        "champion": {
+          "pointe": 1.0,
+          "spearman": 0.8792537534274648,
+          "passagers": 0.9633333333333334
+        }
+      },
+      "echecs": [],
+      "controles": [
+        {
+          "famille": "bornes",
+          "controle": "prédictions finies et entre 1 et 120 min",
+          "valeur": 1.0,
+          "condition": "= 1",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion)",
+          "valeur": 0.001,
+          "condition": "<= 0.05 min",
+          "ok": true
+        },
+        {
+          "famille": "tranches",
+          "controle": "pire variation de MAE par arrondissement de départ",
+          "valeur": -0.0003,
+          "condition": "<= +10%",
+          "ok": true
+        },
+        {
+          "famille": "performance",
+          "controle": "bat la référence : borne haute de l'IC de (MAE candidat − MAE référence)",
+          "valeur": -0.4957,
+          "condition": "< 0 min",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "trajets plus longs à 17 h 30 qu'à 4 h (mardi)",
+          "valeur": 1.0,
+          "condition": ">= 0.95 et >= champion − 0.02 (0.980)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "corrélation de rang distance → durée (20 origines × 263 destinations)",
+          "valeur": 0.8832,
+          "condition": ">= 0.8 et >= champion − 0.05 (0.829)",
+          "ok": true
+        },
+        {
+          "famille": "comportement",
+          "controle": "1 ou 2 passagers : écart ≤ 1 min",
+          "valeur": 0.97,
+          "condition": ">= champion − 0.02 (0.943)",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "requête sans nombre de passagers acceptée",
+          "valeur": "oui",
+          "condition": "acceptée",
+          "ok": true
+        },
+        {
+          "famille": "schéma",
+          "controle": "zone inconnue (264) refusée",
+          "valeur": "oui",
+          "condition": "refusée",
+          "ok": true
+        },
+        {
+          "famille": "latence",
+          "controle": "latence p95 d'une requête unitaire (ms)",
+          "valeur": 13.713,
+          "condition": "<= 50.0",
+          "ok": true
+        }
+      ],
+      "duree_entrainement_s": 91.6,
+      "duree_porte_s": 147.9
+    }
+  ]
+}

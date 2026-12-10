@@ -1,0 +1,4 @@
+*
+!serving/requirements.txt
+!serving/model
+!src/model_ci/serve.py

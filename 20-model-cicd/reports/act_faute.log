@@ -1,0 +1,39 @@
+[Qualité du code] ⭐ Run Main actions/checkout@v4
+[Qualité du code]   ✅  Success - Main actions/checkout@v4 [269.466µs]
+[Qualité du code] ⭐ Run Main Installation
+[Qualité du code]   ✅  Success - Main Installation [1m7.769632028s]
+[Qualité du code] ⭐ Run Main Lint (ruff)
+[Qualité du code]   ✅  Success - Main Lint (ruff) [103.031426ms]
+[Qualité du code] ⭐ Run Main Tests (projets 19 et 20)
+[Qualité du code]   ✅  Success - Main Tests (projets 19 et 20) [35.950678212s]
+[Qualité du code] 🏁  Job succeeded
+[Données, entraînement, porte] ⭐ Run Main actions/checkout@v4
+[Données, entraînement, porte]   ✅  Success - Main actions/checkout@v4 [299.668µs]
+[Données, entraînement, porte] ⭐ Run Main Installation
+[Données, entraînement, porte]   ✅  Success - Main Installation [1m2.928828904s]
+[Données, entraînement, porte] ⭐ Run Main Registre local si aucun serveur MLflow n'est configuré
+[Données, entraînement, porte]   ✅  Success - Main Registre local si aucun serveur MLflow n'est configuré [84.302151ms]
+[Données, entraînement, porte] ⭐ Run Main Téléchargement
+[Données, entraînement, porte]   ✅  Success - Main Téléchargement [105.708805ms]
+[Données, entraînement, porte] ⭐ Run Main Contrat de données
+[Données, entraînement, porte]   | ### Contrat de données 2024-02 : ✅ conforme
+[Données, entraînement, porte]   | ### Contrat de données 2024-03 : ✅ conforme
+[Données, entraînement, porte]   | ### Contrat de données 2024-04 : ✅ conforme
+[Données, entraînement, porte]   ✅  Success - Main Contrat de données [11.586757948s]
+[Données, entraînement, porte] ⭐ Run Main Champion de départ (si le registre est vide)
+[Données, entraînement, porte]   | ### Entraînement : version 1 sous l'alias « champion » (1 500,000 courses de 2024-01, 2024-02, 90.9 s, faute : aucune)
+[Données, entraînement, porte]   ✅  Success - Main Champion de départ (si le registre est vide) [1m38.822424332s]
+[Données, entraînement, porte] ⭐ Run Main Entraînement du candidat
+[Données, entraînement, porte]   | ### Entraînement : version 2 sous l'alias « candidat » (1 500,000 courses de 2024-02, 2024-03, 91.2 s, faute : fuseau-horaire)
+[Données, entraînement, porte]   ✅  Success - Main Entraînement du candidat [1m39.609153306s]
+[Données, entraînement, porte] ⭐ Run Main Porte de promotion
+[Données, entraînement, porte]   | ### Porte de promotion : ❌ candidat refusé
+[Données, entraînement, porte]   | | ❌ | non-infériorité : borne haute de l'IC de (MAE candidat − MAE champion) | 1.5966 | <= 0.05 min |
+[Données, entraînement, porte]   | | ❌ | pire variation de MAE par arrondissement de départ | 0.5057 | <= +10% |
+[Données, entraînement, porte]   | | ❌ | bat la référence : borne haute de l'IC de (MAE candidat − MAE référence) | 1.0625 | < 0 min |
+[Données, entraînement, porte]   | | ❌ | trajets plus longs à 17 h 30 qu'à 4 h (mardi) | 0.01 | >= 0.95 et >= champion − 0.02 (0.980) |
+[Données, entraînement, porte]   | | ❌ | 1 ou 2 passagers : écart ≤ 1 min | 0.92 | >= champion − 0.02 (0.943) |
+[Données, entraînement, porte]   ❌  Failure - Main Porte de promotion [2m37.629762216s]
+[Données, entraînement, porte] ⭐ Run Main actions/upload-artifact@v4
+[Données, entraînement, porte]   ✅  Success - Main actions/upload-artifact@v4 [820.574138ms]
+[Données, entraînement, porte] 🏁  Job failed
