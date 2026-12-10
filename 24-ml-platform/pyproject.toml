@@ -1,0 +1,40 @@
+[project]
+name = "ml-platform"
+version = "0.1.0"
+description = "Plateforme ML complète : lac de données, registre, service à rechargement à chaud, surveillance, réentraînement sur alerte avec porte de promotion"
+requires-python = ">=3.12"
+dependencies = [
+    "taxi-eta",
+    "model-ci",
+    "pandas",
+    "numpy",
+    "pyarrow",
+    "lightgbm",
+    "mlflow",
+    "boto3",
+    "httpx",
+    "fastapi",
+    "uvicorn",
+    "prometheus-client",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "moto[s3]"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::UserWarning"]

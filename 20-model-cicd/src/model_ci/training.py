@@ -79,7 +79,7 @@ def train(months: list[str], alias: str, seed: int = 0, fault: str = "aucune", s
         t = time.time()
         booster, log_target = models.fit_lgb(X, y, cols, config.OBJECTIVE, params, num_boost_round=n_rounds)
         mlflow.log_metric("duree_entrainement_s", time.time() - t)
-        version = _register(booster, log_target, cols, df)
+        version = register_booster(booster, log_target, cols, df)
         client = MlflowClient()
         client.set_registered_model_alias(config.MODEL_NAME, alias, version)
         client.set_model_version_tag(config.MODEL_NAME, str(version), "faute", fault)
@@ -88,7 +88,8 @@ def train(months: list[str], alias: str, seed: int = 0, fault: str = "aucune", s
                 "graine": seed, "lignes": len(df), "duree_s": round(time.time() - t, 1)}
 
 
-def _register(booster, log_target: bool, cols: list[str], df: pd.DataFrame) -> int:
+def register_booster(booster, log_target: bool, cols: list[str], df: pd.DataFrame) -> int:
+    """Enregistre un booster LightGBM comme modèle pyfunc (modèle depuis le code) dans le registre, run actif."""
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         booster.save_model(tmp / "model.txt")

@@ -1,0 +1,120 @@
+{
+ "debut": "2026-12-10T19:52:13Z",
+ "fin": "2026-12-10T20:40:20Z",
+ "phases": [
+  [
+   "semaine du 2024-03-11",
+   "2026-12-10T19:52:13Z"
+  ],
+  [
+   "semaine du 2024-12-09",
+   "2026-12-10T19:57:15Z"
+  ],
+  [
+   "semaine du 2025-12-08",
+   "2026-12-10T20:15:17Z"
+  ]
+ ],
+ "alerte_en_attente": "2026-12-10T19:57:43+00:00",
+ "alerte_active": "2026-12-10T20:07:43+00:00",
+ "changements_de_version": [
+  {
+   "horodatage": "2026-12-10T20:13:48+00:00",
+   "version": 2
+  }
+ ],
+ "versions_servies": [
+  1,
+  2
+ ],
+ "latence_p95_ms_max": 38.7,
+ "executions": [
+  {
+   "debut": "2026-12-10T20:07:50+00:00",
+   "fin": "2026-12-10T20:13:30+00:00",
+   "declencheur": "alerte:TaxiPerformanceDegradee",
+   "retours": 24802,
+   "decision": "promu",
+   "candidat": 2,
+   "champion_avant": 1,
+   "fenetre": [
+    "2024-10-14",
+    "2024-12-09"
+   ],
+   "periode_evaluee": [
+    "2024-12-09 00:00:02",
+    "2024-12-15 23:59:52"
+   ],
+   "mae_candidat": 4.339509448162783,
+   "mae_champion": 5.5241207698303905,
+   "mae_champion_servie": 5.524109811068761,
+   "mae_reference": 5.821789237427089,
+   "comparaison": {
+    "delta_mae": -1.1846113216676084,
+    "ic_bas": -1.3247807994164589,
+    "ic_haut": -1.0473153654500282,
+    "p_bootstrap": 0.0,
+    "jours": 168
+   },
+   "refus": [],
+   "duree_entrainement_s": 308.9,
+   "duree_s": 339.8
+  },
+  {
+   "debut": "2026-12-10T20:27:50+00:00",
+   "fin": "2026-12-10T20:32:48+00:00",
+   "declencheur": "alerte:TaxiPerformanceDegradee",
+   "retours": 29714,
+   "decision": "refuse",
+   "candidat": 3,
+   "champion_avant": 2,
+   "fenetre": [
+    "2025-10-13",
+    "2025-12-08"
+   ],
+   "periode_evaluee": [
+    "2025-12-08 00:01:29",
+    "2025-12-14 23:59:55"
+   ],
+   "mae_candidat": 4.158938435305468,
+   "mae_champion": 4.269070696192592,
+   "mae_champion_servie": 4.269080699744443,
+   "mae_reference": 5.88755917524848,
+   "comparaison": {
+    "delta_mae": -0.11013226088712447,
+    "ic_bas": -0.14570431373144196,
+    "ic_haut": -0.07723249840902047,
+    "p_bootstrap": 0.0,
+    "jours": 168
+   },
+   "refus": [
+    "1 ou 2 passagers : écart ≤ 1 min"
+   ],
+   "duree_entrainement_s": 265.6,
+   "duree_s": 297.9
+  }
+ ],
+ "journal_alertes": [
+  {
+   "horodatage": "2026-12-10T19:52:35+00:00",
+   "alerte": "TaxiServiceInjoignable",
+   "statut": "resolved",
+   "declenche": false,
+   "raison": "statut resolved"
+  },
+  {
+   "horodatage": "2026-12-10T20:07:50+00:00",
+   "alerte": "TaxiPerformanceDegradee",
+   "statut": "firing",
+   "declenche": true,
+   "raison": "exécution lancée"
+  },
+  {
+   "horodatage": "2026-12-10T20:27:50+00:00",
+   "alerte": "TaxiPerformanceDegradee",
+   "statut": "firing",
+   "declenche": true,
+   "raison": "exécution lancée"
+  }
+ ]
+}

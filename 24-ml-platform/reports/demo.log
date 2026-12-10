@@ -1,0 +1,70 @@
+PY=../.venv-mlops/bin/python bash scripts/demo.sh
+début : 2026-12-10T19:52:13Z
+2024-03-11 : 4000 prédictions, 3799 retours (100 s), versions {1: 4000}
+2024-03-11 : 8000 prédictions, 7800 retours (200 s), versions {1: 8000}
+2024-03-11 : 12000 prédictions, 11800 retours (300 s), versions {1: 12000}
+{"semaine": "2024-03-11", "predictions": 12000, "retours": 11800, "erreurs": 0, "versions": {"1": 12000}, "duree_s": 300}
+bascule vers 2024-12-09 : 2026-12-10T19:57:15Z
+2024-12-09 : 4000 prédictions, 3800 retours (100 s), versions {1: 4000}
+2024-12-09 : 8000 prédictions, 7800 retours (200 s), versions {1: 8000}
+2024-12-09 : 12000 prédictions, 11799 retours (300 s), versions {1: 12000}
+2024-12-09 : 16000 prédictions, 15800 retours (400 s), versions {1: 16000}
+2024-12-09 : 20000 prédictions, 19799 retours (500 s), versions {1: 20000}
+2024-12-09 : 24000 prédictions, 23799 retours (600 s), versions {1: 24000}
+2024-12-09 : 28000 prédictions, 27800 retours (700 s), versions {1: 28000}
+2024-12-09 : 32000 prédictions, 31800 retours (800 s), versions {1: 32000}
+2024-12-09 : 36000 prédictions, 35800 retours (900 s), versions {1: 36000}
+2024-12-09 : 40000 prédictions, 39799 retours (1000 s), versions {1: 39557, 2: 443}
+{"semaine": "2024-12-09", "predictions": 43200, "retours": 42999, "erreurs": 0, "versions": {"1": 39557, "2": 3643}, "duree_s": 1080}
+bascule vers 2025-12-08 : 2026-12-10T20:15:17Z
+2025-12-08 : 4000 prédictions, 3800 retours (100 s), versions {2: 4000}
+2025-12-08 : 8000 prédictions, 7799 retours (200 s), versions {2: 8000}
+2025-12-08 : 12000 prédictions, 11800 retours (300 s), versions {2: 12000}
+2025-12-08 : 16000 prédictions, 15799 retours (400 s), versions {2: 16000}
+2025-12-08 : 20000 prédictions, 19799 retours (500 s), versions {2: 20000}
+2025-12-08 : 24000 prédictions, 23800 retours (600 s), versions {2: 24000}
+2025-12-08 : 28000 prédictions, 27799 retours (700 s), versions {2: 28000}
+2025-12-08 : 32000 prédictions, 31799 retours (800 s), versions {2: 32000}
+2025-12-08 : 36000 prédictions, 35800 retours (900 s), versions {2: 36000}
+2025-12-08 : 40000 prédictions, 39799 retours (1000 s), versions {2: 40000}
+2025-12-08 : 44000 prédictions, 43800 retours (1100 s), versions {2: 44000}
+2025-12-08 : 48000 prédictions, 47800 retours (1200 s), versions {2: 48000}
+2025-12-08 : 52000 prédictions, 51800 retours (1300 s), versions {2: 52000}
+2025-12-08 : 56000 prédictions, 55800 retours (1400 s), versions {2: 56000}
+2025-12-08 : 60000 prédictions, 59799 retours (1500 s), versions {2: 60000}
+{"semaine": "2025-12-08", "predictions": 60000, "retours": 59799, "erreurs": 0, "versions": {"2": 60000}, "duree_s": 1500}
+fin : 2026-12-10T20:40:20Z
+{
+ "debut": "2026-12-10T19:52:13Z",
+ "fin": "2026-12-10T20:40:20Z",
+ "phases": [
+  [
+   "semaine du 2024-03-11",
+   "2026-12-10T19:52:13Z"
+  ],
+  [
+   "semaine du 2024-12-09",
+   "2026-12-10T19:57:15Z"
+  ],
+  [
+   "semaine du 2025-12-08",
+   "2026-12-10T20:15:17Z"
+  ]
+ ],
+ "alerte_en_attente": "2026-12-10T19:57:43+00:00",
+ "alerte_active": "2026-12-10T20:07:43+00:00",
+ "changements_de_version": [
+  {
+   "horodatage": "2026-12-10T20:13:48+00:00",
+   "version": 2
+  }
+ ],
+ "versions_servies": [
+  1,
+  2
+ ],
+ "latence_p95_ms_max": 38.7
+}
+{"debut": "2026-12-10T20:07:50+00:00", "fin": "2026-12-10T20:13:30+00:00", "declencheur": "alerte:TaxiPerformanceDegradee", "retours": 24802, "decision": "promu", "candidat": 2, "champion_avant": 1, "fenetre": ["2024-10-14", "2024-12-09"], "periode_evaluee": ["2024-12-09 00:00:02", "2024-12-15 23:59:52"], "mae_candidat": 4.339509448162783, "mae_champion": 5.5241207698303905, "mae_champion_servie": 5.524109811068761, "mae_reference": 5.821789237427089, "comparaison": {"delta_mae": -1.1846113216676084, "ic_bas": -1.3247807994164589, "ic_haut": -1.0473153654500282, "p_bootstrap": 0.0, "jours": 168}, "refus": [], "duree_entrainement_s": 308.9, "duree_s": 339.8}
+{"debut": "2026-12-10T20:27:50+00:00", "fin": "2026-12-10T20:32:48+00:00", "declencheur": "alerte:TaxiPerformanceDegradee", "retours": 29714, "decision": "refuse", "candidat": 3, "champion_avant": 2, "fenetre": ["2025-10-13", "2025-12-08"], "periode_evaluee": ["2025-12-08 00:01:29", "2025-12-14 23:59:55"], "mae_candidat": 4.158938435305468, "mae_champion": 4.269070696192592, "mae_champion_servie": 4.269080699744443, "mae_reference": 5.88755917524848, "comparaison": {"delta_mae": -0.11013226088712447, "ic_bas": -0.14570431373144196, "ic_haut": -0.07723249840902047, "p_bootstrap": 0.0, "jours": 168}, "refus": ["1 ou 2 passagers : écart ≤ 1 min"], "duree_entrainement_s": 265.6, "duree_s": 297.9}
+EXIT 0

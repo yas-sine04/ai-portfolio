@@ -1,0 +1,4 @@
+work/
+deploy/.env
+deploy/secrets/
+deploy/build/

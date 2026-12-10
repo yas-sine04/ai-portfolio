@@ -1,0 +1,185 @@
+# Plateforme ML locale : stockage S3 (Garage), registre MLflow (PostgreSQL + artefacts S3), service de prédiction,
+# contrôleur de réentraînement, Prometheus, Alertmanager, Grafana.
+#   make secrets image up        puis   make ingestion initialisation   (voir README)
+# Chaque service ne reçoit que ses propres secrets (deploy/.env, généré par `make secrets`, jamais versionné).
+name: plateforme-ml
+
+x-app: &app
+  image: plateforme-ml:local
+  restart: unless-stopped
+x-s3: &s3
+  PLATEFORME_S3_ENDPOINT: http://garage:3900
+  AWS_DEFAULT_REGION: garage
+
+services:
+  garage:
+    image: dxflrs/garage:v2.1.0
+    restart: unless-stopped
+    environment:
+      GARAGE_RPC_SECRET: ${GARAGE_RPC_SECRET:?lancer make secrets}
+      GARAGE_ADMIN_TOKEN: ${GARAGE_ADMIN_TOKEN:?lancer make secrets}
+    volumes:
+      - ./garage/garage.toml:/etc/garage.toml:ro
+      - garage-meta:/var/lib/garage/meta
+      - garage-data:/var/lib/garage/data
+
+  stockage-init:                     # buckets, clés de service et droits (idempotent)
+    <<: *app
+    restart: "no"
+    command: ["python", "-m", "mlplatform", "init-stockage"]
+    environment:
+      GARAGE_ADMIN_URL: http://garage:3903
+      GARAGE_ADMIN_TOKEN: ${GARAGE_ADMIN_TOKEN}
+      CLE_INGESTION_ID: ${CLE_INGESTION_ID}
+      CLE_INGESTION_SECRET: ${CLE_INGESTION_SECRET}
+      CLE_API_ID: ${CLE_API_ID}
+      CLE_API_SECRET: ${CLE_API_SECRET}
+      CLE_PIPELINE_ID: ${CLE_PIPELINE_ID}
+      CLE_PIPELINE_SECRET: ${CLE_PIPELINE_SECRET}
+      CLE_MLFLOW_ID: ${CLE_MLFLOW_ID}
+      CLE_MLFLOW_SECRET: ${CLE_MLFLOW_SECRET}
+    depends_on: [garage]
+
+  postgres:
+    image: public.ecr.aws/docker/library/postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mlflow
+      POSTGRES_DB: mlflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?lancer make secrets}
+    volumes: [postgres:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "mlflow"]
+      interval: 5s
+      retries: 20
+
+  mlflow:                            # seul service à détenir la clé du bucket des artefacts
+    <<: *app
+    command: ["mlflow", "server", "--host", "0.0.0.0", "--port", "5000", "--workers", "2",
+              "--allowed-hosts", "mlflow:5000,localhost:5000,127.0.0.1:5000"]
+    environment:
+      <<: *s3
+      MLFLOW_BACKEND_STORE_URI: postgresql+psycopg2://mlflow:${POSTGRES_PASSWORD}@postgres:5432/mlflow
+      MLFLOW_ARTIFACTS_DESTINATION: s3://mlflow
+      MLFLOW_S3_ENDPOINT_URL: http://garage:3900
+      AWS_ACCESS_KEY_ID: ${CLE_MLFLOW_ID}
+      AWS_SECRET_ACCESS_KEY: ${CLE_MLFLOW_SECRET}
+    ports: ["127.0.0.1:5000:5000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      stockage-init: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health')"]
+      interval: 5s
+      retries: 30
+
+  api:                               # écrit les événements, ne peut pas les relire
+    <<: *app
+    command: ["uvicorn", "--factory", "mlplatform.serving:app_from_env", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      <<: *s3
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      PLATEFORME_EVENEMENTS: s3://evenements
+      AWS_ACCESS_KEY_ID: ${CLE_API_ID}
+      AWS_SECRET_ACCESS_KEY: ${CLE_API_SECRET}
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      mlflow: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      start_period: 300s             # attend le premier champion (make initialisation)
+      retries: 5
+
+  controleur:                        # lit le lac et les événements, entraîne, passe la porte, promeut
+    <<: *app
+    command: ["uvicorn", "--factory", "mlplatform.controller:app_from_env", "--host", "0.0.0.0", "--port", "8001"]
+    environment:
+      <<: *s3
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      PLATEFORME_LAC: s3://lac
+      PLATEFORME_EVENEMENTS: s3://evenements
+      PLATEFORME_CARENCE_S: ${PLATEFORME_CARENCE_S:-3600}
+      AWS_ACCESS_KEY_ID: ${CLE_PIPELINE_ID}
+      AWS_SECRET_ACCESS_KEY: ${CLE_PIPELINE_SECRET}
+      CONTROLEUR_JETON: ${CONTROLEUR_JETON:?lancer make secrets}
+      ALERTES_JETON: ${ALERTES_JETON:?lancer make secrets}
+    volumes: [cache-entrainement:/srv/work]
+    ports: ["127.0.0.1:8001:8001"]
+    depends_on:
+      mlflow: {condition: service_healthy}
+
+  ingestion:                         # tâche : contrat de données puis dépôt des mois dans le lac
+    <<: *app
+    restart: "no"
+    profiles: [taches]
+    command: ["python", "-m", "mlplatform", "ingerer", "2024-01"]
+    environment:
+      <<: *s3
+      PLATEFORME_LAC: s3://lac
+      PLATEFORME_SOURCE: /source
+      AWS_ACCESS_KEY_ID: ${CLE_INGESTION_ID}
+      AWS_SECRET_ACCESS_KEY: ${CLE_INGESTION_SECRET}
+    volumes: ["${PLATEFORME_DONNEES:-../../data/raw/nyc_taxi}:/source:ro"]
+    depends_on:
+      stockage-init: {condition: service_completed_successfully}
+
+  initialisation:                    # tâche : premier champion, avec la clé (lecture seule) du pipeline
+    <<: *app
+    restart: "no"
+    profiles: [taches]
+    command: ["python", "-m", "mlplatform", "initialiser"]
+    environment:
+      <<: *s3
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      PLATEFORME_LAC: s3://lac
+      AWS_ACCESS_KEY_ID: ${CLE_PIPELINE_ID}
+      AWS_SECRET_ACCESS_KEY: ${CLE_PIPELINE_SECRET}
+    volumes: [cache-entrainement:/srv/work]
+    depends_on:
+      mlflow: {condition: service_healthy}
+
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    restart: unless-stopped
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.path=/prometheus"]
+    volumes:
+      - ./prometheus:/etc/prometheus:ro
+      - prometheus:/prometheus
+    ports: ["127.0.0.1:9090:9090"]
+
+  alertmanager:
+    image: quay.io/prometheus/alertmanager:v0.28.1
+    restart: unless-stopped
+    command: ["--config.file=/etc/alertmanager/alertmanager.yml", "--storage.path=/alertmanager"]
+    volumes: [./alertmanager:/etc/alertmanager:ro]
+    secrets: [alertes_jeton]
+    ports: ["127.0.0.1:9093:9093"]
+
+  grafana:
+    image: grafana/grafana:12.1.0
+    restart: unless-stopped
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"          # lecture seule sans compte, pour la démonstration locale
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?lancer make secrets}
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/plateforme.json
+      GF_NEWS_NEWS_FEED_ENABLED: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [prometheus]
+
+secrets:
+  alertes_jeton:
+    file: ./secrets/alertes_jeton
+
+volumes:
+  garage-meta:
+  garage-data:
+  postgres:
+  prometheus:
+  cache-entrainement:

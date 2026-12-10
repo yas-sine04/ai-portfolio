@@ -1,0 +1,16 @@
+# Toutes les alertes vont au contrôleur, qui décide lesquelles déclenchent un réentraînement.
+route:
+  receiver: controleur
+  group_by: [alertname]
+  group_wait: 10s
+  group_interval: 1m
+  repeat_interval: 20m         # alerte qui dure : renvoyée toutes les 20 min ; le contrôleur filtre (délai de carence)
+
+receivers:
+  - name: controleur
+    webhook_configs:
+      - url: http://controleur:8001/alertes
+        send_resolved: true
+        http_config:
+          authorization:
+            credentials_file: /run/secrets/alertes_jeton
