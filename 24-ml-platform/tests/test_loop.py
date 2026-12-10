@@ -9,7 +9,7 @@ from fastapi.testclient import TestClient
 from model_ci import config as ci_config
 from taxi_eta import data
 
-from mlplatform import cli, events, ingest, pipeline, registry, serving, storage, training
+from mlplatform import cli, config, events, ingest, pipeline, registry, serving, storage, training
 from mlplatform.storage import Store
 
 
@@ -85,6 +85,13 @@ def test_gate_refuses_a_worse_candidate_and_keeps_the_champion(running, monkeypa
     assert info["tags"]["porte"] == "refuse"
     report = registry.client().download_artifacts(info["run_id"], "porte.json")
     assert json.loads(Path(report).read_text())["ok"] is False
+
+    # l'alerte dure et revient : rien n'a changé, donc pas de nouvel entraînement ni de nouvelle version
+    again = pipeline.run(lake, ev, trigger="alerte:TaxiPerformanceDegradee", log=lambda s: None)
+    assert again["decision"] == "inchange" and again["candidat_refuse"] == out["candidat"]
+    assert registry.alias_version("candidat") == out["candidat"]
+    versions = registry.client().search_model_versions(f"name='{config.MODEL_NAME}'")
+    assert max(int(v.version) for v in versions) == out["candidat"]
 
 
 def test_not_enough_feedback_means_no_training(platform):

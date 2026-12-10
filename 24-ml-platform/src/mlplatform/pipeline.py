@@ -5,6 +5,9 @@
 3. Le candidat est entraîné, enregistré, puis passé à la porte contre le champion sur la période évaluée.
 4. Accepté : il devient « champion », l'ancien devient « precedent » (retour arrière en une commande).
    Refusé : le champion reste ; la version et le rapport restent dans le registre pour l'enquête.
+5. Rien de neuf depuis le dernier refus (même champion, même fenêtre, mêmes retours) : pas de réentraînement.
+   Alertmanager renvoie l'alerte tant qu'elle dure ; sans ce contrôle, chaque renvoi réentraînerait le même
+   candidat sur les mêmes données pour le voir refusé de nouveau.
 """
 from __future__ import annotations
 
@@ -22,6 +25,20 @@ from .storage import Store
 def training_window(eval_df: pd.DataFrame) -> tuple[pd.Timestamp, pd.Timestamp]:
     first = pd.to_datetime(eval_df["pickup_datetime"]).min().normalize()
     return first - pd.Timedelta(weeks=config.RETRAIN_WEEKS), first
+
+
+def signature(champion: int | None, start: pd.Timestamp, end: pd.Timestamp, n_events: int) -> str:
+    """Ce qui décide du verdict de la porte : le champion, la fenêtre d'apprentissage et les retours jugés."""
+    return f"champion={champion};fenetre={start:%Y-%m-%d}/{end:%Y-%m-%d};retours={n_events}"
+
+
+def unchanged_since_refusal(sig: str) -> int | None:
+    """La version refusée qui portait déjà cette signature, s'il y en a une (dernier candidat seulement)."""
+    last = registry.alias_version("candidat")
+    if last is None:
+        return None
+    tags = registry.version_info(last)["tags"]
+    return last if tags.get("porte") == "refuse" and tags.get("signature") == sig else None
 
 
 def _record(version: int, run_id: str, report: dict, decision: str) -> None:
@@ -80,8 +97,15 @@ def run(lake: Store, event_store: Store, trigger: str = "manuel", log=print) -> 
     champion = registry.alias_version("champion")
     start, end = training_window(ev)
     log(f"période évaluée : {ev['pickup_datetime'].min()} → {ev['pickup_datetime'].max()} ({len(ev)} courses)")
+    sig = signature(champion, start, end, len(ev))
+    refused = unchanged_since_refusal(sig)
+    if refused is not None:
+        log(f"rien de neuf depuis le refus de la version {refused} : pas de réentraînement")
+        return {**base, "decision": "inchange", "candidat_refuse": refused, "champion_avant": champion,
+                "raison": "même champion, même fenêtre et mêmes retours que la dernière version refusée"}
     tr = training.train(lake, start, end, trigger, log=log)
     registry.set_alias("candidat", tr["version"])
+    registry.tag(tr["version"], "signature", sig)
     report = gate.evaluate_candidate(ev, tr["version"], champion, tr["frame"])
     decision = "promu" if report["ok"] else "refuse"
     _record(tr["version"], tr["run_id"], report, decision)

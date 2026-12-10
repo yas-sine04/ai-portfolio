@@ -56,6 +56,10 @@ def _run_label(run: dict) -> str:
     v, champ, cand = run.get("candidat"), run.get("mae_champion"), run.get("mae_candidat")
     decision = {"promu": "promu", "refuse": "refusé", "echec": "échec", "abandon": "abandon"}.get(
         run.get("decision"), run.get("decision", "?"))
+    if run.get("decision") == "inchange":
+        return f"pipeline : rien de neuf depuis le refus de v{run.get('candidat_refuse')}"
+    if v is None:                                       # pas de candidat : abandon ou échec avant l'entraînement
+        return f"pipeline : {decision}"
     out = f"réentraînement v{v} : {decision}"
     if cand is not None and champ is not None:
         out += f"\nMAE : candidat {_fr(cand)} min, champion {_fr(champ)} min"

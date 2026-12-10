@@ -156,7 +156,10 @@ et le candidat reste dans le registre avec le rapport de la porte.
   `PlateformeEvenementsNonEcrits`). Version qui ne se charge pas : l'ancienne reste servie (alerte
   `PlateformeRechargementEnEchec`). Pipeline en échec : visible dans `/executions` et dans Prometheus.
   Alertes répétées : une seule exécution à la fois, puis un délai de carence (une heure par défaut,
-  `PLATEFORME_CARENCE_S`).
+  `PLATEFORME_CARENCE_S`). Après un refus, le pipeline ne réentraîne pas tant que rien n'a changé (même
+  champion, même fenêtre d'apprentissage, mêmes retours) : décision `inchange`, sans nouvelle version. Sans ce
+  contrôle, la pile de démonstration laissée allumée relançait, à chaque renvoi de l'alerte, un entraînement
+  sur les mêmes 1,5 million de courses, pour le même refus.
 - **Ports.** Tout est publié sur `127.0.0.1` uniquement ; Garage et PostgreSQL ne sont pas publiés du tout.
 
 ## À retenir
@@ -240,8 +243,9 @@ tests/           stockage (local et S3 simulé), Garage, contrôleur, service, b
   déclenché l'alerte, puis il sert les semaines d'après. Le projet 21 montre que l'avantage ne se transfère pas
   toujours d'une semaine à l'autre. Dans la démonstration, le trafic après la promotion vient de la même
   semaine : la baisse de MAE visible ensuite est donc optimiste.
-- **Pas de promotion manuelle.** Un refus discutable comme celui de décembre 2025 ne peut être levé qu'en
-  relançant le pipeline. Piste : une promotion forcée avec motif, tracée comme la levée de quarantaine.
+- **Pas de promotion manuelle.** Un refus discutable comme celui de décembre 2025 ne peut être levé que par
+  un nouveau candidat : relancer le pipeline sur les mêmes données ne réentraîne rien. Piste : une promotion
+  forcée avec motif, tracée comme la levée de quarantaine.
 - **Pas de déploiement progressif.** La bascule est immédiate. Piste : un mode « ombre » où le candidat prédit
   en parallèle sur le trafic réel, ce qui donnerait à la porte une comparaison sur les mêmes requêtes sans
   aucun risque.
