@@ -1,0 +1,33 @@
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 3632.21it/s]
+/home/user/ai-portfolio/.venv-infer/lib/python3.13/site-packages/transformers/masking_utils.py:228: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if (padding_length := kv_length + kv_offset - attention_mask.shape[-1]) > 0:
+/home/user/ai-portfolio/.venv-infer/lib/python3.13/site-packages/transformers/integrations/sdpa_attention.py:149: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  is_causal = q_length > 1 and attention_mask is None and is_causal
+/home/user/ai-portfolio/.venv-infer/lib/python3.13/site-packages/torch/onnx/_internal/torchscript_exporter/symbolic_opset11.py:955: UserWarning: Exporting aten::index operator of advanced indexing in opset 17 is achieved by combination of multiple ONNX operators, including Reshape, Transpose, Concat, and Gather. If indices include negative values, the exported graph will produce incorrect results.
+  return opset9.index(g, self, index)
+onnx-fp32 : 272.5 Mo
+onnx-int8-dyn : 68.7 Mo
+onnx-int8-stat : 145.4 Mo
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 3324.77it/s]
+{
+ "verification": {
+  "onnx-fp32": {
+   "ecart_max_logits": 5.9604644775390625e-06,
+   "accord_decisions": 1.0
+  },
+  "onnx-int8-dyn": {
+   "ecart_max_logits": 1.5274968147277832,
+   "accord_decisions": 0.984375
+  },
+  "onnx-int8-stat": {
+   "ecart_max_logits": 2.766026496887207,
+   "accord_decisions": 0.953125
+  }
+ },
+ "taille_octets": {
+  "onnx-fp32": 272478239,
+  "onnx-int8-dyn": 68686444,
+  "onnx-int8-stat": 145435909,
+  "pytorch-fp32": 272397560
+ }
+}

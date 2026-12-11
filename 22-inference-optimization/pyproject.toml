@@ -1,0 +1,41 @@
+[project]
+name = "infer-opt"
+version = "0.1.0"
+description = "Optimisation de l'inférence d'un classifieur de critiques : ONNX Runtime, quantification INT8, latence"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "transformers",
+    "sentencepiece",
+    "onnx",
+    "onnxscript",
+    "onnxruntime",
+    "scikit-learn",
+    "pandas",
+    "pyarrow",
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "fastapi",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "httpx"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::UserWarning"]

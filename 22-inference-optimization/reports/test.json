@@ -1,0 +1,71 @@
+{
+ "n": 20000,
+ "choix": "onnx-int8-dyn",
+ "configurations": {
+  "tfidf": {
+   "exactitude": 0.9324,
+   "ic_bas": 0.92885,
+   "ic_haut": 0.9358,
+   "contre_reference": {
+    "difference": -0.024950000000000028,
+    "ic_bas": -0.028499999999999973,
+    "ic_haut": -0.021399999999999975,
+    "seul_a_juste": 385,
+    "seul_b_juste": 884,
+    "p_mcnemar": 1.4262166562039907e-45
+   },
+   "accord_decisions": 0.93655,
+   "ecart_moyen_proba": 0.08153347730200701
+  },
+  "pytorch-fp32": {
+   "exactitude": 0.95735,
+   "ic_bas": 0.95455,
+   "ic_haut": 0.96
+  },
+  "onnx-fp32": {
+   "exactitude": 0.95735,
+   "ic_bas": 0.95455,
+   "ic_haut": 0.96,
+   "contre_reference": {
+    "difference": 0.0,
+    "ic_bas": 0.0,
+    "ic_haut": 0.0,
+    "seul_a_juste": 0,
+    "seul_b_juste": 0,
+    "p_mcnemar": 1.0
+   },
+   "accord_decisions": 1.0,
+   "ecart_moyen_proba": 5.401832225970793e-08
+  },
+  "onnx-int8-dyn": {
+   "exactitude": 0.95465,
+   "ic_bas": 0.9518,
+   "ic_haut": 0.95755,
+   "contre_reference": {
+    "difference": -0.0027000000000000357,
+    "ic_bas": -0.0041999999999999815,
+    "ic_haut": -0.0011999999999999789,
+    "seul_a_juste": 79,
+    "seul_b_juste": 133,
+    "p_mcnemar": 0.00025420125211798715
+   },
+   "accord_decisions": 0.9894,
+   "ecart_moyen_proba": 0.011973818764090538
+  },
+  "onnx-int8-stat": {
+   "exactitude": 0.9073,
+   "ic_bas": 0.90335,
+   "ic_haut": 0.9114,
+   "contre_reference": {
+    "difference": -0.05005000000000004,
+    "ic_bas": -0.053902500000000055,
+    "ic_haut": -0.04609874999999993,
+    "seul_a_juste": 300,
+    "seul_b_juste": 1301,
+    "p_mcnemar": 1.9599952865161444e-148
+   },
+   "accord_decisions": 0.91995,
+   "ecart_moyen_proba": 0.13775841891765594
+  }
+ }
+}

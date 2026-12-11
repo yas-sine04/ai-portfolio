@@ -1,0 +1,26 @@
+{
+ "n": 20000,
+ "configuration": "onnx-int8-dyn",
+ "exactitude_une_a_une": 0.95545,
+ "ic_bas": 0.95255,
+ "ic_haut": 0.9584,
+ "exactitude_lots_64": 0.95465,
+ "contre_reference": {
+  "difference": -0.0019000000000000128,
+  "ic_bas": -0.0034000000000000696,
+  "ic_haut": -0.0004000000000000642,
+  "seul_a_juste": 97,
+  "seul_b_juste": 135,
+  "p_mcnemar": 0.01495437724958875
+ },
+ "contre_lots_64": {
+  "difference": 0.0008000000000000229,
+  "ic_bas": -0.0004999999999999449,
+  "ic_haut": 0.0020999999999999908,
+  "seul_a_juste": 95,
+  "seul_b_juste": 79,
+  "p_mcnemar": 0.25541158164185757
+ },
+ "accord_decisions_lots_64": 0.9913,
+ "ecart_max_proba_lots_64": 0.85798180103302
+}

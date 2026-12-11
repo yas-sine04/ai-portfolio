@@ -1,0 +1,22 @@
+{
+ "verification": {
+  "onnx-fp32": {
+   "ecart_max_logits": 5.9604644775390625e-06,
+   "accord_decisions": 1.0
+  },
+  "onnx-int8-dyn": {
+   "ecart_max_logits": 1.5274968147277832,
+   "accord_decisions": 0.984375
+  },
+  "onnx-int8-stat": {
+   "ecart_max_logits": 2.766026496887207,
+   "accord_decisions": 0.953125
+  }
+ },
+ "taille_octets": {
+  "onnx-fp32": 272478239,
+  "onnx-int8-dyn": 68686444,
+  "onnx-int8-stat": 145435909,
+  "pytorch-fp32": 272397560
+ }
+}

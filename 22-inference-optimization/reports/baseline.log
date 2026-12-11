@@ -1,0 +1,21 @@
+TF-IDF C=1.0 : exactitude de validation 0.9115
+TF-IDF C=2.0 : exactitude de validation 0.9160
+TF-IDF C=4.0 : exactitude de validation 0.9190
+TF-IDF C=8.0 : exactitude de validation 0.9220
+TF-IDF C=16.0 : exactitude de validation 0.9205
+TF-IDF C=32.0 : exactitude de validation 0.9260
+TF-IDF C=64.0 : exactitude de validation 0.9215
+{
+ "critiques": 32000,
+ "C": 32.0,
+ "validation": {
+  "1.0": 0.9115,
+  "2.0": 0.916,
+  "4.0": 0.919,
+  "8.0": 0.922,
+  "16.0": 0.9205,
+  "32.0": 0.926,
+  "64.0": 0.9215
+ },
+ "duree_entrainement_s": 8.1
+}

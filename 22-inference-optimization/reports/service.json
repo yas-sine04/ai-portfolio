@@ -1,0 +1,22 @@
+{
+ "sante": {
+  "statut": "ok",
+  "variante": "onnx-int8-dyn",
+  "max_len": 256
+ },
+ "appels": 1000,
+ "client_p50_ms": 13.754782500200236,
+ "client_p95_ms": 34.971545100233925,
+ "serveur_p50_ms": 11.27,
+ "serveur_p95_ms": 32.36,
+ "critiques_comparees": 1000,
+ "une_a_une": {
+  "accord_decisions": 1.0,
+  "ecart_max_proba": 4.995615929365149e-05
+ },
+ "lots_64": {
+  "accord_decisions": 0.995,
+  "ecart_max_proba": 0.3380676066160202,
+  "ecart_moyen_proba": 0.007425747196568921
+ }
+}

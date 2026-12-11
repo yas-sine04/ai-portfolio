@@ -1,0 +1,123 @@
+{
+ "critere": "p95 minimale (4 fils, une critique) parmi les configurations dont la borne basse de l'IC apparié contre pytorch-fp32 est ≥ −0.5 point",
+ "n_validation": 2000,
+ "choix": {
+  "configuration": "onnx-int8-dyn",
+  "variante": "onnx-int8-dyn",
+  "max_len": 256,
+  "p95_ms": 35.17172039987599,
+  "exactitude_validation": 0.954,
+  "ic_bas_contre_reference": -0.0030000000000000027,
+  "eligible": true
+ },
+ "candidats": [
+  {
+   "configuration": "onnx-int8-dyn@128",
+   "variante": "onnx-int8-dyn",
+   "max_len": 128,
+   "p95_ms": 16.50508160012123,
+   "exactitude_validation": 0.935,
+   "ic_bas_contre_reference": -0.026000000000000023,
+   "eligible": false
+  },
+  {
+   "configuration": "onnx-int8-stat@128",
+   "variante": "onnx-int8-stat",
+   "max_len": 128,
+   "p95_ms": 23.56028379995223,
+   "exactitude_validation": 0.883,
+   "ic_bas_contre_reference": -0.08299999999999996,
+   "eligible": false
+  },
+  {
+   "configuration": "onnx-int8-dyn",
+   "variante": "onnx-int8-dyn",
+   "max_len": 256,
+   "p95_ms": 35.17172039987599,
+   "exactitude_validation": 0.954,
+   "ic_bas_contre_reference": -0.0030000000000000027,
+   "eligible": true
+  },
+  {
+   "configuration": "onnx-int8-stat",
+   "variante": "onnx-int8-stat",
+   "max_len": 256,
+   "p95_ms": 39.621722149786365,
+   "exactitude_validation": 0.9055,
+   "ic_bas_contre_reference": -0.0595,
+   "eligible": false
+  },
+  {
+   "configuration": "onnx-fp32@128",
+   "variante": "onnx-fp32",
+   "max_len": 128,
+   "p95_ms": 40.32752385014646,
+   "exactitude_validation": 0.937,
+   "ic_bas_contre_reference": -0.02299999999999991,
+   "eligible": false
+  },
+  {
+   "configuration": "pytorch-fp32@128",
+   "variante": "pytorch-fp32",
+   "max_len": 128,
+   "p95_ms": 42.10687155027699,
+   "exactitude_validation": 0.937,
+   "ic_bas_contre_reference": -0.02299999999999991,
+   "eligible": false
+  },
+  {
+   "configuration": "onnx-int8-dyn@512",
+   "variante": "onnx-int8-dyn",
+   "max_len": 512,
+   "p95_ms": 57.35438754991264,
+   "exactitude_validation": 0.9585,
+   "ic_bas_contre_reference": 0.0005000000000000531,
+   "eligible": true
+  },
+  {
+   "configuration": "pytorch-fp32",
+   "variante": "pytorch-fp32",
+   "max_len": 256,
+   "p95_ms": 60.5873173500413,
+   "exactitude_validation": 0.9525,
+   "ic_bas_contre_reference": 0.0,
+   "eligible": true
+  },
+  {
+   "configuration": "onnx-fp32",
+   "variante": "onnx-fp32",
+   "max_len": 256,
+   "p95_ms": 61.69011305009917,
+   "exactitude_validation": 0.9525,
+   "ic_bas_contre_reference": 0.0,
+   "eligible": true
+  },
+  {
+   "configuration": "onnx-int8-stat@512",
+   "variante": "onnx-int8-stat",
+   "max_len": 512,
+   "p95_ms": 71.17881914978167,
+   "exactitude_validation": 0.908,
+   "ic_bas_contre_reference": -0.05699999999999994,
+   "eligible": false
+  },
+  {
+   "configuration": "pytorch-fp32@512",
+   "variante": "pytorch-fp32",
+   "max_len": 512,
+   "p95_ms": 91.30745229983859,
+   "exactitude_validation": 0.9565,
+   "ic_bas_contre_reference": 0.0,
+   "eligible": true
+  },
+  {
+   "configuration": "onnx-fp32@512",
+   "variante": "onnx-fp32",
+   "max_len": 512,
+   "p95_ms": 101.6101343502214,
+   "exactitude_validation": 0.9565,
+   "ic_bas_contre_reference": 0.0,
+   "eligible": true
+  }
+ ]
+}

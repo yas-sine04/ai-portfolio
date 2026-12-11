@@ -1,0 +1,28 @@
+tfidf           max_len=256 fils=1 lot= 1 p50     0.5 ms  p95     0.9 ms   1713.6 critiques/s  mémoire 324 Mo
+tfidf           max_len=256 fils=1 lot=32 p50     4.5 ms  p95     5.6 ms   6936.0 critiques/s  mémoire 324 Mo
+tfidf           max_len=256 fils=4 lot= 1 p50     0.5 ms  p95     1.0 ms   1678.4 critiques/s  mémoire 359 Mo
+tfidf           max_len=256 fils=4 lot=32 p50     4.2 ms  p95     5.2 ms   7615.1 critiques/s  mémoire 346 Mo
+pytorch-fp32    max_len=256 fils=1 lot= 1 p50    79.1 ms  p95   178.1 ms     10.6 critiques/s  mémoire 846 Mo
+pytorch-fp32    max_len=256 fils=1 lot=32 p50  5391.6 ms  p95  5669.0 ms      5.9 critiques/s  mémoire 1307 Mo
+pytorch-fp32    max_len=256 fils=4 lot= 1 p50    28.1 ms  p95    60.6 ms     30.6 critiques/s  mémoire 903 Mo
+pytorch-fp32    max_len=256 fils=4 lot=32 p50  1624.1 ms  p95  1713.8 ms     19.7 critiques/s  mémoire 1327 Mo
+onnx-fp32       max_len=256 fils=1 lot= 1 p50    70.8 ms  p95   181.9 ms     11.4 critiques/s  mémoire 875 Mo
+onnx-fp32       max_len=256 fils=1 lot=32 p50  7565.7 ms  p95  8128.2 ms      4.3 critiques/s  mémoire 1642 Mo
+onnx-fp32       max_len=256 fils=4 lot= 1 p50    24.1 ms  p95    61.7 ms     33.5 critiques/s  mémoire 879 Mo
+onnx-fp32       max_len=256 fils=4 lot=32 p50  2257.7 ms  p95  2545.0 ms     14.0 critiques/s  mémoire 1674 Mo
+onnx-int8-dyn   max_len=256 fils=1 lot= 1 p50    21.8 ms  p95    70.8 ms     34.3 critiques/s  mémoire 659 Mo
+onnx-int8-dyn   max_len=256 fils=1 lot=32 p50  2874.5 ms  p95  3374.1 ms     11.0 critiques/s  mémoire 2145 Mo
+onnx-int8-dyn   max_len=256 fils=4 lot= 1 p50    12.1 ms  p95    35.2 ms     64.6 critiques/s  mémoire 695 Mo
+onnx-int8-dyn   max_len=256 fils=4 lot=32 p50  1140.4 ms  p95  1288.7 ms     27.8 critiques/s  mémoire 2177 Mo
+onnx-int8-stat  max_len=256 fils=1 lot= 1 p50    24.9 ms  p95    82.8 ms     29.4 critiques/s  mémoire 738 Mo
+onnx-int8-stat  max_len=256 fils=1 lot=32 p50  3625.5 ms  p95  3982.9 ms      9.0 critiques/s  mémoire 2243 Mo
+onnx-int8-stat  max_len=256 fils=4 lot= 1 p50    14.0 ms  p95    39.6 ms     56.5 critiques/s  mémoire 763 Mo
+onnx-int8-stat  max_len=256 fils=4 lot=32 p50  1580.3 ms  p95  1833.3 ms     19.9 critiques/s  mémoire 2297 Mo
+pytorch-fp32    max_len=128 fils=4 lot= 1 p50    30.2 ms  p95    42.1 ms     33.6 critiques/s  mémoire 861 Mo
+pytorch-fp32    max_len=512 fils=4 lot= 1 p50    33.0 ms  p95    91.3 ms     24.5 critiques/s  mémoire 915 Mo
+onnx-fp32       max_len=128 fils=4 lot= 1 p50    27.9 ms  p95    40.3 ms     37.9 critiques/s  mémoire 887 Mo
+onnx-fp32       max_len=512 fils=4 lot= 1 p50    26.6 ms  p95   101.6 ms     26.9 critiques/s  mémoire 962 Mo
+onnx-int8-dyn   max_len=128 fils=4 lot= 1 p50    12.1 ms  p95    16.5 ms     88.3 critiques/s  mémoire 666 Mo
+onnx-int8-dyn   max_len=512 fils=4 lot= 1 p50    12.2 ms  p95    57.4 ms     53.5 critiques/s  mémoire 778 Mo
+onnx-int8-stat  max_len=128 fils=4 lot= 1 p50    15.7 ms  p95    23.6 ms     67.9 critiques/s  mémoire 737 Mo
+onnx-int8-stat  max_len=512 fils=4 lot= 1 p50    15.6 ms  p95    71.2 ms     41.3 critiques/s  mémoire 822 Mo

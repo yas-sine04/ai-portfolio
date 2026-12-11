@@ -1,0 +1,37 @@
+[transformers] [1mCamembertForSequenceClassification LOAD REPORT[0m from: cmarkea/distilcamembert-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.bias               | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+classifier.dense.weight    | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+pas 100/2000 : perte moyenne 0.5526 (228 s)
+pas 200/2000 : perte moyenne 0.2668 (396 s)
+pas 300/2000 : perte moyenne 0.2263 (607 s)
+pas 400/2000 : perte moyenne 0.1981 (775 s)
+pas 500/2000 : perte moyenne 0.2080 (952 s)
+pas 600/2000 : perte moyenne 0.2344 (1371 s)
+pas 700/2000 : perte moyenne 0.2140 (1588 s)
+pas 800/2000 : perte moyenne 0.1995 (1773 s)
+pas 900/2000 : perte moyenne 0.1861 (1967 s)
+pas 1000/2000 : perte moyenne 0.1825 (2136 s)
+pas 1100/2000 : perte moyenne 0.1858 (2333 s)
+pas 1200/2000 : perte moyenne 0.1476 (2511 s)
+pas 1300/2000 : perte moyenne 0.1355 (2698 s)
+pas 1400/2000 : perte moyenne 0.1512 (2899 s)
+pas 1500/2000 : perte moyenne 0.1607 (3089 s)
+pas 1600/2000 : perte moyenne 0.1813 (3271 s)
+pas 1700/2000 : perte moyenne 0.1669 (3489 s)
+pas 1800/2000 : perte moyenne 0.1374 (3718 s)
+pas 1900/2000 : perte moyenne 0.1614 (3915 s)
+pas 2000/2000 : perte moyenne 0.1202 (4084 s)
+exactitude de validation : 0.9525

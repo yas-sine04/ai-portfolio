@@ -1,0 +1,8 @@
+{
+ "modele_de_base": "cmarkea/distilcamembert-base",
+ "critiques": 32000,
+ "pas": 2000,
+ "duree_s": 4084,
+ "exactitude_validation": 0.9525,
+ "max_len": 256
+}

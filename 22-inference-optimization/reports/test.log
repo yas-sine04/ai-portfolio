@@ -1,0 +1,5 @@
+test tfidf                exactitude 0.9324
+test pytorch-fp32         exactitude 0.9574
+test onnx-fp32            exactitude 0.9574
+test onnx-int8-dyn        exactitude 0.9546
+test onnx-int8-stat       exactitude 0.9073
