@@ -25,9 +25,15 @@ production. Chaque projet est testé, reproductible et documenté avec des résu
 | 16 | [Segmentation de polypes](16-medical-segmentation) | **U-Net** avec encodeur ResNet18 ImageNet vs appris de zéro, évaluation à la résolution d'origine, contrôle des quasi-doublons | Dice 0,870 vs 0,820 de zéro et 0,401 pour la référence |
 | 17 | [Assistant de réunion](17-meeting-assistant) | **Whisper + diarisation** (VAD, empreintes vocales, regroupement) + compte rendu par LLM, chaque étape évaluée sur AMI | WER 27,3 % · DER 15,9 % · ROUGE-1 36,3 vs 27,2 pour l'extractif |
 | 18 | ⭐ [Agent analyste de données](18-data-analyst-agent) | Question → **SQL validé (sqlglot) et exécuté en lecture seule**, correction sur erreur, graphique automatique, import de CSV, FastAPI + Docker ; mesuré contre le prompt officiel de BIRD | BIRD test : 11,2 %, à égalité avec la référence (p = 1) · 3,4× plus rapide · requêtes invalides 21 → 4 |
+| 19 | [Suivi d'expériences MLflow](19-experiment-tracking) | 9,3 M de courses de taxi new-yorkaises, **MLflow** (runs, jeux de données, registre, alias), références, ablations et 40 essais Optuna | MAE 3,4 min sur un mois de test (−15 % vs médiane historique par trajet) |
+| 20 | [CI/CD d'un modèle](20-model-cicd) | **GitHub Actions** : contrat de données, porte de promotion contre le champion (bootstrap apparié), image Docker, test de fumée, alias MLflow ; le pipeline lui-même évalué | 15/15 candidats et 15/15 livraisons bien classés (4 fautifs bloqués de chaque côté) |
+| 21 | [Suivi d'un modèle en production](21-drift-monitoring) | 91 semaines de courses rejouées, **Evidently** (dérive), FastAPI + Prometheus + Grafana, 5 alertes testées avec promtool, 4 politiques de réentraînement comparées | Dérive des entrées : 2 semaines signalées sur 44 dégradées · aucune politique ne bat le modèle de départ |
+| 22 | [Optimisation de l'inférence](22-inference-optimization) | DistilCamemBERT affiné sur Allociné, **ONNX Runtime**, quantification **INT8** dynamique et statique, troncatures, latence p95, choix fixé d'avance, image Docker sans PyTorch | p95 61 → 35 ms, modèle ÷ 4 · exactitude test −0,27 pt [−0,42 ; −0,12], dans la marge de 0,5 pt |
+| 23 | [Recommandation de jeux vidéo](23-recommender) | Amazon Reviews 2023, **découpage temporel officiel**, popularité récente, ItemKNN, **EASE**, contenu (e5), hybride, service FastAPI | NDCG@10 ×2,1 vs popularité récente (+0,012 [+0,010 ; +0,014]) · limite : aucune nouveauté proposée |
+| 24 | ⭐ [Plateforme ML de bout en bout](24-ml-platform) | **Docker Compose** : lac S3 (Garage) avec contrat de données, MLflow sur PostgreSQL, service à rechargement à chaud, Prometheus + Alertmanager, contrôleur qui réentraîne et promeut seul | Démo en direct : 1 promotion (−1,18 min), 1 refus · 0 erreur sur 115 200 requêtes |
 
-**301 tests automatisés** au total, exécutés par la CI GitHub Actions (plus le build et un smoke test
-de deux images Docker). Les projets à base de LLM sont testés avec des LLM, des tokeniseurs et des API
+**371 tests automatisés** au total, exécutés par la CI GitHub Actions (plus le build et un smoke test
+de deux images Docker, et les tests unitaires des règles d'alerte Prometheus avec promtool). Les projets à base de LLM sont testés avec des LLM, des tokeniseurs et des API
 factices : la CI n'a besoin ni de GPU, ni de modèle, ni de clé d'API.
 
 ## Compétences démontrées
@@ -42,8 +48,13 @@ factices : la CI n'a besoin ni de GPU, ni de modèle, ni de clé d'API.
   avec validation statique et exécution en lecture seule, évaluation sur benchmark public (BIRD).
 - **Vision et audio** : détection d'objets (YOLO11), segmentation médicale (U-Net, transfert depuis
   ImageNet), transcription (Whisper), diarisation (VAD, empreintes vocales, regroupement).
-- **MLOps / production** : FastAPI, Pydantic, Docker multi-étapes, Prometheus, logs structurés, CI,
-  tests de non-régression, profilage et optimisation de latence.
+- **MLOps / production** : FastAPI, Pydantic, Docker multi-étapes et Compose, MLflow (suivi, registre,
+  alias), CI/CD de modèle avec porte de promotion, Prometheus, Alertmanager et Grafana, suivi de dérive
+  (Evidently), réentraînement automatique, logs structurés, tests de non-régression.
+- **Optimisation de l'inférence** : ONNX Runtime, quantification INT8 dynamique et statique, troncature,
+  latence p50/p95 mesurée de bout en bout, service sans PyTorch.
+- **Recommandation** : popularité récente, ItemKNN, EASE, modèle de contenu, hybride, évaluation sur la
+  période suivante.
 - **Rigueur** : aucune fuite de données (splits temporels, seuils choisis hors test), test lu une seule
   fois, références simples systématiques, intervalles de confiance et tests appariés, résultats négatifs
   rapportés tels quels, limites documentées.
@@ -56,7 +67,9 @@ bash scripts/download_data.sh            # Telco, Credit Card Fraud, M5, fiches 
 cd 01-churn-prediction && make install train test
 ```
 
-Les projets 15 à 18 téléchargent leurs propres données avec `make data` (construction-safety de Roboflow 100,
-Kvasir-SEG, AMI, BIRD Mini-Dev). Le projet 14 interroge l'API publique Open-Meteo, sans téléchargement.
+Les projets 15 à 18, 22 et 23 téléchargent leurs propres données avec `make data` (construction-safety de
+Roboflow 100, Kvasir-SEG, AMI, BIRD Mini-Dev, Allociné, Amazon Reviews 2023). Les projets 19 à 21 et 24
+utilisent les courses de taxi de New York (TLC), via `19-experiment-tracking/scripts/get_data.sh`. Le
+projet 14 interroge l'API publique Open-Meteo, sans téléchargement.
 
 Chaque projet a son README (démarche, résultats, limites) et un `Makefile`.

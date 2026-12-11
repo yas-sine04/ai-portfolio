@@ -85,6 +85,28 @@ jobs:
           - project: 18-data-analyst-agent
             python: "3.13"
             install: pip install -e "18-data-analyst-agent[dev]"
+          - project: 19-experiment-tracking
+            python: "3.13"
+            install: pip install -e "19-experiment-tracking[dev]"
+          - project: 20-model-cicd
+            python: "3.13"
+            install: pip install -e 19-experiment-tracking -e "20-model-cicd[dev]"
+          - project: 21-drift-monitoring
+            python: "3.13"
+            install: pip install -e 19-experiment-tracking -e 20-model-cicd -e "21-drift-monitoring[dev]"
+          - project: 22-inference-optimization
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e "22-inference-optimization[dev]"
+          - project: 23-recommender
+            python: "3.13"
+            install: >-
+              pip install torch --index-url https://download.pytorch.org/whl/cpu &&
+              pip install -e "23-recommender[dev]"
+          - project: 24-ml-platform
+            python: "3.13"
+            install: pip install -e 19-experiment-tracking -e 20-model-cicd -e "24-ml-platform[dev]"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -96,6 +118,21 @@ jobs:
       - name: Test
         working-directory: ${{ matrix.project }}
         run: python -m pytest -q
+
+  alertes:
+    name: règles d'alerte (promtool)
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        dir: [21-drift-monitoring/monitoring/prometheus, 24-ml-platform/deploy/prometheus]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérification et tests unitaires des règles
+        run: |
+          docker run --rm --entrypoint promtool -v "$PWD/${{ matrix.dir }}:/p:ro" prom/prometheus:v3.5.0 \
+            check rules /p/rules/alertes.yml
+          docker run --rm --entrypoint promtool -w /p/tests -v "$PWD/${{ matrix.dir }}:/p:ro" prom/prometheus:v3.5.0 \
+            test rules alertes_test.yml
 
   docker:
     runs-on: ubuntu-latest
