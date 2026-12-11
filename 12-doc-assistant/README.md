@@ -61,7 +61,7 @@ flowchart LR
         R --> K[Reranking<br/>MiniLM, 20 → 4]
         K --> P[Prompt :<br/>extraits numérotés,<br/>citations, refus]
         A --> M[(Journal d'usage<br/>SQLite)]
-        A --> X[/metrics<br/>Prometheus/]
+        A --> X[/GET /metrics<br/>Prometheus/]
     end
     P -->|API OpenAI| L[Conteneur LLM<br/>llama.cpp · Qwen3-4B]
     L -->|tokens en flux| A

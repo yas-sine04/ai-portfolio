@@ -3,7 +3,27 @@
 Projets de machine learning **de bout en bout** sur des données réelles : de la donnée brute à l'API en
 production. Chaque projet est testé, reproductible et documenté avec des résultats chiffrés.
 
+## Par où commencer
+
+Chaque semaine se termine par un **projet phare** (⭐) qui assemble les briques des jours précédents :
+
+- **[06 · API de scoring de churn](06-churn-scoring-api)** : un modèle tabulaire servi comme en entreprise
+  (validation stricte, raisons SHAP, métriques Prometheus, Docker). Le test de charge a révélé un goulot,
+  corrigé après profilage : de 28 à 90 requêtes/s.
+- **[12 · Assistant documentaire](12-doc-assistant)** : un RAG en production sur les 260 fiches officielles du
+  droit du travail, avec citations cliquables, refus hors périmètre et LLM local. Sur son test de
+  non-régression (15 questions), la bonne fiche est retrouvée 11 fois sur 12 et les 3 questions hors sujet
+  sont refusées.
+- **[18 · Agent analyste de données](18-data-analyst-agent)** : d'une question en français à une requête SQL
+  validée, exécutée en lecture seule, puis à un graphique. À égalité avec le prompt officiel de BIRD sur le
+  test, 3,4 fois plus rapide, requêtes invalides de 21 à 4.
+- **[24 · Plateforme ML de bout en bout](24-ml-platform)** : lac de données, MLflow, service, surveillance et
+  un contrôleur qui réentraîne et promeut seul. Démonstration en direct : une promotion, un refus, aucune
+  erreur sur 115 200 requêtes.
+
 ## Projets
+
+### Semaine 1 · Bases ML et données
 
 | # | Projet | Points forts | Résultat clé |
 |---|---|---|---|
@@ -13,18 +33,33 @@ production. Chaque projet est testé, reproductible et documenté avec des résu
 | 04 | [Explicabilité du churn](04-churn-explainability) | SHAP regroupé par concept métier, raisons en langage clair, **analyse d'erreurs et équité** | Angle mort détecté : contrats longs |
 | 05 | [Entrepôt de données retail](05-data-pipeline) | **dbt + DuckDB**, contrats de données, table incrémentale, 47 tests de qualité | 47 M lignes en 40 s, 0 test en échec |
 | 06 | ⭐ [API de scoring de churn](06-churn-scoring-api) | **FastAPI + Docker**, validation stricte, Prometheus, tests de non-régression et de charge | 90 req/s · 10 ms par prédiction |
+
+### Semaine 2 · LLM et IA générative
+
+| # | Projet | Points forts | Résultat clé |
+|---|---|---|---|
 | 07 | [Chatbot RAG droit du travail](07-rag-chatbot) | 260 fiches officielles, **E5 + Qdrant + LLM local** (llama.cpp), citations, refus, streaming | 8/12 réponses correctes vs 0/12 sans RAG · 3/3 refus hors sujet |
 | 08 | [RAG avancé](08-advanced-rag) | 3 découpages × 5 récupérateurs, **hybride BM25 + vecteurs (RRF)**, reranking, protocole dev/test | hit@5 0,87 vs 0,73 (+14,5 pts, p = 0,03) |
 | 09 | [Évaluation d'un RAG](09-rag-evaluation) | **LLM juge validé** contre 40 annotations (kappa de Cohen), fidélité par affirmation, précision et rappel du contexte, comparaison appariée | Précision du contexte +0,20 (p = 0,003) · biais du juge mesurés (κ de 0,26 à 0,51) |
 | 10 | [Extraction structurée de reçus](10-structured-extraction) | SROIE, **schéma Pydantic**, nouvelles tentatives guidées par l'erreur, **décodage contraint par grammaire**, découpage par magasin | 63 % de reçus entièrement justes vs 44 % pour les règles (+19 pts, p = 0,001) |
 | 11 | [Fine-tuning LoRA sur CPU](11-llm-finetuning) | Qwen2.5-0.5B, **LoRA** (1,75 % des poids), perte masquée sur le prompt, boucle explicite, 69 min sur CPU | 64 % vs 4 % avant fine-tuning, au niveau d'un modèle 8× plus gros |
 | 12 | ⭐ [Assistant documentaire en production](12-doc-assistant) | FastAPI + **SSE**, citations cliquables, refus hors périmètre, Prometheus, journal d'usage anonyme, **Docker Compose** (LLM + API), non-régression de bout en bout | Bonne fiche 11/12 · refus 3/3 · sources en 1 s, réponse complète en 25 à 40 s sur CPU |
+
+### Semaine 3 · Agents, vision et audio
+
+| # | Projet | Points forts | Résultat clé |
+|---|---|---|---|
 | 13 | [Agent à outils](13-tool-agent) | **Function calling** avec une boucle d'agent écrite à la main : calculatrice sûre, SQL en lecture seule, Wikipédia ; 44 questions aux réponses vérifiées | 40/44 (91 %) vs 13/44 pour le même modèle sans outils |
 | 14 | [Serveur MCP météo](14-mcp-server) | **Model Context Protocol** (SDK officiel, stdio et HTTP), API Open-Meteo, testé avec un vrai client MCP, Docker | 21/23 (91 %) vs 1/23 sans outils |
 | 15 | [Détection d'EPI sur chantier](15-object-detection) | **YOLO11 fine-tuné sur CPU**, AP recalculée par mon code avec IC bootstrap, ablation de l'augmentation, repérage des images en infraction | mAP50 77,2 % · infraction « sans casque » : F1 0,90 |
 | 16 | [Segmentation de polypes](16-medical-segmentation) | **U-Net** avec encodeur ResNet18 ImageNet vs appris de zéro, évaluation à la résolution d'origine, contrôle des quasi-doublons | Dice 0,870 vs 0,820 de zéro et 0,401 pour la référence |
 | 17 | [Assistant de réunion](17-meeting-assistant) | **Whisper + diarisation** (VAD, empreintes vocales, regroupement) + compte rendu par LLM, chaque étape évaluée sur AMI | WER 27,3 % · DER 15,9 % · ROUGE-1 36,3 vs 27,2 pour l'extractif |
 | 18 | ⭐ [Agent analyste de données](18-data-analyst-agent) | Question → **SQL validé (sqlglot) et exécuté en lecture seule**, correction sur erreur, graphique automatique, import de CSV, FastAPI + Docker ; mesuré contre le prompt officiel de BIRD | BIRD test : 11,2 %, à égalité avec la référence (p = 1) · 3,4× plus rapide · requêtes invalides 21 → 4 |
+
+### Semaine 4 · MLOps et mise en production
+
+| # | Projet | Points forts | Résultat clé |
+|---|---|---|---|
 | 19 | [Suivi d'expériences MLflow](19-experiment-tracking) | 9,3 M de courses de taxi new-yorkaises, **MLflow** (runs, jeux de données, registre, alias), références, ablations et 40 essais Optuna | MAE 3,4 min sur un mois de test (−15 % vs médiane historique par trajet) |
 | 20 | [CI/CD d'un modèle](20-model-cicd) | **GitHub Actions** : contrat de données, porte de promotion contre le champion (bootstrap apparié), image Docker, test de fumée, alias MLflow ; le pipeline lui-même évalué | 15/15 candidats et 15/15 livraisons bien classés (4 fautifs bloqués de chaque côté) |
 | 21 | [Suivi d'un modèle en production](21-drift-monitoring) | 91 semaines de courses rejouées, **Evidently** (dérive), FastAPI + Prometheus + Grafana, 5 alertes testées avec promtool, 4 politiques de réentraînement comparées | Dérive des entrées : 2 semaines signalées sur 44 dégradées · aucune politique ne bat le modèle de départ |

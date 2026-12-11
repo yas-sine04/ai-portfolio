@@ -38,6 +38,25 @@ curl -X POST "http://localhost:8000/predict" -H "Content-Type: application/json"
 | `GET /metrics` | Métriques Prometheus : requêtes, latence, **distribution des scores** (dérive) |
 | `GET /` · `/docs` | Page de démo · documentation OpenAPI interactive |
 
+## Architecture
+
+```mermaid
+flowchart LR
+    C[CRM ou campagne<br/>marketing] -->|POST /predict<br/>POST /predict/batch| V
+    subgraph api [Conteneur API · FastAPI, image slim non-root]
+        V[Validation Pydantic<br/>catégories, bornes,<br/>cohérence métier] --> F[Features<br/>même code que<br/>l'entraînement]
+        F --> M[LightGBM calibré<br/>modèle versionné<br/>par hash]
+        M --> D[Décision<br/>niveau de risque,<br/>contact si p ≥ 0,36]
+        M --> E[3 raisons<br/>SHAP regroupé<br/>par concept]
+        D --> J[(Journal JSONL<br/>des prédictions)]
+        V -.-> X[/GET /metrics : requêtes,<br/>latence, scores/]
+    end
+```
+
+Le code des features vient du package du [projet 01](../01-churn-prediction) et les explications de celui du
+[projet 04](../04-churn-explainability) : l'API ne réimplémente rien. Le journal des prédictions et
+l'histogramme des scores servent au suivi de dérive.
+
 ## Choix d'ingénierie
 
 - **Validation stricte.** Les catégories sont contraintes (`Literal`), les bornes vérifiées, les champs

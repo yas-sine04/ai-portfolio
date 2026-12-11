@@ -136,6 +136,29 @@ questions, ni la même quantification.
     l'agent. La conclusion d'égalité tient : McNemar 11 contre 10, p = 1,0.
   - Côté agent, une seule réponse de test (question 40) a atteint le plafond de 800 tokens par appel.
 
+## Architecture
+
+```mermaid
+flowchart LR
+    U[Interface web<br/>ou client API] -->|question · import CSV| A
+    subgraph app [Conteneur API · FastAPI, non-root]
+        A[Clé d'API<br/>optionnelle] --> S[Schéma décrit<br/>+ valeurs citées<br/>retrouvées dans la base]
+        S --> AG{Boucle de l'agent<br/>3 appels au plus}
+        AG -->|SQL proposé| G[Validation sqlglot<br/>un seul SELECT ou WITH,<br/>tables connues]
+        G -->|erreur expliquée| AG
+        G --> DB[(SQLite en lecture seule<br/>+ autorisateur,<br/>délai et plafond de lignes)]
+        DB -->|erreur ou résultat vide| AG
+        DB --> R[Tableau, graphique<br/>selon la forme du résultat,<br/>phrase de réponse]
+        R --> J[(Journal d'audit<br/>JSONL)]
+    end
+    AG <-->|API OpenAI| L[Conteneur LLM<br/>llama.cpp · Qwen3-4B]
+    R <-->|phrase| L
+```
+
+Deux barrières indépendantes protègent la base : la validation refuse tout ce qui n'est pas une lecture, et
+SQLite, ouverte en lecture seule avec un autorisateur, refuserait une écriture même si la validation la
+laissait passer.
+
 ## Démarche
 
 1. **Une référence sérieuse.** Comparer l'agent à un prompt « naïf » écrit par moi aurait été facile à
