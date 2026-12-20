@@ -13,7 +13,9 @@ class Embedder:
         from sentence_transformers import SentenceTransformer
         self.model_name = model_name
         self.model = SentenceTransformer(model_name, device=device)
-        self.dim = self.model.get_sentence_embedding_dimension()
+        # get_embedding_dimension remplace get_sentence_embedding_dimension dans les versions récentes.
+        dim = getattr(self.model, "get_embedding_dimension", None) or self.model.get_sentence_embedding_dimension
+        self.dim = dim()
         self.e5 = "e5" in model_name.lower()
 
     def _prefix(self, texts: list[str], kind: str) -> list[str]:
