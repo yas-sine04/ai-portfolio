@@ -6,14 +6,16 @@ cd "$(dirname "$0")/.."
 DEST=data/raw/bird
 HF=https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/main
 mkdir -p "$DEST"
-[ -f "$DEST/mini_dev_sqlite.jsonl" ] || curl -sfL -o "$DEST/mini_dev_sqlite.jsonl" "$HF/data/mini_dev_sqlite.jsonl"
-[ -f "$DEST/baseline_prompts_sqlite.jsonl" ] || curl -sfL -o "$DEST/baseline_prompts_sqlite.jsonl" "$HF/baseline_inference/mini_dev_sqlite.jsonl"
-[ -f "$DEST/schemas_sqlite.json" ] || curl -sfL -o "$DEST/schemas_sqlite.json" "$HF/baseline_inference/schemas/sqlite.json"
+source ../scripts/telecharger.sh   # reprise après coupure, fichiers jamais laissés incomplets
+telecharger "$HF/data/mini_dev_sqlite.jsonl" "$DEST/mini_dev_sqlite.jsonl"
+telecharger "$HF/baseline_inference/mini_dev_sqlite.jsonl" "$DEST/baseline_prompts_sqlite.jsonl"
+telecharger "$HF/baseline_inference/schemas/sqlite.json" "$DEST/schemas_sqlite.json"
 if [ ! -d "$DEST/dev_databases" ]; then
+  # Archive de 800 Mo gardée dans data/raw jusqu'à l'extraction : une coupure ne fait rien perdre.
+  telecharger https://bird-bench.oss-cn-beijing.aliyuncs.com/minidev.zip "$DEST/minidev.zip"
   tmp=$(mktemp -d)
-  curl -sfL -o "$tmp/minidev.zip" https://bird-bench.oss-cn-beijing.aliyuncs.com/minidev.zip
-  unzip -q "$tmp/minidev.zip" 'minidev/MINIDEV/dev_databases/*' -d "$tmp"
+  unzip -q "$DEST/minidev.zip" 'minidev/MINIDEV/dev_databases/*' -d "$tmp"
   mv "$tmp/minidev/MINIDEV/dev_databases" "$DEST/"
-  rm -rf "$tmp"
+  rm -rf "$tmp" "$DEST/minidev.zip"
 fi
 echo "BIRD Mini-Dev prêt dans $DEST"

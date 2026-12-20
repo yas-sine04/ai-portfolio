@@ -107,4 +107,11 @@ Roboflow 100, Kvasir-SEG, AMI, BIRD Mini-Dev, Allociné, Amazon Reviews 2023). L
 utilisent les courses de taxi de New York (TLC), via `19-experiment-tracking/scripts/get_data.sh`. Le
 projet 14 interroge l'API publique Open-Meteo, sans téléchargement.
 
+Les projets 07 à 10, 12, 13, 17 et 18 utilisent un LLM local gratuit (Qwen3-4B, 2,5 Go, sans clé)
+servi par llama.cpp sur le port 8080 : `bash scripts/start_llm.sh`. Les scripts de téléchargement passent
+par `scripts/telecharger.sh` : si la connexion coupe, relancer la même commande reprend là où elle s'est
+arrêtée, et un fichier n'est jamais utilisé incomplet (le modèle est vérifié par son empreinte SHA-256).
+Ceux des projets 15 et 16, et Whisper, passent par `huggingface_hub`, qui reprend aussi les fichiers
+partiels.
+
 Chaque projet a son README (démarche, résultats, limites) et un `Makefile`.

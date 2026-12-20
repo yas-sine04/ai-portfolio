@@ -4,10 +4,9 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 RAW="$ROOT/data/raw"
 mkdir -p "$RAW/m5"
+source "$ROOT/scripts/telecharger.sh"   # reprise après coupure, fichiers jamais laissés incomplets
 
-fetch() { # url dest
-  if [[ -s "$2" ]]; then echo "ok   $2"; else echo "get  $2"; curl -fsSL "$1" -o "$2"; fi
-}
+fetch() { telecharger "$1" "$2"; }
 
 fetch https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv "$RAW/telco_churn.csv"
 fetch https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv "$RAW/creditcard.csv"
