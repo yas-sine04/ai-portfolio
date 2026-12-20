@@ -18,7 +18,7 @@ CATEGORICAL = ["store_id", "dept_id", "state_id", "event"]
 def add_calendar(df: pd.DataFrame, holidays: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     d = df["date"]
-    df["dow"] = d.dt.dayofweek
+    df["dow"] = d.dt.day_of_week
     df["dom"] = d.dt.day
     df["month"] = d.dt.month
     df["weekofyear"] = d.dt.isocalendar().week.astype(int)
