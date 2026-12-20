@@ -11,7 +11,7 @@
 ## Ce que fait l'API
 
 ```bash
-curl -X POST "http://localhost:8000/predict" -H "Content-Type: application/json" -d @client.json
+curl -X POST "http://localhost:8000/predict" -H "Content-Type: application/json" -d @client.json   # client d'exemple fourni
 ```
 ```json
 {
