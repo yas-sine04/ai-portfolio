@@ -11,4 +11,4 @@ full-refresh:
 test:
 	python -m pytest -q
 docs:
-	cd retail_dw && RETAIL_DW_PATH=../../data/processed/retail_dw.duckdb dbt docs generate --profiles-dir . && dbt docs serve --profiles-dir .
+	cd retail_dw && RETAIL_DW_PATH=../../data/processed/retail_dw.duckdb dbt docs generate --profiles-dir . && dbt docs serve --profiles-dir . --port 8081

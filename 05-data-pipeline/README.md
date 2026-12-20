@@ -69,7 +69,7 @@ bash ../scripts/download_data.sh
 python -m pipeline.run --full-refresh     # ingestion + dbt build + exports
 python -m pipeline.run                    # exécution incrémentale
 python -m pytest -q                       # 13 tests, dont 5 de bout en bout
-make docs                                 # documentation dbt et graphe de lignage
+make docs                                 # documentation dbt et graphe de lignage (http://localhost:8081)
 ```
 
 ## Tests
