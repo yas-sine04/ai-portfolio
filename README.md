@@ -115,3 +115,27 @@ Ceux des projets 15 et 16, et Whisper, passent par `huggingface_hub`, qui repren
 partiels.
 
 Chaque projet a son README (démarche, résultats, limites) et un `Makefile`.
+
+## Licences
+
+Le code est sous licence **MIT** ([LICENSE](LICENSE)), sauf le projet 15, sous **AGPL-3.0**
+([15-object-detection/LICENSE](15-object-detection/LICENSE)) parce qu'il s'appuie sur Ultralytics YOLO
+(AGPL-3.0) et que le modèle fourni en est dérivé.
+
+Les données et les modèles tiers ne sont pas redistribués (les scripts les téléchargent) et gardent leur
+propre licence :
+
+| Élément | Licence | Projets |
+|---|---|---|
+| Qwen3-4B-Instruct-2507 (LLM local) | Apache 2.0 | 07 à 10, 12, 13, 17, 18 |
+| Whisper (faster-whisper) | MIT | 17 |
+| Ultralytics YOLO11 | AGPL-3.0 | 15 |
+| Fiches travail-emploi.gouv.fr (AgentPublic) | Licence Ouverte Etalab 2.0 | 07 à 12 |
+| AMI, construction-safety (Roboflow 100) | CC BY 4.0 | 17, 15 |
+| BIRD Mini-Dev | CC BY-SA 4.0 | 18 |
+| Allociné (tblard/allocine) | MIT | 22 |
+| Kvasir-SEG, Amazon Reviews 2023 | recherche et enseignement | 16, 23 |
+| API Open-Meteo | gratuite pour un usage non commercial | 14 |
+
+Quelques images Kvasir-SEG apparaissent dans les figures du projet 16, dans le cadre d'enseignement prévu
+par sa licence.
