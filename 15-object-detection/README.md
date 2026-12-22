@@ -66,7 +66,7 @@ au test.
   l'inverse : la détection directe l'emporte pour les deux infractions.
 - **Cause : des annotations incomplètes.** Au moins 12,5 % des personnes d'entraînement n'ont aucune
   annotation au niveau de la tête. Dans un échantillon de 12 cas regardés, 10 portaient un casque
-  visible mais non annoté (jugement de Claude, assistant IA, détaillé dans
+  visible mais non annoté (jugement d'un assistant IA, détaillé dans
   [`reports/verification_visuelle.md`](reports/verification_visuelle.md)). Le modèle apprend donc que
   certains casques sont du « fond », et la règle crie à l'infraction.
 - **L'union des deux méthodes n'apporte rien.** Elle prend le maximum de deux scores non calibrés : les

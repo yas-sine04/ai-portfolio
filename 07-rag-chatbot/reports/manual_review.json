@@ -1,5 +1,5 @@
 {
-  "_meta": "Relecture faite par Claude (assistant IA) en comparant chaque réponse aux extraits cités et aux fiches travail-emploi.gouv.fr du corpus, pour ce run précis (les réponses du LLM varient d'un run à l'autre). Ce n'est pas une annotation humaine : à revalider. Verdicts possibles : correct, partiel, incorrect, refus.",
+  "_meta": "Relecture faite par un assistant IA en comparant chaque réponse aux extraits cités et aux fiches travail-emploi.gouv.fr du corpus, pour ce run précis (les réponses du LLM varient d'un run à l'autre). Ce n'est pas une annotation humaine : à revalider. Verdicts possibles : correct, partiel, incorrect, refus.",
   "Quelle est la durée maximale de la période d'essai d'un cadre en CDI ?": {
     "verdict": "refus",
     "note": "Faux refus : la fiche « La période d'essai » existe mais la recherche dense remonte 4 extraits sur le CDD (essai en CDD). Échec de récupération."

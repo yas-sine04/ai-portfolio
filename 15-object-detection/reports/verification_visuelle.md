@@ -1,6 +1,6 @@
 # Vérification visuelle des annotations (personnes sans casque annoté)
 
-Ces jugements sont ceux de **Claude (assistant IA)**, pas d'un annotateur humain.
+Ces jugements sont ceux d'**un assistant IA**, pas d'un annotateur humain.
 
 **Question posée.** Une personne annotée qui n'a ni casque (`helmet`) ni tête nue (`no-helmet`) annotés dans la zone de sa tête porte-t-elle réellement un casque ?
 
@@ -28,7 +28,7 @@ Ces jugements sont ceux de **Claude (assistant IA)**, pas d'un annotateur humain
 
 ## Images de test contenant une tête nue annotée
 
-Il y en a 11 sur 90 ; toutes ont été regardées, avec le même avertissement (jugement de Claude, assistant IA).
+Il y en a 11 sur 90 ; toutes ont été regardées, avec le même avertissement (jugement d'un assistant IA).
 
 - **9 images** montrent un chantier, un atelier ou un entrepôt.
 - **2 images** sont des salles de classe : enfants et enseignante, avec des têtes annotées `no-helmet`.

@@ -39,7 +39,7 @@ la validation pour chaque méthode.
   d'écart, et le découpage aléatoire peut en placer de part et d'autre de la frontière
   entraînement/test. Une empreinte perceptuelle (dHash 256 bits) trouve **2 images de test** dont une
   image d'entraînement est un quasi-doublon. Sans elles, les scores sont inchangés (Dice 0,869 et 0,819).
-  Le seuil de 35 bits a été vérifié visuellement par Claude (assistant IA) : 1 et 33 bits sont des
+  Le seuil de 35 bits a été vérifié visuellement par un assistant IA : 1 et 33 bits sont des
   doublons, 37 et 43 n'en sont pas ([planche](reports/figures/quasi_doublons.jpg)).
 - **Latence** : 48 ms par image en 256 × 256 sur 4 cœurs CPU pour le ResNet18-U-Net, 66 ms pour le U-Net.
 
@@ -59,7 +59,7 @@ Les petits polypes sont les plus difficiles, et c'est là que le pré-entraînem
 ![Exemples de test](reports/figures/exemples_test.png)
 
 **Les 5 pires images du meilleur modèle**, regardées une par une dans le notebook. Ces lectures sont celles
-de Claude (assistant IA), pas d'un gastro-entérologue.
+d'un assistant IA, pas d'un gastro-entérologue.
 
 | Dice | Ce qu'on voit |
 |---|---|

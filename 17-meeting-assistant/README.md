@@ -160,7 +160,7 @@ manuelle ».
     reste donc le map-reduce, et la comparaison est une piste plutôt qu'un résultat.
 - **Coût par réunion de test (map-reduce)** : 4,4 appels au LLM, 10 700 jetons lus et 9,8 min sur 4
   cœurs.
-- **Lecture qualitative (Claude, assistant IA, sur TS3003a).** Le compte rendu fait sur la sortie de la
+- **Lecture qualitative (assistant IA, sur TS3003a).** Le compte rendu fait sur la sortie de la
   chaîne est fidèle à la réunion, mais il omet les chiffres du budget (25 €, 12,50 €). Il dit aussi qu'une
   formation a été « programmée » alors qu'elle a eu lieu pendant la réunion.
 
@@ -287,8 +287,8 @@ tests/              35 tests (métriques, fusion, regroupement, map-reduce avec 
 - **Whisper invente parfois du texte.** Sur l'extrait de démonstration (IS1009a, 3 min passées en m4a dans
   `meeting-notes`), la transcription finit par « I don't know » répété quatre fois, absent de la
   référence. C'est une hallucination connue de Whisper sur la fin d'un segment. Le compte rendu du même
-  extrait traduit aussi « television remote control » par « téléviseur à distance ». (Lecture de Claude,
-  assistant IA.)
+  extrait traduit aussi « television remote control » par « téléviseur à distance ». (Lecture d'un assistant
+  IA.)
 - **Le nombre de locuteurs est moins fiable sur un extrait court.** Le seuil a été réglé sur des réunions
   entières. Sur la première minute du même extrait, passée dans l'application, la chaîne trouve 5
   locuteurs pour 4. `--locuteurs` permet d'imposer le nombre, mais sur les réunions entières du test cela n'aidait pas en moyenne (16,9 % de DER contre 15,9 %).
@@ -296,7 +296,7 @@ tests/              35 tests (métriques, fusion, regroupement, map-reduce avec 
   fixe un plancher de 14,6 points de DER sans tolérance. Un modèle de segmentation qui détecte les
   chevauchements (de type pyannote) lèverait ce plancher, mais coûterait sans doute bien plus cher sur CPU (non mesuré).
 - **ROUGE mesure le recouvrement de mots, pas la fidélité.** Un compte rendu peut inventer une décision et
-  garder un bon ROUGE. La seule lecture qualitative est la mienne (Claude, assistant IA), sur une réunion :
+  garder un bon ROUGE. La seule lecture qualitative est celle d'un assistant IA, sur une réunion :
   elle a trouvé deux erreurs. Il faudrait une évaluation humaine des décisions et des actions, réunion par
   réunion, ou une vérification automatique des faits contre la transcription.
 - **12 réunions de test seulement pour le compte rendu**, venant de 3 séries. Les intervalles sont larges,

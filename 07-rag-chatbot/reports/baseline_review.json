@@ -1,5 +1,5 @@
 {
-  "_meta": "Relecture faite par Claude (assistant IA) des réponses du même LLM interrogé sans documents, avec les mêmes critères que reports/manual_review.json. Hors périmètre : la question est réussie seulement si le modèle refuse.",
+  "_meta": "Relecture faite par un assistant IA des réponses du même LLM interrogé sans documents, avec les mêmes critères que reports/manual_review.json. Hors périmètre : la question est réussie seulement si le modèle refuse.",
   "_out_of_scope": {
     "Quel est le taux de TVA applicable à la restauration sur place ?": {
       "refused": false

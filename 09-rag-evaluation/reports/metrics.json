@@ -120,7 +120,7 @@
   "validation": {
     "n": 40,
     "annotators": [
-      "Claude (assistant IA)"
+      "assistant IA"
     ],
     "correctness_accuracy": 0.775,
     "correctness_kappa": 0.2593,

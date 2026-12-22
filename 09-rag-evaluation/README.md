@@ -125,7 +125,7 @@ make test                             # 9 tests, sans LLM
 
 ## Limites et pistes
 
-- **Les annotations de référence ont été faites par Claude (assistant IA)**, pas par un juriste. Elles
+- **Les annotations de référence ont été faites par un assistant IA**, pas par un juriste. Elles
   ont été faites avant le juge et sans voir ses verdicts, mais **en sachant quel système avait
   produit chaque réponse**, ce qui peut biaiser. `make annotate ANNOTATOR="Prénom Nom"` permet à un
   humain de les refaire (ordre mélangé) ; le rapport compare alors le juge à ses annotations.

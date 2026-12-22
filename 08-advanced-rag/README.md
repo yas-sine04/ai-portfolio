@@ -56,7 +56,7 @@ Ce que disent les comparaisons appariées sur les 110 questions :
 2. **Relecture des 120 questions** avec un outil dédié (`advrag.review`), en notant la raison de
    chaque rejet : 10 questions écartées (passages réduits à une liste de textes de loi, prémisse
    fausse, question non autonome, réponse de référence erronée) et une réponse de référence
-   corrigée, d'où 110 questions. La relecture a été faite par Claude (assistant IA) et elle est tracée
+   corrigée, d'où 110 questions. La relecture a été faite par un assistant IA et elle est tracée
    dans `data/questions.jsonl` (`reviewer`, `reject_reason`). L'outil permet à un humain de la refaire.
 3. **Biais lexical contrôlé.** Des questions générées à partir d'un passage risquent d'en reprendre
    les mots, ce qui avantagerait BM25. Le prompt impose la reformulation, et je mesure le recouvrement

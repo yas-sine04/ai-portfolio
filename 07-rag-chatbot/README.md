@@ -32,7 +32,7 @@ majorées à 100 % dès la 36e heure, TVA à 20 % sur la restauration. Avec le R
 deviennent rares et surtout **vérifiables** : chaque phrase renvoie à un extrait cliquable.
 
 > **Qui a relu ?** Les verdicts (`reports/manual_review.json`, `reports/baseline_review.json`) ont été
-> établis par Claude (assistant IA) en confrontant chaque réponse aux extraits cités et aux fiches du
+> établis par un assistant IA en confrontant chaque réponse aux extraits cités et aux fiches du
 > corpus, avec une note justificative par question. Ce n'est pas une annotation humaine : les notes
 > permettent de la revalider rapidement. Les intervalles (Wilson) rappellent que 12 questions
 > restent un petit échantillon. L'évaluation à grande échelle est faite aux projets 08 et 09.
